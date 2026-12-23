@@ -1,1 +1,113 @@
-# Mark_Lang
+# Mozhi
+
+Mozhi is a playful speaking coach. You listen, you speak, and you play.
+
+- It uses **no AI**. All lessons are files inside the app.
+- It costs **nothing** to run.
+- After the first visit it works **without internet**.
+- Your progress stays **on your phone**. There is no account and no server.
+
+## What works now
+
+- Hindi, level A0: 10 lessons, with Tamil or English explanations.
+- Listen and repeat, choose the meaning, build a sentence, type the answer,
+  change one word, short role-plays and a self-introduction.
+- Two games: Echo Beat and Sound Twins.
+- Review of old lines, a mistake journal, a level test, backup and a daily reminder.
+
+Other languages show "Coming soon". The AI speaking test is visible but switched off.
+
+**The Hindi lessons are not checked by a Hindi speaker yet.** The app shows
+"Not verified" on each line. Ask a friend who speaks Hindi to check them.
+
+## Run it on Windows
+
+You need this only to change the app. To just use it, see "Put it on your phone".
+
+1. Install **Node.js 24 LTS** (or newer) from <https://nodejs.org>.
+   Node.js runs the tools that build the app.
+2. Get the code. The easy way is [GitHub Desktop](https://desktop.github.com):
+   "Clone a repository", then pick this one.
+3. Open the folder in File Explorer. Click the address bar, type `cmd` and press Enter.
+4. Type this once. It downloads the tools.
+
+   ```
+   npm install
+   ```
+
+5. Type this to start the app.
+
+   ```
+   npm run dev
+   ```
+
+6. Open the address it shows (usually <http://localhost:5173>).
+
+## Publish it for free
+
+We use **Cloudflare Pages**. It puts your app on the internet. The free plan
+allows 500 builds a month, which is far more than you need.
+
+1. Make a free account at <https://dash.cloudflare.com>.
+2. Open **Workers & Pages**, choose to create an application, then choose **Pages**
+   and **Import an existing Git repository**. Menu names change sometimes.
+3. Allow Cloudflare to see this GitHub repository, and select it.
+4. Choose these settings:
+
+   | Setting | Value |
+   |---|---|
+   | Production branch | the branch that has the app (`main` after you merge) |
+   | Build command | `npm run build` |
+   | Build output directory | `dist` |
+   | Environment variable | `NODE_VERSION` = `24` |
+
+5. Press **Save and Deploy**. After a few minutes you get an address ending in
+   `.pages.dev`.
+
+Anyone who has the address can open the app. They cannot see your progress or
+your recordings, because those stay on your phone.
+
+## Put it on your phone
+
+1. Open your `.pages.dev` address in Chrome on the phone.
+2. Open the Chrome menu (three dots) and tap **Add to Home screen** or **Install app**.
+3. Install a **Hindi voice**, so the app can speak:
+   - Android: Settings, search for "Text-to-speech", tap the gear next to the
+     Google engine, then "Install voice data" and choose Hindi.
+   - Windows: Settings, Time & language, Speech, Add voices.
+4. When the app asks for the microphone, tap **Allow**. You can still finish
+   lessons without it.
+
+## Keep your progress safe
+
+Open **Me** and tap **Save a backup**. Keep the file somewhere safe, for example
+in your email or Google Drive. Voice recordings are not in the backup. Share the
+ones you want to keep.
+
+If you clear Chrome's data or lose the phone, your progress is gone unless you
+have a backup.
+
+## Check these on your phone
+
+These need a real phone. The automated tests cannot prove them.
+
+- [ ] The app installs from Chrome.
+- [ ] It opens with mobile data and Wi-Fi off.
+- [ ] The Hindi voice speaks.
+- [ ] Recording your voice and playing it back works.
+- [ ] "Share" on a recording opens your apps.
+- [ ] The "Add to calendar" file creates a daily reminder.
+
+## For changing the app
+
+| Command | What it does |
+|---|---|
+| `npm test` | Runs the automated tests |
+| `npm run check:content` | Checks the lesson files for mistakes |
+| `npm run build` | Checks everything and builds the app into `dist` |
+| `npm run e2e` | Tests the built app in a real browser. Run `npx playwright install chromium` once first. |
+
+Lessons are in `content/hi/`. Each lesson has one Hindi file (`l01.json`), one
+Tamil file (`l01.ta.json`) and one English file (`l01.en.json`).
+
+The design and the plan are in `docs/superpowers/`.

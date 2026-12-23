@@ -1,0 +1,203 @@
+import { readFileSync } from 'node:fs'
+import { expect, test, type Page } from '@playwright/test'
+import { t, type StringKey } from '../src/i18n/index.ts'
+
+const read = (path: string) => JSON.parse(readFileSync(new URL(`../content/hi/a0/${path}`, import.meta.url), 'utf8'))
+const ta = (key: StringKey, vars?: Record<string, string | number>) => t('ta', key, vars)
+
+interface Line {
+  native: string
+  roman: string
+  meaning: string
+}
+
+/** A lesson as the learner sees it, with Tamil meanings. */
+function lesson(number: number) {
+  const name = `l${String(number).padStart(2, '0')}`
+  const target = read(`${name}.json`)
+  const text = read(`${name}.ta.json`)
+  const lines = new Map<string, Line>()
+  for (let n = 1; n <= number; n++) {
+    const earlier = `l${String(n).padStart(2, '0')}`
+    const meanings = new Map<string, string>(read(`${earlier}.ta.json`).lines.map((l: any) => [l.id, l.meaning]))
+    for (const l of read(`${earlier}.json`).lines) lines.set(l.id, { ...l, meaning: meanings.get(l.id)! })
+  }
+  return { title: text.title as string, steps: target.steps as any[], line: (id: string) => lines.get(id)! }
+}
+
+const button = (page: Page, name: string) => page.getByRole('button', { name })
+const exactly = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
+const words = (sentence: string) => sentence.replace(/[।॥?!.,]/g, ' ').split(/\s+/).filter(Boolean)
+
+async function type(page: Page, answer: string) {
+  await page.getByRole('textbox').fill(answer)
+  await exactly(page, ta('check')).click()
+  await expect(page.getByText(ta('correct'))).toBeVisible()
+  await exactly(page, ta('next')).click()
+}
+
+/** Answers every step of a lesson correctly. */
+async function play(page: Page, number: number, options: { talk?: () => Promise<void> } = {}) {
+  const { steps, line, title } = lesson(number)
+  await button(page, title).click()
+  for (const [at, step] of steps.entries()) {
+    await expect(page.getByText(ta('step_count', { n: at + 1, total: steps.length }))).toBeVisible()
+    switch (step.type) {
+      case 'listen':
+        await button(page, ta('rate_good')).or(button(page, ta('said_it'))).first().click()
+        break
+      case 'choice':
+        await exactly(page, line(step.line).meaning).click()
+        await expect(page.getByText(ta('correct'))).toBeVisible()
+        await exactly(page, ta('next')).click()
+        break
+      case 'tiles':
+        for (const word of words(line(step.line).native)) {
+          await page.locator('.row:not(.card)').getByRole('button', { name: word, exact: true }).first().click()
+        }
+        await exactly(page, ta('check')).click()
+        await expect(page.getByText(ta('correct'))).toBeVisible()
+        await exactly(page, ta('next')).click()
+        break
+      case 'type':
+        await type(page, line(step.line).roman)
+        break
+      case 'drill':
+        for (const swap of step.swaps) await type(page, line(swap.answer).native)
+        break
+      case 'roleplay': {
+        let node = step.nodes.find((n: any) => n.id === step.start)
+        while (node) {
+          const reply = node.replies.find((r: any) => r.ok)
+          await page.locator('.stack button').filter({ hasText: line(reply.line).native }).first().click()
+          node = step.nodes.find((n: any) => n.id === reply.next)
+        }
+        await exactly(page, ta('next')).click()
+        break
+      }
+      case 'talk':
+        await options.talk!()
+        break
+    }
+  }
+  await expect(page.getByRole('heading', { name: ta('lesson_done') })).toBeVisible()
+}
+
+test.beforeEach(async ({ page }) => {
+  // Test machines have no Hindi voice, so a silent one stands in for it.
+  await page.addInitScript(() => {
+    const synth = new EventTarget() as any
+    synth.getVoices = () => [{ lang: 'hi-IN', name: 'test' }]
+    synth.cancel = () => {}
+    synth.speak = (u: any) => setTimeout(() => u.onend?.(new Event('end')), 10)
+    Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true })
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', {
+      value: class {
+        onend = null
+        onerror = null
+        text: string
+        constructor(text: string) {
+          this.text = text
+        }
+      },
+      configurable: true,
+    })
+  })
+})
+
+test('a new learner finishes lesson 1 without a microphone, and nothing leaves the app', async ({ page, context }) => {
+  const elsewhere: string[] = []
+  const errors: string[] = []
+  context.on('request', (request) => {
+    const url = request.url()
+    if (!/^(http:\/\/localhost:4173\/|data:|blob:)/.test(url)) elsewhere.push(url)
+  })
+  page.on('pageerror', (error) => errors.push(error.message))
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
+  })
+
+  await page.goto('./')
+  const first = lesson(1)
+  await button(page, first.title).click()
+  await button(page, ta('record')).click()
+  await expect(page.getByText(ta('mic_denied'))).toBeVisible()
+  await button(page, ta('tab_home')).click()
+
+  await play(page, 1)
+  await button(page, ta('back_home')).click()
+  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
+
+  await page.getByTestId('pick-base').selectOption('en')
+  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
+  await expect(page.locator('.map li').nth(1)).toHaveAttribute('data-state', 'current')
+
+  await page.reload()
+  await expect(page.getByTestId('pick-base')).toHaveValue('en')
+  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
+
+  expect(elsewhere).toEqual([])
+  expect(errors).toEqual([])
+})
+
+test('works with the network off after the first visit', async ({ page, context }) => {
+  await page.goto('./')
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByTestId('pick-base')).toBeVisible()
+  await button(page, lesson(1).title).click()
+  await expect(page.locator('.native')).toHaveText(lesson(1).line('hi-a0-01-01').native)
+})
+
+test('a recorded self-introduction is kept and can be played', async ({ page, context }) => {
+  await context.grantPermissions(['microphone'])
+  const errors: string[] = []
+  page.on('pageerror', (error) => errors.push(error.message))
+  await page.goto('./')
+
+  // Restoring a backup is the quickest honest way to reach lesson 5.
+  await button(page, ta('tab_me')).click()
+  const backup = {
+    app: 'mozhi',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    data: {
+      settings: { base: 'ta', target: 'hi', sound: false, motion: true, voiceRate: 0.9, reminderTime: '19:00', diaryConsent: 'unasked', lastBackupAt: null },
+      profile: { streak: 1, lastStudy: null, restPass: false, points: 10, badges: [] },
+      courses: [{ lang: 'hi', completed: ['hi-a0-01', 'hi-a0-02', 'hi-a0-03', 'hi-a0-04'], testsPassed: [], resume: null }],
+      cards: [],
+      mistakes: [],
+      speaking: {},
+    },
+  }
+  await page.getByLabel(ta('restore_backup')).setInputFiles({
+    name: 'backup.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify(backup)),
+  })
+  await expect(page.getByText(ta('restored'))).toBeVisible()
+  await button(page, ta('tab_home')).click()
+
+  await play(page, 5, {
+    async talk() {
+      await button(page, ta('record')).click()
+      await page.waitForTimeout(1500)
+      await button(page, ta('stop')).click()
+      await expect(button(page, ta('play_mine'))).toBeVisible()
+      await exactly(page, ta('keep_yes')).click()
+      await exactly(page, ta('done')).click()
+    },
+  })
+  await button(page, ta('back_home')).click()
+
+  await page.reload()
+  await button(page, ta('tab_me')).click()
+  const saved = page.getByTestId('recordings').locator('li')
+  await expect(saved).toHaveCount(1)
+  await saved.getByRole('button', { name: ta('play_mine') }).click()
+  expect(errors).toEqual([])
+})
