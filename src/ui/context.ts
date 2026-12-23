@@ -12,6 +12,8 @@ export interface AppState {
   /** null while we are still asking the phone. */
   voice: boolean | null
   update(part: Partial<Settings>): Promise<void>
+  /** Reads the settings again, for example after restoring a backup. */
+  reload(): Promise<void>
   say(line: Line): Promise<void>
 }
 

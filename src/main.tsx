@@ -5,6 +5,7 @@ import { loadCourse } from './content/load.ts'
 import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
+import { download, share } from './ui/files.ts'
 import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
 
@@ -24,6 +25,8 @@ Promise.all([openStore(), createSrs()]).then(
           random: Math.random,
           courses: loadCourse,
           updates,
+          download,
+          share,
         }}
       />,
       root,

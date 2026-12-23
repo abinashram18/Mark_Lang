@@ -23,6 +23,8 @@ export async function makeDeps(overrides: Partial<Deps> = {}): Promise<Deps> {
     random: () => 0.42,
     courses: loadCourse,
     updates: { subscribe: () => () => {} },
+    download: vi.fn(),
+    share: vi.fn(),
     ...overrides,
   }
 }

@@ -1,11 +1,10 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
-import { courseOptions } from '../content/load.ts'
-import type { BaseLang, TargetLang } from '../content/types.ts'
 import { lessonState, localDate, speakingTotals } from '../core/progress.ts'
 import type { View } from './App.tsx'
 import { Compare } from './Compare.tsx'
 import { useApp, useLoad } from './context.ts'
 import { Kili, type Mood } from './kili/Kili.tsx'
+import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { kiliLine } from './kili/lines.ts'
 
 const STOPS = ['☕', '🛺', '🚆', '🏢', '🛒', '🍛', '🏥', '📱', '🎬', '🏏']
@@ -40,30 +39,7 @@ export function Home({ go }: { go(view: View): void }) {
     <>
       <header>
         <h1>Mozhi</h1>
-        <div class="pickers">
-          <label>
-            {tr('i_speak')}
-            <select data-testid="pick-base" value={base} onChange={(e) => app.update({ base: e.currentTarget.value as BaseLang })}>
-              <option value="ta">தமிழ்</option>
-              <option value="en">English</option>
-            </select>
-          </label>
-          <label>
-            {tr('learning')}
-            <select
-              data-testid="pick-target"
-              value={settings.target}
-              onChange={(e) => app.update({ target: e.currentTarget.value as TargetLang })}
-            >
-              {courseOptions(base).map(({ lang, ready }) => (
-                <option key={lang} value={lang}>
-                  {tr(`lang_${lang}`)}
-                  {ready ? '' : ` (${tr('coming_soon')})`}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
+        <LanguagePickers />
       </header>
 
       {applyUpdate && (
@@ -93,8 +69,13 @@ export function Home({ go }: { go(view: View): void }) {
             <div class="card warn">
               <strong>{tr('no_voice_title', { lang: tr(`lang_${settings.target}`) })}</strong>
               <p>{tr('no_voice_intro')}</p>
-              <p>{tr('voice_help_android')}</p>
-              <p>{tr('voice_help_windows')}</p>
+              <VoiceHelp />
+            </div>
+          )}
+          {data && (completed.length > 0 || data.profile.points > 0) && backupIsOld(settings.lastBackupAt, deps.now()) && (
+            <div class="card warn banner">
+              <span>{tr('backup_reminder')}</span>
+              <button onClick={() => go({ name: 'me' })}>{tr('save_backup')}</button>
             </div>
           )}
 
@@ -133,6 +114,9 @@ export function Home({ go }: { go(view: View): void }) {
     </>
   )
 }
+
+const backupIsOld = (last: string | null, now: Date) =>
+  last === null || now.getTime() - Date.parse(last) > 7 * 86_400_000
 
 /** Kili cheers after study today and sulks a little after a skipped day. */
 function moodFor(lastStudy: string | null, today: string): Mood {

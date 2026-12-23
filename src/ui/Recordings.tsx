@@ -11,7 +11,15 @@ export function playBlob(blob: Blob) {
 }
 
 /** Saved recordings, each with play and a two-tap delete. */
-export function Recordings({ items, onDelete }: { items: Recording[]; onDelete(id: string): void }) {
+export function Recordings({
+  items,
+  onDelete,
+  onShare,
+}: {
+  items: Recording[]
+  onDelete(id: string): void
+  onShare?(recording: Recording): void
+}) {
   const { tr } = useApp()
   const [asking, setAsking] = useState<string | null>(null)
   return (
@@ -25,6 +33,7 @@ export function Recordings({ items, onDelete }: { items: Recording[]; onDelete(i
               <span aria-hidden="true">▶ </span>
               {tr('play_mine')}
             </button>
+            {onShare && <button onClick={() => onShare(r)}>{tr('share')}</button>}
             {asking === r.id ? (
               <button onClick={() => onDelete(r.id)}>{tr('delete_sure')}</button>
             ) : (

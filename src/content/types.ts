@@ -85,6 +85,7 @@ export interface LoadedLesson {
   story: string
   steps: Step[]
   notes: Record<string, string>
+  lineIds: string[]
   line(id: string): Line
 }
 

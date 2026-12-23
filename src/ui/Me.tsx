@@ -1,0 +1,131 @@
+import { useState } from 'preact/hooks'
+import { localDate } from '../core/progress.ts'
+import { buildReminderIcs } from '../core/reminder.ts'
+import type { StringKey } from '../i18n/index.ts'
+import { exportBackup, importBackup } from '../store/backup.ts'
+import type { Recording } from '../store/store.ts'
+import { useApp, useLoad } from './context.ts'
+import { LanguagePickers, VoiceHelp } from './parts.tsx'
+import { Recordings } from './Recordings.tsx'
+
+const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
+
+export function Me({ onJournal }: { onJournal(): void }) {
+  const app = useApp()
+  const { deps, settings, tr, update } = app
+  const [message, setMessage] = useState<StringKey | null>(null)
+  const [version, setVersion] = useState(0)
+  const recordings = useLoad(() => deps.store.getRecordings(settings.target), [settings.target, version])
+
+  function addToCalendar() {
+    const ics = buildReminderIcs(settings.reminderTime, tr('reminder_event'), deps.now())
+    deps.download('mozhi-reminder.ics', new Blob([ics], { type: 'text/calendar' }))
+  }
+
+  async function saveBackup() {
+    const now = deps.now()
+    await update({ lastBackupAt: now.toISOString() })
+    const json = await exportBackup(deps.store, now)
+    deps.download(`mozhi-backup-${localDate(now)}.json`, new Blob([json], { type: 'application/json' }))
+  }
+
+  async function restore(input: HTMLInputElement) {
+    const file = input.files?.[0]
+    if (!file) return
+    const result = await importBackup(deps.store, await readText(file))
+    input.value = ''
+    if (!result.ok) return setMessage(`restore_${result.reason}`)
+    setMessage('restored')
+    setVersion((v) => v + 1)
+    await app.reload()
+  }
+
+  const share = (r: Recording) =>
+    deps.share(`mozhi-${r.promptId.replace(/[^\w-]+/g, '-')}-${localDate(r.at)}.${extension(r.blob.type)}`, r.blob)
+
+  return (
+    <>
+      <h2>{tr('settings')}</h2>
+      <div class="card">
+        <LanguagePickers />
+        <label class="checkline">
+          <input type="checkbox" checked={settings.sound} onChange={(e) => update({ sound: e.currentTarget.checked })} />
+          <span>{tr('sound')}</span>
+        </label>
+        <label class="checkline">
+          <input type="checkbox" checked={settings.motion} onChange={(e) => update({ motion: e.currentTarget.checked })} />
+          <span>{tr('motion')}</span>
+        </label>
+        <label>
+          {tr('voice_speed')}: {settings.voiceRate.toFixed(1)}
+          <input
+            type="range"
+            min="0.6"
+            max="1.2"
+            step="0.1"
+            value={settings.voiceRate}
+            onInput={(e) => update({ voiceRate: Number(e.currentTarget.value) })}
+          />
+        </label>
+      </div>
+
+      <h2>{tr('reminder')}</h2>
+      <div class="card">
+        <label>
+          {tr('reminder_time')}
+          <input
+            type="time"
+            value={settings.reminderTime}
+            onInput={(e) => e.currentTarget.value && update({ reminderTime: e.currentTarget.value })}
+          />
+        </label>
+        <button class="plain" onClick={addToCalendar}>
+          {tr('add_to_calendar')}
+        </button>
+        <p class="small">{tr('reminder_help')}</p>
+      </div>
+
+      <h2>{tr('backup')}</h2>
+      <div class="card">
+        <button class="big" onClick={() => void saveBackup()}>
+          {tr('save_backup')}
+        </button>
+        <label>
+          {tr('restore_backup')}
+          <input type="file" accept=".json,application/json" onChange={(e) => void restore(e.currentTarget)} />
+        </label>
+        {message && <p role="status">{tr(message)}</p>}
+        <p class="small">{tr('backup_note')}</p>
+      </div>
+
+      <button class="plain" onClick={onJournal}>
+        {tr('journal')}
+      </button>
+
+      <h2>{tr('my_recordings')}</h2>
+      {recordings?.length ? (
+        <Recordings
+          items={recordings}
+          onShare={share}
+          onDelete={(id) => void deps.store.deleteRecording(id).then(() => setVersion((v) => v + 1))}
+        />
+      ) : (
+        <p class="card">{tr('no_recordings')}</p>
+      )}
+
+      <details class="card">
+        <summary>{tr('voice_help_title')}</summary>
+        <VoiceHelp />
+      </details>
+    </>
+  )
+}
+
+function readText(file: File): Promise<string> {
+  return new Promise((resolve) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(String(reader.result))
+    reader.onerror = () => resolve('')
+    reader.readAsText(file)
+  })
+}

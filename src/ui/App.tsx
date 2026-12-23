@@ -4,9 +4,11 @@ import { t } from '../i18n/index.ts'
 import type { Settings } from '../store/store.ts'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
+import { Exam } from './Exam.tsx'
 import { Home } from './Home.tsx'
 import { Journal } from './Journal.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
+import { Me } from './Me.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
@@ -72,6 +74,9 @@ export function App({ deps }: { deps: Deps }) {
       setSettings(next)
       await deps.store.saveSettings(next)
     },
+    async reload() {
+      setSettings(await deps.store.getSettings())
+    },
     say: (line: Line) =>
       course ? deps.speaker.say(line, course.course.ttsTag, settings.voiceRate) : Promise.resolve(),
   }
@@ -102,13 +107,15 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Today onExit={() => go({ name: 'home' })} />
         ) : view.name === 'review' ? (
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
+        ) : view.name === 'me' ? (
+          <Me onJournal={() => go({ name: 'journal' })} />
+        ) : view.name === 'exam' ? (
+          <Exam />
         ) : view.name === 'play' ? (
           <Play />
         ) : view.name === 'journal' ? (
           <Journal />
-        ) : (
-          <p>{tr('coming_soon')}</p>
-        )}
+        ) : null}
       </main>
       <nav class="tabs">
         {TABS.map(([name, label, icon]) => (

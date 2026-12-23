@@ -13,6 +13,10 @@ export interface Deps {
   now(): Date
   random(): number
   courses: typeof loadCourse
+  /** Saves a file to the phone's downloads. */
+  download(name: string, blob: Blob): void
+  /** Opens the phone's share sheet, or saves the file when there is none. */
+  share(name: string, blob: Blob): void
   updates: {
     /** Calls `show` when a new version waits. Returns a function that stops listening. */
     subscribe(show: (apply: () => void) => void): () => void
