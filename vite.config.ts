@@ -22,7 +22,7 @@ export default defineConfig({
           { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,json,woff2}'] },
+      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,json,woff2,webm,m4a,ogg}'] },
     }),
   ],
   test: { environment: 'jsdom', include: ['tests/**/*.test.{ts,tsx}'], setupFiles: ['tests/setup.ts'] },

@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "check:content": "node scripts/check-content.ts",
+    "import:check": "node scripts/import-check.ts",
     "e2e": "playwright test"
   },
   "dependencies": {

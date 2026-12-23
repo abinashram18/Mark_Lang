@@ -82,3 +82,4 @@ summary {
   min-width: 48px;
   padding: 12px 8px;
 }
+button[aria-pressed='true'] { background: var(--green); color: #fff; }

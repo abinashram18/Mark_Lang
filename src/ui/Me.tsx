@@ -4,13 +4,14 @@ import { buildReminderIcs } from '../core/reminder.ts'
 import type { StringKey } from '../i18n/index.ts'
 import { exportBackup, importBackup } from '../store/backup.ts'
 import type { Recording } from '../store/store.ts'
+import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 
 const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
 
-export function Me({ onJournal }: { onJournal(): void }) {
+export function Me({ go }: { go(view: View): void }) {
   const app = useApp()
   const { deps, settings, tr, update } = app
   const [message, setMessage] = useState<StringKey | null>(null)
@@ -98,8 +99,11 @@ export function Me({ onJournal }: { onJournal(): void }) {
         <p class="small">{tr('backup_note')}</p>
       </div>
 
-      <button class="plain" onClick={onJournal}>
+      <button class="plain" onClick={() => go({ name: 'journal' })}>
         {tr('journal')}
+      </button>
+      <button class="plain" onClick={() => go({ name: 'check' })}>
+        {tr('checker')}
       </button>
 
       <h2>{tr('my_recordings')}</h2>

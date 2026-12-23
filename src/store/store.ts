@@ -61,6 +61,17 @@ export interface Recording {
   blob: Blob
 }
 
+/** A native speaker's marks on one line. */
+export interface Check {
+  id: string
+  lang: TargetLang
+  base: BaseLang
+  sentence?: 'ok' | 'wrong'
+  explanation?: 'ok' | 'wrong'
+  note?: string
+  audio?: Blob
+}
+
 export interface StoredCard {
   id: string
   lang: TargetLang
@@ -93,11 +104,13 @@ export interface Store {
   getRecordings(lang: TargetLang): Promise<Recording[]>
   saveRecording(r: Recording): Promise<void>
   deleteRecording(id: string): Promise<void>
+  getChecks(lang: TargetLang, base: BaseLang): Promise<Check[]>
+  saveCheck(c: Check): Promise<void>
   dump(): Promise<BackupData>
   replace(data: BackupData): Promise<void>
 }
 
-const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings'] as const
+const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks'] as const
 type Table = (typeof TABLES)[number]
 type Row = { table: Table; key: string; value: unknown }
 
@@ -113,9 +126,12 @@ interface Backend {
 }
 
 async function idbBackend(name: string): Promise<Backend> {
-  const db = await openDB(name, 1, {
+  // Version 2 added the checker's marks. Older data stays as it is.
+  const db = await openDB(name, 2, {
     upgrade(database) {
-      for (const table of TABLES) database.createObjectStore(table)
+      for (const table of TABLES) {
+        if (!database.objectStoreNames.contains(table)) database.createObjectStore(table)
+      }
     },
   })
   return {
@@ -196,6 +212,8 @@ function storeOn(backend: Backend, persistent: boolean): Store {
     getRecordings: (lang) => ofLang<Recording>('recordings', lang),
     saveRecording: (r) => backend.put('recordings', r.id, r),
     deleteRecording: (id) => backend.delete('recordings', id),
+    getChecks: async (lang, base) => (await ofLang<Check>('checks', lang)).filter((c) => c.base === base),
+    saveCheck: (c) => backend.put('checks', `${c.lang}|${c.base}|${c.id}`, c),
     async dump() {
       return {
         settings: await store.getSettings(),
@@ -215,7 +233,7 @@ function storeOn(backend: Backend, persistent: boolean): Store {
         ...data.mistakes.map((m): Row => ({ table: 'mistakes', key: mistakeKey(m), value: m })),
         ...Object.entries(data.speaking).map(([d, s]): Row => ({ table: 'speaking', key: d, value: s })),
       ]
-      return backend.replace(TABLES.filter((t) => t !== 'recordings'), rows)
+      return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks'), rows)
     },
   }
   return store

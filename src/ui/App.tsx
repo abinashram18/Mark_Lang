@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks'
 import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings } from '../store/store.ts'
+import { Checker } from './Checker.tsx'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
 import { Exam } from './Exam.tsx'
@@ -14,7 +15,7 @@ import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -108,7 +109,9 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
         ) : view.name === 'review' ? (
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
         ) : view.name === 'me' ? (
-          <Me onJournal={() => go({ name: 'journal' })} />
+          <Me go={go} />
+        ) : view.name === 'check' ? (
+          <Checker />
         ) : view.name === 'exam' ? (
           <Exam />
         ) : view.name === 'play' ? (
