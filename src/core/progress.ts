@@ -1,0 +1,77 @@
+import type { Level } from '../content/types.ts'
+import type { Profile, StoredCard } from '../store/store.ts'
+
+const DAY = 86_400_000
+const two = (n: number) => String(n).padStart(2, '0')
+
+/** The day in the phone's time zone, as YYYY-MM-DD. */
+export function localDate(d: Date): string {
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`
+}
+
+function dayNumber(date: string): number {
+  return Math.round(Date.parse(`${date}T00:00:00Z`) / DAY)
+}
+
+export function recordStudy(p: Profile, today: string): Profile {
+  const gap = p.lastStudy === null ? null : dayNumber(today) - dayNumber(p.lastStudy)
+  // Same day, or the phone clock moved backwards: nothing changes.
+  if (gap !== null && gap <= 0) return p
+  let { restPass } = p
+  let streak = 1
+  if (gap === 1) streak = p.streak + 1
+  else if (gap === 2 && restPass) {
+    streak = p.streak + 1
+    restPass = false
+  }
+  if (streak % 7 === 0) restPass = true
+  return { ...p, streak, restPass, lastStudy: today }
+}
+
+const POINTS = { correct: 10, attempt: 2, lesson: 50 }
+
+export function awardPoints(p: Profile, kind: keyof typeof POINTS): Profile {
+  return { ...p, points: p.points + POINTS[kind] }
+}
+
+export function addBadges(p: Profile, facts: { lessonsDone: number; levelPassed?: Level }): Profile {
+  const earned = [
+    facts.lessonsDone >= 1 && 'first-stamp',
+    p.streak >= 7 && 'streak-7',
+    facts.levelPassed === 'A0' && 'a0-passed',
+  ].filter((b): b is string => typeof b === 'string' && !p.badges.includes(b))
+  return { ...p, badges: [...p.badges, ...earned] }
+}
+
+export function lessonState(id: string, order: string[], completed: string[]): 'done' | 'current' | 'locked' {
+  if (completed.includes(id)) return 'done'
+  return order.find((other) => !completed.includes(other)) === id ? 'current' : 'locked'
+}
+
+/** Seconds of speech that count: nothing below 1, at most 180 for one take. */
+export function countableSeconds(seconds: number): number {
+  return seconds >= 1 ? Math.min(180, Math.floor(seconds)) : 0
+}
+
+export function speakingTotals(log: Record<string, number>, today: string): { today: number; week: number } {
+  const end = dayNumber(today)
+  const week = Object.entries(log)
+    .filter(([date]) => {
+      const age = end - dayNumber(date)
+      return age >= 0 && age < 7
+    })
+    .reduce((sum, [, seconds]) => sum + seconds, 0)
+  return { today: log[today] ?? 0, week }
+}
+
+export function dailyPlan(a: { due: StoredCard[]; order: string[]; completed: string[]; today: string }): {
+  review: string[]
+  lesson: string | null
+  game: 'echo' | 'twins'
+} {
+  return {
+    review: [...a.due].sort((x, y) => x.card.dueAt.getTime() - y.card.dueAt.getTime()).slice(0, 15).map((c) => c.id),
+    lesson: a.order.find((id) => !a.completed.includes(id)) ?? null,
+    game: dayNumber(a.today) % 2 === 0 ? 'echo' : 'twins',
+  }
+}
