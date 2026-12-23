@@ -8,7 +8,7 @@ import { Kili } from './kili/Kili.tsx'
 /** No hints until the end, like a real test. */
 export function LevelTest({ onDone }: { onDone(): void }) {
   const { deps, settings, course, tr } = useApp()
-  const questions = useMemo(() => buildLevelTest(course!.lessons, deps.random), [])
+  const questions = useMemo(() => buildLevelTest(course!.lessons.filter((l) => l.level === 'A0'), deps.random), [])
   const [at, setAt] = useState(0)
   const [right, setRight] = useState(0)
   const answered = useRef(-1)

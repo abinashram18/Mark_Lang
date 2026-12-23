@@ -1,0 +1,305 @@
+{
+  "id": "en-a1-05",
+  "lang": "en",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "en-a1-05-01",
+      "native": "Hello, who is speaking?",
+      "roman": "Hello, who is speaking?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-02",
+      "native": "This is Anu speaking",
+      "roman": "This is Anu speaking",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-03",
+      "native": "Can you hear me?",
+      "roman": "Can you hear me?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-04",
+      "native": "I can't hear you clearly",
+      "roman": "I can't hear you clearly",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I cannot hear you clearly"
+      ]
+    },
+    {
+      "id": "en-a1-05-05",
+      "native": "I am busy now",
+      "roman": "I am busy now",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I'm busy now"
+      ]
+    },
+    {
+      "id": "en-a1-05-06",
+      "native": "Please call me later",
+      "roman": "Please call me later",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-07",
+      "native": "When are you free?",
+      "roman": "When are you free?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-08",
+      "native": "I am free after six",
+      "roman": "I am free after six",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I'm free after six"
+      ]
+    },
+    {
+      "id": "en-a1-05-09",
+      "native": "Ravi",
+      "roman": "Ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-10",
+      "native": "This is Ravi speaking",
+      "roman": "This is Ravi speaking",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-11",
+      "native": "Priya",
+      "roman": "Priya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-05-12",
+      "native": "This is Priya speaking",
+      "roman": "This is Priya speaking",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a1-05-04",
+      "wrong": [
+        "en-a1-05-03",
+        "en-a1-05-05",
+        "en-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a1-05-06",
+      "wrong": [
+        "en-a1-05-01",
+        "en-a1-05-07",
+        "en-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a1-05-05",
+      "extra": [
+        "This"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a1-05-08",
+      "extra": [
+        "This"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a1-05-02",
+      "swaps": [
+        {
+          "cue": "en-a1-05-09",
+          "answer": "en-a1-05-10"
+        },
+        {
+          "cue": "en-a1-05-11",
+          "answer": "en-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a1-05-01",
+          "replies": [
+            {
+              "line": "en-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a1-05-03",
+          "replies": [
+            {
+              "line": "en-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a1-05-07",
+          "replies": [
+            {
+              "line": "en-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "en-a1-01-01",
+        "en-a1-02-01",
+        "en-a1-03-01"
+      ]
+    }
+  ]
+}

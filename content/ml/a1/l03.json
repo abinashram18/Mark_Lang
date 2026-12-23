@@ -1,0 +1,283 @@
+{
+  "id": "ml-a1-03",
+  "lang": "ml",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ml-a1-03-01",
+      "native": "ഞാൻ നാളെ എന്റെ കൂട്ടുകാരനെ കാണും",
+      "roman": "njaan naale ente koottukaarane kaanum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ഞാൻ നാളെ എന്റെ കൂട്ടുകാരിയെ കാണും"
+      ]
+    },
+    {
+      "id": "ml-a1-03-02",
+      "native": "നാളെ എന്തു ചെയ്യും?",
+      "roman": "naale enthu cheyyum?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-03",
+      "native": "ഞാൻ നാളെ ജോലി ചെയ്യും",
+      "roman": "njaan naale joli cheyyum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-04",
+      "native": "എന്റെ കൂടെ വരുമോ?",
+      "roman": "ente koode varumo?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-05",
+      "native": "അതെ, വരാം",
+      "roman": "athe, varaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-06",
+      "native": "ക്ഷമിക്കണം, എനിക്ക് വരാൻ പറ്റില്ല",
+      "roman": "kshamikkanam, enikku varaan pattilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-07",
+      "native": "എത്ര മണിക്ക് കാണാം?",
+      "roman": "ethra manikku kaanaam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-08",
+      "native": "അഞ്ചു മണിക്ക് കാണാം",
+      "roman": "anchu manikku kaanaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-09",
+      "native": "എന്റെ അമ്മ",
+      "roman": "ente amma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-10",
+      "native": "ഞാൻ നാളെ എന്റെ അമ്മയെ കാണും",
+      "roman": "njaan naale ente ammaye kaanum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-11",
+      "native": "ഡോക്ടർ",
+      "roman": "doctor",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-12",
+      "native": "ഞാൻ നാളെ ഡോക്ടറെ കാണും",
+      "roman": "njaan naale doctor-e kaanum",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a1-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a1-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a1-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a1-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a1-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a1-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a1-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a1-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a1-03-04",
+      "wrong": [
+        "ml-a1-03-02",
+        "ml-a1-03-05",
+        "ml-a1-03-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a1-03-06",
+      "wrong": [
+        "ml-a1-03-03",
+        "ml-a1-03-07",
+        "ml-a1-03-01"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a1-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a1-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a1-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a1-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a1-03-03",
+      "extra": [
+        "ഡോക്ടറെ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a1-03-08",
+      "extra": [
+        "ഞാൻ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a1-03-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a1-03-01",
+      "swaps": [
+        {
+          "cue": "ml-a1-03-09",
+          "answer": "ml-a1-03-10"
+        },
+        {
+          "cue": "ml-a1-03-11",
+          "answer": "ml-a1-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a1-03-02",
+          "replies": [
+            {
+              "line": "ml-a1-03-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-03-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a1-03-04",
+          "replies": [
+            {
+              "line": "ml-a1-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-03-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a1-03-07",
+          "replies": [
+            {
+              "line": "ml-a1-03-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a1-03-06",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

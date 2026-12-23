@@ -1,0 +1,83 @@
+{
+  "id": "ml-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a1-03-01",
+      "pron": "NYAAN NAA-le EN-de KOOT-tu-kaa-ra-ne KAA-num",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-02",
+      "pron": "NAA-le EN-thu CHEY-yum?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-03",
+      "pron": "NYAAN NAA-le JO-li CHEY-yum",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-04",
+      "pron": "EN-de KOO-de va-ru-MO?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-05",
+      "pron": "A-the, VA-raam",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-06",
+      "pron": "ksha-MIK-ka-nam, e-NIK-ku VA-raan PAT-til-la",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-07",
+      "pron": "ETH-ra ma-NIK-ku KAA-naam?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-08",
+      "pron": "AN-chu ma-NIK-ku KAA-naam",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-09",
+      "pron": "EN-de AM-ma",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-10",
+      "pron": "NYAAN NAA-le EN-de AM-ma-ye KAA-num",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-11",
+      "pron": "DOC-tar",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-03-12",
+      "pron": "NYAAN NAA-le DOC-ta-re KAA-num",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

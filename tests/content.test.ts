@@ -148,7 +148,7 @@ describe('Hindi A0 lessons', () => {
   })
 
   it('has 10 lessons and 6 sound pairs that resolve', () => {
-    expect(course.lessons).toHaveLength(10)
+    expect(course.lessons.filter((l) => l.level === 'A0')).toHaveLength(10)
     const twins = course.course.soundTwins.map((pair) => pair.map((id) => course.line(id).native))
     expect(twins).toEqual([
       ['काली', 'खाली'],
@@ -281,7 +281,7 @@ describe.each([
   it('has 10 lessons in the right language, each with 8-12 lines and the full mix', () => {
     const course = load()
     expect(course.course.ttsTag).toBe(tag)
-    expect(course.lessons).toHaveLength(10)
+    expect(course.lessons.filter((l) => l.level === 'A0')).toHaveLength(10)
     for (const lesson of course.lessons) {
       expect(lesson.lineIds.length, lesson.id).toBeGreaterThanOrEqual(8)
       expect(lesson.lineIds.length, lesson.id).toBeLessThanOrEqual(12)

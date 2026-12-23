@@ -1,0 +1,289 @@
+{
+  "id": "ta-a1-02",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ta-a1-02-01",
+      "native": "நான் நேத்து சந்தைக்குப் போனேன்",
+      "roman": "naan nethu sandhaikku ponen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "நான் நேற்று சந்தைக்குப் போனேன்"
+      ]
+    },
+    {
+      "id": "ta-a1-02-02",
+      "native": "நேத்து என்ன பண்ணீங்க?",
+      "roman": "nethu enna panneenga?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "நேற்று என்ன செய்தீங்க"
+      ]
+    },
+    {
+      "id": "ta-a1-02-03",
+      "native": "நான் காய்கறி வாங்கினேன்",
+      "roman": "naan kaaigari vaanginen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-04",
+      "native": "நான் வீட்டுல சமைச்சேன்",
+      "roman": "naan veettula samaichen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "நான் வீட்டில் சமைத்தேன்"
+      ]
+    },
+    {
+      "id": "ta-a1-02-05",
+      "native": "நான் வேலைக்குப் போகல",
+      "roman": "naan velaikku pogala",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "நான் வேலைக்குப் போகவில்லை"
+      ]
+    },
+    {
+      "id": "ta-a1-02-06",
+      "native": "நல்லா தூங்கினீங்களா?",
+      "roman": "nallaa thoongineengalaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-07",
+      "native": "ஆமா, நல்லா தூங்கினேன்",
+      "roman": "aamaa, nallaa thoonginen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ஆமாம் நல்லா தூங்கினேன்"
+      ]
+    },
+    {
+      "id": "ta-a1-02-08",
+      "native": "ஞாயிற்றுக்கிழமை எங்கே போனீங்க?",
+      "roman": "nyaayitrukkizhamai enge poneenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-09",
+      "native": "பார்க்குக்கு",
+      "roman": "park-ukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-10",
+      "native": "நான் நேத்து பார்க்குக்குப் போனேன்",
+      "roman": "naan nethu park-ukku ponen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-11",
+      "native": "ஆபீஸுக்கு",
+      "roman": "office-ukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-02-12",
+      "native": "நான் நேத்து ஆபீஸுக்குப் போனேன்",
+      "roman": "naan nethu office-ukku ponen",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-02-03",
+      "wrong": [
+        "ta-a1-02-01",
+        "ta-a1-02-04",
+        "ta-a1-02-05"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-02-08",
+      "wrong": [
+        "ta-a1-02-02",
+        "ta-a1-02-06",
+        "ta-a1-02-07"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-02-04",
+      "extra": [
+        "நேத்து"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-02-07",
+      "extra": [
+        "நான்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-02-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-02-01",
+      "swaps": [
+        {
+          "cue": "ta-a1-02-09",
+          "answer": "ta-a1-02-10"
+        },
+        {
+          "cue": "ta-a1-02-11",
+          "answer": "ta-a1-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-02-02",
+          "replies": [
+            {
+              "line": "ta-a1-02-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-02-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-02-08",
+          "replies": [
+            {
+              "line": "ta-a1-02-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-02-12",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-02-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-01-11",
+          "replies": [
+            {
+              "line": "ta-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-04-01",
+      "pron": "MU-jhe CHAA-val pa-SAND hai",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-02",
+      "pron": "kyaa AAP-ko yeh SHA-har pa-SAND hai?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-03",
+      "pron": "HAAN, mu-jhe ba-HUT pa-SAND hai",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-04",
+      "pron": "KYON-ki ya-HAAN ke LOG ACH-chhe hain",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-05",
+      "pron": "MU-jhe TRA-fik pa-SAND na-HEEN hai",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-06",
+      "pron": "MU-jhe LAG-taa hai yeh ba-HUT ACH-chhaa hai",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-07",
+      "pron": "AAP-ko KAUN saa KHAA-naa pa-SAND hai?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-08",
+      "pron": "KYON?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-09",
+      "pron": "CHAAY",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-10",
+      "pron": "MU-jhe CHAAY pa-SAND hai",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-11",
+      "pron": "GAA-ne",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-12",
+      "pron": "MU-jhe GAA-ne pa-SAND hain",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

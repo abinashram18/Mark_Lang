@@ -1,0 +1,285 @@
+{
+  "id": "ta-a1-04",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ta-a1-04-01",
+      "native": "எனக்கு சாதம் பிடிக்கும்",
+      "roman": "enakku saadham pidikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-02",
+      "native": "உங்களுக்கு இந்த ஊர் பிடிச்சிருக்கா?",
+      "roman": "ungalukku indha oor pidichirukkaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-03",
+      "native": "ஆமா, ரொம்பப் பிடிச்சிருக்கு",
+      "roman": "aamaa, romba pidichirukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-04",
+      "native": "ஏன்னா இங்க மக்கள் நல்லவங்க",
+      "roman": "yennaa inga makkal nallavanga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-05",
+      "native": "எனக்கு டிராஃபிக் பிடிக்காது",
+      "roman": "enakku traffic pidikkaadhu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-06",
+      "native": "அது ரொம்ப நல்லா இருக்குன்னு நினைக்கிறேன்",
+      "roman": "adhu romba nallaa irukkunnu ninaikkiren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-07",
+      "native": "உங்களுக்கு என்ன சாப்பாடு பிடிக்கும்?",
+      "roman": "ungalukku enna saappaadu pidikkum?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-08",
+      "native": "ஏன்?",
+      "roman": "yen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-09",
+      "native": "டீ",
+      "roman": "tea",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-10",
+      "native": "எனக்கு டீ பிடிக்கும்",
+      "roman": "enakku tea pidikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-11",
+      "native": "பாட்டு",
+      "roman": "paattu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-12",
+      "native": "எனக்குப் பாட்டு பிடிக்கும்",
+      "roman": "enakku paattu pidikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-04-05",
+      "wrong": [
+        "ta-a1-04-01",
+        "ta-a1-04-03",
+        "ta-a1-04-06"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-04-07",
+      "wrong": [
+        "ta-a1-04-02",
+        "ta-a1-04-04",
+        "ta-a1-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-04-03",
+      "extra": [
+        "எனக்குப்"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-04-04",
+      "extra": [
+        "எனக்குப்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-04-01",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-04-01",
+      "swaps": [
+        {
+          "cue": "ta-a1-04-09",
+          "answer": "ta-a1-04-10"
+        },
+        {
+          "cue": "ta-a1-04-11",
+          "answer": "ta-a1-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-04-02",
+          "replies": [
+            {
+              "line": "ta-a1-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-05",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-10",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-04-08",
+          "replies": [
+            {
+              "line": "ta-a1-04-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a1-04-07",
+          "replies": [
+            {
+              "line": "ta-a1-04-01",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-10",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

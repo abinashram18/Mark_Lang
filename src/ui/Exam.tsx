@@ -6,7 +6,8 @@ export function Exam() {
   const { deps, settings, course, tr } = useApp()
   const [testing, setTesting] = useState(false)
   const progress = useLoad(() => deps.store.getCourse(settings.target), [settings.target, testing])
-  const unlocked = !!course && !!progress && course.lessons.every((l) => progress.completed.includes(l.id))
+  const unlocked =
+    !!course && !!progress && course.lessons.every((l) => l.level !== 'A0' || progress.completed.includes(l.id))
 
   if (testing) return <LevelTest onDone={() => setTesting(false)} />
 

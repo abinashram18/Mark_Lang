@@ -117,7 +117,12 @@ export function Home({ go }: { go(view: View): void }) {
           <ol class="map">
             {course.lessons.map((lesson, i) => {
               const status = lessonState(lesson.id, order, completed)
-              return (
+              return [
+                lesson.level !== course.lessons[i - 1]?.level && (
+                  <li key={lesson.level} class="level">
+                    <h3>{tr('level_heading', { level: lesson.level })}</h3>
+                  </li>
+                ),
                 <li key={lesson.id} data-state={status}>
                   <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
                     <span class="icon" aria-hidden="true">
@@ -126,8 +131,8 @@ export function Home({ go }: { go(view: View): void }) {
                     <span class="title">{lesson.title}</span>
                     <span class="state">{tr(`stop_${status}`)}</span>
                   </button>
-                </li>
-              )
+                </li>,
+              ]
             })}
           </ol>
 

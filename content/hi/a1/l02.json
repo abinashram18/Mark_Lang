@@ -1,0 +1,295 @@
+{
+  "id": "hi-a1-02",
+  "lang": "hi",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "hi-a1-02-01",
+      "native": "मैं कल बाज़ार गया था",
+      "roman": "main kal bazaar gaya tha",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं कल बाज़ार गई थी"
+      ]
+    },
+    {
+      "id": "hi-a1-02-02",
+      "native": "आपने कल क्या किया?",
+      "roman": "aapne kal kya kiya?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-03",
+      "native": "मैंने सब्ज़ी खरीदी",
+      "roman": "maine sabzi kharidi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-04",
+      "native": "मैंने घर पर खाना बनाया",
+      "roman": "maine ghar par khaana banaaya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-05",
+      "native": "मैं काम पर नहीं गया",
+      "roman": "main kaam par nahin gaya",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं काम पर नहीं गई"
+      ]
+    },
+    {
+      "id": "hi-a1-02-06",
+      "native": "आप अच्छे से सोए?",
+      "roman": "aap achchhe se soe?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "आप अच्छे से सोईं"
+      ]
+    },
+    {
+      "id": "hi-a1-02-07",
+      "native": "हाँ, मैं बहुत अच्छे से सोया",
+      "roman": "haan, main bahut achchhe se soya",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "हाँ मैं बहुत अच्छे से सोई"
+      ]
+    },
+    {
+      "id": "hi-a1-02-08",
+      "native": "आप रविवार को कहाँ गए?",
+      "roman": "aap ravivaar ko kahaan gae?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "आप रविवार को कहाँ गईं"
+      ]
+    },
+    {
+      "id": "hi-a1-02-09",
+      "native": "पार्क",
+      "roman": "paark",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-10",
+      "native": "मैं कल पार्क गया था",
+      "roman": "main kal paark gaya tha",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं कल पार्क गई थी"
+      ]
+    },
+    {
+      "id": "hi-a1-02-11",
+      "native": "ऑफ़िस",
+      "roman": "office",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-12",
+      "native": "मैं कल ऑफ़िस गया था",
+      "roman": "main kal office gaya tha",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं कल ऑफ़िस गई थी"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a1-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a1-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a1-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a1-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a1-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a1-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "hi-a1-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a1-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a1-02-03",
+      "wrong": [
+        "hi-a1-02-01",
+        "hi-a1-02-04",
+        "hi-a1-02-05"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "hi-a1-02-08",
+      "wrong": [
+        "hi-a1-02-02",
+        "hi-a1-02-06",
+        "hi-a1-02-07"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a1-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a1-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a1-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a1-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "hi-a1-02-04",
+      "extra": [
+        "मैं"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "hi-a1-02-07",
+      "extra": [
+        "कल"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "hi-a1-02-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "hi-a1-02-01",
+      "swaps": [
+        {
+          "cue": "hi-a1-02-09",
+          "answer": "hi-a1-02-10"
+        },
+        {
+          "cue": "hi-a1-02-11",
+          "answer": "hi-a1-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a1-02-02",
+          "replies": [
+            {
+              "line": "hi-a1-02-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-02-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a1-02-08",
+          "replies": [
+            {
+              "line": "hi-a1-02-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-02-12",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-02-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a0-01-11",
+          "replies": [
+            {
+              "line": "hi-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

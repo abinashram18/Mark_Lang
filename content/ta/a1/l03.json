@@ -1,0 +1,286 @@
+{
+  "id": "ta-a1-03",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ta-a1-03-01",
+      "native": "நான் நாளைக்கு என் ஃப்ரெண்டைப் பார்ப்பேன்",
+      "roman": "naan naalaikku en friend-ai paarppen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-02",
+      "native": "நாளைக்கு என்ன பண்ணுவீங்க?",
+      "roman": "naalaikku enna pannuveenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-03",
+      "native": "நான் நாளைக்கு வேலை செய்வேன்",
+      "roman": "naan naalaikku velai seiven",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-04",
+      "native": "என் கூட வருவீங்களா?",
+      "roman": "en kooda varuveengalaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-05",
+      "native": "ஆமா, வரேன்",
+      "roman": "aamaa, varen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ஆமாம் வருகிறேன்"
+      ]
+    },
+    {
+      "id": "ta-a1-03-06",
+      "native": "மன்னிச்சுக்கோங்க, என்னால வர முடியாது",
+      "roman": "mannichukkonga, ennaala vara mudiyaadhu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-07",
+      "native": "எத்தனை மணிக்குப் பார்க்கலாம்?",
+      "roman": "ethanai manikku paarkkalaam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-08",
+      "native": "அஞ்சு மணிக்குப் பார்க்கலாம்",
+      "roman": "anju manikku paarkkalaam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ஐந்து மணிக்குப் பார்க்கலாம்"
+      ]
+    },
+    {
+      "id": "ta-a1-03-09",
+      "native": "என் அம்மா",
+      "roman": "en amma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-10",
+      "native": "நான் நாளைக்கு என் அம்மாவைப் பார்ப்பேன்",
+      "roman": "naan naalaikku en ammaavai paarppen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-11",
+      "native": "டாக்டர்",
+      "roman": "doctor",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-12",
+      "native": "நான் நாளைக்கு டாக்டரைப் பார்ப்பேன்",
+      "roman": "naan naalaikku doctor-ai paarppen",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-03-04",
+      "wrong": [
+        "ta-a1-03-02",
+        "ta-a1-03-05",
+        "ta-a1-03-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-03-06",
+      "wrong": [
+        "ta-a1-03-03",
+        "ta-a1-03-07",
+        "ta-a1-03-01"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-03-03",
+      "extra": [
+        "டாக்டரைப்"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-03-08",
+      "extra": [
+        "நான்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-03-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-03-01",
+      "swaps": [
+        {
+          "cue": "ta-a1-03-09",
+          "answer": "ta-a1-03-10"
+        },
+        {
+          "cue": "ta-a1-03-11",
+          "answer": "ta-a1-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-03-02",
+          "replies": [
+            {
+              "line": "ta-a1-03-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-03-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-03-04",
+          "replies": [
+            {
+              "line": "ta-a1-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-03-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a1-03-07",
+          "replies": [
+            {
+              "line": "ta-a1-03-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-03-06",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

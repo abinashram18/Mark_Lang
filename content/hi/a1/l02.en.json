@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-02",
+  "title": "Yesterday",
+  "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "notes": {
+    "rp_goal": "Tell the aunty what you did.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-02-01",
+      "pron": "main KAL baa-ZAAR ga-YAA thaa",
+      "meaning": "I went to the market yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-02",
+      "pron": "AAP-ne KAL kyaa ki-YAA?",
+      "meaning": "What did you do yesterday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-03",
+      "pron": "MAI-ne SAB-zee kha-REE-dee",
+      "meaning": "I bought vegetables",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-04",
+      "pron": "MAI-ne GHAR par KHAA-naa ba-NAA-yaa",
+      "meaning": "I cooked at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-05",
+      "pron": "main KAAM par na-HEEN ga-YAA",
+      "meaning": "I did not go to work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-06",
+      "pron": "aap ACH-chhe se SO-e?",
+      "meaning": "Did you sleep well?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-07",
+      "pron": "HAAN, main ba-HUT ACH-chhe se SO-yaa",
+      "meaning": "Yes, I slept very well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-08",
+      "pron": "aap ra-vi-VAAR ko ka-HAAN ga-E?",
+      "meaning": "Where did you go on Sunday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-09",
+      "pron": "PAARK",
+      "meaning": "To the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-10",
+      "pron": "main KAL PAARK ga-YAA thaa",
+      "meaning": "I went to the park yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-11",
+      "pron": "OF-fice",
+      "meaning": "To the office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-02-12",
+      "pron": "main KAL OF-fice ga-YAA thaa",
+      "meaning": "I went to the office yesterday",
+      "status": "ai_draft"
+    }
+  ]
+}

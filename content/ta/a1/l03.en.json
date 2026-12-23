@@ -1,0 +1,83 @@
+{
+  "id": "ta-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a1-03-01",
+      "pron": "naan NAA-laik-ku en FREN-dai PAARP-pen",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-02",
+      "pron": "NAA-laik-ku EN-na PAN-nu-veen-ga?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-03",
+      "pron": "naan NAA-laik-ku VE-lai SEY-ven",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-04",
+      "pron": "en KOO-da va-RU-veen-ga-laa?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-05",
+      "pron": "AA-maa, va-REN",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-06",
+      "pron": "man-NI-chuk-kon-ga, en-NAA-la VA-ra mu-di-YAA-dhu",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-07",
+      "pron": "eth-ta-nai ma-NIK-ku PAARK-ka-laam?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-08",
+      "pron": "AN-ju ma-NIK-ku PAARK-ka-laam",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-09",
+      "pron": "en AM-maa",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-10",
+      "pron": "naan NAA-laik-ku en am-MAA-vai PAARP-pen",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-11",
+      "pron": "DOC-tar",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-03-12",
+      "pron": "naan NAA-laik-ku DOC-ta-rai PAARP-pen",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

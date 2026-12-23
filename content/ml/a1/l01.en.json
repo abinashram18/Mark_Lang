@@ -1,0 +1,83 @@
+{
+  "id": "ml-a1-01",
+  "title": "My day",
+  "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "notes": {
+    "rp_goal": "Tell Riya about your day.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a1-01-01",
+      "pron": "NYAAN AA-ru ma-NIK-ku e-ZHUN-nel-kkum",
+      "meaning": "I wake up at six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-02",
+      "pron": "NYAAN OM-ba-thu ma-NIK-ku JO-lik-ku PO-kum",
+      "meaning": "I go to work at nine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-03",
+      "pron": "NYAAN O-ru ma-NIK-ku OO-nu ka-ZHIK-kum",
+      "meaning": "I eat lunch at one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-04",
+      "pron": "NYAAN vai-kun-NE-ram VEET-til VA-rum",
+      "meaning": "I come home in the evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-05",
+      "pron": "NYAAN PATH-thu ma-NIK-ku u-RAN-gum",
+      "meaning": "I go to sleep at ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-06",
+      "pron": "nin-NGAL ETH-ra ma-NIK-ku e-ZHUN-nel-kkum?",
+      "meaning": "What time do you wake up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-07",
+      "pron": "vai-kun-NE-ram EN-thu CHEY-yum?",
+      "meaning": "What do you do in the evening?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-08",
+      "pron": "NYAAN TEE-vee KAA-num",
+      "meaning": "I watch TV",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-09",
+      "pron": "E-zhu",
+      "meaning": "Seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-10",
+      "pron": "NYAAN E-zhu ma-NIK-ku e-ZHUN-nel-kkum",
+      "meaning": "I wake up at seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-11",
+      "pron": "AN-chu",
+      "meaning": "Five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-12",
+      "pron": "NYAAN AN-chu ma-NIK-ku e-ZHUN-nel-kkum",
+      "meaning": "I wake up at five",
+      "status": "ai_draft"
+    }
+  ]
+}

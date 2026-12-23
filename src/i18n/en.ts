@@ -168,6 +168,7 @@ export const en = {
   word_meaning: 'What it means',
   word_add: 'Add to my review',
   own_word: 'Your own word, not checked',
+  level_heading: 'Level {level}',
   checker: 'Checker mode',
   check_intro: 'For a friend who speaks {lang}. Mark each line, then send the file.',
   check_consent: 'I agree that my voice may be published with the app',

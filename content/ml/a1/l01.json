@@ -1,0 +1,274 @@
+{
+  "id": "ml-a1-01",
+  "lang": "ml",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ml-a1-01-01",
+      "native": "ഞാൻ ആറു മണിക്ക് എഴുന്നേൽക്കും",
+      "roman": "njaan aaru manikku ezhunnelkkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-02",
+      "native": "ഞാൻ ഒമ്പതു മണിക്ക് ജോലിക്ക് പോകും",
+      "roman": "njaan ombathu manikku jolikku pokum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-03",
+      "native": "ഞാൻ ഒരു മണിക്ക് ഊണു കഴിക്കും",
+      "roman": "njaan oru manikku oonu kazhikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-04",
+      "native": "ഞാൻ വൈകുന്നേരം വീട്ടിൽ വരും",
+      "roman": "njaan vaikunneram veettil varum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-05",
+      "native": "ഞാൻ പത്തു മണിക്ക് ഉറങ്ങും",
+      "roman": "njaan pathu manikku urangum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-06",
+      "native": "നിങ്ങൾ എത്ര മണിക്ക് എഴുന്നേൽക്കും?",
+      "roman": "ningal ethra manikku ezhunnelkkum?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-07",
+      "native": "വൈകുന്നേരം എന്തു ചെയ്യും?",
+      "roman": "vaikunneram enthu cheyyum?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-08",
+      "native": "ഞാൻ ടിവി കാണും",
+      "roman": "njaan TV kaanum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-09",
+      "native": "ഏഴ്",
+      "roman": "ezhu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-10",
+      "native": "ഞാൻ ഏഴു മണിക്ക് എഴുന്നേൽക്കും",
+      "roman": "njaan ezhu manikku ezhunnelkkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-11",
+      "native": "അഞ്ച്",
+      "roman": "anchu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-01-12",
+      "native": "ഞാൻ അഞ്ചു മണിക്ക് എഴുന്നേൽക്കും",
+      "roman": "njaan anchu manikku ezhunnelkkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a1-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a1-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a1-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a1-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a1-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a1-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a1-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a1-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a1-01-02",
+      "wrong": [
+        "ml-a1-01-01",
+        "ml-a1-01-05",
+        "ml-a1-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a1-01-07",
+      "wrong": [
+        "ml-a1-01-06",
+        "ml-a1-01-04",
+        "ml-a1-01-03"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a1-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a1-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a1-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a1-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a1-01-04",
+      "extra": [
+        "അഞ്ചു"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a1-01-05",
+      "extra": [
+        "അഞ്ചു"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a1-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a1-01-01",
+      "swaps": [
+        {
+          "cue": "ml-a1-01-09",
+          "answer": "ml-a1-01-10"
+        },
+        {
+          "cue": "ml-a1-01-11",
+          "answer": "ml-a1-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a1-01-06",
+          "replies": [
+            {
+              "line": "ml-a1-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-01-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-01-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a1-01-07",
+          "replies": [
+            {
+              "line": "ml-a1-01-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-01-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-01-11",
+          "replies": [
+            {
+              "line": "ml-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

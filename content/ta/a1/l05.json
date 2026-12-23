@@ -1,0 +1,296 @@
+{
+  "id": "ta-a1-05",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ta-a1-05-01",
+      "native": "ஹலோ, யார் பேசுறது?",
+      "roman": "hello, yaar pesuradhu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-02",
+      "native": "நான் அனு பேசுறேன்",
+      "roman": "naan Anu pesuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-03",
+      "native": "நான் பேசுறது கேக்குதா?",
+      "roman": "naan pesuradhu kekkudhaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-04",
+      "native": "சரியா கேக்கல",
+      "roman": "sariyaa kekkala",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-05",
+      "native": "நான் இப்போ பிஸியா இருக்கேன்",
+      "roman": "naan ippo busy-yaa irukken",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-06",
+      "native": "அப்புறம் கால் பண்ணுங்க",
+      "roman": "appuram call pannunga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-07",
+      "native": "நீங்க எப்போ ஃப்ரீயா இருப்பீங்க?",
+      "roman": "neenga eppo free-yaa iruppeenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-08",
+      "native": "ஆறு மணிக்கு அப்புறம் ஃப்ரீ",
+      "roman": "aaru manikku appuram free",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-09",
+      "native": "ரவி",
+      "roman": "Ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-10",
+      "native": "நான் ரவி பேசுறேன்",
+      "roman": "naan Ravi pesuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-11",
+      "native": "பிரியா",
+      "roman": "Priya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-12",
+      "native": "நான் பிரியா பேசுறேன்",
+      "roman": "naan Priya pesuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-05-04",
+      "wrong": [
+        "ta-a1-05-03",
+        "ta-a1-05-05",
+        "ta-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-05-06",
+      "wrong": [
+        "ta-a1-05-01",
+        "ta-a1-05-07",
+        "ta-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-05-05",
+      "extra": [
+        "பிரியா"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-05-08",
+      "extra": [
+        "நான்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-05-02",
+      "swaps": [
+        {
+          "cue": "ta-a1-05-09",
+          "answer": "ta-a1-05-10"
+        },
+        {
+          "cue": "ta-a1-05-11",
+          "answer": "ta-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-05-01",
+          "replies": [
+            {
+              "line": "ta-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-05-03",
+          "replies": [
+            {
+              "line": "ta-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a1-05-07",
+          "replies": [
+            {
+              "line": "ta-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "ta-a1-01-01",
+        "ta-a1-02-01",
+        "ta-a1-03-01"
+      ]
+    }
+  ]
+}

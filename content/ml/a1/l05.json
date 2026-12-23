@@ -1,0 +1,296 @@
+{
+  "id": "ml-a1-05",
+  "lang": "ml",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "ml-a1-05-01",
+      "native": "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്?",
+      "roman": "hello, aaraanu samsaarikkunnathu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-02",
+      "native": "ഞാൻ അനു ആണ് സംസാരിക്കുന്നത്",
+      "roman": "njaan Anu aanu samsaarikkunnathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-03",
+      "native": "ഞാൻ പറയുന്നത് കേൾക്കാമോ?",
+      "roman": "njaan parayunnathu kelkkaamo?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-04",
+      "native": "ശരിക്ക് കേൾക്കുന്നില്ല",
+      "roman": "sharikku kelkkunnilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-05",
+      "native": "ഞാൻ ഇപ്പോൾ തിരക്കിലാണ്",
+      "roman": "njaan ippol thirakkilaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-06",
+      "native": "പിന്നെ വിളിക്കാമോ?",
+      "roman": "pinne vilikkaamo?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-07",
+      "native": "നിങ്ങൾക്ക് എപ്പോഴാണ് സമയം?",
+      "roman": "ningalkku eppozhaanu samayam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-08",
+      "native": "ആറു മണി കഴിഞ്ഞ് ഒഴിവുണ്ട്",
+      "roman": "aaru mani kazhinju ozhivundu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-09",
+      "native": "രവി",
+      "roman": "Ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-10",
+      "native": "ഞാൻ രവി ആണ് സംസാരിക്കുന്നത്",
+      "roman": "njaan Ravi aanu samsaarikkunnathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-11",
+      "native": "പ്രിയ",
+      "roman": "Priya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-05-12",
+      "native": "ഞാൻ പ്രിയ ആണ് സംസാരിക്കുന്നത്",
+      "roman": "njaan Priya aanu samsaarikkunnathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a1-05-04",
+      "wrong": [
+        "ml-a1-05-03",
+        "ml-a1-05-05",
+        "ml-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a1-05-06",
+      "wrong": [
+        "ml-a1-05-01",
+        "ml-a1-05-07",
+        "ml-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a1-05-05",
+      "extra": [
+        "പ്രിയ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a1-05-08",
+      "extra": [
+        "ഞാൻ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a1-05-02",
+      "swaps": [
+        {
+          "cue": "ml-a1-05-09",
+          "answer": "ml-a1-05-10"
+        },
+        {
+          "cue": "ml-a1-05-11",
+          "answer": "ml-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a1-05-01",
+          "replies": [
+            {
+              "line": "ml-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a1-05-03",
+          "replies": [
+            {
+              "line": "ml-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a1-05-07",
+          "replies": [
+            {
+              "line": "ml-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "ml-a1-01-01",
+        "ml-a1-02-01",
+        "ml-a1-03-01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "hi-a1-04",
+  "lang": "hi",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "hi-a1-04-01",
+      "native": "मुझे चावल पसंद है",
+      "roman": "mujhe chaaval pasand hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-02",
+      "native": "क्या आपको यह शहर पसंद है?",
+      "roman": "kya aapko yah shahar pasand hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-03",
+      "native": "हाँ, मुझे बहुत पसंद है",
+      "roman": "haan, mujhe bahut pasand hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-04",
+      "native": "क्योंकि यहाँ के लोग अच्छे हैं",
+      "roman": "kyonki yahaan ke log achchhe hain",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-05",
+      "native": "मुझे ट्रैफ़िक पसंद नहीं है",
+      "roman": "mujhe traffic pasand nahin hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-06",
+      "native": "मुझे लगता है यह बहुत अच्छा है",
+      "roman": "mujhe lagta hai yah bahut achchha hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-07",
+      "native": "आपको कौन सा खाना पसंद है?",
+      "roman": "aapko kaun sa khaana pasand hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-08",
+      "native": "क्यों?",
+      "roman": "kyon?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-09",
+      "native": "चाय",
+      "roman": "chaay",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-10",
+      "native": "मुझे चाय पसंद है",
+      "roman": "mujhe chaay pasand hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-11",
+      "native": "गाने",
+      "roman": "gaane",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-04-12",
+      "native": "मुझे गाने पसंद हैं",
+      "roman": "mujhe gaane pasand hain",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a1-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a1-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a1-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a1-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a1-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a1-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "hi-a1-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a1-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a1-04-05",
+      "wrong": [
+        "hi-a1-04-01",
+        "hi-a1-04-03",
+        "hi-a1-04-06"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "hi-a1-04-07",
+      "wrong": [
+        "hi-a1-04-02",
+        "hi-a1-04-04",
+        "hi-a1-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a1-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a1-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a1-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a1-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "hi-a1-04-03",
+      "extra": [
+        "गाने"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "hi-a1-04-04",
+      "extra": [
+        "मुझे"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "hi-a1-04-01",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "hi-a1-04-01",
+      "swaps": [
+        {
+          "cue": "hi-a1-04-09",
+          "answer": "hi-a1-04-10"
+        },
+        {
+          "cue": "hi-a1-04-11",
+          "answer": "hi-a1-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a1-04-02",
+          "replies": [
+            {
+              "line": "hi-a1-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-05",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-10",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a1-04-08",
+          "replies": [
+            {
+              "line": "hi-a1-04-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a1-04-07",
+          "replies": [
+            {
+              "line": "hi-a1-04-01",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-10",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a1-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ta-a1-05",
+  "title": "On the phone",
+  "story": "The phone rings. The line is bad, and you have no idea who it is.",
+  "ending": "You can talk about yesterday, today and tomorrow! Riya is already planning something else...",
+  "notes": {
+    "rp_goal": "Answer the call and fix a time to talk.",
+    "not_asked": "That does not answer the question.",
+    "talk_day": "Speak for one minute about your day, yesterday and tomorrow.",
+    "c_day": "I talked about my day",
+    "c_past": "I said what happened yesterday",
+    "c_future": "I said my plan for tomorrow"
+  },
+  "lines": [
+    {
+      "id": "ta-a1-05-01",
+      "pron": "HEL-lo, YAAR PE-su-ra-dhu?",
+      "meaning": "Hello, who is speaking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-02",
+      "pron": "naan A-nu PE-su-ren",
+      "meaning": "This is Anu speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-03",
+      "pron": "naan PE-su-ra-dhu KEK-ku-dhaa?",
+      "meaning": "Can you hear me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-04",
+      "pron": "sa-ri-YAA KEK-ka-la",
+      "meaning": "I cannot hear you clearly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-05",
+      "pron": "naan IP-po BI-si-yaa i-RUK-ken",
+      "meaning": "I am busy now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-06",
+      "pron": "AP-pu-ram CALL PAN-nun-ga",
+      "meaning": "Please call me later",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-07",
+      "pron": "NEEN-ga EP-po FREE-yaa i-RUP-peen-ga?",
+      "meaning": "When are you free?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-08",
+      "pron": "AA-ru ma-NIK-ku AP-pu-ram FREE",
+      "meaning": "I am free after six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-09",
+      "pron": "RA-vi",
+      "meaning": "Ravi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-10",
+      "pron": "naan RA-vi PE-su-ren",
+      "meaning": "This is Ravi speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-11",
+      "pron": "PRI-yaa",
+      "meaning": "Priya",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-05-12",
+      "pron": "naan PRI-yaa PE-su-ren",
+      "meaning": "This is Priya speaking",
+      "status": "ai_draft"
+    }
+  ]
+}

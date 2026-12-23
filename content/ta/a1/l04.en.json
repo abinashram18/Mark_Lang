@@ -1,0 +1,83 @@
+{
+  "id": "ta-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a1-04-01",
+      "pron": "e-NAK-ku SAA-dham pi-DIK-kum",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-02",
+      "pron": "un-ga-LUK-ku IN-dha OOR pi-DI-chi-ruk-kaa?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-03",
+      "pron": "AA-maa, ROM-ba pi-DI-chi-ruk-ku",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-04",
+      "pron": "YEN-naa IN-ga MAK-kal NAL-la-van-ga",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-05",
+      "pron": "e-NAK-ku TRA-fik pi-DIK-kaa-dhu",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-06",
+      "pron": "A-dhu ROM-ba NAL-laa i-RUK-kun-nu ni-NAIK-ki-ren",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-07",
+      "pron": "un-ga-LUK-ku EN-na SAAP-paa-du pi-DIK-kum?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-08",
+      "pron": "YEN?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-09",
+      "pron": "TEE",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-10",
+      "pron": "e-NAK-ku TEE pi-DIK-kum",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-11",
+      "pron": "PAAT-tu",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-04-12",
+      "pron": "e-NAK-ku PAAT-tu pi-DIK-kum",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-01",
+  "title": "My day",
+  "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "notes": {
+    "rp_goal": "Tell Riya about your day.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-01-01",
+      "pron": "main CHHAH ba-je UTH-taa hoon",
+      "meaning": "I wake up at six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-02",
+      "pron": "main NAU ba-je KAAM par JAA-taa hoon",
+      "meaning": "I go to work at nine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-03",
+      "pron": "main EK ba-je KHAA-naa KHAA-taa hoon",
+      "meaning": "I eat lunch at one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-04",
+      "pron": "main SHAAM ko GHAR AA-taa hoon",
+      "meaning": "I come home in the evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-05",
+      "pron": "main DAS ba-je SO-taa hoon",
+      "meaning": "I go to sleep at ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-06",
+      "pron": "aap KIT-ne ba-je UTH-te hain?",
+      "meaning": "What time do you wake up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-07",
+      "pron": "aap SHAAM ko KYAA KAR-te hain?",
+      "meaning": "What do you do in the evening?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-08",
+      "pron": "main TEE-vee DEKH-taa hoon",
+      "meaning": "I watch TV",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-09",
+      "pron": "SAAT",
+      "meaning": "Seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-10",
+      "pron": "main SAAT ba-je UTH-taa hoon",
+      "meaning": "I wake up at seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-11",
+      "pron": "PAANCH",
+      "meaning": "Five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-01-12",
+      "pron": "main PAANCH ba-je UTH-taa hoon",
+      "meaning": "I wake up at five",
+      "status": "ai_draft"
+    }
+  ]
+}

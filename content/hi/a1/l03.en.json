@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-03-01",
+      "pron": "main KAL ap-ne DOST se mi-LOON-gaa",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-02",
+      "pron": "aap KAL kyaa ka-REN-ge?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-03",
+      "pron": "main KAL KAAM ka-ROON-gaa",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-04",
+      "pron": "kyaa AAP me-re SAATH aa-EN-ge?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-05",
+      "pron": "HAAN, main aa-OON-gaa",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-06",
+      "pron": "MAAF kee-ji-ye, main na-HEEN aa SAK-taa",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-07",
+      "pron": "ham KIT-ne ba-je mi-LEN?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-08",
+      "pron": "PAANCH ba-je MIL-te hain",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-09",
+      "pron": "ME-ree MAAN",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-10",
+      "pron": "main KAL ap-nee MAAN se mi-LOON-gaa",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-11",
+      "pron": "DOC-tar",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-03-12",
+      "pron": "main KAL DOC-tar se mi-LOON-gaa",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

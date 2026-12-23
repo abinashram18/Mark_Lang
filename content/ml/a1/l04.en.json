@@ -1,0 +1,83 @@
+{
+  "id": "ml-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a1-04-01",
+      "pron": "e-NIK-ku CHO-ru ish-ta-MAA-nu",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-02",
+      "pron": "nin-NGAL-kku EE NA-ga-ram ish-ta-MAA-no?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-03",
+      "pron": "A-the, VA-la-re ish-ta-MAA-nu",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-04",
+      "pron": "KAA-ra-nam i-vi-DUTH-the AA-lu-kal NAL-la-va-raa-nu",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-05",
+      "pron": "e-NIK-ku TRA-fik ish-ta-MAL-la",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-06",
+      "pron": "A-thu VA-la-re nal-la-THAA-nen-nu e-NIK-ku THON-nun-nu",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-07",
+      "pron": "nin-NGAL-kku EN-thu BHAK-sha-na-maa-nu ISH-tam?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-08",
+      "pron": "EN-thu-kon-du?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-09",
+      "pron": "CHAA-ya",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-10",
+      "pron": "e-NIK-ku CHAA-ya ish-ta-MAA-nu",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-11",
+      "pron": "PAAT-tu",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-04-12",
+      "pron": "e-NIK-ku PAAT-tu ish-ta-MAA-nu",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}
