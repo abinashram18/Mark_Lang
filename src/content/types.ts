@@ -108,6 +108,37 @@ export interface Phrase extends Line {
   group: PhraseGroup
 }
 
+export interface SharedBargain {
+  start: number
+  rounds: { npc: string; right: string; wrong: string[]; fare: number }[]
+}
+
+export interface Bargain {
+  start: number
+  rounds: { npc: Line; right: Line; wrong: Line[]; fare: number }[]
+}
+
+export interface ExamPart {
+  id: string
+  title: Words
+  how: Words
+  prepSeconds: number
+  talkSeconds: number
+  prompts: { q: string; gloss: Words }[]
+  model: string
+  checklist: Words[]
+}
+
+export interface ExamPack {
+  name: string
+  parts: ExamPart[]
+}
+
+export interface CultureNote {
+  title: Words
+  body: Words
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -144,4 +175,7 @@ export interface LoadedCourse {
   script?: Script
   dialogues: Dialogue[]
   phrases: Phrase[]
+  bargain?: Bargain
+  exam?: ExamPack
+  culture: CultureNote[]
 }

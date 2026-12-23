@@ -1,0 +1,317 @@
+{
+ "name": "IELTS",
+ "parts": [
+  {
+   "id": "p1",
+   "title": {
+    "ta": "பகுதி 1: உங்களைப் பற்றி (Set 1)",
+    "en": "Part 1: About you (set 1)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியங்களில் பதில் சொல்லுங்கள்.",
+    "en": "Answer each question in two or three sentences."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 60,
+   "prompts": [
+    {
+     "q": "Where is your home town?",
+     "gloss": {
+      "ta": "உங்கள் சொந்த ஊர் எது?",
+      "en": "Your home town"
+     }
+    },
+    {
+     "q": "What do you do, work or study?",
+     "gloss": {
+      "ta": "வேலையா, படிப்பா?",
+      "en": "Work or study"
+     }
+    },
+    {
+     "q": "What do you like to do in the evening?",
+     "gloss": {
+      "ta": "மாலையில் என்ன செய்யப் பிடிக்கும்?",
+      "en": "Your evenings"
+     }
+    }
+   ],
+   "model": "I am from Madurai, a busy city in the south of India. I work in an office. In the evening I like to walk, because it helps me to relax.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": {
+    "ta": "பகுதி 2: அட்டையில் உள்ள தலைப்பு (Set 1)",
+    "en": "Part 2: The cue card (set 1)"
+   },
+   "how": {
+    "ta": "ஒரு நிமிடம் யோசியுங்கள். பிறகு 1 முதல் 2 நிமிடம் பேசுங்கள்.",
+    "en": "Think for one minute, then speak for one to two minutes."
+   },
+   "prepSeconds": 60,
+   "talkSeconds": 120,
+   "prompts": [
+    {
+     "q": "Describe a place you like to visit. Say where it is, when you go there, what you do there, and why you like it.",
+     "gloss": {
+      "ta": "உங்களுக்குப் பிடித்த ஓர் இடம்: எங்கே, எப்போது, என்ன செய்வீர்கள், ஏன் பிடிக்கும்?",
+      "en": "A place you like"
+     }
+    }
+   ],
+   "model": "I would like to talk about the beach near my city. I usually go there on Sunday evenings with my family. We walk along the water, eat some snacks and watch the sunset. I like it because it is open and quiet, and after a long week of work it makes me feel calm. Last month I took my friend there, and she also enjoyed it very much.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": {
+    "ta": "பகுதி 3: கலந்துரையாடல் (Set 1)",
+    "en": "Part 3: Discussion (set 1)"
+   },
+   "how": {
+    "ta": "உங்கள் கருத்தையும் காரணத்தையும் ஓர் எடுத்துக்காட்டையும் சொல்லுங்கள்.",
+    "en": "Give your opinion, a reason and an example."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "Why do people like to visit quiet places?",
+     "gloss": {
+      "ta": "அமைதியான இடங்களை மக்கள் ஏன் விரும்புகிறார்கள்?",
+      "en": "Quiet places"
+     }
+    },
+    {
+     "q": "How have public places changed in your town?",
+     "gloss": {
+      "ta": "உங்கள் ஊரில் பொது இடங்கள் எப்படி மாறியிருக்கின்றன?",
+      "en": "Changes"
+     }
+    }
+   ],
+   "model": "I think people like quiet places because city life is noisy and fast. For example, many of my colleagues spend the weekend outside the city. A quiet place gives them time to think and to talk with their family.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": {
+    "ta": "பகுதி 1: உங்களைப் பற்றி (Set 2)",
+    "en": "Part 1: About you (set 2)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியங்களில் பதில் சொல்லுங்கள்.",
+    "en": "Answer each question in two or three sentences."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 60,
+   "prompts": [
+    {
+     "q": "Do you like cooking?",
+     "gloss": {
+      "ta": "சமைக்கப் பிடிக்குமா?",
+      "en": "Cooking"
+     }
+    },
+    {
+     "q": "How do you usually travel to work?",
+     "gloss": {
+      "ta": "வேலைக்கு எப்படிப் போவீர்கள்?",
+      "en": "Travel"
+     }
+    },
+    {
+     "q": "What kind of music do you enjoy?",
+     "gloss": {
+      "ta": "எந்த வகை இசை பிடிக்கும்?",
+      "en": "Music"
+     }
+    }
+   ],
+   "model": "Yes, I enjoy cooking, especially at the weekend. I usually travel by bus, although it is crowded in the morning. I like soft film music, because it helps me to concentrate.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": {
+    "ta": "பகுதி 2: அட்டையில் உள்ள தலைப்பு (Set 2)",
+    "en": "Part 2: The cue card (set 2)"
+   },
+   "how": {
+    "ta": "ஒரு நிமிடம் யோசியுங்கள். பிறகு 1 முதல் 2 நிமிடம் பேசுங்கள்.",
+    "en": "Think for one minute, then speak for one to two minutes."
+   },
+   "prepSeconds": 60,
+   "talkSeconds": 120,
+   "prompts": [
+    {
+     "q": "Describe a person who helped you. Say who the person is, how you know them, how they helped, and how you felt.",
+     "gloss": {
+      "ta": "உங்களுக்கு உதவிய ஒருவர்: யார், எப்படித் தெரியும், என்ன உதவி, எப்படி உணர்ந்தீர்கள்?",
+      "en": "A person who helped you"
+     }
+    }
+   ],
+   "model": "I am going to talk about my school teacher, Mrs Lakshmi. She taught me English when I was twelve. I was very shy and I never spoke in class. She asked me to stay for ten minutes after school and read aloud with her. After a few months I could speak in front of everyone. I felt proud, and I am still grateful to her today.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": {
+    "ta": "பகுதி 3: கலந்துரையாடல் (Set 2)",
+    "en": "Part 3: Discussion (set 2)"
+   },
+   "how": {
+    "ta": "உங்கள் கருத்தையும் காரணத்தையும் ஓர் எடுத்துக்காட்டையும் சொல்லுங்கள்.",
+    "en": "Give your opinion, a reason and an example."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "Should young people help old people? Why?",
+     "gloss": {
+      "ta": "இளைஞர்கள் முதியவர்களுக்கு உதவ வேண்டுமா? ஏன்?",
+      "en": "Helping the old"
+     }
+    },
+    {
+     "q": "Do people help each other less than before?",
+     "gloss": {
+      "ta": "முன்பை விட மக்கள் குறைவாக உதவுகிறார்களா?",
+      "en": "Helping today"
+     }
+    }
+   ],
+   "model": "In my opinion, young people should help old people, because one day we will need help too. Some people say we help less than before, but I am not sure. For example, during floods in our area, many young people worked day and night.",
+   "checklist": [
+    {
+     "ta": "பெரிய இடைவெளி இல்லாமல் பேசினேன் (fluency)",
+     "en": "I spoke without long stops (fluency)"
+    },
+    {
+     "ta": "because, but, also போன்ற இணைப்புச் சொற்கள் பயன்படுத்தினேன்",
+     "en": "I used linking words like because, but, also (coherence)"
+    },
+    {
+     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "en": "I did not repeat the same word again and again (vocabulary)"
+    },
+    {
+     "ta": "இறந்த காலம், எதிர்காலம் சரியாகப் பயன்படுத்தினேன்",
+     "en": "I used past and future correctly (grammar)"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "en": "Every word can be heard clearly (pronunciation)"
+    }
+   ]
+  }
+ ]
+}

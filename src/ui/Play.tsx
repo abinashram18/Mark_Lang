@@ -2,14 +2,15 @@ import { useState } from 'preact/hooks'
 import type { Line } from '../content/types.ts'
 import { shuffle } from '../core/shuffle.ts'
 import { useApp, useLoad } from './context.ts'
+import { Bargain } from './games/Bargain.tsx'
 import { EchoBeat } from './games/EchoBeat.tsx'
 import { SoundTwins } from './games/SoundTwins.tsx'
 import { findLine } from './lines.ts'
 
-type Game = 'echo' | 'twins'
+type Game = 'echo' | 'twins' | 'bargain'
 
 /** The game shelf. With `game` set (the daily flow) it opens that game at once. */
-export function Play({ game, onDone }: { game?: Game; onDone?(): void }) {
+export function Play({ game, onDone }: { game?: 'echo' | 'twins'; onDone?(): void }) {
   const { deps, settings, course, voice, tr } = useApp()
   const [playing, setPlaying] = useState<Game | null>(game ?? null)
 
@@ -33,6 +34,7 @@ export function Play({ game, onDone }: { game?: Game; onDone?(): void }) {
 
   if (now === 'echo') return lines && lines.length > 0 ? <EchoBeat lines={lines} onDone={stop} /> : <p>{tr('loading')}</p>
   if (now === 'twins') return <SoundTwins pairs={pairs} onDone={stop} />
+  if (now === 'bargain') return <Bargain game={course.bargain!} onDone={stop} />
   if (game) return <p>{tr('loading')}</p>
 
   return (
@@ -45,6 +47,14 @@ export function Play({ game, onDone }: { game?: Game; onDone?(): void }) {
         {tr('twins_title')}
       </button>
       <p>{tr(twinsBlocked ?? 'twins_help')}</p>
+      {course.bargain && (
+        <>
+          <button class="big" onClick={() => setPlaying('bargain')}>
+            {tr('bargain_title')}
+          </button>
+          <p>{tr('bargain_help')}</p>
+        </>
+      )}
     </div>
   )
 }

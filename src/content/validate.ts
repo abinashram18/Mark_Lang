@@ -1,5 +1,8 @@
 import {
+  bargainSchema,
   courseSchema,
+  cultureSchema,
+  examSchema,
   lessonSchema,
   lessonTextSchema,
   listeningSchema,
@@ -7,7 +10,7 @@ import {
   phraseTextSchema,
   scriptSchema,
 } from './schema.ts'
-import type { BaseLang, BaseLine, Course, Lesson, LessonText, RoleNode, Script, SharedDialogue, Step } from './types.ts'
+import type { BaseLang, BaseLine, Course, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -139,6 +142,19 @@ export function validateContent(files: Record<string, unknown>): string[] {
           errors.push(`${listeningPath}: ${dialogue.id} asks about a turn that is not there`)
         }
       }
+    }
+
+    const bargainPath = 'shared/bargain.json'
+    if (bargainPath in files) {
+      const game = parse<SharedBargain>(bargainPath, bargainSchema)
+      for (const ref of (game?.rounds ?? []).flatMap((r) => [r.npc, r.right, ...r.wrong])) {
+        const lineId = `${course.lang}-a0-${ref}`
+        if (!lines.has(lineId)) errors.push(`${bargainPath}: unknown line ${lineId}`)
+      }
+    }
+    for (const [name, schema] of [['exam', examSchema], ['culture', cultureSchema]] as const) {
+      const path = `${course.lang}/${name}.json`
+      if (path in files) parse(path, schema)
     }
 
     for (const pair of course.soundTwins) {

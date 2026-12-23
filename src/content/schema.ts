@@ -98,6 +98,31 @@ export const phraseSchema = z.strictObject({
 
 export const phraseTextSchema = z.strictObject({ lines: lessonTextSchema.shape.lines })
 
+const ref = z.string().regex(/^\d\d-\d\d$/)
+
+export const bargainSchema = z.strictObject({
+  start: z.number().int().positive(),
+  rounds: z.array(z.strictObject({ npc: ref, right: ref, wrong: z.array(ref).min(1), fare: z.number().int().positive() })).min(1),
+})
+
+export const examSchema = z.strictObject({
+  name: text,
+  parts: z.array(
+    z.strictObject({
+      id: text,
+      title: words,
+      how: words,
+      prepSeconds: z.number().int().nonnegative(),
+      talkSeconds: z.number().int().positive(),
+      prompts: z.array(z.strictObject({ q: text, gloss: words })).min(1),
+      model: text,
+      checklist: z.array(words).min(1),
+    }),
+  ),
+})
+
+export const cultureSchema = z.strictObject({ notes: z.array(z.strictObject({ title: words, body: words })) })
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,

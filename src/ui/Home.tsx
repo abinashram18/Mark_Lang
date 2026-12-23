@@ -111,6 +111,12 @@ export function Home({ go }: { go(view: View): void }) {
               <span aria-hidden="true">✏️ </span>
               {tr('my_words')}
             </button>
+            {course.culture.length > 0 && (
+              <button onClick={() => go({ name: 'culture' })}>
+                <span aria-hidden="true">🌍 </span>
+                {tr('culture')}
+              </button>
+            )}
           </div>
 
           <h2>{tr('map_title')}</h2>

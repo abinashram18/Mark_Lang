@@ -2,6 +2,9 @@ import type {
   BaseLang,
   BaseLine,
   Course,
+  CultureNote,
+  ExamPack,
+  SharedBargain,
   Lesson,
   LessonText,
   Line,
@@ -77,7 +80,16 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
     group: target.group,
   }))
 
-  return { course, lessons, line, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
+  const ref = (short: string) => line(`${lang}-a0-${short}`)
+  const fares = source['shared/bargain.json'] as SharedBargain | undefined
+  const bargain = fares && {
+    start: fares.start,
+    rounds: fares.rounds.map((r) => ({ npc: ref(r.npc), right: ref(r.right), wrong: r.wrong.map(ref), fare: r.fare })),
+  }
+  const exam = source[`${lang}/exam.json`] as ExamPack | undefined
+  const culture = (source[`${lang}/culture.json`] as { notes: CultureNote[] } | undefined)?.notes ?? []
+
+  return { course, lessons, line, bargain, exam, culture, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the course has no lessons for this base language yet. */

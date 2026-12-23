@@ -3,6 +3,7 @@ import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings } from '../store/store.ts'
 import { Checker } from './Checker.tsx'
+import { Culture } from './Culture.tsx'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
 import { Exam } from './Exam.tsx'
@@ -19,7 +20,7 @@ import { Today } from './Today.tsx'
 import { Words } from './Words.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -114,6 +115,8 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
         ) : view.name === 'me' ? (
           <Me go={go} />
+        ) : view.name === 'culture' ? (
+          <Culture />
         ) : view.name === 'phrases' ? (
           <Phrases />
         ) : view.name === 'words' ? (
