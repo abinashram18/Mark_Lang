@@ -89,6 +89,19 @@ export interface Script {
   groups: ScriptGroup[]
 }
 
+/** A conversation made of course lines. `turns` are "lesson-line" numbers, for example "01-02". */
+export interface SharedDialogue {
+  id: string
+  title: Words
+  turns: string[]
+  /** Which turns are asked about, counted from 0. */
+  ask: number[]
+}
+
+export interface Dialogue extends Omit<SharedDialogue, 'turns'> {
+  turns: Line[]
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -120,4 +133,5 @@ export interface LoadedCourse {
   lessons: LoadedLesson[]
   line(id: string): Line
   script?: Script
+  dialogues: Dialogue[]
 }

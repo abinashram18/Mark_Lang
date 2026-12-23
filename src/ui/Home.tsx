@@ -87,17 +87,21 @@ export function Home({ go }: { go(view: View): void }) {
 
           <Compare />
 
-          {course.script && (
-            <>
-              <h2>{tr('more_practice')}</h2>
-              <div class="tiles">
-                <button onClick={() => go({ name: 'letters' })}>
-                  <span aria-hidden="true">🔤 </span>
-                  {tr('letters')}
-                </button>
-              </div>
-            </>
-          )}
+          <h2>{tr('more_practice')}</h2>
+          <div class="tiles">
+            {course.script && (
+              <button onClick={() => go({ name: 'letters' })}>
+                <span aria-hidden="true">🔤 </span>
+                {tr('letters')}
+              </button>
+            )}
+            {course.dialogues.length > 0 && (
+              <button onClick={() => go({ name: 'listening' })}>
+                <span aria-hidden="true">👂 </span>
+                {tr('listening')}
+              </button>
+            )}
+          </div>
 
           <h2>{tr('map_title')}</h2>
           <ol class="map">

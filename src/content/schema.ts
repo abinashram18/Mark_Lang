@@ -81,6 +81,17 @@ export const scriptSchema = z.strictObject({
     .min(1),
 })
 
+export const listeningSchema = z.strictObject({
+  dialogues: z.array(
+    z.strictObject({
+      id: text,
+      title: words,
+      turns: z.array(z.string().regex(/^\d\d-\d\d$/)).min(2),
+      ask: z.array(z.number().int().nonnegative()).min(1),
+    }),
+  ),
+})
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,

@@ -1,5 +1,5 @@
-import { courseSchema, lessonSchema, lessonTextSchema, scriptSchema } from './schema.ts'
-import type { BaseLang, Course, Lesson, LessonText, RoleNode, Script, Step } from './types.ts'
+import { courseSchema, lessonSchema, lessonTextSchema, listeningSchema, scriptSchema } from './schema.ts'
+import type { BaseLang, Course, Lesson, LessonText, RoleNode, Script, SharedDialogue, Step } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -114,6 +114,20 @@ export function validateContent(files: Record<string, unknown>): string[] {
     const scriptPath = `${course.lang}/script.json`
     const script = scriptPath in files ? parse<Script>(scriptPath, scriptSchema) : null
     if (script) checkScript(scriptPath, script, course.basesReady, errors)
+
+    const listeningPath = 'shared/listening.json'
+    if (listeningPath in files) {
+      const shared = parse<{ dialogues: SharedDialogue[] }>(listeningPath, listeningSchema)
+      for (const dialogue of shared?.dialogues ?? []) {
+        for (const ref of dialogue.turns) {
+          const lineId = `${course.lang}-a0-${ref}`
+          if (!lines.has(lineId)) errors.push(`${listeningPath}: ${dialogue.id} uses unknown line ${lineId}`)
+        }
+        if (dialogue.ask.some((turn) => turn >= dialogue.turns.length)) {
+          errors.push(`${listeningPath}: ${dialogue.id} asks about a turn that is not there`)
+        }
+      }
+    }
 
     for (const pair of course.soundTwins) {
       for (const lineId of pair) if (!lines.has(lineId)) errors.push(`${coursePath}: sound pair uses unknown line ${lineId}`)

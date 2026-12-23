@@ -8,6 +8,7 @@ import type {
   LoadedCourse,
   LoadedLesson,
   Script,
+  SharedDialogue,
   TargetLang,
   TargetLine,
 } from './types.ts'
@@ -65,7 +66,9 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
     }
   })
 
-  return { course, lessons, line, script: source[`${lang}/script.json`] as Script | undefined }
+  const shared = source['shared/listening.json'] as { dialogues: SharedDialogue[] } | undefined
+  const dialogues = (shared?.dialogues ?? []).map((d) => ({ ...d, turns: d.turns.map((ref) => line(`${lang}-a0-${ref}`)) }))
+  return { course, lessons, line, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the course has no lessons for this base language yet. */
