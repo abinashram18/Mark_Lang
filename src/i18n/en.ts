@@ -116,7 +116,7 @@ export const en = {
   test_failed: 'Not yet. Review a little and try again.',
   ai_test: 'AI speaking test - coming later',
   ai_test_note: 'It will need the internet and will cost money, so it is switched off for now.',
-  exam_packs: 'IELTS, Goethe and DELF speaking packs are coming soon.',
+  exam_packs: 'IELTS-style practice is in the English course, and Goethe A1-style practice is in the German course. DELF is not here yet.',
   settings: 'Settings',
   sound: 'Sounds',
   motion: 'Animation',
