@@ -1,6 +1,6 @@
 # Mozhi: design (no-AI app)
 
-Date: 2026-12-23. Status: updated, waiting for approval.
+Date: 2026-12-23. Status: approved.
 
 ## 1. Why
 
