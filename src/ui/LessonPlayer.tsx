@@ -1,0 +1,127 @@
+import { useEffect, useRef, useState } from 'preact/hooks'
+import { playSfx } from '../audio/sfx.ts'
+import type { LoadedLesson, Step } from '../content/types.ts'
+import { addBadges, awardPoints, localDate, recordStudy } from '../core/progress.ts'
+import { useApp } from './context.ts'
+import { Choice } from './exercises/Choice.tsx'
+import { Listen } from './exercises/Listen.tsx'
+import { Tiles } from './exercises/Tiles.tsx'
+import { TypeAnswer } from './exercises/TypeAnswer.tsx'
+import type { ExerciseResult } from './exercises/types.ts'
+import { Kili } from './kili/Kili.tsx'
+
+export function LessonPlayer({ lessonId, onExit }: { lessonId: string; onExit(): void }) {
+  const { deps, settings, course, voice, tr } = useApp()
+  const lesson = course?.lessons.find((l) => l.id === lessonId)
+  const [index, setIndex] = useState<number | null>(null)
+  const [earned, setEarned] = useState(0)
+  const [badges, setBadges] = useState<string[]>([])
+  const saving = useRef(false)
+
+  useEffect(() => {
+    if (!lesson) return
+    void deps.store.getCourse(settings.target).then(({ resume }) => {
+      setIndex(resume?.lessonId === lessonId ? Math.min(resume.step, lesson.steps.length - 1) : 0)
+    })
+  }, [lessonId])
+
+  if (!lesson) return <p>{tr('coming_soon')}</p>
+  if (index === null) return <p>{tr('loading')}</p>
+
+  const total = lesson.steps.length
+  const finished = index >= total
+
+  async function save(result: ExerciseResult, at: number) {
+    const { store, srs } = deps
+    const lang = settings.target
+    const now = deps.now()
+    const today = localDate(now)
+    const progress = await store.getCourse(lang)
+    const last = at + 1 >= total
+    const first = last && !progress.completed.includes(lessonId)
+    const completed = first ? [...progress.completed, lessonId] : progress.completed
+
+    // The position is saved first: if the app is closed during saving, a step is
+    // never done twice, so points and cards cannot double.
+    await store.saveCourse({ ...progress, completed, resume: last ? null : { lessonId, step: at + 1 } })
+
+    const cards = await store.getCards(lang)
+    for (const line of result.lines) {
+      const card = cards.find((c) => c.id === line.lineId) ?? srs.add(line.lineId, lang, now)
+      await store.putCard(srs.grade(card, line.correct, now))
+      if (!line.correct && line.given) {
+        const { lineId, given, note, disputed = false } = line
+        await store.addMistake({ lineId, lang, given, note, disputed, lastAt: now })
+      }
+    }
+    if (result.speakingSeconds > 0) await store.addSpeaking(today, result.speakingSeconds)
+
+    const before = await store.getProfile()
+    let profile = before
+    for (const line of result.lines) profile = awardPoints(profile, line.correct ? 'correct' : 'attempt')
+    if (last) {
+      if (first) profile = awardPoints(profile, 'lesson')
+      profile = addBadges(recordStudy(profile, today), { lessonsDone: completed.length })
+      playSfx('done', settings.sound)
+    }
+    await store.saveProfile(profile)
+    setBadges(profile.badges)
+    setEarned((n) => n + profile.points - before.points)
+  }
+
+  async function finishStep(result: ExerciseResult) {
+    if (saving.current) return
+    saving.current = true
+    try {
+      await save(result, index!)
+      setIndex(index! + 1)
+    } finally {
+      saving.current = false
+    }
+  }
+
+  if (finished) {
+    return (
+      <div class="card good">
+        <Kili mood="cheer" badges={badges} />
+        <h2>{tr('lesson_done')}</h2>
+        <p>{tr('points_earned', { n: earned })}</p>
+        <button class="big" onClick={onExit}>
+          {tr('back_home')}
+        </button>
+      </div>
+    )
+  }
+
+  const step = lesson.steps[index]
+  return (
+    <>
+      <h2>{lesson.title}</h2>
+      <p class="small">{tr('step_count', { n: index + 1, total })}</p>
+      <progress value={index} max={total} />
+      {index === 0 && <p class="card">{lesson.story}</p>}
+      {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
+      <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
+    </>
+  )
+}
+
+function Exercise({ step, lesson, onDone }: { step: Step; lesson: LoadedLesson; onDone(r: ExerciseResult): void }) {
+  const { tr } = useApp()
+  switch (step.type) {
+    case 'listen':
+      return <Listen step={step} lesson={lesson} onDone={onDone} />
+    case 'choice':
+      return <Choice step={step} lesson={lesson} onDone={onDone} />
+    case 'tiles':
+      return <Tiles step={step} lesson={lesson} onDone={onDone} />
+    case 'type':
+      return <TypeAnswer step={step} lesson={lesson} onDone={onDone} />
+    default:
+      return (
+        <button class="big" onClick={() => onDone({ lines: [], speakingSeconds: 0 })}>
+          {tr('next')}
+        </button>
+      )
+  }
+}

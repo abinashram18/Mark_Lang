@@ -5,6 +5,7 @@ import type { Settings } from '../store/store.ts'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
 import { Home } from './Home.tsx'
+import { LessonPlayer } from './LessonPlayer.tsx'
 
 export type View =
   | { name: 'home' | 'play' | 'review' | 'me' | 'exam' }
@@ -83,16 +84,18 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
   return (
     <>
       <main>
+        {view.name !== 'home' && (
+          <button class="back" onClick={() => go({ name: 'home' })}>
+            <span aria-hidden="true">← </span>
+            {tr('back')}
+          </button>
+        )}
         {view.name === 'home' ? (
           <Home go={go} />
+        ) : view.name === 'lesson' ? (
+          <LessonPlayer key={view.id} lessonId={view.id} onExit={() => go({ name: 'home' })} />
         ) : (
-          <>
-            <button class="back" onClick={() => go({ name: 'home' })}>
-              <span aria-hidden="true">← </span>
-              {tr('back')}
-            </button>
-            <p>{tr('coming_soon')}</p>
-          </>
+          <p>{tr('coming_soon')}</p>
         )}
       </main>
       <nav class="tabs">

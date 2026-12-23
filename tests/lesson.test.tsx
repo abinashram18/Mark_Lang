@@ -1,0 +1,148 @@
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/preact'
+import { describe, expect, it } from 'vitest'
+import { dueCards } from '../src/core/srs.ts'
+import { t } from '../src/i18n/index.ts'
+import { App } from '../src/ui/App.tsx'
+import type { Deps } from '../src/ui/deps.ts'
+import { fixtureCourses, makeDeps, NOW } from './helpers.ts'
+
+const id = (lesson: string, n: number) => `${lesson}-0${n}`
+const listens = (count: number) => (lesson: string) =>
+  Array.from({ length: count }, (_, i) => ({ id: `s${i + 1}`, type: 'listen', line: id(lesson, i + 1) }))
+const only = (step: Record<string, unknown>) => (lesson: string) => [
+  { id: 's1', ...step, line: id(lesson, 1) },
+  { id: 's2', type: 'listen', line: id(lesson, 2) },
+]
+
+const press = async (name: string) => fireEvent.click(await screen.findByRole('button', { name }))
+const ta = (key: Parameters<typeof t>[1], vars?: Record<string, string | number>) => t('ta', key, vars)
+
+async function openLesson(steps: (lesson: string) => unknown[], overrides: Partial<Deps> = {}, lesson = 'ta lesson 1') {
+  const deps = await makeDeps({ courses: fixtureCourses(2, steps), ...overrides })
+  render(<App deps={deps} />)
+  fireEvent.click((await screen.findByText(lesson)).closest('button')!)
+  return deps
+}
+
+const points = async (deps: Deps) => (await deps.store.getProfile()).points
+
+describe('lesson player', () => {
+  it('marks the lesson done, unlocks the next and counts the day', async () => {
+    const deps = await openLesson(listens(1))
+    await press(ta('rate_good'))
+    expect(await screen.findByText(ta('lesson_done'))).toBeTruthy()
+
+    const progress = await deps.store.getCourse('hi')
+    expect(progress.completed).toEqual(['hi-a0-01'])
+    expect(progress.resume).toBeNull()
+    const profile = await deps.store.getProfile()
+    expect(profile).toMatchObject({ points: 60, streak: 1, badges: ['first-stamp'] })
+
+    await press(ta('back_home'))
+    const stop = (await screen.findByText('ta lesson 2')).closest('[data-state]')!
+    await waitFor(() => expect(stop.getAttribute('data-state')).toBe('current'))
+  })
+
+  it('resumes at the same step after closing, with no extra points or cards', async () => {
+    const deps = await openLesson(listens(3))
+    await press(ta('rate_good'))
+    await screen.findByText(ta('step_count', { n: 2, total: 3 }))
+    await press(ta('rate_good'))
+    await screen.findByText(ta('step_count', { n: 3, total: 3 }))
+    cleanup()
+
+    render(<App deps={deps} />)
+    fireEvent.click((await screen.findByText('ta lesson 1')).closest('button')!)
+    expect(await screen.findByText(ta('step_count', { n: 3, total: 3 }))).toBeTruthy()
+    expect(await points(deps)).toBe(20)
+    expect(await deps.store.getCards('hi')).toHaveLength(2)
+  })
+
+  it('counts a double tap once', async () => {
+    const deps = await openLesson(only({ type: 'choice', wrong: ['hi-a0-01-02'] }))
+    const answer = await screen.findByRole('button', { name: 'ta meaning 1-1' })
+    fireEvent.click(answer)
+    fireEvent.click(answer)
+    const next = await screen.findByRole('button', { name: ta('next') })
+    fireEvent.click(next)
+    fireEvent.click(next)
+    await screen.findByText(ta('step_count', { n: 2, total: 2 }))
+    expect(await points(deps)).toBe(10)
+    expect(await deps.store.getCards('hi')).toHaveLength(1)
+  })
+
+  it('records a wrong choice and brings the line back the next day', async () => {
+    const deps = await openLesson(only({ type: 'choice', wrong: ['hi-a0-01-02'] }))
+    await press('ta meaning 1-2')
+    expect(await screen.findByText(ta('not_quite'))).toBeTruthy()
+    await press(ta('next'))
+    await screen.findByText(ta('step_count', { n: 2, total: 2 }))
+
+    const cards = await deps.store.getCards('hi')
+    expect(dueCards(cards, new Date(NOW.getTime() + 86_400_000))).toHaveLength(1)
+    expect(await deps.store.getMistakes('hi')).toMatchObject([{ lineId: 'hi-a0-01-01', given: 'शब्द 1-2', count: 1 }])
+  })
+
+  it('shows the model answer for an unknown typed answer and can note a disagreement', async () => {
+    const deps = await openLesson(only({ type: 'type', mistakes: [] }))
+    const check = await screen.findByRole('button', { name: ta('check') })
+    expect((check as HTMLButtonElement).disabled).toBe(true)
+    fireEvent.input(screen.getByRole('textbox'), { target: { value: 'something else' } })
+    fireEvent.click(check)
+    expect(await screen.findByText(ta('right_answer'))).toBeTruthy()
+    expect(screen.getByText('शब्द 1-1')).toBeTruthy()
+    await press(ta('think_mine_right'))
+    await press(ta('next'))
+    await screen.findByText(ta('step_count', { n: 2, total: 2 }))
+    expect(await deps.store.getMistakes('hi')).toMatchObject([{ given: 'something else', disputed: true }])
+  })
+
+  it('shows the note for an expected mistake', async () => {
+    await openLesson(only({ type: 'type', mistakes: [{ answer: 'wrd 1 1', note: 'hint' }] }))
+    fireEvent.input(await screen.findByRole('textbox'), { target: { value: 'wrd 1 1' } })
+    await press(ta('check'))
+    expect(await screen.findByText('ta hint')).toBeTruthy()
+  })
+
+  it('accepts tiles in the right order', async () => {
+    const deps = await openLesson(only({ type: 'tiles', extra: ['और'] }))
+    await press('शब्द')
+    await press('1-1')
+    await press(ta('check'))
+    expect(await screen.findByText(ta('correct'))).toBeTruthy()
+    await press(ta('next'))
+    await screen.findByText(ta('step_count', { n: 2, total: 2 }))
+    expect(await points(deps)).toBe(10)
+    expect(await deps.store.getMistakes('hi')).toEqual([])
+  })
+
+  it('counts speaking time when the learner records', async () => {
+    const deps = await openLesson(listens(2))
+    await press(ta('record'))
+    await press(ta('stop'))
+    await press(ta('rate_good'))
+    await screen.findByText(ta('step_count', { n: 2, total: 2 }))
+    expect(await deps.store.getSpeaking()).toEqual({ '2026-01-10': 20 })
+  })
+
+  it('can be finished without a voice or a microphone, and says so', async () => {
+    const deps = await openLesson(listens(1), {
+      speaker: { available: async () => false, say: async () => {} },
+      recorder: { start: async () => 'denied', stop: async () => ({ blob: new Blob(), seconds: 0 }) },
+    })
+    expect(await screen.findByText(ta('no_voice_notice'))).toBeTruthy()
+    await press(ta('record'))
+    expect(await screen.findByText(ta('mic_denied'))).toBeTruthy()
+    await press(ta('said_it'))
+    expect(await screen.findByText(ta('lesson_done'))).toBeTruthy()
+    expect(await deps.store.getSpeaking()).toEqual({})
+  })
+})
+
+describe('LineCard', () => {
+  it('shows "Not verified" for a draft line', async () => {
+    await openLesson(listens(1))
+    expect(await screen.findByText(ta('not_verified'))).toBeTruthy()
+  })
+
+})
