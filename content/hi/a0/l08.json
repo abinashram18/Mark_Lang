@@ -91,10 +91,13 @@
     },
     {
       "id": "hi-a0-08-11",
-      "native": "गम",
-      "roman": "gam",
+      "native": "दो बजे हैं",
+      "roman": "do baje haĩ",
       "register": "neutral",
-      "status": "ai_draft"
+      "status": "ai_draft",
+      "accept": [
+        "do baje hain"
+      ]
     },
     {
       "id": "hi-a0-08-12",
@@ -113,10 +116,30 @@
     {
       "id": "s2",
       "type": "listen",
-      "line": "hi-a0-08-05"
+      "line": "hi-a0-08-02"
     },
     {
       "id": "s3",
+      "type": "listen",
+      "line": "hi-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a0-08-08"
+    },
+    {
+      "id": "s7",
       "type": "choice",
       "line": "hi-a0-08-03",
       "wrong": [
@@ -125,7 +148,7 @@
       ]
     },
     {
-      "id": "s4",
+      "id": "s8",
       "type": "choice",
       "line": "hi-a0-08-08",
       "wrong": [
@@ -134,12 +157,37 @@
       ]
     },
     {
-      "id": "s5",
+      "id": "s9",
+      "type": "listen",
+      "line": "hi-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "hi-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a0-08-09"
+    },
+    {
+      "id": "s12",
       "type": "listen",
       "line": "hi-a0-08-10"
     },
     {
-      "id": "s6",
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a0-08-12"
+    },
+    {
+      "id": "s15",
       "type": "tiles",
       "line": "hi-a0-08-09",
       "extra": [
@@ -147,7 +195,7 @@
       ]
     },
     {
-      "id": "s7",
+      "id": "s16",
       "type": "type",
       "line": "hi-a0-08-06",
       "mistakes": [
@@ -162,27 +210,18 @@
       ]
     },
     {
-      "id": "s8",
+      "id": "s17",
       "type": "drill",
       "model": "hi-a0-08-02",
       "swaps": [
         {
-          "cue": "hi-a0-08-07",
-          "answer": "hi-a0-08-07"
-        },
-        {
-          "cue": "hi-a0-08-08",
-          "answer": "hi-a0-08-08"
+          "cue": "hi-a0-04-09",
+          "answer": "hi-a0-08-11"
         }
       ]
     },
     {
-      "id": "s9",
-      "type": "listen",
-      "line": "hi-a0-08-09"
-    },
-    {
-      "id": "s10",
+      "id": "s18",
       "type": "roleplay",
       "goal": "rp_goal",
       "start": "n1",

@@ -15,17 +15,45 @@ export function normalise(text: string): string {
     .trim()
 }
 
+/** Spellings of the same word that people really type. */
+const SAME_WORD: Record<string, string> = {
+  hum: 'ham',
+  vo: 'voh', wo: 'voh', woh: 'voh',
+  ye: 'yeh',
+  mai: 'main',
+  hu: 'hoon', hun: 'hoon',
+  muje: 'mujhe',
+}
+
+/** For Hindi: keyboards and learners differ on dots, "ये" and "ए" endings and a few Roman words. */
+function spelling(text: string): string {
+  return (
+    text
+      .normalize('NFD')
+      .replace(/\u093c/g, '') // the dot under a letter
+      .replace(/\u0901/g, '\u0902') // the two nasal marks
+      .replace(/[\u0928\u092e]\u094d(?=[\u0924-\u0928\u092a-\u092e])/g, '\u0902') // हिन्दी and हिंदी
+      .normalize('NFC')
+      .replace(/(?<=\S)\u092f(?=\u0947(\s|$))\u0947/g, '\u090f') // बोलिये and बोलिए
+      .replace(/(?<=\S)\u092f\u0940(?=\s|$)/g, '\u0908') // गयी and गई
+      .split(' ')
+      .map((word) => SAME_WORD[word] ?? word.replace(/iye$/, 'ie'))
+      .join(' ')
+  )
+}
+
 /** Indian learners write a long vowel as one letter or two: "nam" or "naam", "dhire" or "dheere". */
 const foldVowels = (text: string) => text.replace(/aa/g, 'a').replace(/ee/g, 'i').replace(/oo/g, 'u')
 
 export function checkAnswer(input: string, line: Line, mistakes: { answer: string; note: string }[] = []): Verdict {
   const given = normalise(input)
   if (!given) return { kind: 'unknown' }
-  // Only for Roman letters typed for another script: in English, "ship" is not "sheep".
-  const fold = /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(line.native) ? foldVowels : (s: string) => s
-  const same = (answer: string) => fold(normalise(answer)) === fold(given)
-  if ([line.native, line.roman, ...line.accept].some(same)) return { kind: 'correct' }
-  // A listed mistake is compared as written, because a long vowel may be the mistake itself.
-  const mistake = mistakes.find((m) => normalise(m.answer) === given)
+  // Only for another script typed in any way: in English, "ship" is not "sheep".
+  const otherScript = /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(line.native)
+  const written = (answer: string) => (otherScript ? spelling(normalise(answer)) : normalise(answer))
+  const loose = (answer: string) => (otherScript ? foldVowels(written(answer)) : written(answer))
+  if ([line.native, line.roman, ...line.accept].some((answer) => loose(answer) === loose(input))) return { kind: 'correct' }
+  // A listed mistake keeps its vowel lengths, because a long vowel may be the mistake itself.
+  const mistake = mistakes.find((m) => written(m.answer) === written(input))
   return mistake ? { kind: 'mistake', note: mistake.note } : { kind: 'unknown' }
 }

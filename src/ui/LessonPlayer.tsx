@@ -46,7 +46,10 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
 
     // The position is saved first: if the app is closed during saving, a step is
     // never done twice, so points and cards cannot double.
-    await store.saveCourse({ ...progress, completed, resume: last ? null : { lessonId, step: stepIndex + 1 } })
+    // Replaying a finished lesson must not move the place in the current one.
+    const replay = progress.completed.includes(lessonId)
+    const resume = replay ? progress.resume : last ? null : { lessonId, step: stepIndex + 1 }
+    await store.saveCourse({ ...progress, completed, resume })
 
     const cards = await store.getCards(lang)
     for (const line of result.lines) {
@@ -58,8 +61,9 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
       else cards.push(graded)
       await store.putCard(graded)
       if (!line.correct && line.given) {
-        const { lineId, given, note, disputed = false } = line
-        await store.addMistake({ lineId, lang, given, note, disputed, lastAt: now })
+        const { lineId, given, noteKey, disputed = false } = line
+        const noteLesson = noteKey && lessonId
+        await store.addMistake({ lineId, lang, given, noteLesson, noteKey, disputed, lastAt: now })
       }
     }
     if (result.speakingSeconds > 0) await store.addSpeaking(today, result.speakingSeconds)

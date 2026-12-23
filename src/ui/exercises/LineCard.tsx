@@ -9,6 +9,12 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
         {line.native}
       </p>
       <p class="pron">{line.pron}</p>
+      {/[²³⁴≈]/.test(line.pron) && (
+        <details class="small">
+          <summary aria-label={tr('pron_help')}>?</summary>
+          <p>{tr('pron_key')}</p>
+        </details>
+      )}
       <p class="roman">{line.roman}</p>
       {!hideMeaning && <p class="meaning">{line.meaning}</p>}
       <div class="row">

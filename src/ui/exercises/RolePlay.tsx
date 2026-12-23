@@ -11,6 +11,7 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
   const [results, setResults] = useState<LineResult[]>([])
   const [said, setSaid] = useState<{ npc: string; reply: string }[]>([])
   const [note, setNote] = useState<string | null>(null)
+  const [comment, setComment] = useState<string | null>(null)
   const [showMeaning, setShowMeaning] = useState(false)
   const [seconds, setSeconds] = useState(0)
   const node = step.nodes.find((n) => n.id === nodeId)
@@ -25,10 +26,11 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
     const line = lesson.line(reply.line)
     if (!reply.ok) {
       setNote(reply.note ? lesson.notes[reply.note] : '')
-      setResults([...results, { lineId: npc!.id, correct: false, given: line.native, note: reply.note && lesson.notes[reply.note] }])
+      setResults([...results, { lineId: npc!.id, correct: false, given: line.native, noteKey: reply.note }])
       return
     }
     setNote(null)
+    setComment(reply.note ? lesson.notes[reply.note] : null)
     setResults([...results, { lineId: line.id, correct: true }])
     setSaid([...said, { npc: npc!.native, reply: line.native }])
     setNodeId(reply.next)
@@ -44,6 +46,11 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
           <p class="reply">{turn.reply}</p>
         </div>
       ))}
+      {comment && (
+        <p class="card warn" role="status">
+          {comment}
+        </p>
+      )}
       {npc && node ? (
         <>
           <div class="card">

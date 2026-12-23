@@ -45,7 +45,9 @@ export interface Mistake {
   lineId: string
   lang: TargetLang
   given: string
-  note?: string
+  /** Which note explains the mistake; the words come from the lesson in the current base language. */
+  noteLesson?: string
+  noteKey?: string
   count: number
   lastAt: Date
   disputed: boolean

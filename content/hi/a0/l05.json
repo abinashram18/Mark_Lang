@@ -101,12 +101,13 @@
     },
     {
       "id": "hi-a0-05-11",
-      "native": "रिया आपका इंतज़ार कर रही है!",
-      "roman": "Riyā āpkā intazār kar rahī hai!",
+      "native": "पहुँच गए!",
+      "roman": "pahũch gae!",
       "register": "neutral",
       "status": "ai_draft",
       "accept": [
-        "riya aapka intezar kar rahi hai"
+        "pahunch gaye",
+        "pahunch gae"
       ]
     },
     {
@@ -124,15 +125,35 @@
     {
       "id": "s1",
       "type": "listen",
-      "line": "hi-a0-05-02"
+      "line": "hi-a0-05-01"
     },
     {
       "id": "s2",
       "type": "listen",
-      "line": "hi-a0-05-08"
+      "line": "hi-a0-05-02"
     },
     {
       "id": "s3",
+      "type": "listen",
+      "line": "hi-a0-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a0-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a0-05-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a0-05-09"
+    },
+    {
+      "id": "s7",
       "type": "choice",
       "line": "hi-a0-05-06",
       "wrong": [
@@ -141,7 +162,7 @@
       ]
     },
     {
-      "id": "s4",
+      "id": "s8",
       "type": "choice",
       "line": "hi-a0-05-09",
       "wrong": [
@@ -150,12 +171,37 @@
       ]
     },
     {
-      "id": "s5",
+      "id": "s9",
+      "type": "listen",
+      "line": "hi-a0-05-05"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "hi-a0-05-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a0-05-08"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a0-05-10"
+    },
+    {
+      "id": "s13",
       "type": "listen",
       "line": "hi-a0-05-11"
     },
     {
-      "id": "s6",
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a0-05-12"
+    },
+    {
+      "id": "s15",
       "type": "tiles",
       "line": "hi-a0-05-08",
       "extra": [
@@ -163,7 +209,7 @@
       ]
     },
     {
-      "id": "s7",
+      "id": "s16",
       "type": "type",
       "line": "hi-a0-05-09",
       "mistakes": [
@@ -178,7 +224,7 @@
       ]
     },
     {
-      "id": "s8",
+      "id": "s17",
       "type": "drill",
       "model": "hi-a0-05-03",
       "swaps": [
@@ -189,7 +235,7 @@
       ]
     },
     {
-      "id": "s9",
+      "id": "s18",
       "type": "roleplay",
       "goal": "rp_goal",
       "start": "n1",
@@ -240,7 +286,7 @@
         },
         {
           "id": "n3",
-          "npc": "hi-a0-03-11",
+          "npc": "hi-a0-01-10",
           "replies": [
             {
               "line": "hi-a0-05-10",
@@ -274,7 +320,7 @@
       ]
     },
     {
-      "id": "s10",
+      "id": "s19",
       "type": "talk",
       "prompt": "intro",
       "seconds": 30,

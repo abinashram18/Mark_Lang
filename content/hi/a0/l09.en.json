@@ -1,9 +1,9 @@
 {
   "id": "hi-a0-09",
   "title": "Last price?",
-  "story": "It is Riya's birthday. You need a dupatta from the market. Gupta ji offers a special price, only for you. He says that to everyone.",
+  "story": "It is Riya's birthday. You need a sari from the market. Gupta ji offers a special price, only for you. He says that to everyone.",
   "notes": {
-    "rp_goal": "Bargain with Gupta ji and buy a dupatta.",
+    "rp_goal": "Bargain with Gupta ji and buy a sari.",
     "mujhe": "\"I want\" is \"mujhe chahiye\". \"main\" (I) does not go here.",
     "too_soon": "You have not even asked the price! First say what you want.",
     "paid_full": "You agreed to fifty. Gupta ji will close early today."
@@ -73,6 +73,12 @@
       "id": "hi-a0-09-11",
       "pron": "THAI-lee mayn DEE-ji-yay",
       "meaning": "Please give it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-12",
+      "pron": "mu-JHAY phal CHAA-hi-yay",
+      "meaning": "I want fruit",
       "status": "ai_draft"
     }
   ]

@@ -83,6 +83,32 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
   await expect(page.getByRole('heading', { name: ta('lesson_done') })).toBeVisible()
 }
 
+/** Restores a backup in which the first `done` lessons are finished. */
+async function restore(page: Page, done: number) {
+  await button(page, ta('tab_me')).click()
+  const completed = Array.from({ length: done }, (_, i) => `hi-a0-${String(i + 1).padStart(2, '0')}`)
+  const backup = {
+    app: 'mozhi',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    data: {
+      settings: { base: 'ta', target: 'hi', sound: false, motion: true, voiceRate: 0.9, reminderTime: '19:00', diaryConsent: 'unasked', lastBackupAt: null },
+      profile: { streak: 1, lastStudy: null, restPass: false, points: 10, badges: [] },
+      courses: [{ lang: 'hi', completed, testsPassed: [], resume: null }],
+      cards: [],
+      mistakes: [],
+      speaking: {},
+    },
+  }
+  await page.getByLabel(ta('restore_backup')).setInputFiles({
+    name: 'backup.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify(backup)),
+  })
+  await expect(page.getByText(ta('restored'))).toBeVisible()
+  await button(page, ta('tab_home')).click()
+}
+
 test.beforeEach(async ({ page }) => {
   // Test machines have no Hindi voice, so a silent one stands in for it.
   await page.addInitScript(() => {
@@ -160,27 +186,7 @@ test('a recorded self-introduction is kept and can be played', async ({ page, co
   await page.goto('./')
 
   // Restoring a backup is the quickest honest way to reach lesson 5.
-  await button(page, ta('tab_me')).click()
-  const backup = {
-    app: 'mozhi',
-    version: 1,
-    exportedAt: new Date().toISOString(),
-    data: {
-      settings: { base: 'ta', target: 'hi', sound: false, motion: true, voiceRate: 0.9, reminderTime: '19:00', diaryConsent: 'unasked', lastBackupAt: null },
-      profile: { streak: 1, lastStudy: null, restPass: false, points: 10, badges: [] },
-      courses: [{ lang: 'hi', completed: ['hi-a0-01', 'hi-a0-02', 'hi-a0-03', 'hi-a0-04'], testsPassed: [], resume: null }],
-      cards: [],
-      mistakes: [],
-      speaking: {},
-    },
-  }
-  await page.getByLabel(ta('restore_backup')).setInputFiles({
-    name: 'backup.json',
-    mimeType: 'application/json',
-    buffer: Buffer.from(JSON.stringify(backup)),
-  })
-  await expect(page.getByText(ta('restored'))).toBeVisible()
-  await button(page, ta('tab_home')).click()
+  await restore(page, 4)
 
   await play(page, 5, {
     async talk() {
@@ -200,4 +206,40 @@ test('a recorded self-introduction is kept and can be played', async ({ page, co
   await expect(saved).toHaveCount(1)
   await saved.getByRole('button', { name: ta('play_mine') }).click()
   expect(errors).toEqual([])
+})
+
+test('a recording that a phone call cuts off can still be stopped', async ({ page, context }) => {
+  await context.grantPermissions(['microphone'])
+  await page.addInitScript(() => {
+    const real = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices)
+    navigator.mediaDevices.getUserMedia = async (c) => ((window as any).microphone = await real(c))
+  })
+  await page.goto('./')
+  await button(page, lesson(1).title).click()
+  await button(page, ta('record')).click()
+  await page.waitForTimeout(500)
+  // The phone takes the microphone away, so the browser ends the recording by itself.
+  await page.evaluate(() => (window as any).microphone.getTracks().forEach((t: MediaStreamTrack) => t.stop()))
+  await page.waitForTimeout(500)
+  await button(page, ta('stop')).click()
+  await expect(button(page, ta('play_mine'))).toBeVisible({ timeout: 3000 })
+})
+
+test('every lesson can be played to the end', async ({ page }) => {
+  test.setTimeout(180_000)
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
+  })
+  await page.goto('./')
+  await restore(page, 10)
+  for (let number = 1; number <= 10; number++) {
+    await play(page, number, {
+      async talk() {
+        await button(page, ta('record')).click()
+        await exactly(page, ta('said_it')).click()
+        await exactly(page, ta('done')).click()
+      },
+    })
+    await button(page, ta('back_home')).click()
+  }
 })

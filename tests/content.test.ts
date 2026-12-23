@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { courseOptions, loadCourse, mergeLine } from '../src/content/load.ts'
 import { validateContent } from '../src/content/validate.ts'
 import { checkAnswer } from '../src/core/answer.ts'
+import { t } from '../src/i18n/index.ts'
 
 /** A small valid content set. Each test breaks one thing in a copy of it. */
 function fixture(): Record<string, any> {
@@ -18,6 +19,8 @@ function fixture(): Record<string, any> {
       id: 'hi-a0-01', lang: 'hi', level: 'A0', unit: 1,
       lines: [line(1, 'नमस्ते'), line(2, 'हाँ')],
       steps: [
+        { id: 'l1', type: 'listen', line: 'hi-a0-01-01' },
+        { id: 'l2', type: 'listen', line: 'hi-a0-01-02' },
         { id: 's1', type: 'choice', line: 'hi-a0-01-01', wrong: ['hi-a0-01-02'] },
         {
           id: 's2', type: 'roleplay', goal: 'goal', start: 'n1',
@@ -29,6 +32,11 @@ function fixture(): Record<string, any> {
     'hi/a0/l01.en.json': text(() => 'na-mas-te'),
   }
 }
+
+const drill = (model: number, cue: number, answer: number) => ({
+  id: 'd1', type: 'drill', model: `hi-a0-01-0${model}`,
+  swaps: [{ cue: `hi-a0-01-0${cue}`, answer: `hi-a0-01-0${answer}` }],
+})
 
 function errorsAfter(change: (f: Record<string, any>) => void): string[] {
   const f = fixture()
@@ -69,14 +77,18 @@ describe('content checker', () => {
     ['a missing field', (f) => delete f['hi/a0/l01.json'].lines[0].roman, /l01\.json.*roman/],
     ['a repeated id', (f) => (f['hi/a0/l01.json'].lines[1].id = 'hi-a0-01-01'), /repeated.*hi-a0-01-01/],
     ['a line with no explanation', (f) => f['hi/a0/l01.ta.json'].lines.pop(), /l01\.ta\.json.*hi-a0-01-02/],
-    ['a step with an unknown line', (f) => (f['hi/a0/l01.json'].steps[0].line = 'hi-a0-01-09'), /unknown line.*hi-a0-01-09/],
-    ['an unknown next node', (f) => (f['hi/a0/l01.json'].steps[1].nodes[0].replies[0].next = 'n9'), /unknown node.*n9/],
-    ['a role-play that never ends', (f) => (f['hi/a0/l01.json'].steps[1].nodes[0].replies[0].next = 'n1'), /never ends.*s2/],
+    ['a step with an unknown line', (f) => (f['hi/a0/l01.json'].steps[2].line = 'hi-a0-01-09'), /unknown line.*hi-a0-01-09/],
+    ['an unknown next node', (f) => (f['hi/a0/l01.json'].steps[3].nodes[0].replies[0].next = 'n9'), /unknown node.*n9/],
+    ['a role-play that never ends', (f) => (f['hi/a0/l01.json'].steps[3].nodes[0].replies[0].next = 'n1'), /never ends.*s2/],
     ['a Tamil pronunciation without Tamil letters', (f) => (f['hi/a0/l01.ta.json'].lines[0].pron = 'namaste'), /l01\.ta\.json.*Tamil.*hi-a0-01-01/],
     ['an English pronunciation with other letters', (f) => (f['hi/a0/l01.en.json'].lines[0].pron = 'நம'), /l01\.en\.json.*Latin.*hi-a0-01-01/],
     ['an offensive line in a step', (f) => (f['hi/a0/l01.json'].lines[1].safety = 'offensive'), /offensive.*hi-a0-01-02/],
     ['a missing note', (f) => (f['hi/a0/l01.en.json'].notes = {}), /l01\.en\.json.*note.*goal/],
     ['a sound pair with an unknown line', (f) => (f['hi/course.json'].soundTwins = [['hi-a0-01-01', 'zz']]), /unknown line.*zz/],
+    ['a drill whose cue is already the answer', (f) => f['hi/a0/l01.json'].steps.push(drill(1, 2, 2)), /drill.*nothing to change/],
+    ['a drill whose answer is the model', (f) => f['hi/a0/l01.json'].steps.push(drill(1, 2, 1)), /drill.*nothing to change/],
+    ['a line that is never taught', (f) => f['hi/a0/l01.json'].steps.splice(1, 1), /never taught.*hi-a0-01-02/],
+    ['a line tested before it is heard', (f) => f['hi/a0/l01.json'].steps.reverse(), /tested before.*hi-a0-01-01/],
     ['two choices with the same meaning', (f) => (f['hi/a0/l01.en.json'].lines[1].meaning = 'm1'), /same meaning.*hi-a0-01-02/],
   ]
 
@@ -153,5 +165,106 @@ describe('Hindi A0 lessons', () => {
     expect(ten.steps.find((s) => s.type === 'talk')).toMatchObject({ seconds: 60 })
     expect(ten.ending).toBeTruthy()
     expect(loadCourse('hi', 'ta')!.lessons[9].ending).toBeTruthy()
+  })
+})
+
+/** Found by the review of the whole branch. */
+describe('Hindi lessons read by a learner', () => {
+  const course = loadCourse('hi', 'en')!
+  const tamil = loadCourse('hi', 'ta')!
+  const mistakes = (id: string) =>
+    course.lessons.flatMap((l) => l.steps).flatMap((s) => (s.type === 'type' && s.line === id ? s.mistakes : []))
+
+  // Written by hand: how people really type, not spellings derived from our own roman.
+  it.each([
+    ['10-06', 'hum dost hain'],
+    ['02-08', 'main delhi se hu'],
+    ['02-08', 'mai delhi se hu'],
+    ['02-08', 'main dilli se hu'],
+    ['02-08', 'मैं दिल्ली से हूं'],
+    ['02-10', 'main madurai se hu'],
+    ['07-07', 'woh meri bahan hai'],
+    ['07-07', 'voh meri behan hai'],
+    ['07-07', 'wo meri behan hai'],
+    ['01-07', 'phir se bolie'],
+    ['01-07', 'फिर से बोलिये'],
+    ['09-01', 'muje ye chahiye'],
+    ['05-09', 'यहां रोकिए'],
+    ['05-04', 'बाजार चलिए'],
+    ['07-01', 'yeh meri maa hain'],
+    ['07-01', 'यह मेरी माँ हैं'],
+    ['07-01', 'yeh meri maa hai'],
+    ['07-01', 'यह मेरी माँ है'],
+    ['02-01', 'आपका क्या नाम है'],
+    ['07-08', 'आप काम क्या करते हैं'],
+    ['10-02', 'मुझे थोड़ी-थोड़ी हिंदी आती है'],
+    ['10-02', 'मुझे थोड़ी थोड़ी हिन्दी आती है'],
+    ['08-06', 'kal milte hai'],
+    ['10-06', 'ham dost hai'],
+    ['10-06', 'hum dost hai'],
+  ])('accepts %s typed as "%s"', (n, answer) => {
+    const id = `hi-a0-${n}`
+    expect(checkAnswer(answer, course.line(id), mistakes(id)).kind).toBe('correct')
+  })
+
+  it('still catches a real mistake', () => {
+    expect(checkAnswer('phir se bolo', course.line('hi-a0-01-07'), mistakes('hi-a0-01-07')).kind).toBe('mistake')
+    expect(checkAnswer('yeh mera maa hain', course.line('hi-a0-07-01'), mistakes('hi-a0-07-01')).kind).toBe('mistake')
+  })
+
+  const scenes = course.lessons.flatMap((l) =>
+    l.steps.flatMap((s) => (s.type === 'roleplay' ? [{ lesson: l.id, nodes: s.nodes }] : [])),
+  )
+
+  it('never refuses a rescue line in a scene', () => {
+    const rescue = ['hi-a0-01-07', 'hi-a0-01-08', 'hi-a0-01-09']
+    const refused = scenes.flatMap(({ lesson, nodes }) =>
+      nodes.flatMap((n) => n.replies.filter((r) => !r.ok && rescue.includes(r.line)).map((r) => `${lesson} ${r.line}`)),
+    )
+    expect(refused).toEqual([])
+  })
+
+  it('never has the other person repeat what the learner just said', () => {
+    const echoes = scenes.flatMap(({ lesson, nodes }) =>
+      nodes.flatMap((n) =>
+        n.replies.filter((r) => r.ok && nodes.find((m) => m.id === r.next)?.npc === r.line).map((r) => `${lesson} ${r.line}`),
+      ),
+    )
+    expect(echoes).toEqual([])
+  })
+
+  it('gives a model answer that does the whole last task', () => {
+    const talk = course.lessons[9].steps.find((s) => s.type === 'talk')!
+    expect(talk.type === 'talk' && talk.models).toEqual(expect.arrayContaining(['hi-a0-01-01', 'hi-a0-05-12']))
+  })
+
+  it('has the auto driver say a driver\'s line', () => {
+    const scene = course.lessons[4].steps.find((s) => s.type === 'roleplay')!
+    const npc = scene.type === 'roleplay' && scene.nodes.find((n) => n.id === 'n4')!.npc
+    expect(course.line(npc as string).native).toBe('पहुँच गए!')
+  })
+
+  it('buys something that matches "kālī vālī"', () => {
+    expect(course.lessons[8].story).toContain('sari')
+    expect(tamil.lessons[8].story).toContain('புடவை')
+  })
+
+  it('calls Vimla an aunt, not an uncle', () => {
+    expect(tamil.lessons[6].story).not.toContain('மாமா')
+  })
+
+  it('marks the sounds of मुझे and दो correctly', () => {
+    const all = course.lessons.flatMap((l) => l.lineIds)
+    for (const id of all.filter((i) => course.line(i).native.startsWith('मुझे'))) {
+      expect(tamil.line(id).pron, id).toMatch(/^முஜே⁴/)
+    }
+    for (const id of all.filter((i) => /^दो( |$)/.test(course.line(i).native))) {
+      expect(course.line(id).pron, id).toMatch(/^doh\b/)
+    }
+  })
+
+  it('does not promise that someone will check a disputed answer', () => {
+    expect(t('en', 'saved_for_check')).not.toMatch(/native speaker/i)
+    expect(t('ta', 'saved_for_check')).toContain('என் தவறுகள்')
   })
 })

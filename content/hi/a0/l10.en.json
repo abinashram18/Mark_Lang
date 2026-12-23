@@ -6,8 +6,7 @@
   "notes": {
     "rp_goal": "Talk to someone new at the party and become friends.",
     "hain": "\"We\" is plural, so use \"hain\" (हैं).",
-    "too_early": "Wish them first. Plan the next meeting later.",
-    "understood": "You did understand! Say \"of course\" or \"see you tomorrow\".",
+    "too_early": "Say hello first.",
     "friend": "Talk for one minute: hello, name and city, family, what you like, goodbye. Use your real details.",
     "c_hello": "I started with a greeting",
     "c_name_city": "I said my name and city",
@@ -74,6 +73,18 @@
       "id": "hi-a0-10-10",
       "pron": "AAP-say baat KAR-kay uch-CHHAA la-GAA",
       "meaning": "It was nice talking to you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-10-11",
+      "pron": "gam",
+      "meaning": "Sorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-10-12",
+      "pron": "KHAA-naa",
+      "meaning": "Food",
       "status": "ai_draft"
     }
   ]

@@ -56,7 +56,7 @@ export const en = {
   not_quite: 'Not quite',
   right_answer: 'One good answer',
   think_mine_right: 'I think mine is right',
-  saved_for_check: 'Noted. A native speaker will check it.',
+  saved_for_check: 'Saved in My mistakes, marked as "I think mine is right".',
   lesson_done: 'Lesson done! Your passport has a new stamp.',
   points_earned: '+{n} points',
   back_home: 'Back home',
@@ -138,4 +138,6 @@ export const en = {
   no_recordings: 'No saved recordings yet.',
   share: 'Share',
   voice_help_title: 'No Hindi voice? How to add one',
+  pron_help: 'What do the small marks mean?',
+  pron_key: '² = with a puff of air (க² is like "kh"). ³ = voiced (க³ is like "g"). ⁴ = voiced with air (க⁴ is like "gh"). (≈) = Tamil has no exact sound, so listen and copy.',
 }

@@ -70,8 +70,26 @@ export function validateContent(files: Record<string, unknown>): string[] {
       }
     }
 
+    // A line is heard before it is ever tested, in this lesson or an earlier one.
+    const heard = new Set<string>()
     for (const { id, lesson } of lessons) {
       const path = lessonPath(id)
+      for (const step of lesson.steps) {
+        if (step.type === 'listen') heard.add(step.line)
+        if ((step.type === 'choice' || step.type === 'tiles' || step.type === 'type') && !heard.has(step.line)) {
+          errors.push(`${path}: step ${step.id} is tested before it is heard: ${step.line}`)
+        }
+        if (step.type === 'drill') {
+          for (const { cue, answer } of step.swaps) {
+            if (cue === answer || answer === step.model) errors.push(`${path}: drill ${step.id} has nothing to change: ${answer}`)
+          }
+        }
+      }
+      for (const line of lesson.lines) {
+        if (!lesson.steps.some((s) => s.type === 'listen' && s.line === line.id)) {
+          errors.push(`${path}: line is never taught by a listen step: ${line.id}`)
+        }
+      }
       for (const step of lesson.steps) {
         for (const lineId of lineIds(step)) {
           const line = lines.get(lineId)

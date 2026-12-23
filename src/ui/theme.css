@@ -77,3 +77,8 @@ progress { width: 100%; height: 10px; accent-color: var(--green); }
 @keyframes hop { 40% { transform: translateY(-14px) rotate(-6deg); } }
 html[data-motion='off'] * { animation: none !important; transition: none !important; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+summary {
+  cursor: pointer;
+  min-width: 48px;
+  padding: 12px 8px;
+}

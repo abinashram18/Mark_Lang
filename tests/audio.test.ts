@@ -98,11 +98,19 @@ describe('recorder', () => {
     mimeType: string
     ondataavailable: ((e: { data: Blob }) => void) | null = null
     onstop: (() => void) | null = null
+    state = 'inactive'
+    static last: FakeRecorder
     constructor(_stream: unknown, options?: { mimeType: string }) {
       this.mimeType = options?.mimeType ?? ''
+      FakeRecorder.last = this
     }
-    start() {}
+    start() {
+      this.state = 'recording'
+    }
     stop() {
+      // Like the real one: once it has stopped, stopping again does nothing at all.
+      if (this.state === 'inactive') return
+      this.state = 'inactive'
       this.ondataavailable?.({ data: new Blob(['abc']) })
       this.onstop?.()
     }
@@ -135,6 +143,20 @@ describe('recorder', () => {
     expect(take.blob.size).toBe(3)
     expect(take.blob.type).toBe('audio/mp4')
     expect(track.stop).toHaveBeenCalled()
+  })
+
+  it('still gives the take when a phone call ends the recording by itself', { timeout: 1000 }, async () => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.stubGlobal('MediaRecorder', FakeRecorder)
+    microphone(async () => stream)
+    const recorder = createRecorder()
+    await recorder.start()
+    vi.setSystemTime(Date.now() + 3000)
+    FakeRecorder.last.stop()
+    vi.setSystemTime(Date.now() + 60_000)
+    const take = await recorder.stop()
+    expect(take.seconds).toBe(3)
+    expect(take.blob.size).toBe(3)
   })
 
   it('gives an empty take when nothing was recorded', async () => {

@@ -4,7 +4,7 @@ export interface LineResult {
   lineId: string
   correct: boolean
   given?: string
-  note?: string
+  noteKey?: string
   disputed?: boolean
 }
 

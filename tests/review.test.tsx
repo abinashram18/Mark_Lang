@@ -80,14 +80,22 @@ describe('review', () => {
 describe('journal', () => {
   it('lists mistakes with the note and count', async () => {
     const deps = await setup({ due: false })
-    const mistake = { lineId: 'hi-a0-01-02', lang: 'hi' as const, given: 'wrng', note: 'a note', lastAt: NOW, disputed: false }
+    const note = { noteLesson: 'hi-a0-01', noteKey: 'hint' }
+    const mistake = { lineId: 'hi-a0-01-02', lang: 'hi' as const, given: 'wrng', ...note, lastAt: NOW, disputed: false }
     await deps.store.addMistake(mistake)
     await deps.store.addMistake(mistake)
     await press(ta('tab_review'))
     await press(ta('journal'))
     expect(await screen.findByText('शब्द 1-2')).toBeTruthy()
     expect(screen.getByText(ta('you_said', { given: 'wrng' }))).toBeTruthy()
-    expect(screen.getByText('a note')).toBeTruthy()
+    expect(screen.getByText('ta hint')).toBeTruthy()
     expect(screen.getByText('×2')).toBeTruthy()
+
+    // The note follows the base language, like every other explanation.
+    await press(ta('tab_home'))
+    fireEvent.change(await screen.findByTestId('pick-base'), { target: { value: 'en' } })
+    await press(t('en', 'tab_review'))
+    await press(t('en', 'journal'))
+    expect(await screen.findByText('en hint')).toBeTruthy()
   })
 })

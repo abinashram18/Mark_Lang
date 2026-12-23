@@ -156,3 +156,22 @@ describe('30 days later', () => {
     await waitFor(async () => expect(await deps.store.getRecordings('hi')).toEqual([]))
   })
 })
+
+describe('a reply that works but deserves a comment', () => {
+  const joke = (next: 'n2' | null) => (l: string) => [
+    {
+      id: 's1', type: 'roleplay', goal: 'goal', start: 'n1',
+      nodes: [
+        { id: 'n1', npc: line(l, 1), replies: [{ line: line(l, 2), next, ok: true, note: 'hint' }] },
+        { id: 'n2', npc: line(l, 4), replies: [{ line: line(l, 3), next: null, ok: true }] },
+      ],
+    },
+  ]
+
+  it.each([['with the next turn', 'n2' as const], ['at the end of the scene', null]])('shows the comment %s', async (_, next) => {
+    await open(joke(next))
+    await press(/शब्द 1-2/)
+    expect(await screen.findByText('ta hint')).toBeTruthy()
+    expect(screen.queryByText(ta('try_again'))).toBeNull()
+  })
+})

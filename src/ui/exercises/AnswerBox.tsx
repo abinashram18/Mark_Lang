@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import type { Line } from '../../content/types.ts'
 import { checkAnswer, normalise, type Verdict } from '../../core/answer.ts'
 import { useApp } from '../context.ts'
+import { Dispute } from './Dispute.tsx'
 import { Feedback } from './Feedback.tsx'
 import { LineCard } from './LineCard.tsx'
 import type { LineResult } from './types.ts'
@@ -22,7 +23,8 @@ export function AnswerBox({
   const [text, setText] = useState('')
   const [verdict, setVerdict] = useState<Verdict | null>(null)
   const [disputed, setDisputed] = useState(false)
-  const note = verdict?.kind === 'mistake' ? notes[verdict.note] : undefined
+  const noteKey = verdict?.kind === 'mistake' ? verdict.note : undefined
+  const note = noteKey && notes[noteKey]
 
   const submit = (event: Event) => {
     event.preventDefault()
@@ -54,7 +56,7 @@ export function AnswerBox({
               lineId: line.id,
               correct: verdict.kind === 'correct',
               given: verdict.kind === 'correct' ? undefined : text.trim(),
-              note,
+              noteKey,
               disputed: disputed || undefined,
             })
           }
@@ -62,14 +64,7 @@ export function AnswerBox({
           {note && <p>{note}</p>}
           {verdict.kind === 'unknown' && <p>{tr('right_answer')}</p>}
           <LineCard line={line} />
-          {verdict.kind === 'unknown' &&
-            (disputed ? (
-              <p>{tr('saved_for_check')}</p>
-            ) : (
-              <button type="button" class="plain" onClick={() => setDisputed(true)}>
-                {tr('think_mine_right')}
-              </button>
-            ))}
+          {verdict.kind === 'unknown' && <Dispute disputed={disputed} onDispute={() => setDisputed(true)} />}
         </Feedback>
       )}
     </form>

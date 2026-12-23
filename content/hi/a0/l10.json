@@ -21,7 +21,8 @@
       "register": "neutral",
       "status": "ai_draft",
       "accept": [
-        "mujhe hindi thodi thodi aati hai"
+        "mujhe hindi thodi thodi aati hai",
+        "मुझे थोड़ी-थोड़ी हिंदी आती है"
       ]
     },
     {
@@ -99,6 +100,23 @@
         "aapse baat karke achha laga",
         "aapse baat karke acha laga"
       ]
+    },
+    {
+      "id": "hi-a0-10-11",
+      "native": "गम",
+      "roman": "gam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-10-12",
+      "native": "खाना",
+      "roman": "khānā",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "khana"
+      ]
     }
   ],
   "steps": [
@@ -114,6 +132,26 @@
     },
     {
       "id": "s3",
+      "type": "listen",
+      "line": "hi-a0-10-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a0-10-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a0-10-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a0-10-08"
+    },
+    {
+      "id": "s7",
       "type": "choice",
       "line": "hi-a0-10-04",
       "wrong": [
@@ -122,7 +160,7 @@
       ]
     },
     {
-      "id": "s4",
+      "id": "s8",
       "type": "choice",
       "line": "hi-a0-10-08",
       "wrong": [
@@ -131,12 +169,37 @@
       ]
     },
     {
-      "id": "s5",
+      "id": "s9",
+      "type": "listen",
+      "line": "hi-a0-10-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "hi-a0-10-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a0-10-09"
+    },
+    {
+      "id": "s12",
       "type": "listen",
       "line": "hi-a0-10-10"
     },
     {
-      "id": "s6",
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a0-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a0-10-12"
+    },
+    {
+      "id": "s15",
       "type": "tiles",
       "line": "hi-a0-10-02",
       "extra": [
@@ -144,7 +207,7 @@
       ]
     },
     {
-      "id": "s7",
+      "id": "s16",
       "type": "type",
       "line": "hi-a0-10-06",
       "mistakes": [
@@ -159,27 +222,18 @@
       ]
     },
     {
-      "id": "s8",
+      "id": "s17",
       "type": "drill",
       "model": "hi-a0-10-04",
       "swaps": [
         {
-          "cue": "hi-a0-10-05",
+          "cue": "hi-a0-10-12",
           "answer": "hi-a0-10-05"
-        },
-        {
-          "cue": "hi-a0-10-04",
-          "answer": "hi-a0-10-04"
         }
       ]
     },
     {
-      "id": "s9",
-      "type": "listen",
-      "line": "hi-a0-10-07"
-    },
-    {
-      "id": "s10",
+      "id": "s18",
       "type": "roleplay",
       "goal": "rp_goal",
       "start": "n1",
@@ -189,12 +243,12 @@
           "npc": "hi-a0-01-01",
           "replies": [
             {
-              "line": "hi-a0-10-01",
+              "line": "hi-a0-01-01",
               "next": "n2",
               "ok": true
             },
             {
-              "line": "hi-a0-10-08",
+              "line": "hi-a0-01-11",
               "next": null,
               "ok": false,
               "note": "too_early"
@@ -203,15 +257,26 @@
         },
         {
           "id": "n2",
-          "npc": "hi-a0-10-03",
+          "npc": "hi-a0-02-01",
           "replies": [
             {
-              "line": "hi-a0-10-04",
+              "line": "hi-a0-02-02",
               "next": "n3",
               "ok": true
             },
             {
-              "line": "hi-a0-10-05",
+              "line": "hi-a0-01-07",
+              "next": "n2again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2again",
+          "npc": "hi-a0-02-01",
+          "replies": [
+            {
+              "line": "hi-a0-02-02",
               "next": "n3",
               "ok": true
             }
@@ -235,15 +300,36 @@
         },
         {
           "id": "n4",
-          "npc": "hi-a0-10-06",
+          "npc": "hi-a0-10-03",
           "replies": [
             {
-              "line": "hi-a0-10-09",
+              "line": "hi-a0-10-04",
               "next": "n5",
               "ok": true
             },
             {
-              "line": "hi-a0-10-08",
+              "line": "hi-a0-10-05",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-01-09",
+              "next": "n4again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4again",
+          "npc": "hi-a0-10-03",
+          "replies": [
+            {
+              "line": "hi-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-10-05",
               "next": "n5",
               "ok": true
             }
@@ -251,10 +337,26 @@
         },
         {
           "id": "n5",
-          "npc": "hi-a0-10-08",
+          "npc": "hi-a0-10-06",
           "replies": [
             {
-              "line": "hi-a0-08-06",
+              "line": "hi-a0-10-09",
+              "next": "n7",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n6",
+          "npc": "hi-a0-08-06",
+          "replies": [
+            {
+              "line": "hi-a0-10-09",
               "next": null,
               "ok": true
             },
@@ -262,19 +364,29 @@
               "line": "hi-a0-10-10",
               "next": null,
               "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n7",
+          "npc": "hi-a0-10-10",
+          "replies": [
+            {
+              "line": "hi-a0-01-11",
+              "next": null,
+              "ok": true
             },
             {
-              "line": "hi-a0-01-09",
-              "next": null,
-              "ok": false,
-              "note": "understood"
+              "line": "hi-a0-10-08",
+              "next": "n6",
+              "ok": true
             }
           ]
         }
       ]
     },
     {
-      "id": "s11",
+      "id": "s19",
       "type": "talk",
       "prompt": "friend",
       "seconds": 60,
@@ -286,7 +398,8 @@
         "c_bye"
       ],
       "models": [
-        "hi-a0-02-12",
+        "hi-a0-01-01",
+        "hi-a0-05-12",
         "hi-a0-07-12",
         "hi-a0-10-04",
         "hi-a0-10-10"

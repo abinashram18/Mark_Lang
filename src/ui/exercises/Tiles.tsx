@@ -2,6 +2,7 @@ import { useMemo, useState } from 'preact/hooks'
 import { checkAnswer } from '../../core/answer.ts'
 import { shuffle } from '../../core/shuffle.ts'
 import { useApp } from '../context.ts'
+import { Dispute } from './Dispute.tsx'
 import { Feedback } from './Feedback.tsx'
 import { LineCard } from './LineCard.tsx'
 import type { ExerciseProps } from './types.ts'
@@ -15,6 +16,7 @@ export function Tiles({ step, lesson, onDone }: ExerciseProps<'tiles'>) {
   // Tiles are tracked by position, because a word can appear twice.
   const [chosen, setChosen] = useState<number[]>([])
   const [checked, setChecked] = useState(false)
+  const [disputed, setDisputed] = useState(false)
   const answer = chosen.map((i) => tiles[i]).join(' ')
   const correct = checkAnswer(answer, line).kind === 'correct'
 
@@ -46,10 +48,14 @@ export function Tiles({ step, lesson, onDone }: ExerciseProps<'tiles'>) {
         <Feedback
           ok={correct}
           onNext={() =>
-            onDone({ lines: [{ lineId: line.id, correct, given: correct ? undefined : answer }], speakingSeconds: 0 })
+            onDone({
+              lines: [{ lineId: line.id, correct, given: correct ? undefined : answer, disputed: disputed || undefined }],
+              speakingSeconds: 0,
+            })
           }
         >
           <LineCard line={line} />
+          {!correct && <Dispute disputed={disputed} onDispute={() => setDisputed(true)} />}
         </Feedback>
       )}
     </>
