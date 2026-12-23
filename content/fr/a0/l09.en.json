@@ -1,0 +1,84 @@
+{
+  "id": "fr-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a jacket from the flea market. Monsieur Leroy offers a special price, only for you. Everyone hears that.",
+  "notes": {
+    "rp_goal": "Bargain with Monsieur Leroy and buy a jacket.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Monsieur Leroy will close early today."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-09-01",
+      "pron": "zhuh voo-DRAY sa",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-02",
+      "pron": "mohn-tray MAHN uhn NOH-truh",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-03",
+      "pron": "kel ay VOH-truh dair-NYAY pree?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-04",
+      "pron": "zhuh nuh la-SHET pah",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-05",
+      "pron": "luh FRWEE",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-06",
+      "pron": "luh pwa-SOHN",
+      "meaning": "Fish",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-07",
+      "pron": "luh pwa-ZOHN",
+      "meaning": "Poison",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-08",
+      "pron": "luh VAN",
+      "meaning": "Wine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-09",
+      "pron": "luh VAHN",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-10",
+      "pron": "mohn-tray MWAH luh ROOZH",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-11",
+      "pron": "dahn zuhn SAK, seel voo PLAY",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-09-12",
+      "pron": "zhuh voo-DRAY day FRWEE",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}

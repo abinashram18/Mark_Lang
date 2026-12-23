@@ -1,0 +1,286 @@
+{
+  "id": "kn-a0-01",
+  "lang": "kn",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "kn-a0-01-01",
+      "native": "ನಮಸ್ಕಾರ",
+      "roman": "namaskaara",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-02",
+      "native": "ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+      "roman": "neevu hegiddeeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-03",
+      "native": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+      "roman": "naanu chennaagiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-04",
+      "native": "ಧನ್ಯವಾದಗಳು",
+      "roman": "dhanyavaadagalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-05",
+      "native": "ಹೌದು",
+      "roman": "haudu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-06",
+      "native": "ಇಲ್ಲ",
+      "roman": "illa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-07",
+      "native": "ಇನ್ನೊಮ್ಮೆ ಹೇಳಿ",
+      "roman": "innomme heli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-08",
+      "native": "ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+      "roman": "nidhaanavaagi heli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-09",
+      "native": "ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ",
+      "roman": "nanage arthavaagalilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-10",
+      "native": "ಸರಿ, ಒಳ್ಳೆಯದು",
+      "roman": "sari, olleyadu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-11",
+      "native": "ಮತ್ತೆ ಸಿಗೋಣ",
+      "roman": "matte sigona",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-01-12",
+      "native": "ನಿಧಾನ",
+      "roman": "nidhaana",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a0-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a0-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a0-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a0-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a0-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a0-01-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "kn-a0-01-03",
+      "wrong": [
+        "kn-a0-01-04",
+        "kn-a0-01-06"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "kn-a0-01-04",
+      "wrong": [
+        "kn-a0-01-01",
+        "kn-a0-01-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a0-01-09",
+      "wrong": [
+        "kn-a0-01-07",
+        "kn-a0-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "kn-a0-01-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a0-01-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a0-01-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a0-01-10"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a0-01-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "kn-a0-01-12"
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a0-01-07",
+      "extra": [
+        "ನಿಧಾನ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a0-01-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a0-01-07",
+      "swaps": [
+        {
+          "cue": "kn-a0-01-12",
+          "answer": "kn-a0-01-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a0-01-01",
+          "replies": [
+            {
+              "line": "kn-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "bye_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a0-01-02",
+          "replies": [
+            {
+              "line": "kn-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-09",
+              "next": "n2slow",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n2slow",
+          "npc": "kn-a0-01-02",
+          "replies": [
+            {
+              "line": "kn-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a0-01-10",
+          "replies": [
+            {
+              "line": "kn-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

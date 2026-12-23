@@ -1,0 +1,84 @@
+{
+  "id": "te-a0-02",
+  "title": "What is your name?",
+  "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "notes": {
+    "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
+    "asked_name": "Kabir asked your name, not your city.",
+    "asked_place": "Kabir asked where you are from, not your name."
+  },
+  "lines": [
+    {
+      "id": "te-a0-02-01",
+      "pron": "mee PEY-ru EY-mi-ti?",
+      "meaning": "What is your name?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-02",
+      "pron": "naa PEY-ru A-nu",
+      "meaning": "My name is Anu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-03",
+      "pron": "MEE-di EY OO-ru?",
+      "meaning": "Where are you from?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-04",
+      "pron": "NEY-nu CHEN-nai NUN-di VACH-chaa-nu",
+      "meaning": "I am from Chennai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-05",
+      "pron": "MIM-mal-ni ka-la-va-dam san-TO-shan-gaa UN-di",
+      "meaning": "Nice to meet you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-06",
+      "pron": "NEY-nu IK-ka-di-ki KOT-ta-gaa VACH-chaa-nu",
+      "meaning": "I am new here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-07",
+      "pron": "DIL-lee",
+      "meaning": "Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-08",
+      "pron": "NEY-nu DIL-lee NUN-di VACH-chaa-nu",
+      "meaning": "I am from Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-09",
+      "pron": "MA-dhu-rai",
+      "meaning": "Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-10",
+      "pron": "NEY-nu MA-dhu-rai NUN-di VACH-chaa-nu",
+      "meaning": "I am from Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-11",
+      "pron": "MEE-ku TA-mi-lam VACH-chaa?",
+      "meaning": "Do you speak Tamil?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-12",
+      "pron": "A-vu-nu, KON-chem KON-chem",
+      "meaning": "Yes, a little",
+      "status": "ai_draft"
+    }
+  ]
+}

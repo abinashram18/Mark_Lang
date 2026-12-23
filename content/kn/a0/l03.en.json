@@ -1,0 +1,84 @@
+{
+  "id": "kn-a0-03",
+  "title": "How much? Too much!",
+  "story": "Meera aunty sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "notes": {
+    "rp_goal": "Ask Meera aunty the price of a mango and bring it down.",
+    "want_price": "That asks what it is. You want to know the price.",
+    "paid_full": "You paid fifty! Meera aunty is delighted."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-03-01",
+      "pron": "ON-du, E-ra-du, MOO-ru, NAAL-ku, AI-du",
+      "meaning": "One, two, three, four, five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-02",
+      "pron": "AA-ru, EY-lu, EN-tu, OM-bat-tu, HAT-tu",
+      "meaning": "Six, seven, eight, nine, ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-03",
+      "pron": "I-dak-ke ESH-tu?",
+      "meaning": "How much is this?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-04",
+      "pron": "HAT-tu roo-PAA-yi",
+      "meaning": "Ten rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-05",
+      "pron": "IP-pat-tu",
+      "meaning": "Twenty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-06",
+      "pron": "IP-pat-tu roo-PAA-yi",
+      "meaning": "Twenty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-07",
+      "pron": "AI-vat-tu",
+      "meaning": "Fifty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-08",
+      "pron": "AI-vat-tu roo-PAA-yi",
+      "meaning": "Fifty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-09",
+      "pron": "TUM-baa du-BAA-ri!",
+      "meaning": "That is too expensive!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-10",
+      "pron": "SVAL-pa KA-di-me MAA-di",
+      "meaning": "Please reduce the price a little",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-11",
+      "pron": "SA-ri",
+      "meaning": "Okay",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-03-12",
+      "pron": "I-du EY-nu?",
+      "meaning": "What is this?",
+      "status": "ai_draft"
+    }
+  ]
+}

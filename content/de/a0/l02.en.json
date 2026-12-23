@@ -1,0 +1,84 @@
+{
+  "id": "de-a0-02",
+  "title": "What is your name?",
+  "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "notes": {
+    "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
+    "asked_name": "Kabir asked your name, not your city.",
+    "asked_place": "Kabir asked where you are from, not your name."
+  },
+  "lines": [
+    {
+      "id": "de-a0-02-01",
+      "pron": "vee HIGH-sen zee?",
+      "meaning": "What is your name?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-02",
+      "pron": "ikh HIGH-seh A-nu",
+      "meaning": "My name is Anu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-03",
+      "pron": "vo-HAIR KOM-men zee?",
+      "meaning": "Where are you from?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-04",
+      "pron": "ikh KOM-meh ows CHEN-nai",
+      "meaning": "I am from Chennai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-05",
+      "pron": "froyt mikh",
+      "meaning": "Nice to meet you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-06",
+      "pron": "ikh bin noy heer",
+      "meaning": "I am new here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-07",
+      "pron": "DEL-hee",
+      "meaning": "Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-08",
+      "pron": "ikh KOM-meh ows DEL-hee",
+      "meaning": "I am from Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-09",
+      "pron": "MA-du-rai",
+      "meaning": "Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-10",
+      "pron": "ikh KOM-meh ows MA-du-rai",
+      "meaning": "I am from Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-11",
+      "pron": "SHPREKH-en zee TA-meel?",
+      "meaning": "Do you speak Tamil?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-02-12",
+      "pron": "yaa, ine BIS-khen",
+      "meaning": "Yes, a little",
+      "status": "ai_draft"
+    }
+  ]
+}

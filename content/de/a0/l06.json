@@ -1,0 +1,280 @@
+{
+  "id": "de-a0-06",
+  "lang": "de",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "de-a0-06-01",
+      "native": "Wo ist der Bahnhof?",
+      "roman": "Wo ist der Bahnhof?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-02",
+      "native": "Gehen Sie geradeaus",
+      "roman": "Gehen Sie geradeaus",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-03",
+      "native": "Biegen Sie links ab",
+      "roman": "Biegen Sie links ab",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-04",
+      "native": "Biegen Sie rechts ab",
+      "roman": "Biegen Sie rechts ab",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-05",
+      "native": "Wie weit ist es?",
+      "roman": "Wie weit ist es?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-06",
+      "native": "Es ist ganz nah",
+      "roman": "Es ist ganz nah",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-07",
+      "native": "Wo ist der Markt?",
+      "roman": "Wo ist der Markt?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-08",
+      "native": "Ich kenne den Weg nicht",
+      "roman": "Ich kenne den Weg nicht",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-09",
+      "native": "Einen Moment, bitte",
+      "roman": "Einen Moment, bitte",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-10",
+      "native": "Staat",
+      "roman": "Staat",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-11",
+      "native": "Stadt",
+      "roman": "Stadt",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-06-12",
+      "native": "Wo ist das Taxi?",
+      "roman": "Wo ist das Taxi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a0-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a0-06-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a0-06-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a0-06-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a0-06-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a0-06-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "de-a0-06-03",
+      "wrong": [
+        "de-a0-06-04",
+        "de-a0-06-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "de-a0-06-05",
+      "wrong": [
+        "de-a0-06-06",
+        "de-a0-06-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "de-a0-06-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "de-a0-06-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a0-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a0-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a0-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a0-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a0-06-02",
+      "extra": [
+        "Wo"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "de-a0-06-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "de-a0-06-01",
+      "swaps": [
+        {
+          "cue": "de-a0-05-05",
+          "answer": "de-a0-06-07"
+        },
+        {
+          "cue": "de-a0-05-01",
+          "answer": "de-a0-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a0-01-01",
+          "replies": [
+            {
+              "line": "de-a0-06-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-06-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-06-08",
+              "next": null,
+              "ok": false,
+              "note": "ask_first"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a0-06-02",
+          "replies": [
+            {
+              "line": "de-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a0-01-07",
+              "next": "n2b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2b",
+          "npc": "de-a0-06-02",
+          "replies": [
+            {
+              "line": "de-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a0-01-04",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-06-06",
+          "replies": [
+            {
+              "line": "de-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a0-06-03",
+              "next": null,
+              "ok": false,
+              "note": "not_thanks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

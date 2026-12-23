@@ -1,0 +1,304 @@
+{
+  "id": "de-a0-09",
+  "lang": "de",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "de-a0-09-01",
+      "native": "Ich möchte das",
+      "roman": "Ich möchte das",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich moechte das"
+      ]
+    },
+    {
+      "id": "de-a0-09-02",
+      "native": "Zeigen Sie mir ein anderes",
+      "roman": "Zeigen Sie mir ein anderes",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-03",
+      "native": "Was ist der letzte Preis?",
+      "roman": "Was ist der letzte Preis?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-04",
+      "native": "Ich kaufe es nicht",
+      "roman": "Ich kaufe es nicht",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-05",
+      "native": "Das Obst",
+      "roman": "Das Obst",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-06",
+      "native": "Die Miete",
+      "roman": "Die Miete",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-07",
+      "native": "Die Mitte",
+      "roman": "Die Mitte",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-08",
+      "native": "Schon",
+      "roman": "Schon",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-09",
+      "native": "Schön",
+      "roman": "Schön",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Schoen"
+      ]
+    },
+    {
+      "id": "de-a0-09-10",
+      "native": "Zeigen Sie mir das rote",
+      "roman": "Zeigen Sie mir das rote",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-11",
+      "native": "In eine Tüte, bitte",
+      "roman": "In eine Tüte, bitte",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "In eine Tuete, bitte"
+      ]
+    },
+    {
+      "id": "de-a0-09-12",
+      "native": "Ich möchte Obst",
+      "roman": "Ich möchte Obst",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich moechte Obst"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a0-09-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a0-09-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a0-09-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a0-09-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a0-09-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a0-09-07"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "de-a0-09-05",
+      "wrong": [
+        "de-a0-09-06",
+        "de-a0-09-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "de-a0-09-02",
+      "wrong": [
+        "de-a0-09-10",
+        "de-a0-09-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "de-a0-09-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "de-a0-09-08"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a0-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a0-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a0-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a0-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a0-09-10",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "de-a0-09-01",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "de-a0-09-01",
+      "swaps": [
+        {
+          "cue": "de-a0-09-05",
+          "answer": "de-a0-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a0-04-05",
+          "replies": [
+            {
+              "line": "de-a0-09-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-09-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-09-04",
+              "next": null,
+              "ok": false,
+              "note": "too_soon"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a0-03-08",
+          "replies": [
+            {
+              "line": "de-a0-09-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a0-03-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-03-06",
+          "replies": [
+            {
+              "line": "de-a0-03-11",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "de-a0-09-04",
+              "next": "n3b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3b",
+          "npc": "de-a0-03-04",
+          "replies": [
+            {
+              "line": "de-a0-03-11",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "de-a0-04-11",
+          "replies": [
+            {
+              "line": "de-a0-09-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a0-04-12",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

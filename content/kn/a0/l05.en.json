@@ -1,0 +1,90 @@
+{
+  "id": "kn-a0-05",
+  "title": "An auto ride",
+  "story": "A message from Riya: \"Come to the market, NOW.\" The only auto outside belongs to Ravi anna, whose meter has been \"broken\" since 1998.",
+  "ending": "At the market, Riya stands beside a very big suitcase and six relatives. All of them are looking at you… to be continued.",
+  "notes": {
+    "rp_goal": "Take Ravi anna's auto to the market or the station.",
+    "not_moving": "The auto has not even started! Say where you want to go.",
+    "no_bargain": "You agreed to a hundred rupees. Ravi anna is smiling.",
+    "just_started": "You only just set off! Riya is waiting.",
+    "intro": "Introduce yourself in 30 seconds: hello, your name, your city. Use your own name and city.",
+    "c_hello": "I started with a greeting",
+    "c_name": "I said my name",
+    "c_city": "I said my city"
+  },
+  "lines": [
+    {
+      "id": "kn-a0-05-01",
+      "pron": "AA-to!",
+      "meaning": "Auto!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-02",
+      "pron": "EL-li-ge HO-ga-bey-ku?",
+      "meaning": "Where do you want to go?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-03",
+      "pron": "STAY-shan-ge HO-gi",
+      "meaning": "Please go to the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-04",
+      "pron": "MAA-ru-kat-te-ge HO-gi",
+      "meaning": "Please go to the market",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-05",
+      "pron": "MAA-ru-kat-te",
+      "meaning": "Market",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-06",
+      "pron": "esh-TAA-gut-ta-de?",
+      "meaning": "How much will it cost?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-07",
+      "pron": "NOO-ru roo-PAA-yi",
+      "meaning": "A hundred rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-08",
+      "pron": "MEE-ter HAA-ki HO-gi",
+      "meaning": "Please go by the meter",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-09",
+      "pron": "IL-li NIL-li-si",
+      "meaning": "Please stop here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-10",
+      "pron": "BEY-ga HO-gi",
+      "meaning": "Please hurry up",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-11",
+      "pron": "ta-LU-pi-de-vu!",
+      "meaning": "We have arrived!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-05-12",
+      "pron": "NAN-na HE-sa-ru A-nu, NAA-nu chen-nai-YIN-da BAN-did-dey-ne",
+      "meaning": "My name is Anu and I am from Chennai",
+      "status": "ai_draft"
+    }
+  ]
+}

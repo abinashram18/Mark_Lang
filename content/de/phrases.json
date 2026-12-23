@@ -1,0 +1,206 @@
+{
+ "lines": [
+  {
+   "id": "de-ph-01",
+   "group": "help",
+   "native": "Hilfe!",
+   "roman": "Hilfe!",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-02",
+   "group": "help",
+   "native": "Ich habe mich verlaufen",
+   "roman": "Ich habe mich verlaufen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-03",
+   "group": "help",
+   "native": "Rufen Sie bitte die Polizei",
+   "roman": "Rufen Sie bitte die Polizei",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-04",
+   "group": "help",
+   "native": "Ich habe mein Handy verloren",
+   "roman": "Ich habe mein Handy verloren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-05",
+   "group": "help",
+   "native": "Können Sie mir helfen?",
+   "roman": "Können Sie mir helfen?",
+   "register": "formal",
+   "status": "ai_draft",
+   "accept": [
+    "Koennen Sie mir helfen?"
+   ]
+  },
+  {
+   "id": "de-ph-06",
+   "group": "help",
+   "native": "Wo ist die Toilette?",
+   "roman": "Wo ist die Toilette?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-07",
+   "group": "health",
+   "native": "Ich brauche einen Arzt",
+   "roman": "Ich brauche einen Arzt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-08",
+   "group": "health",
+   "native": "Wo ist das Krankenhaus?",
+   "roman": "Wo ist das Krankenhaus?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-09",
+   "group": "health",
+   "native": "Ich habe Fieber",
+   "roman": "Ich habe Fieber",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-10",
+   "group": "health",
+   "native": "Ich habe Kopfschmerzen",
+   "roman": "Ich habe Kopfschmerzen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-11",
+   "group": "health",
+   "native": "Mein Bauch tut weh",
+   "roman": "Mein Bauch tut weh",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-12",
+   "group": "health",
+   "native": "Wo ist die Apotheke?",
+   "roman": "Wo ist die Apotheke?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-13",
+   "group": "travel",
+   "native": "Wo ist die Bushaltestelle?",
+   "roman": "Wo ist die Bushaltestelle?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-14",
+   "group": "travel",
+   "native": "Fährt dieser Bus zum Bahnhof?",
+   "roman": "Fährt dieser Bus zum Bahnhof?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Faehrt dieser Bus zum Bahnhof?"
+   ]
+  },
+  {
+   "id": "de-ph-15",
+   "group": "travel",
+   "native": "Eine Fahrkarte, bitte",
+   "roman": "Eine Fahrkarte, bitte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-16",
+   "group": "travel",
+   "native": "Welches Gleis?",
+   "roman": "Welches Gleis?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-17",
+   "group": "shop",
+   "native": "Kann ich mit Karte bezahlen?",
+   "roman": "Kann ich mit Karte bezahlen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-18",
+   "group": "shop",
+   "native": "Die Rechnung, bitte",
+   "roman": "Die Rechnung, bitte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-19",
+   "group": "casual",
+   "native": "Wie geht's?",
+   "roman": "Wie geht's?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-20",
+   "group": "casual",
+   "native": "Super!",
+   "roman": "Super!",
+   "register": "slang",
+   "status": "ai_draft",
+   "safety": "friends_only"
+  },
+  {
+   "id": "de-ph-21",
+   "group": "casual",
+   "native": "Komm, gehen wir",
+   "roman": "Komm, gehen wir",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-22",
+   "group": "casual",
+   "native": "Kein Stress",
+   "roman": "Kein Stress",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-23",
+   "group": "casual",
+   "native": "Echt?",
+   "roman": "Echt?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-24",
+   "group": "casual",
+   "native": "Tschüss, bis bald",
+   "roman": "Tschüss, bis bald",
+   "register": "casual",
+   "status": "ai_draft",
+   "accept": [
+    "Tschuess, bis bald"
+   ]
+  }
+ ]
+}

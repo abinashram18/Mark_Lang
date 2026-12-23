@@ -1,0 +1,270 @@
+{
+  "id": "fr-a0-08",
+  "lang": "fr",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "fr-a0-08-01",
+      "native": "Quelle heure est-il?",
+      "roman": "Quelle heure est-il?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-02",
+      "native": "Il est cinq heures",
+      "roman": "Il est cinq heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-03",
+      "native": "Aujourd'hui",
+      "roman": "Aujourd'hui",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-04",
+      "native": "Demain",
+      "roman": "Demain",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-05",
+      "native": "Aujourd'hui, c'est lundi",
+      "roman": "Aujourd'hui, c'est lundi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-06",
+      "native": "À demain",
+      "roman": "À demain",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-07",
+      "native": "Le matin",
+      "roman": "Le matin",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-08",
+      "native": "Le soir",
+      "roman": "Le soir",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-09",
+      "native": "Venez ce soir",
+      "roman": "Venez ce soir",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-10",
+      "native": "Désolé, je suis en retard",
+      "roman": "Désolé, je suis en retard",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-11",
+      "native": "Il est deux heures",
+      "roman": "Il est deux heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-12",
+      "native": "La rue",
+      "roman": "La rue",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "fr-a0-08-03",
+      "wrong": [
+        "fr-a0-08-04",
+        "fr-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "fr-a0-08-08",
+      "wrong": [
+        "fr-a0-08-07",
+        "fr-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "fr-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "fr-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a0-08-09",
+      "extra": [
+        "La"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "fr-a0-08-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "fr-a0-08-02",
+      "swaps": [
+        {
+          "cue": "fr-a0-04-09",
+          "answer": "fr-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a0-01-02",
+          "replies": [
+            {
+              "line": "fr-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a0-01-10",
+          "replies": [
+            {
+              "line": "fr-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a0-08-02",
+          "replies": [
+            {
+              "line": "fr-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "fr-a0-01-10",
+          "replies": [
+            {
+              "line": "fr-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "fr-ph-01",
+   "pron": "ஓ ஸெகூர்!",
+   "meaning": "உதவுங்கள்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-02",
+   "pron": "ஜெ³ ஸ்வீ பேர்டு³",
+   "meaning": "நான் வழி தவறிவிட்டேன்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-03",
+   "pron": "அப்லே லா போலீஸ், ஸில் வூ ப்ளெ",
+   "meaning": "போலீஸைக் கூப்பிடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-04",
+   "pron": "ஜே³ பேர்டு³ மோ(ன்) டெலெஃபோன்",
+   "meaning": "என் போன் தொலைந்துவிட்டது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-05",
+   "pron": "பூவே வூ மெடே³?",
+   "meaning": "எனக்கு உதவ முடியுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-06",
+   "pron": "ஊ ஸோன் லே ட்வாலெட்?",
+   "meaning": "கழிப்பறை எங்கே இருக்கிறது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-07",
+   "pron": "ஜே³ பெ³ஜ்வேன் டன் மெட்³ஸேன்",
+   "meaning": "எனக்கு டாக்டர் வேண்டும்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-08",
+   "pron": "ஊ எ லோபிடால்?",
+   "meaning": "ஆஸ்பத்திரி எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-09",
+   "pron": "ஜே³ டெ³ லா ஃபியெவ்ர்",
+   "meaning": "எனக்குக் காய்ச்சல்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-10",
+   "pron": "ஜே³ மால் அ லா டெட்",
+   "meaning": "எனக்குத் தலைவலி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-11",
+   "pron": "ஜே³ மால் ஓ வான்த்ர்",
+   "meaning": "எனக்கு வயிறு வலிக்கிறது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-12",
+   "pron": "ஊ எ லா ஃபார்மஸீ?",
+   "meaning": "மருந்துக் கடை எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-13",
+   "pron": "ஊ எ லாரெ டெ³ ப்யூஸ்?",
+   "meaning": "பஸ் ஸ்டாப் எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-14",
+   "pron": "ஸெ ப்யூஸ் வா அ லா கா³ர்?",
+   "meaning": "இந்த பஸ் ஸ்டேஷனுக்குப் போகுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-15",
+   "pron": "அன் பி³யே, ஸில் வூ ப்ளெ",
+   "meaning": "ஒரு டிக்கெட் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-16",
+   "pron": "கெல் கே?",
+   "meaning": "எந்த பிளாட்பாரம்?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-17",
+   "pron": "ஜெ³ பெ பேயே பார் கார்ட்?",
+   "meaning": "கார்டில் பணம் கட்டலாமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-18",
+   "pron": "லாடி³ஸியோன், ஸில் வூ ப்ளெ",
+   "meaning": "பில் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-19",
+   "pron": "ஸா வா?",
+   "meaning": "எப்படிப் போகுது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-20",
+   "pron": "ஜே³னியால்!",
+   "meaning": "சூப்பர்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-21",
+   "pron": "அலே, ஒன் னீ வா",
+   "meaning": "வா, போகலாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-22",
+   "pron": "பா டெ³ ஸூஸி",
+   "meaning": "கவலை வேண்டாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-23",
+   "pron": "ஸெ வ்ரெ?",
+   "meaning": "அப்படியா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-24",
+   "pron": "ஸல்யூ, அ ப்ளூஸ்",
+   "meaning": "சரி, பார்க்கலாம்",
+   "status": "ai_draft"
+  }
+ ]
+}

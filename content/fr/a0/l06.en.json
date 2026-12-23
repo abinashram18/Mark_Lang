@@ -1,0 +1,84 @@
+{
+  "id": "fr-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-06-01",
+      "pron": "oo ay la GAR?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-02",
+      "pron": "a-lay too DRWAH",
+      "meaning": "Please go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-03",
+      "pron": "toor-NAY a GOHSH",
+      "meaning": "Please turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-04",
+      "pron": "toor-NAY a DRWAHT",
+      "meaning": "Please turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-05",
+      "pron": "say ta kel dees-TAHNS?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-06",
+      "pron": "say too PRAY",
+      "meaning": "It is very close",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-07",
+      "pron": "oo ay luh mar-SHAY?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-08",
+      "pron": "zhuh nuh ko-NAY pah luh shuh-MAN",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-09",
+      "pron": "uhn nan-STAHN, seel voo PLAY",
+      "meaning": "Please wait a minute",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-10",
+      "pron": "duh-SUE",
+      "meaning": "On top",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-11",
+      "pron": "duh-SOO",
+      "meaning": "Underneath",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-06-12",
+      "pron": "oo ay luh tak-SEE?",
+      "meaning": "Where is the auto?",
+      "status": "ai_draft"
+    }
+  ]
+}

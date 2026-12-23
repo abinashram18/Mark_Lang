@@ -1,0 +1,84 @@
+{
+  "id": "kn-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-06-01",
+      "pron": "STAY-shan EL-li-de?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-02",
+      "pron": "NEY-ra-vaa-gi HO-gi",
+      "meaning": "Please go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-03",
+      "pron": "E-dak-ke TI-ru-gi",
+      "meaning": "Please turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-04",
+      "pron": "BA-lak-ke TI-ru-gi",
+      "meaning": "Please turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-05",
+      "pron": "ESH-tu DOO-ra?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-06",
+      "pron": "HAT-ti-ra-dal-ley I-de",
+      "meaning": "It is very close",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-07",
+      "pron": "MAA-ru-kat-te EL-li-de?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-08",
+      "pron": "na-na-ge DAA-ri GOT-til-la",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-09",
+      "pron": "ON-du NI-mi-sha NIL-li",
+      "meaning": "Please wait a minute",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-10",
+      "pron": "HAL-lu",
+      "meaning": "Tooth",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-11",
+      "pron": "HAA-lu",
+      "meaning": "Milk",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-12",
+      "pron": "AA-to EL-li?",
+      "meaning": "Where is the auto?",
+      "status": "ai_draft"
+    }
+  ]
+}

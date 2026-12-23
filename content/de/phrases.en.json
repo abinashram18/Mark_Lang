@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "de-ph-01",
+   "pron": "HIL-feh!",
+   "meaning": "Help!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-02",
+   "pron": "ikh HAA-beh mikh fer-LOW-fen",
+   "meaning": "I am lost",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-03",
+   "pron": "ROO-fen zee BIT-teh dee po-li-TSY",
+   "meaning": "Please call the police",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-04",
+   "pron": "ikh HAA-beh mine HEN-dee fer-LOH-ren",
+   "meaning": "I have lost my phone",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-05",
+   "pron": "KERN-en zee meer HEL-fen?",
+   "meaning": "Can you help me?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-06",
+   "pron": "vo ist dee toy-LET-teh?",
+   "meaning": "Where is the toilet?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-07",
+   "pron": "ikh BROW-kheh EYE-nen artst",
+   "meaning": "I need a doctor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-08",
+   "pron": "vo ist das KRANK-en-hows?",
+   "meaning": "Where is the hospital?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-09",
+   "pron": "ikh HAA-beh FEE-ber",
+   "meaning": "I have a fever",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-10",
+   "pron": "ikh HAA-beh KOPF-shmer-tsen",
+   "meaning": "I have a headache",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-11",
+   "pron": "mine BOWKH toot vay",
+   "meaning": "My stomach hurts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-12",
+   "pron": "vo ist dee a-po-TAY-keh?",
+   "meaning": "Where is the pharmacy?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-13",
+   "pron": "vo ist dee BOOS-hal-teh-shtel-leh?",
+   "meaning": "Where is the bus stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-14",
+   "pron": "fairt DEE-zer boos tsoom BAAN-hof?",
+   "meaning": "Does this bus go to the station?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-15",
+   "pron": "EYE-neh FAAR-kar-teh, BIT-teh",
+   "meaning": "One ticket, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-16",
+   "pron": "VEL-khes glyss?",
+   "meaning": "Which platform?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-17",
+   "pron": "kan ikh mit KAR-teh be-TSAA-len?",
+   "meaning": "Can I pay by card?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-18",
+   "pron": "dee REKH-noong, BIT-teh",
+   "meaning": "The bill, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-19",
+   "pron": "vee GATES?",
+   "meaning": "How is it going?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-20",
+   "pron": "ZOO-per!",
+   "meaning": "Awesome!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-21",
+   "pron": "kom, GAY-en veer",
+   "meaning": "Come on, let us go",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-22",
+   "pron": "kine shtress",
+   "meaning": "No worries",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-23",
+   "pron": "ekht?",
+   "meaning": "Really?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-ph-24",
+   "pron": "chuess, bis balt",
+   "meaning": "Bye, see you",
+   "status": "ai_draft"
+  }
+ ]
+}

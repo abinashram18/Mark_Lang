@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "fr-ph-01",
+   "pron": "oh suh-KOOR!",
+   "meaning": "Help!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-02",
+   "pron": "zhuh swee pair-DUE",
+   "meaning": "I am lost",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-03",
+   "pron": "a-puh-LAY la po-LEES, seel voo PLAY",
+   "meaning": "Please call the police",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-04",
+   "pron": "zhay pair-DUE mohn tay-lay-FON",
+   "meaning": "I have lost my phone",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-05",
+   "pron": "poo-vay VOO may-DAY?",
+   "meaning": "Can you help me?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-06",
+   "pron": "oo sohn lay twa-LET?",
+   "meaning": "Where is the toilet?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-07",
+   "pron": "zhay buh-ZWAN duhn made-SAN",
+   "meaning": "I need a doctor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-08",
+   "pron": "oo ay loh-pee-TAL?",
+   "meaning": "Where is the hospital?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-09",
+   "pron": "zhay duh la fee-EV-ruh",
+   "meaning": "I have a fever",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-10",
+   "pron": "zhay mal a la TET",
+   "meaning": "I have a headache",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-11",
+   "pron": "zhay mal oh VAHN-truh",
+   "meaning": "My stomach hurts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-12",
+   "pron": "oo ay la far-ma-SEE?",
+   "meaning": "Where is the pharmacy?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-13",
+   "pron": "oo ay la-RAY duh BUES?",
+   "meaning": "Where is the bus stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-14",
+   "pron": "suh BUES va a la GAR?",
+   "meaning": "Does this bus go to the station?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-15",
+   "pron": "uhn bee-YAY, seel voo PLAY",
+   "meaning": "One ticket, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-16",
+   "pron": "kel KAY?",
+   "meaning": "Which platform?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-17",
+   "pron": "zhuh puh pay-YAY par KART?",
+   "meaning": "Can I pay by card?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-18",
+   "pron": "la-dee-SYOHN, seel voo PLAY",
+   "meaning": "The bill, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-19",
+   "pron": "sa VA?",
+   "meaning": "How is it going?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-20",
+   "pron": "zhay-NYAL!",
+   "meaning": "Awesome!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-21",
+   "pron": "a-LAY, ohn nee VA",
+   "meaning": "Come on, let us go",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-22",
+   "pron": "pah duh soo-SEE",
+   "meaning": "No worries",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-23",
+   "pron": "say VRAY?",
+   "meaning": "Really?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-ph-24",
+   "pron": "sa-LUE, a PLUES",
+   "meaning": "Bye, see you",
+   "status": "ai_draft"
+  }
+ ]
+}

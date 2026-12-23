@@ -1,0 +1,83 @@
+{
+  "id": "kn-a0-04",
+  "title": "One tea, please",
+  "story": "Rao uncle's tea stall. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Rao uncle.",
+    "order_first": "You have not had anything yet! Order first."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-04-01",
+      "pron": "ON-du TEE KO-di",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-02",
+      "pron": "E-ra-du TEE KO-di",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-03",
+      "pron": "KAA-fi",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-04",
+      "pron": "ON-du KAA-fi KO-di",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-05",
+      "pron": "ni-ma-ge EY-nu BEY-ku?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-06",
+      "pron": "NEE-ru KO-di",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-07",
+      "pron": "SAK-ka-re KA-di-me",
+      "meaning": "Less sugar, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-08",
+      "pron": "TUM-baa chen-NAA-gi-de!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-09",
+      "pron": "E-ra-du",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-10",
+      "pron": "OT-tu esh-TAA-yi-tu?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-11",
+      "pron": "in-NEY-naa-da-roo?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-04-12",
+      "pron": "ASH-tey",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

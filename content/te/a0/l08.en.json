@@ -1,0 +1,83 @@
+{
+  "id": "te-a0-08",
+  "title": "What time is it?",
+  "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "notes": {
+    "rp_goal": "Say sorry for being late and fix the next meeting.",
+    "not_time": "She asked how you are, not the time."
+  },
+  "lines": [
+    {
+      "id": "te-a0-08-01",
+      "pron": "TIME EN-ta?",
+      "meaning": "What time is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-02",
+      "pron": "AI-du GAN-ta-lu",
+      "meaning": "It is five o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-03",
+      "pron": "EE RO-ju",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-04",
+      "pron": "REY-pu",
+      "meaning": "Tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-05",
+      "pron": "EE RO-ju SO-ma-vaa-ram",
+      "meaning": "Today is Monday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-06",
+      "pron": "REY-pu KA-lud-daam",
+      "meaning": "See you tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-07",
+      "pron": "U-da-yam",
+      "meaning": "Morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-08",
+      "pron": "SAA-yan-tram",
+      "meaning": "Evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-09",
+      "pron": "EE RO-ju SAA-yan-tram RAN-di",
+      "meaning": "Please come this evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-10",
+      "pron": "ksha-MIN-chan-di, aa-las-ya-MAIN-di",
+      "meaning": "Sorry, I am late",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-11",
+      "pron": "REN-du GAN-ta-lu",
+      "meaning": "It is two o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-08-12",
+      "pron": "PIL-la",
+      "meaning": "Child",
+      "status": "ai_draft"
+    }
+  ]
+}

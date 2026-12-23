@@ -1,0 +1,90 @@
+{
+  "id": "fr-a0-05",
+  "title": "An taxi ride",
+  "story": "A message from Riya: \"Come to the market, NOW.\" The only taxi outside belongs to Monsieur Bernard, who likes to drive very slowly.",
+  "ending": "At the market, Riya stands beside a very big suitcase and six relatives. All of them are looking at you… to be continued.",
+  "notes": {
+    "rp_goal": "Take the taxi of Monsieur Bernard to the market or the station.",
+    "not_moving": "The taxi has not even started! Say where you want to go.",
+    "no_bargain": "You agreed to a hundred euros. Monsieur Bernard is smiling.",
+    "just_started": "You only just set off! Riya is waiting.",
+    "intro": "Introduce yourself in 30 seconds: hello, your name, your city. Use your own name and city.",
+    "c_hello": "I started with a greeting",
+    "c_name": "I said my name",
+    "c_city": "I said my city"
+  },
+  "lines": [
+    {
+      "id": "fr-a0-05-01",
+      "pron": "tak-SEE!",
+      "meaning": "Auto!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-02",
+      "pron": "oo voo-lay VOO za-LAY?",
+      "meaning": "Where do you want to go?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-03",
+      "pron": "a la GAR, seel voo PLAY",
+      "meaning": "Please go to the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-04",
+      "pron": "oh mar-SHAY, seel voo PLAY",
+      "meaning": "Please go to the market",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-05",
+      "pron": "luh mar-SHAY",
+      "meaning": "Market",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-06",
+      "pron": "sa koot-RA kom-bee-AN?",
+      "meaning": "How much will it cost?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-07",
+      "pron": "sahn tuh-ROH",
+      "meaning": "A hundred rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-08",
+      "pron": "a-VEK luh kohn-TUHR, seel voo PLAY",
+      "meaning": "Please go by the meter",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-09",
+      "pron": "a-re-tay voo zee-SEE, seel voo PLAY",
+      "meaning": "Please stop here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-10",
+      "pron": "VEET, seel voo PLAY",
+      "meaning": "Please hurry up",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-11",
+      "pron": "noo SOM za-ree-VAY!",
+      "meaning": "We have arrived!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-05-12",
+      "pron": "zhuh ma-PEL a-NOO ay zhuh vee-AN duh chen-NAI",
+      "meaning": "My name is Anu and I am from Chennai",
+      "status": "ai_draft"
+    }
+  ]
+}

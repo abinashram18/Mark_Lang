@@ -1,0 +1,84 @@
+{
+  "id": "fr-a0-07",
+  "title": "This is my mother",
+  "story": "Riya's aunt Vimla asks about everyone: your mother, your father, your brothers, your salary. You only need to answer the first three.",
+  "notes": {
+    "rp_goal": "Vimla aunty is looking at your family photo. Answer her.",
+    "who_asked": "She asked \"who is that?\". Say who it is.",
+    "changed_subject": "Nice escape! You dodged the job question."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-07-01",
+      "pron": "say ma MAIR",
+      "meaning": "This is my mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-02",
+      "pron": "say mohn PAIR",
+      "meaning": "This is my father",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-03",
+      "pron": "luh grahn FRAIR",
+      "meaning": "Elder brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-04",
+      "pron": "la grahnd SUHR",
+      "meaning": "Elder sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-05",
+      "pron": "kee ES?",
+      "meaning": "Who is that?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-06",
+      "pron": "say mohn FRAIR",
+      "meaning": "That is my brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-07",
+      "pron": "say ma SUHR",
+      "meaning": "That is my sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-08",
+      "pron": "kuh fet VOO dahn la VEE?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-09",
+      "pron": "luh tra-VAI",
+      "meaning": "Work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-10",
+      "pron": "la may-ZOHN",
+      "meaning": "House",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-11",
+      "pron": "pah duh pro-BLEM",
+      "meaning": "No problem",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-07-12",
+      "pron": "ma fa-MEE-y ay GRAHND",
+      "meaning": "My family is big",
+      "status": "ai_draft"
+    }
+  ]
+}

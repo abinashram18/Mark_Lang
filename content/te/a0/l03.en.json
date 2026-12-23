@@ -1,0 +1,84 @@
+{
+  "id": "te-a0-03",
+  "title": "How much? Too much!",
+  "story": "Meera aunty sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "notes": {
+    "rp_goal": "Ask Meera aunty the price of a mango and bring it down.",
+    "want_price": "That asks what it is. You want to know the price.",
+    "paid_full": "You paid fifty! Meera aunty is delighted."
+  },
+  "lines": [
+    {
+      "id": "te-a0-03-01",
+      "pron": "O-ka-ti, REN-du, MOO-du, NAA-lu-gu, AI-du",
+      "meaning": "One, two, three, four, five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-02",
+      "pron": "AA-ru, EY-du, E-ni-mi-di, TOM-mi-di, PA-di",
+      "meaning": "Six, seven, eight, nine, ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-03",
+      "pron": "I-di EN-ta?",
+      "meaning": "How much is this?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-04",
+      "pron": "PA-di roo-PAA-ya-lu",
+      "meaning": "Ten rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-05",
+      "pron": "I-ra-vai",
+      "meaning": "Twenty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-06",
+      "pron": "I-ra-vai roo-PAA-ya-lu",
+      "meaning": "Twenty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-07",
+      "pron": "YAA-bhai",
+      "meaning": "Fifty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-08",
+      "pron": "YAA-bhai roo-PAA-ya-lu",
+      "meaning": "Fifty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-09",
+      "pron": "CHAA-laa kha-REE-du!",
+      "meaning": "That is too expensive!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-10",
+      "pron": "KON-chem TAG-gin-chan-di",
+      "meaning": "Please reduce the price a little",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-11",
+      "pron": "SA-re",
+      "meaning": "Okay",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-12",
+      "pron": "I-di EY-mi-ti?",
+      "meaning": "What is this?",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "te-a0-01",
+  "title": "Hello, and please say it again",
+  "story": "You arrived in Hyderabad today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "notes": {
+    "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
+    "bye_early": "That means goodbye. You have only just met!",
+    "answer_how": "Riya asked how you are. Tell her how you are."
+  },
+  "lines": [
+    {
+      "id": "te-a0-01-01",
+      "pron": "na-mas-KAA-ram",
+      "meaning": "Hello",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-02",
+      "pron": "MEE-ru E-laa un-NAA-ru?",
+      "meaning": "How are you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-03",
+      "pron": "NEY-nu BAA-gun-naa-nu",
+      "meaning": "I am fine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-04",
+      "pron": "dhan-ya-VAA-daa-lu",
+      "meaning": "Thank you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-05",
+      "pron": "A-vu-nu",
+      "meaning": "Yes",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-06",
+      "pron": "KAA-du",
+      "meaning": "No",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-07",
+      "pron": "MAL-lee CHEP-pan-di",
+      "meaning": "Please say it again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-08",
+      "pron": "NEM-ma-di-gaa CHEP-pan-di",
+      "meaning": "Please speak slowly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-09",
+      "pron": "NAA-ku AR-tham KAA-le-du",
+      "meaning": "I did not understand",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-10",
+      "pron": "SA-re, MAN-chi-di",
+      "meaning": "Okay, good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-11",
+      "pron": "MAL-lee KA-lud-daam",
+      "meaning": "See you again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-01-12",
+      "pron": "NEM-ma-di-gaa",
+      "meaning": "Slowly",
+      "status": "ai_draft"
+    }
+  ]
+}

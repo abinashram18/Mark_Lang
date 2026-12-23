@@ -1,0 +1,279 @@
+{
+  "id": "de-a0-08",
+  "lang": "de",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "de-a0-08-01",
+      "native": "Wie spät ist es?",
+      "roman": "Wie spät ist es?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Wie spaet ist es?"
+      ]
+    },
+    {
+      "id": "de-a0-08-02",
+      "native": "Es ist fünf Uhr",
+      "roman": "Es ist fünf Uhr",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Es ist fuenf Uhr"
+      ]
+    },
+    {
+      "id": "de-a0-08-03",
+      "native": "Heute",
+      "roman": "Heute",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-04",
+      "native": "Morgen",
+      "roman": "Morgen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-05",
+      "native": "Heute ist Montag",
+      "roman": "Heute ist Montag",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-06",
+      "native": "Bis morgen",
+      "roman": "Bis morgen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-07",
+      "native": "Der Morgen",
+      "roman": "Der Morgen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-08",
+      "native": "Der Abend",
+      "roman": "Der Abend",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-09",
+      "native": "Kommen Sie heute Abend",
+      "roman": "Kommen Sie heute Abend",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-10",
+      "native": "Entschuldigung, ich bin spät",
+      "roman": "Entschuldigung, ich bin spät",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Entschuldigung, ich bin spaet"
+      ]
+    },
+    {
+      "id": "de-a0-08-11",
+      "native": "Es ist zwei Uhr",
+      "roman": "Es ist zwei Uhr",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-08-12",
+      "native": "Die Kirche",
+      "roman": "Die Kirche",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "de-a0-08-03",
+      "wrong": [
+        "de-a0-08-04",
+        "de-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "de-a0-08-08",
+      "wrong": [
+        "de-a0-08-07",
+        "de-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "de-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "de-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a0-08-09",
+      "extra": [
+        "Die"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "de-a0-08-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "de-a0-08-02",
+      "swaps": [
+        {
+          "cue": "de-a0-04-09",
+          "answer": "de-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a0-01-02",
+          "replies": [
+            {
+              "line": "de-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a0-01-10",
+          "replies": [
+            {
+              "line": "de-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-08-02",
+          "replies": [
+            {
+              "line": "de-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "de-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "de-a0-01-10",
+          "replies": [
+            {
+              "line": "de-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

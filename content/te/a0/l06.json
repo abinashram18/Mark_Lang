@@ -1,0 +1,280 @@
+{
+  "id": "te-a0-06",
+  "lang": "te",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "te-a0-06-01",
+      "native": "స్టేషన్ ఎక్కడ ఉంది?",
+      "roman": "station ekkada undi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-02",
+      "native": "నేరుగా వెళ్ళండి",
+      "roman": "nerugaa vellandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-03",
+      "native": "ఎడమ వైపు తిరగండి",
+      "roman": "edama vaipu tiragandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-04",
+      "native": "కుడి వైపు తిరగండి",
+      "roman": "kudi vaipu tiragandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-05",
+      "native": "ఎంత దూరం?",
+      "roman": "enta dooram?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-06",
+      "native": "దగ్గరలోనే ఉంది",
+      "roman": "daggaralone undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-07",
+      "native": "మార్కెట్ ఎక్కడ ఉంది?",
+      "roman": "market ekkada undi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-08",
+      "native": "నాకు దారి తెలియదు",
+      "roman": "naaku daari teliyadu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-09",
+      "native": "ఒక్క నిమిషం ఆగండి",
+      "roman": "okka nimisham aagandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-10",
+      "native": "పళ్ళు",
+      "roman": "pallu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-11",
+      "native": "పాలు",
+      "roman": "paalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-12",
+      "native": "ఆటో ఎక్కడ?",
+      "roman": "aato ekkada?",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a0-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a0-06-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a0-06-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a0-06-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a0-06-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a0-06-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "te-a0-06-03",
+      "wrong": [
+        "te-a0-06-04",
+        "te-a0-06-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "te-a0-06-05",
+      "wrong": [
+        "te-a0-06-06",
+        "te-a0-06-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "te-a0-06-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "te-a0-06-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a0-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a0-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a0-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a0-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a0-06-02",
+      "extra": [
+        "ఆటో"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "te-a0-06-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "te-a0-06-01",
+      "swaps": [
+        {
+          "cue": "te-a0-05-05",
+          "answer": "te-a0-06-07"
+        },
+        {
+          "cue": "te-a0-05-01",
+          "answer": "te-a0-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a0-01-01",
+          "replies": [
+            {
+              "line": "te-a0-06-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-06-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-06-08",
+              "next": null,
+              "ok": false,
+              "note": "ask_first"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a0-06-02",
+          "replies": [
+            {
+              "line": "te-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-07",
+              "next": "n2b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2b",
+          "npc": "te-a0-06-02",
+          "replies": [
+            {
+              "line": "te-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-04",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-06-06",
+          "replies": [
+            {
+              "line": "te-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a0-06-03",
+              "next": null,
+              "ok": false,
+              "note": "not_thanks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

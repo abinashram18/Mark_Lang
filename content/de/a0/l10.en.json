@@ -1,0 +1,90 @@
+{
+  "id": "de-a0-10",
+  "title": "Making a friend",
+  "story": "Riya's birthday party: lights on the roof, songs, six relatives. A stranger walks up to talk to you. This time Riya is not there to translate.",
+  "ending": "Over the cake, Riya announces: \"Next month we all go to Hamburg… and you are buying the train tickets!\" To be continued.",
+  "notes": {
+    "rp_goal": "Talk to someone new at the party and become friends.",
+    "too_early": "Say hello first.",
+    "friend": "Talk for one minute: hello, name and city, family, what you like, goodbye. Use your real details.",
+    "c_hello": "I started with a greeting",
+    "c_name_city": "I said my name and city",
+    "c_family": "I spoke about my family",
+    "c_like": "I said what I like",
+    "c_bye": "I said goodbye"
+  },
+  "lines": [
+    {
+      "id": "de-a0-10-01",
+      "pron": "AL-les GOO-teh tsoom ge-BOORTS-taak!",
+      "meaning": "Happy birthday!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-02",
+      "pron": "ikh SHPREKH-eh ine BIS-khen doytsh",
+      "meaning": "I know a little German",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-03",
+      "pron": "vas MER-gen zee?",
+      "meaning": "What do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-04",
+      "pron": "ikh maak LEE-der",
+      "meaning": "I like songs",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-05",
+      "pron": "ikh maak das ES-sen",
+      "meaning": "I like food",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-06",
+      "pron": "veer zint FROYN-deh",
+      "meaning": "We are friends",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-07",
+      "pron": "vee ist EE-reh te-le-FOHN-noom-mer?",
+      "meaning": "What is your phone number?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-08",
+      "pron": "van ZAY-en veer oons VEE-der?",
+      "meaning": "When shall we meet again?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-09",
+      "pron": "gairn!",
+      "meaning": "Sure!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-10",
+      "pron": "es var shern, mit EE-nen tsoo SHPREKH-en",
+      "meaning": "It was nice talking to you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-11",
+      "pron": "dee KIR-sheh",
+      "meaning": "Cherry",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-10-12",
+      "pron": "das ES-sen",
+      "meaning": "Food",
+      "status": "ai_draft"
+    }
+  ]
+}

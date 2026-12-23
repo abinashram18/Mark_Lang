@@ -1,0 +1,83 @@
+{
+  "id": "fr-a0-08",
+  "title": "What time is it?",
+  "story": "Riya said \"come at three\". It is five. In France, being late is a big thing. Riya is not smiling.",
+  "notes": {
+    "rp_goal": "Say sorry for being late and fix the next meeting.",
+    "not_time": "She asked how you are, not the time."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-08-01",
+      "pron": "kel UHR ay TEEL?",
+      "meaning": "What time is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-02",
+      "pron": "eel ay sank UHR",
+      "meaning": "It is five o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-03",
+      "pron": "oh-zhoor-DWEE",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-04",
+      "pron": "duh-MAN",
+      "meaning": "Tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-05",
+      "pron": "oh-zhoor-DWEE, say luhn-DEE",
+      "meaning": "Today is Monday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-06",
+      "pron": "a duh-MAN",
+      "meaning": "See you tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-07",
+      "pron": "luh ma-TAN",
+      "meaning": "Morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-08",
+      "pron": "luh SWAR",
+      "meaning": "Evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-09",
+      "pron": "vuh-nay suh SWAR",
+      "meaning": "Please come this evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-10",
+      "pron": "day-zo-LAY, zhuh swee ahn ruh-TAR",
+      "meaning": "Sorry, I am late",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-11",
+      "pron": "eel ay duh ZUHR",
+      "meaning": "It is two o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-08-12",
+      "pron": "la RUE",
+      "meaning": "Street",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "de-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a jacket from the flea market. Herr Wagner offers a special price, only for you. Everyone hears that.",
+  "notes": {
+    "rp_goal": "Bargain with Herr Wagner and buy a jacket.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Herr Wagner will close early today."
+  },
+  "lines": [
+    {
+      "id": "de-a0-09-01",
+      "pron": "ikh MERKH-teh das",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-02",
+      "pron": "TSY-gen zee meer ine AN-de-res",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-03",
+      "pron": "vas ist dair LETS-teh price?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-04",
+      "pron": "ikh KOW-feh es nikht",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-05",
+      "pron": "das ohpst",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-06",
+      "pron": "dee MEE-teh",
+      "meaning": "Rent",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-07",
+      "pron": "dee MIT-teh",
+      "meaning": "Middle",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-08",
+      "pron": "shohn",
+      "meaning": "Already",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-09",
+      "pron": "shern",
+      "meaning": "Beautiful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-10",
+      "pron": "TSY-gen zee meer das ROH-teh",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-11",
+      "pron": "in EYE-neh TUE-teh, BIT-teh",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-09-12",
+      "pron": "ikh MERKH-teh ohpst",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}

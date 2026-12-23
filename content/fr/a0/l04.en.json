@@ -1,0 +1,83 @@
+{
+  "id": "fr-a0-04",
+  "title": "One tea, please",
+  "story": "The café of Monsieur Martin. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Monsieur Martin.",
+    "order_first": "You have not had anything yet! Order first."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-04-01",
+      "pron": "uhn TAY, seel voo PLAY",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-02",
+      "pron": "duh TAY, seel voo PLAY",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-03",
+      "pron": "uhn ka-FAY",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-04",
+      "pron": "uhn ka-FAY, seel voo PLAY",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-05",
+      "pron": "kuh day-zee-ray VOO?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-06",
+      "pron": "duh LOH, seel voo PLAY",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-07",
+      "pron": "puh duh SUEK-ruh, seel voo PLAY",
+      "meaning": "Less sugar, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-08",
+      "pron": "say tray BOHN!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-09",
+      "pron": "duh",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-10",
+      "pron": "sa fay kom-bee-AN ahn TOO?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-11",
+      "pron": "ay a-vek suh-SEE?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-04-12",
+      "pron": "say TOO",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

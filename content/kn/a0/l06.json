@@ -1,0 +1,280 @@
+{
+  "id": "kn-a0-06",
+  "lang": "kn",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "kn-a0-06-01",
+      "native": "ಸ್ಟೇಷನ್ ಎಲ್ಲಿದೆ?",
+      "roman": "station ellide?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-02",
+      "native": "ನೇರವಾಗಿ ಹೋಗಿ",
+      "roman": "neravaagi hogi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-03",
+      "native": "ಎಡಕ್ಕೆ ತಿರುಗಿ",
+      "roman": "edakke tirugi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-04",
+      "native": "ಬಲಕ್ಕೆ ತಿರುಗಿ",
+      "roman": "balakke tirugi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-05",
+      "native": "ಎಷ್ಟು ದೂರ?",
+      "roman": "eshtu doora?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-06",
+      "native": "ಹತ್ತಿರದಲ್ಲೇ ಇದೆ",
+      "roman": "hattiradalle ide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-07",
+      "native": "ಮಾರುಕಟ್ಟೆ ಎಲ್ಲಿದೆ?",
+      "roman": "maarukatte ellide?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-08",
+      "native": "ನನಗೆ ದಾರಿ ಗೊತ್ತಿಲ್ಲ",
+      "roman": "nanage daari gottilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-09",
+      "native": "ಒಂದು ನಿಮಿಷ ನಿಲ್ಲಿ",
+      "roman": "ondu nimisha nilli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-10",
+      "native": "ಹಲ್ಲು",
+      "roman": "hallu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-11",
+      "native": "ಹಾಲು",
+      "roman": "haalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-06-12",
+      "native": "ಆಟೋ ಎಲ್ಲಿ?",
+      "roman": "aato elli?",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a0-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a0-06-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a0-06-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a0-06-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a0-06-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a0-06-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "kn-a0-06-03",
+      "wrong": [
+        "kn-a0-06-04",
+        "kn-a0-06-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "kn-a0-06-05",
+      "wrong": [
+        "kn-a0-06-06",
+        "kn-a0-06-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "kn-a0-06-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "kn-a0-06-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a0-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a0-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a0-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a0-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a0-06-02",
+      "extra": [
+        "ಆಟೋ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "kn-a0-06-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "kn-a0-06-01",
+      "swaps": [
+        {
+          "cue": "kn-a0-05-05",
+          "answer": "kn-a0-06-07"
+        },
+        {
+          "cue": "kn-a0-05-01",
+          "answer": "kn-a0-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a0-01-01",
+          "replies": [
+            {
+              "line": "kn-a0-06-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-06-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-06-08",
+              "next": null,
+              "ok": false,
+              "note": "ask_first"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a0-06-02",
+          "replies": [
+            {
+              "line": "kn-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-07",
+              "next": "n2b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2b",
+          "npc": "kn-a0-06-02",
+          "replies": [
+            {
+              "line": "kn-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-04",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a0-06-06",
+          "replies": [
+            {
+              "line": "kn-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a0-06-03",
+              "next": null,
+              "ok": false,
+              "note": "not_thanks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

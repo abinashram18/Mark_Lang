@@ -1,0 +1,83 @@
+{
+  "id": "de-a0-04",
+  "title": "One tea, please",
+  "story": "The café of Herr Schmidt. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Herr Schmidt.",
+    "order_first": "You have not had anything yet! Order first."
+  },
+  "lines": [
+    {
+      "id": "de-a0-04-01",
+      "pron": "EYE-nen tay, BIT-teh",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-02",
+      "pron": "tsvy tay, BIT-teh",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-03",
+      "pron": "KA-fay",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-04",
+      "pron": "EYE-nen KA-fay, BIT-teh",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-05",
+      "pron": "vas MERKH-ten zee?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-06",
+      "pron": "VAS-ser, BIT-teh",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-07",
+      "pron": "VAY-nikh TSOOK-er, BIT-teh",
+      "meaning": "Less sugar, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-08",
+      "pron": "zair LEK-er!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-09",
+      "pron": "tsvy",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-10",
+      "pron": "vas makht das tsoo-ZAM-men?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-11",
+      "pron": "zonst nokh ET-vas?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-04-12",
+      "pron": "das ist AL-les",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

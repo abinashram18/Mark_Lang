@@ -1,0 +1,84 @@
+{
+  "id": "kn-a0-07",
+  "title": "This is my mother",
+  "story": "Riya's aunt Vimla asks about everyone: your mother, your father, your brothers, your salary. You only need to answer the first three.",
+  "notes": {
+    "rp_goal": "Vimla aunty is looking at your family photo. Answer her.",
+    "who_asked": "She asked \"who is that?\". Say who it is.",
+    "changed_subject": "Nice escape! You dodged the job question."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-07-01",
+      "pron": "I-va-ru NAN-na AM-ma",
+      "meaning": "This is my mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-02",
+      "pron": "I-va-ru NAN-na AP-pa",
+      "meaning": "This is my father",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-03",
+      "pron": "AN-na",
+      "meaning": "Elder brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-04",
+      "pron": "AK-ka",
+      "meaning": "Elder sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-05",
+      "pron": "A-va-ru YAA-ru?",
+      "meaning": "Who is that?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-06",
+      "pron": "A-va-ru NAN-na AN-na",
+      "meaning": "That is my brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-07",
+      "pron": "A-va-ru NAN-na AK-ka",
+      "meaning": "That is my sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-08",
+      "pron": "NEE-vu EY-nu KE-la-sa MAA-dut-tee-ri?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-09",
+      "pron": "KE-la-sa",
+      "meaning": "Work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-10",
+      "pron": "MA-ne",
+      "meaning": "House",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-11",
+      "pron": "pa-ra-VAA-gil-la",
+      "meaning": "No problem",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-07-12",
+      "pron": "NAN-na ku-TUM-ba DOD-da-du",
+      "meaning": "My family is big",
+      "status": "ai_draft"
+    }
+  ]
+}

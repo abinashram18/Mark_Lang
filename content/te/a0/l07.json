@@ -1,0 +1,260 @@
+{
+  "id": "te-a0-07",
+  "lang": "te",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "te-a0-07-01",
+      "native": "ఈమె మా అమ్మ",
+      "roman": "eeme maa amma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-02",
+      "native": "ఈయన మా నాన్న",
+      "roman": "eeyana maa naanna",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-03",
+      "native": "అన్న",
+      "roman": "anna",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-04",
+      "native": "అక్క",
+      "roman": "akka",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-05",
+      "native": "ఆయన ఎవరు?",
+      "roman": "aayana evaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-06",
+      "native": "ఆయన మా అన్న",
+      "roman": "aayana maa anna",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-07",
+      "native": "ఆమె మా అక్క",
+      "roman": "aame maa akka",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-08",
+      "native": "మీరు ఏం పని చేస్తారు?",
+      "roman": "meeru em pani chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-09",
+      "native": "పని",
+      "roman": "pani",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-10",
+      "native": "ఇల్లు",
+      "roman": "illu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-11",
+      "native": "పర్వాలేదు",
+      "roman": "parvaaledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-07-12",
+      "native": "మా కుటుంబం పెద్దది",
+      "roman": "maa kutumbam peddadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a0-07-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a0-07-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a0-07-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a0-07-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a0-07-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a0-07-07"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "te-a0-07-03",
+      "wrong": [
+        "te-a0-07-04",
+        "te-a0-07-09"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "te-a0-07-05",
+      "wrong": [
+        "te-a0-07-08",
+        "te-a0-07-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "te-a0-07-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "te-a0-07-08"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a0-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a0-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a0-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a0-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a0-07-08",
+      "extra": [
+        "మా"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "te-a0-07-01",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "te-a0-07-06",
+      "swaps": [
+        {
+          "cue": "te-a0-07-04",
+          "answer": "te-a0-07-07"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a0-07-05",
+          "replies": [
+            {
+              "line": "te-a0-07-06",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-07-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-07-11",
+              "next": null,
+              "ok": false,
+              "note": "who_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a0-07-08",
+          "replies": [
+            {
+              "line": "te-a0-02-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-07-12",
+              "next": "n3",
+              "ok": true,
+              "note": "changed_subject"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-07-11",
+          "replies": [
+            {
+              "line": "te-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "fr-a0-01",
+  "title": "Hello, and please say it again",
+  "story": "You arrived in Paris today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "notes": {
+    "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
+    "bye_early": "That means goodbye. You have only just met!",
+    "answer_how": "Riya asked how you are. Tell her how you are."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-01-01",
+      "pron": "bon-ZHOOR",
+      "meaning": "Hello",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-02",
+      "pron": "ko-MAHN ta-lay VOO?",
+      "meaning": "How are you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-03",
+      "pron": "zhuh VAY bee-AN",
+      "meaning": "I am fine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-04",
+      "pron": "mair-SEE",
+      "meaning": "Thank you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-05",
+      "pron": "wee",
+      "meaning": "Yes",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-06",
+      "pron": "nohn",
+      "meaning": "No",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-07",
+      "pron": "ray-pay-TAY, seel voo PLAY",
+      "meaning": "Please say it again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-08",
+      "pron": "plue lahnt-MAHN, seel voo PLAY",
+      "meaning": "Please speak slowly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-09",
+      "pron": "zhuh nuh kom-PRAHN pah",
+      "meaning": "I did not understand",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-10",
+      "pron": "da-KOR, say bee-AN",
+      "meaning": "Okay, good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-11",
+      "pron": "oh ruh-VWAR",
+      "meaning": "See you again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-01-12",
+      "pron": "lahnt-MAHN",
+      "meaning": "Slowly",
+      "status": "ai_draft"
+    }
+  ]
+}

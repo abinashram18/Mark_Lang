@@ -1,0 +1,83 @@
+{
+  "id": "kn-a0-08",
+  "title": "What time is it?",
+  "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "notes": {
+    "rp_goal": "Say sorry for being late and fix the next meeting.",
+    "not_time": "She asked how you are, not the time."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-08-01",
+      "pron": "TIME ESH-tu?",
+      "meaning": "What time is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-02",
+      "pron": "AI-du GAN-te",
+      "meaning": "It is five o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-03",
+      "pron": "I-vat-tu",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-04",
+      "pron": "NAA-Le",
+      "meaning": "Tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-05",
+      "pron": "I-vat-tu SO-ma-vaa-ra",
+      "meaning": "Today is Monday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-06",
+      "pron": "NAA-le si-GO-na",
+      "meaning": "See you tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-07",
+      "pron": "BE-lig-ge",
+      "meaning": "Morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-08",
+      "pron": "SAN-je",
+      "meaning": "Evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-09",
+      "pron": "I-vat-tu SAN-je BAN-ni",
+      "meaning": "Please come this evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-10",
+      "pron": "ksha-MI-si, ta-da-VAA-yi-tu",
+      "meaning": "Sorry, I am late",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-11",
+      "pron": "E-ra-du GAN-te",
+      "meaning": "It is two o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-12",
+      "pron": "JVA-ra",
+      "meaning": "Fever",
+      "status": "ai_draft"
+    }
+  ]
+}

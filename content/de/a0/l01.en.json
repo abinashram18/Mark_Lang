@@ -1,0 +1,84 @@
+{
+  "id": "de-a0-01",
+  "title": "Hello, and please say it again",
+  "story": "You arrived in Berlin today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "notes": {
+    "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
+    "bye_early": "That means goodbye. You have only just met!",
+    "answer_how": "Riya asked how you are. Tell her how you are."
+  },
+  "lines": [
+    {
+      "id": "de-a0-01-01",
+      "pron": "HA-lo",
+      "meaning": "Hello",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-02",
+      "pron": "vee GATE es EE-nen?",
+      "meaning": "How are you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-03",
+      "pron": "meer GATE es GOOT",
+      "meaning": "I am fine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-04",
+      "pron": "DANG-keh",
+      "meaning": "Thank you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-05",
+      "pron": "yaa",
+      "meaning": "Yes",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-06",
+      "pron": "nine",
+      "meaning": "No",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-07",
+      "pron": "nokh INE-maal, BIT-teh",
+      "meaning": "Please say it again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-08",
+      "pron": "LAHNG-zaa-mer, BIT-teh",
+      "meaning": "Please speak slowly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-09",
+      "pron": "ikh fer-SHTAY-eh nikht",
+      "meaning": "I did not understand",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-10",
+      "pron": "OH-kay, GOOT",
+      "meaning": "Okay, good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-11",
+      "pron": "owf VEE-der-zay-en",
+      "meaning": "See you again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-01-12",
+      "pron": "LAHNG-zaam",
+      "meaning": "Slowly",
+      "status": "ai_draft"
+    }
+  ]
+}

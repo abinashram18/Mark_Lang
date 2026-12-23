@@ -1,0 +1,370 @@
+{
+  "id": "fr-a0-10",
+  "lang": "fr",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "fr-a0-10-01",
+      "native": "Joyeux anniversaire!",
+      "roman": "Joyeux anniversaire!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-02",
+      "native": "Je parle un peu français",
+      "roman": "Je parle un peu français",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-03",
+      "native": "Qu'est-ce que vous aimez?",
+      "roman": "Qu'est-ce que vous aimez?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-04",
+      "native": "J'aime les chansons",
+      "roman": "J'aime les chansons",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-05",
+      "native": "J'aime la cuisine",
+      "roman": "J'aime la cuisine",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-06",
+      "native": "Nous sommes amis",
+      "roman": "Nous sommes amis",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-07",
+      "native": "Quel est votre numéro de téléphone?",
+      "roman": "Quel est votre numéro de téléphone?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-08",
+      "native": "Quand est-ce qu'on se revoit?",
+      "roman": "Quand est-ce qu'on se revoit?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-09",
+      "native": "Avec plaisir!",
+      "roman": "Avec plaisir!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-10",
+      "native": "C'était un plaisir de parler avec vous",
+      "roman": "C'était un plaisir de parler avec vous",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-11",
+      "native": "La roue",
+      "roman": "La roue",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-12",
+      "native": "La cuisine",
+      "roman": "La cuisine",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a0-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a0-10-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a0-10-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a0-10-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a0-10-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a0-10-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "fr-a0-10-04",
+      "wrong": [
+        "fr-a0-10-05",
+        "fr-a0-10-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "fr-a0-10-08",
+      "wrong": [
+        "fr-a0-10-07",
+        "fr-a0-10-09"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "fr-a0-10-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "fr-a0-10-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a0-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a0-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a0-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a0-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a0-10-02",
+      "extra": [
+        "La"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "fr-a0-10-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "fr-a0-10-04",
+      "swaps": [
+        {
+          "cue": "fr-a0-10-12",
+          "answer": "fr-a0-10-05"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a0-01-01",
+          "replies": [
+            {
+              "line": "fr-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "too_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a0-02-01",
+          "replies": [
+            {
+              "line": "fr-a0-02-02",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-07",
+              "next": "n2again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2again",
+          "npc": "fr-a0-02-01",
+          "replies": [
+            {
+              "line": "fr-a0-02-02",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a0-02-03",
+          "replies": [
+            {
+              "line": "fr-a0-02-04",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-02-10",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "fr-a0-10-03",
+          "replies": [
+            {
+              "line": "fr-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-10-05",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-09",
+              "next": "n4again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4again",
+          "npc": "fr-a0-10-03",
+          "replies": [
+            {
+              "line": "fr-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-10-05",
+              "next": "n5",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n5",
+          "npc": "fr-a0-10-06",
+          "replies": [
+            {
+              "line": "fr-a0-10-09",
+              "next": "n7",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n6",
+          "npc": "fr-a0-08-06",
+          "replies": [
+            {
+              "line": "fr-a0-10-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a0-10-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n7",
+          "npc": "fr-a0-10-10",
+          "replies": [
+            {
+              "line": "fr-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "friend",
+      "seconds": 60,
+      "checklist": [
+        "c_hello",
+        "c_name_city",
+        "c_family",
+        "c_like",
+        "c_bye"
+      ],
+      "models": [
+        "fr-a0-01-01",
+        "fr-a0-05-12",
+        "fr-a0-07-12",
+        "fr-a0-10-04",
+        "fr-a0-10-10"
+      ]
+    }
+  ]
+}

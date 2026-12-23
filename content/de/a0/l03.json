@@ -1,0 +1,288 @@
+{
+  "id": "de-a0-03",
+  "lang": "de",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "de-a0-03-01",
+      "native": "Eins, zwei, drei, vier, fünf",
+      "roman": "Eins, zwei, drei, vier, fünf",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Eins, zwei, drei, vier, fuenf"
+      ]
+    },
+    {
+      "id": "de-a0-03-02",
+      "native": "Sechs, sieben, acht, neun, zehn",
+      "roman": "Sechs, sieben, acht, neun, zehn",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-03",
+      "native": "Was kostet das?",
+      "roman": "Was kostet das?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-04",
+      "native": "Zehn Euro",
+      "roman": "Zehn Euro",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-05",
+      "native": "Zwanzig",
+      "roman": "Zwanzig",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-06",
+      "native": "Zwanzig Euro",
+      "roman": "Zwanzig Euro",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-07",
+      "native": "Fünfzig",
+      "roman": "Fünfzig",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Fuenfzig"
+      ]
+    },
+    {
+      "id": "de-a0-03-08",
+      "native": "Fünfzig Euro",
+      "roman": "Fünfzig Euro",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Fuenfzig Euro"
+      ]
+    },
+    {
+      "id": "de-a0-03-09",
+      "native": "Das ist zu teuer!",
+      "roman": "Das ist zu teuer!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-10",
+      "native": "Etwas billiger, bitte",
+      "roman": "Etwas billiger, bitte",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-11",
+      "native": "Okay",
+      "roman": "Okay",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-12",
+      "native": "Was ist das?",
+      "roman": "Was ist das?",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a0-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a0-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a0-03-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a0-03-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a0-03-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a0-03-10"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "de-a0-03-04",
+      "wrong": [
+        "de-a0-03-08",
+        "de-a0-03-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "de-a0-03-06",
+      "wrong": [
+        "de-a0-03-04",
+        "de-a0-03-08"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "tiles",
+      "line": "de-a0-03-10",
+      "extra": [
+        "Was"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "de-a0-03-03"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a0-03-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a0-03-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a0-03-09"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a0-03-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "de-a0-03-12"
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "de-a0-03-03",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "choice",
+      "line": "de-a0-03-09",
+      "wrong": [
+        "de-a0-03-11",
+        "de-a0-03-10"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a0-03-04",
+      "swaps": [
+        {
+          "cue": "de-a0-03-05",
+          "answer": "de-a0-03-06"
+        },
+        {
+          "cue": "de-a0-03-07",
+          "answer": "de-a0-03-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a0-01-01",
+          "replies": [
+            {
+              "line": "de-a0-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a0-03-12",
+              "next": null,
+              "ok": false,
+              "note": "want_price"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a0-03-08",
+          "replies": [
+            {
+              "line": "de-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-03-06",
+          "replies": [
+            {
+              "line": "de-a0-03-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "de-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "de-a0-03-04",
+          "replies": [
+            {
+              "line": "de-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

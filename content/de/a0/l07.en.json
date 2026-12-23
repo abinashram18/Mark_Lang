@@ -1,0 +1,84 @@
+{
+  "id": "de-a0-07",
+  "title": "This is my mother",
+  "story": "Riya's aunt Vimla asks about everyone: your mother, your father, your brothers, your salary. You only need to answer the first three.",
+  "notes": {
+    "rp_goal": "Vimla aunty is looking at your family photo. Answer her.",
+    "who_asked": "She asked \"who is that?\". Say who it is.",
+    "changed_subject": "Nice escape! You dodged the job question."
+  },
+  "lines": [
+    {
+      "id": "de-a0-07-01",
+      "pron": "das ist MY-neh MOOT-ter",
+      "meaning": "This is my mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-02",
+      "pron": "das ist mine FAA-ter",
+      "meaning": "This is my father",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-03",
+      "pron": "dair GROH-seh BROO-der",
+      "meaning": "Elder brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-04",
+      "pron": "dee GROH-seh SHVES-ter",
+      "meaning": "Elder sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-05",
+      "pron": "vair ist das?",
+      "meaning": "Who is that?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-06",
+      "pron": "das ist mine BROO-der",
+      "meaning": "That is my brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-07",
+      "pron": "das ist MY-neh SHVES-ter",
+      "meaning": "That is my sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-08",
+      "pron": "vas MAKH-en zee be-ROOF-likh?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-09",
+      "pron": "dee AR-bite",
+      "meaning": "Work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-10",
+      "pron": "das house",
+      "meaning": "House",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-11",
+      "pron": "kine pro-BLAYM",
+      "meaning": "No problem",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-07-12",
+      "pron": "MY-neh fa-MEE-li-eh ist grohs",
+      "meaning": "My family is big",
+      "status": "ai_draft"
+    }
+  ]
+}

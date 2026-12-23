@@ -1,0 +1,84 @@
+{
+  "id": "te-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "te-a0-06-01",
+      "pron": "STAY-shan EK-ka-da UN-di?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-02",
+      "pron": "NEY-ru-gaa VEL-lan-di",
+      "meaning": "Please go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-03",
+      "pron": "E-da-ma VAI-pu TI-ra-gan-di",
+      "meaning": "Please turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-04",
+      "pron": "KU-di VAI-pu TI-ra-gan-di",
+      "meaning": "Please turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-05",
+      "pron": "EN-ta DOO-ram?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-06",
+      "pron": "DAG-ga-ra-lo-ne UN-di",
+      "meaning": "It is very close",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-07",
+      "pron": "MAR-ket EK-ka-da UN-di?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-08",
+      "pron": "NAA-ku DAA-ri TE-li-ya-du",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-09",
+      "pron": "OK-ka NI-mi-sham AA-gan-di",
+      "meaning": "Please wait a minute",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-10",
+      "pron": "PAL-lu",
+      "meaning": "Teeth",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-11",
+      "pron": "PAA-lu",
+      "meaning": "Milk",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-06-12",
+      "pron": "AA-to EK-ka-da?",
+      "meaning": "Where is the auto?",
+      "status": "ai_draft"
+    }
+  ]
+}

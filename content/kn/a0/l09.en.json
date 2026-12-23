@@ -1,0 +1,84 @@
+{
+  "id": "kn-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a sari from the market. Gowda uncle offers a special price, only for you. He says that to everyone.",
+  "notes": {
+    "rp_goal": "Bargain with Gowda uncle and buy a sari.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Gowda uncle will close early today."
+  },
+  "lines": [
+    {
+      "id": "kn-a0-09-01",
+      "pron": "na-na-ge I-du BEY-ku",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-02",
+      "pron": "BEY-re-ya-dan-nu TO-ri-si",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-03",
+      "pron": "KO-ne-ya BE-le ESH-tu?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-04",
+      "pron": "NAA-nu KOL-lu-vu-dil-la",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-05",
+      "pron": "HAN-nu",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-06",
+      "pron": "KA-le",
+      "meaning": "Art",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-07",
+      "pron": "KA-Le",
+      "meaning": "Weed",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-08",
+      "pron": "HU-li",
+      "meaning": "Tiger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-09",
+      "pron": "HU-Li",
+      "meaning": "Sour",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-10",
+      "pron": "KEM-pu BAN-nad-du TO-ri-si",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-11",
+      "pron": "CHEE-la-dal-li HAA-ki KO-di",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-09-12",
+      "pron": "na-na-ge HAN-nu BEY-ku",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "te-a0-10",
+  "lang": "te",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "te-a0-10-01",
+      "native": "పుట్టినరోజు శుభాకాంక్షలు!",
+      "roman": "puttinaroju shubhaakaankshalu!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-02",
+      "native": "నాకు కొంచెం కొంచెం తెలుగు వచ్చు",
+      "roman": "naaku konchem konchem telugu vacchu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-03",
+      "native": "మీకు ఏది ఇష్టం?",
+      "roman": "meeku edi ishtam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-04",
+      "native": "నాకు పాటలు ఇష్టం",
+      "roman": "naaku paatalu ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-05",
+      "native": "నాకు భోజనం ఇష్టం",
+      "roman": "naaku bhojanam ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-06",
+      "native": "మనం స్నేహితులం",
+      "roman": "manam snehitulam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-07",
+      "native": "మీ ఫోన్ నంబర్ ఏమిటి?",
+      "roman": "mee phone number emiti?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-08",
+      "native": "మళ్ళీ ఎప్పుడు కలుద్దాం?",
+      "roman": "malli eppudu kaluddaam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-09",
+      "native": "తప్పకుండా!",
+      "roman": "tappakundaa!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-10",
+      "native": "మీతో మాట్లాడటం సంతోషంగా ఉంది",
+      "roman": "meeto maatlaadatam santoshangaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-11",
+      "native": "పిల్లి",
+      "roman": "pilli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-10-12",
+      "native": "భోజనం",
+      "roman": "bhojanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a0-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a0-10-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a0-10-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a0-10-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a0-10-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a0-10-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "te-a0-10-04",
+      "wrong": [
+        "te-a0-10-05",
+        "te-a0-10-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "te-a0-10-08",
+      "wrong": [
+        "te-a0-10-07",
+        "te-a0-10-09"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "te-a0-10-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "te-a0-10-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a0-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a0-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a0-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a0-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a0-10-02",
+      "extra": [
+        "భోజనం"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "te-a0-10-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "te-a0-10-04",
+      "swaps": [
+        {
+          "cue": "te-a0-10-12",
+          "answer": "te-a0-10-05"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a0-01-01",
+          "replies": [
+            {
+              "line": "te-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "too_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a0-02-01",
+          "replies": [
+            {
+              "line": "te-a0-02-02",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-07",
+              "next": "n2again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2again",
+          "npc": "te-a0-02-01",
+          "replies": [
+            {
+              "line": "te-a0-02-02",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-02-03",
+          "replies": [
+            {
+              "line": "te-a0-02-04",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "te-a0-02-10",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "te-a0-10-03",
+          "replies": [
+            {
+              "line": "te-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "te-a0-10-05",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-09",
+              "next": "n4again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4again",
+          "npc": "te-a0-10-03",
+          "replies": [
+            {
+              "line": "te-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "te-a0-10-05",
+              "next": "n5",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n5",
+          "npc": "te-a0-10-06",
+          "replies": [
+            {
+              "line": "te-a0-10-09",
+              "next": "n7",
+              "ok": true
+            },
+            {
+              "line": "te-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n6",
+          "npc": "te-a0-08-06",
+          "replies": [
+            {
+              "line": "te-a0-10-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a0-10-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n7",
+          "npc": "te-a0-10-10",
+          "replies": [
+            {
+              "line": "te-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "friend",
+      "seconds": 60,
+      "checklist": [
+        "c_hello",
+        "c_name_city",
+        "c_family",
+        "c_like",
+        "c_bye"
+      ],
+      "models": [
+        "te-a0-01-01",
+        "te-a0-05-12",
+        "te-a0-07-12",
+        "te-a0-10-04",
+        "te-a0-10-10"
+      ]
+    }
+  ]
+}

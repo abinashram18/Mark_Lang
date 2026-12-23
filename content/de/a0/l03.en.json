@@ -1,0 +1,84 @@
+{
+  "id": "de-a0-03",
+  "title": "How much? Too much!",
+  "story": "It is the Sunday flea market. Frau Weber sells fruit there and believes every new neighbour pays fifty euros. Prove otherwise.",
+  "notes": {
+    "rp_goal": "Ask Frau Weber the price and bring it down.",
+    "want_price": "That asks what it is. You want to know the price.",
+    "paid_full": "You paid fifty euros! Frau Weber is delighted."
+  },
+  "lines": [
+    {
+      "id": "de-a0-03-01",
+      "pron": "ines, tsvy, dry, feer, fuenf",
+      "meaning": "One, two, three, four, five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-02",
+      "pron": "zeks, ZEE-ben, akht, noyn, tsayn",
+      "meaning": "Six, seven, eight, nine, ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-03",
+      "pron": "vas KOS-tet das?",
+      "meaning": "How much is this?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-04",
+      "pron": "tsayn OY-ro",
+      "meaning": "Ten rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-05",
+      "pron": "TSVAN-tsikh",
+      "meaning": "Twenty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-06",
+      "pron": "TSVAN-tsikh OY-ro",
+      "meaning": "Twenty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-07",
+      "pron": "FUENF-tsikh",
+      "meaning": "Fifty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-08",
+      "pron": "FUENF-tsikh OY-ro",
+      "meaning": "Fifty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-09",
+      "pron": "das ist tsoo TOY-er!",
+      "meaning": "That is too expensive!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-10",
+      "pron": "ET-vas BIL-li-ger, BIT-teh",
+      "meaning": "Please reduce the price a little",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-11",
+      "pron": "OH-kay",
+      "meaning": "Okay",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a0-03-12",
+      "pron": "vas ist das?",
+      "meaning": "What is this?",
+      "status": "ai_draft"
+    }
+  ]
+}

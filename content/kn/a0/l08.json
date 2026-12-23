@@ -1,0 +1,270 @@
+{
+  "id": "kn-a0-08",
+  "lang": "kn",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "kn-a0-08-01",
+      "native": "ಟೈಮ್ ಎಷ್ಟು?",
+      "roman": "time eshtu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-02",
+      "native": "ಐದು ಗಂಟೆ",
+      "roman": "aidu gante",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-03",
+      "native": "ಇವತ್ತು",
+      "roman": "ivattu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-04",
+      "native": "ನಾಳೆ",
+      "roman": "naale",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-05",
+      "native": "ಇವತ್ತು ಸೋಮವಾರ",
+      "roman": "ivattu somavaara",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-06",
+      "native": "ನಾಳೆ ಸಿಗೋಣ",
+      "roman": "naale sigona",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-07",
+      "native": "ಬೆಳಿಗ್ಗೆ",
+      "roman": "beligge",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-08",
+      "native": "ಸಂಜೆ",
+      "roman": "sanje",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-09",
+      "native": "ಇವತ್ತು ಸಂಜೆ ಬನ್ನಿ",
+      "roman": "ivattu sanje banni",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-10",
+      "native": "ಕ್ಷಮಿಸಿ, ತಡವಾಯಿತು",
+      "roman": "kshamisi, tadavaayitu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-11",
+      "native": "ಎರಡು ಗಂಟೆ",
+      "roman": "eradu gante",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a0-08-12",
+      "native": "ಜ್ವರ",
+      "roman": "jvara",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "kn-a0-08-03",
+      "wrong": [
+        "kn-a0-08-04",
+        "kn-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "kn-a0-08-08",
+      "wrong": [
+        "kn-a0-08-07",
+        "kn-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "kn-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "kn-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a0-08-09",
+      "extra": [
+        "ಜ್ವರ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "kn-a0-08-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "kn-a0-08-02",
+      "swaps": [
+        {
+          "cue": "kn-a0-04-09",
+          "answer": "kn-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a0-01-02",
+          "replies": [
+            {
+              "line": "kn-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a0-01-10",
+          "replies": [
+            {
+              "line": "kn-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a0-08-02",
+          "replies": [
+            {
+              "line": "kn-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "kn-a0-01-10",
+          "replies": [
+            {
+              "line": "kn-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

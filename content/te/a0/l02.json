@@ -1,0 +1,270 @@
+{
+  "id": "te-a0-02",
+  "lang": "te",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "te-a0-02-01",
+      "native": "మీ పేరు ఏమిటి?",
+      "roman": "mee peru emiti?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-02",
+      "native": "నా పేరు అను",
+      "roman": "naa peru Anu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-03",
+      "native": "మీది ఏ ఊరు?",
+      "roman": "meedi e ooru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-04",
+      "native": "నేను చెన్నై నుండి వచ్చాను",
+      "roman": "nenu chennai nundi vacchaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-05",
+      "native": "మిమ్మల్ని కలవడం సంతోషంగా ఉంది",
+      "roman": "mimmalni kalavadam santoshangaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-06",
+      "native": "నేను ఇక్కడికి కొత్తగా వచ్చాను",
+      "roman": "nenu ikkadiki kottagaa vacchaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-07",
+      "native": "ఢిల్లీ",
+      "roman": "dhilli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-08",
+      "native": "నేను ఢిల్లీ నుండి వచ్చాను",
+      "roman": "nenu dhilli nundi vacchaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-09",
+      "native": "మధురై",
+      "roman": "madhurai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-10",
+      "native": "నేను మధురై నుండి వచ్చాను",
+      "roman": "nenu madhurai nundi vacchaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-11",
+      "native": "మీకు తమిళం వచ్చా?",
+      "roman": "meeku tamilam vacchaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-02-12",
+      "native": "అవును, కొంచెం కొంచెం",
+      "roman": "avunu, konchem konchem",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a0-02-03"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a0-02-04"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a0-02-05"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a0-02-06"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a0-02-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a0-02-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "te-a0-02-03",
+      "wrong": [
+        "te-a0-02-01",
+        "te-a0-02-05"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "te-a0-02-05",
+      "wrong": [
+        "te-a0-02-02",
+        "te-a0-02-06"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "te-a0-02-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "te-a0-02-02"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a0-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a0-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a0-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a0-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a0-02-01",
+      "extra": [
+        "అవును"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "te-a0-02-02",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "te-a0-02-04",
+      "swaps": [
+        {
+          "cue": "te-a0-02-07",
+          "answer": "te-a0-02-08"
+        },
+        {
+          "cue": "te-a0-02-09",
+          "answer": "te-a0-02-10"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a0-02-01",
+          "replies": [
+            {
+              "line": "te-a0-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-02-04",
+              "next": null,
+              "ok": false,
+              "note": "asked_name"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a0-02-03",
+          "replies": [
+            {
+              "line": "te-a0-02-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-02-02",
+              "next": null,
+              "ok": false,
+              "note": "asked_place"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-02-11",
+          "replies": [
+            {
+              "line": "te-a0-02-12",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "te-a0-01-10",
+          "replies": [
+            {
+              "line": "te-a0-02-05",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

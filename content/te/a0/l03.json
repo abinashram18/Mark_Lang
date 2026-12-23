@@ -1,0 +1,279 @@
+{
+  "id": "te-a0-03",
+  "lang": "te",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "te-a0-03-01",
+      "native": "ఒకటి, రెండు, మూడు, నాలుగు, ఐదు",
+      "roman": "okati, rendu, moodu, naalugu, aidu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-02",
+      "native": "ఆరు, ఏడు, ఎనిమిది, తొమ్మిది, పది",
+      "roman": "aaru, edu, enimidi, tommidi, padi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-03",
+      "native": "ఇది ఎంత?",
+      "roman": "idi enta?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-04",
+      "native": "పది రూపాయలు",
+      "roman": "padi roopaayalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-05",
+      "native": "ఇరవై",
+      "roman": "iravai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-06",
+      "native": "ఇరవై రూపాయలు",
+      "roman": "iravai roopaayalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-07",
+      "native": "యాభై",
+      "roman": "yaabhai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-08",
+      "native": "యాభై రూపాయలు",
+      "roman": "yaabhai roopaayalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-09",
+      "native": "చాలా ఖరీదు!",
+      "roman": "chaalaa khareedu!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-10",
+      "native": "కొంచెం తగ్గించండి",
+      "roman": "konchem tagginchandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-11",
+      "native": "సరే",
+      "roman": "sare",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-03-12",
+      "native": "ఇది ఏమిటి?",
+      "roman": "idi emiti?",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a0-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a0-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a0-03-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a0-03-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a0-03-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a0-03-10"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "te-a0-03-04",
+      "wrong": [
+        "te-a0-03-08",
+        "te-a0-03-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "te-a0-03-06",
+      "wrong": [
+        "te-a0-03-04",
+        "te-a0-03-08"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "tiles",
+      "line": "te-a0-03-10",
+      "extra": [
+        "ఇది"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "te-a0-03-03"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a0-03-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a0-03-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a0-03-09"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a0-03-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "te-a0-03-12"
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "te-a0-03-03",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "choice",
+      "line": "te-a0-03-09",
+      "wrong": [
+        "te-a0-03-11",
+        "te-a0-03-10"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a0-03-04",
+      "swaps": [
+        {
+          "cue": "te-a0-03-05",
+          "answer": "te-a0-03-06"
+        },
+        {
+          "cue": "te-a0-03-07",
+          "answer": "te-a0-03-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a0-01-01",
+          "replies": [
+            {
+              "line": "te-a0-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a0-03-12",
+              "next": null,
+              "ok": false,
+              "note": "want_price"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a0-03-08",
+          "replies": [
+            {
+              "line": "te-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-03-06",
+          "replies": [
+            {
+              "line": "te-a0-03-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "te-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "te-a0-03-04",
+          "replies": [
+            {
+              "line": "te-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

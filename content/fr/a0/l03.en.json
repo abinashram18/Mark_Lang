@@ -1,0 +1,84 @@
+{
+  "id": "fr-a0-03",
+  "title": "How much? Too much!",
+  "story": "It is the Sunday flea market. Madame Dupont sells fruit there and believes every new neighbour pays fifty euros. Prove otherwise.",
+  "notes": {
+    "rp_goal": "Ask Madame Dupont the price and bring it down.",
+    "want_price": "That asks what it is. You want to know the price.",
+    "paid_full": "You paid fifty euros! Madame Dupont is delighted."
+  },
+  "lines": [
+    {
+      "id": "fr-a0-03-01",
+      "pron": "uhn, duh, trwah, KAT-ruh, sank",
+      "meaning": "One, two, three, four, five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-02",
+      "pron": "sees, set, weet, nuhf, dees",
+      "meaning": "Six, seven, eight, nine, ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-03",
+      "pron": "kom-bee-AN sa KOOT?",
+      "meaning": "How much is this?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-04",
+      "pron": "dee zuh-ROH",
+      "meaning": "Ten rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-05",
+      "pron": "van",
+      "meaning": "Twenty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-06",
+      "pron": "van tuh-ROH",
+      "meaning": "Twenty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-07",
+      "pron": "san-KAHNT",
+      "meaning": "Fifty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-08",
+      "pron": "san-KAHNT uh-ROH",
+      "meaning": "Fifty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-09",
+      "pron": "say troh SHAIR!",
+      "meaning": "That is too expensive!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-10",
+      "pron": "uhn puh mwan SHAIR, seel voo PLAY",
+      "meaning": "Please reduce the price a little",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-11",
+      "pron": "da-KOR",
+      "meaning": "Okay",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-03-12",
+      "pron": "kes kuh SAY?",
+      "meaning": "What is this?",
+      "status": "ai_draft"
+    }
+  ]
+}

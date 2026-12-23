@@ -1,0 +1,90 @@
+{
+  "id": "fr-a0-10",
+  "title": "Making a friend",
+  "story": "Riya's birthday party: lights on the roof, songs, six relatives. A stranger walks up to talk to you. This time Riya is not there to translate.",
+  "ending": "Over the cake, Riya announces: \"Next month we all go to Lyon… and you are buying the train tickets!\" To be continued.",
+  "notes": {
+    "rp_goal": "Talk to someone new at the party and become friends.",
+    "too_early": "Say hello first.",
+    "friend": "Talk for one minute: hello, name and city, family, what you like, goodbye. Use your real details.",
+    "c_hello": "I started with a greeting",
+    "c_name_city": "I said my name and city",
+    "c_family": "I spoke about my family",
+    "c_like": "I said what I like",
+    "c_bye": "I said goodbye"
+  },
+  "lines": [
+    {
+      "id": "fr-a0-10-01",
+      "pron": "zhwa-YUH za-nee-vair-SAIR!",
+      "meaning": "Happy birthday!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-02",
+      "pron": "zhuh PARL uhn puh frahn-SAY",
+      "meaning": "I know a little French",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-03",
+      "pron": "kes kuh voo zay-MAY?",
+      "meaning": "What do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-04",
+      "pron": "zhem lay shahn-SOHN",
+      "meaning": "I like songs",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-05",
+      "pron": "zhem la kwee-ZEEN",
+      "meaning": "I like food",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-06",
+      "pron": "noo SOM za-MEE",
+      "meaning": "We are friends",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-07",
+      "pron": "kel ay VOH-truh nue-may-ROH duh tay-lay-FON?",
+      "meaning": "What is your phone number?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-08",
+      "pron": "kahn tes kohn suh ruh-VWAH?",
+      "meaning": "When shall we meet again?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-09",
+      "pron": "a-VEK play-ZEER!",
+      "meaning": "Sure!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-10",
+      "pron": "say-TAY uhn play-ZEER duh par-LAY a-vek voo",
+      "meaning": "It was nice talking to you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-11",
+      "pron": "la ROO",
+      "meaning": "Wheel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a0-10-12",
+      "pron": "la kwee-ZEEN",
+      "meaning": "Food",
+      "status": "ai_draft"
+    }
+  ]
+}

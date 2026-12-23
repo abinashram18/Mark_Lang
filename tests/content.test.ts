@@ -51,14 +51,14 @@ describe('loading', () => {
   })
 
   it('returns null for a course that is not ready', () => {
-    expect(loadCourse('de', 'ta')).toBeNull()
+    expect(loadCourse('ta', 'ta')).toBeNull()
   })
 
   it('offers every target except the base language', () => {
     expect(courseOptions('ta').map((o) => o.lang)).toEqual(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'])
     expect(courseOptions('en').map((o) => o.lang)).toEqual(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])
-    expect(courseOptions('ta').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'en', 'ml'])
-    expect(courseOptions('en').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'ta', 'ml'])
+    expect(courseOptions('ta').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'])
+    expect(courseOptions('en').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])
   })
 
   it('marks a line verified only when both parts are verified', () => {
@@ -275,6 +275,14 @@ describe.each([
   ['ta', 'en', 'ta-IN', /\p{Script=Tamil}/u],
   ['ml', 'ta', 'ml-IN', /\p{Script=Malayalam}/u],
   ['ml', 'en', 'ml-IN', /\p{Script=Malayalam}/u],
+  ['te', 'ta', 'te-IN', /\p{Script=Telugu}/u],
+  ['te', 'en', 'te-IN', /\p{Script=Telugu}/u],
+  ['kn', 'ta', 'kn-IN', /\p{Script=Kannada}/u],
+  ['kn', 'en', 'kn-IN', /\p{Script=Kannada}/u],
+  ['de', 'ta', 'de-DE', /^[\p{Script=Latin}\P{L}]+$/u],
+  ['de', 'en', 'de-DE', /^[\p{Script=Latin}\P{L}]+$/u],
+  ['fr', 'ta', 'fr-FR', /^[\p{Script=Latin}\P{L}]+$/u],
+  ['fr', 'en', 'fr-FR', /^[\p{Script=Latin}\P{L}]+$/u],
 ] as const)('the %s course explained in %s', (lang, base, tag, script) => {
   const load = () => loadCourse(lang, base)!
 
@@ -360,6 +368,28 @@ describe('typing in the new languages', () => {
 
   it('does not apply Hindi spelling rules to other scripts', () => {
     expect(checkAnswer('yeh', line('ஏ', 'ye')).kind).toBe('unknown')
+  })
+
+  it('accepts German and French typed on a keyboard without their special letters', () => {
+    const de = loadCourse('de', 'en')!
+    const fr = loadCourse('fr', 'en')!
+    for (const lesson of [...de.lessons, ...fr.lessons]) {
+      for (const id of lesson.lineIds) {
+        const line = lesson.line(id)
+        if (!/[äöüßœ]/i.test(line.native)) continue
+        const plain = line.native.replace(/ä/gi, 'ae').replace(/ö/gi, 'oe').replace(/ü/gi, 'ue').replace(/ß/g, 'ss').replace(/œ/g, 'oe')
+        expect(checkAnswer(plain, line).kind, plain).toBe('correct')
+      }
+    }
+  })
+
+  it('keeps German and French stories in their own country', () => {
+    for (const lang of ['de', 'fr'] as const) {
+      for (const base of ['ta', 'en'] as const) {
+        const text = loadCourse(lang, base)!.lessons.flatMap((l) => [l.title, l.story, l.ending ?? '', ...Object.values(l.notes)])
+        expect(text.join(' ')).not.toMatch(/rupee|sari|India|Delhi|Mumbai|Gappu|Sharma|Gupta|Meera|ரூபாய்|புடவை|இந்தியா|டெல்லி|மும்பை|கப்பு|ஷர்மா|குப்தா|மீரா|ஆட்டோ/)
+      }
+    }
   })
 
   it('accepts the usual Tamil and Malayalam Roman spellings', () => {

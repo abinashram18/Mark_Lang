@@ -1,0 +1,84 @@
+{
+  "id": "te-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a sari from the market. Reddy uncle offers a special price, only for you. He says that to everyone.",
+  "notes": {
+    "rp_goal": "Bargain with Reddy uncle and buy a sari.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Reddy uncle will close early today."
+  },
+  "lines": [
+    {
+      "id": "te-a0-09-01",
+      "pron": "NAA-ku I-di KAA-vaa-li",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-02",
+      "pron": "in-KO-ka-ti CHOO-pin-chan-di",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-03",
+      "pron": "CHI-va-ri DHA-ra EN-ta?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-04",
+      "pron": "NEY-nu KO-na-nu",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-05",
+      "pron": "PAN-du",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-06",
+      "pron": "PAA-ta",
+      "meaning": "Song",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-07",
+      "pron": "PAA-tha",
+      "meaning": "Old",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-08",
+      "pron": "KA-la",
+      "meaning": "Dream",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-09",
+      "pron": "KA-La",
+      "meaning": "Art",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-10",
+      "pron": "E-ru-pu RAN-gu-di CHOO-pin-chan-di",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-11",
+      "pron": "SAN-chi-lo PET-ti IV-van-di",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a0-09-12",
+      "pron": "NAA-ku PAND-lu KAA-vaa-li",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}
