@@ -98,14 +98,11 @@ export function Home({ go }: { go(view: View): void }) {
             </div>
           )}
 
-          {next ? (
-            <button class="big" onClick={() => go({ name: 'lesson', id: next })}>
-              <span aria-hidden="true">▶ </span>
-              {tr('start_today')}
-            </button>
-          ) : (
-            data && <p class="card">{tr('all_done')}</p>
-          )}
+          {data && !next && <p class="card">{tr('all_done')}</p>}
+          <button class="big" onClick={() => go({ name: 'today' })}>
+            <span aria-hidden="true">▶ </span>
+            {tr('start_today')}
+          </button>
 
           <Compare />
 

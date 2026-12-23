@@ -13,7 +13,7 @@ import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
 import { Kili } from './kili/Kili.tsx'
 
-export function LessonPlayer({ lessonId, onExit }: { lessonId: string; onExit(): void }) {
+export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
   const { deps, settings, course, voice, tr } = useApp()
   const lesson = course?.lessons.find((l) => l.id === lessonId)
   const [index, setIndex] = useState<number | null>(null)
@@ -95,7 +95,7 @@ export function LessonPlayer({ lessonId, onExit }: { lessonId: string; onExit():
         <h2>{tr('lesson_done')}</h2>
         <p>{tr('points_earned', { n: earned })}</p>
         <button class="big" onClick={onExit}>
-          {tr('back_home')}
+          {tr(inFlow ? 'continue' : 'back_home')}
         </button>
       </div>
     )

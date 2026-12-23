@@ -5,10 +5,13 @@ import type { Settings } from '../store/store.ts'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
 import { Home } from './Home.tsx'
+import { Journal } from './Journal.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
+import { ReviewTab } from './Review.tsx'
+import { Today } from './Today.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -94,6 +97,12 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Home go={go} />
         ) : view.name === 'lesson' ? (
           <LessonPlayer key={view.id} lessonId={view.id} onExit={() => go({ name: 'home' })} />
+        ) : view.name === 'today' ? (
+          <Today onExit={() => go({ name: 'home' })} />
+        ) : view.name === 'review' ? (
+          <ReviewTab onJournal={() => go({ name: 'journal' })} />
+        ) : view.name === 'journal' ? (
+          <Journal />
         ) : (
           <p>{tr('coming_soon')}</p>
         )}
