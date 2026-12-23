@@ -153,9 +153,11 @@ placement result, because the learner is already about B1.
 
 Each step ends with something usable, and waits for an OK.
 
-1. App engine + Hindi A0 (10 lessons) + published so it opens on the phone.
+1. App engine (daily plan, lessons, review, mistake journal, A0 level test,
+   settings, backup, reminder file) + Hindi A0 (10 lessons), published so it
+   opens on the phone.
 2. Hindi script trainer, phrasebook, slang lab.
-3. Hindi A1, and the English track.
+3. Hindi A1, the placement test, and the English track.
 4. Telugu, Kannada, Malayalam A0, using the Tamil bridge.
 5. French A0, then Japanese (off by default).
 6. Higher levels, language by language.
