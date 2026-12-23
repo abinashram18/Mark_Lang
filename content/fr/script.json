@@ -1,0 +1,142 @@
+{
+ "groups": [
+  {
+   "id": "g1",
+   "title": {
+    "ta": "குறி உள்ள எழுத்துகள்",
+    "en": "Accents"
+   },
+   "letters": [
+    {
+     "char": "é",
+     "en": "ay",
+     "ta": "ஏ (குறுகலாக)",
+     "say": "été"
+    },
+    {
+     "char": "è",
+     "en": "e as in bed",
+     "ta": "எ",
+     "say": "mère"
+    },
+    {
+     "char": "ç",
+     "en": "s",
+     "ta": "ஸ",
+     "say": "garçon"
+    },
+    {
+     "char": "ê",
+     "en": "long open e",
+     "ta": "எஎ",
+     "say": "fête"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "title": {
+    "ta": "உயிர் ஜோடிகள்",
+    "en": "Vowel teams"
+   },
+   "letters": [
+    {
+     "char": "ou",
+     "en": "oo",
+     "ta": "ஊ",
+     "say": "vous"
+    },
+    {
+     "char": "u",
+     "en": "ee with round lips",
+     "ta": "இ (உதடு குவித்து)",
+     "say": "tu"
+    },
+    {
+     "char": "oi",
+     "en": "wa",
+     "ta": "வா",
+     "say": "moi"
+    },
+    {
+     "char": "eau",
+     "en": "oh",
+     "ta": "ஓ",
+     "say": "beau"
+    },
+    {
+     "char": "eu",
+     "en": "uh with round lips",
+     "ta": "எ (உதடு குவித்து)",
+     "say": "deux"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "title": {
+    "ta": "மூக்கொலிகள்",
+    "en": "Nose sounds"
+   },
+   "letters": [
+    {
+     "char": "an",
+     "en": "ah through the nose",
+     "ta": "ஆன் (மூக்கில்)",
+     "say": "blanc"
+    },
+    {
+     "char": "on",
+     "en": "oh through the nose",
+     "ta": "ஓன் (மூக்கில்)",
+     "say": "bon"
+    },
+    {
+     "char": "in",
+     "en": "a through the nose",
+     "ta": "ஏன் (மூக்கில்)",
+     "say": "vin"
+    },
+    {
+     "char": "un",
+     "en": "uh through the nose",
+     "ta": "அன் (மூக்கில்)",
+     "say": "un"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "title": {
+    "ta": "மெய்யொலிகள்",
+    "en": "Consonants"
+   },
+   "letters": [
+    {
+     "char": "ch",
+     "en": "sh",
+     "ta": "ஷ",
+     "say": "chat"
+    },
+    {
+     "char": "j",
+     "en": "zh",
+     "ta": "ஜ (மென்மையாக)",
+     "say": "jour"
+    },
+    {
+     "char": "gn",
+     "en": "ny",
+     "ta": "ஞ",
+     "say": "agneau"
+    },
+    {
+     "char": "r",
+     "en": "from the throat",
+     "ta": "ர (தொண்டையில்)",
+     "say": "rouge"
+    }
+   ]
+  }
+ ]
+}

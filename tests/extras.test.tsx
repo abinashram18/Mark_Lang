@@ -100,6 +100,13 @@ describe('speaking exam practice', () => {
     expect(vi.mocked(deps.speaker.say).mock.calls.at(-1)![0].native).toBe('I like the park.')
   })
 
+  it('exists for German learners, in the three parts of the A1 exam', () => {
+    const pack = loadCourse('de', 'ta')!.exam!
+    expect(pack.name).toContain('Goethe')
+    expect(pack.parts).toHaveLength(6)
+    for (const part of pack.parts) expect(part.model.length, part.id).toBeGreaterThan(20)
+  })
+
   it('exists for English learners', () => {
     const pack = loadCourse('en', 'ta')!.exam!
     expect(pack.name).toContain('IELTS')

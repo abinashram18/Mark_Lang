@@ -90,10 +90,22 @@ describe('script files', () => {
     ['hi', 'ta', /\p{Script=Devanagari}/u],
     ['ml', 'en', /\p{Script=Malayalam}/u],
     ['ta', 'en', /\p{Script=Tamil}/u],
+    ['te', 'ta', /\p{Script=Telugu}/u],
+    ['kn', 'en', /\p{Script=Kannada}/u],
   ] as const)('gives %s learners the whole alphabet', (lang, base, pattern) => {
     const groups = loadCourse(lang, base)!.script!.groups
     const letters = groups.flatMap((g) => g.letters)
     expect(letters.length).toBeGreaterThanOrEqual(30)
     for (const l of letters) expect(l.char, l.char).toMatch(pattern)
+  })
+
+  it.each(['de', 'fr'] as const)('gives %s learners the special sounds, each with a word to hear', (lang) => {
+    for (const base of ['ta', 'en'] as const) {
+      const groups = loadCourse(lang, base)!.script!.groups
+      expect(groups.length).toBeGreaterThanOrEqual(3)
+      for (const letter of groups.flatMap((g) => g.letters)) {
+        expect(letter.say?.toLowerCase(), letter.char).toContain(letter.char)
+      }
+    }
   })
 })

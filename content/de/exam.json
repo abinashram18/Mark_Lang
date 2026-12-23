@@ -1,0 +1,291 @@
+{
+ "name": "Goethe A1",
+ "parts": [
+  {
+   "id": "p1",
+   "title": {
+    "ta": "பகுதி 1: உங்களை அறிமுகப்படுத்துங்கள் (Set 1)",
+    "en": "Part 1: Introduce yourself (set 1)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு சொல்லுக்கும் ஒரு வாக்கியம் சொல்லுங்கள்.",
+    "en": "Say one sentence for each key word."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 60,
+   "prompts": [
+    {
+     "q": "Name? Alter? Land? Wohnort?",
+     "gloss": {
+      "ta": "பெயர்? வயது? நாடு? வசிக்கும் ஊர்?",
+      "en": "Name, age, country, town"
+     }
+    }
+   ],
+   "model": "Guten Tag! Ich heiße Anu. Ich bin fünfundzwanzig Jahre alt. Ich komme aus Indien. Ich wohne in Berlin.",
+   "checklist": [
+    {
+     "ta": "முழு வாக்கியங்களில் பேசினேன்",
+     "en": "I spoke in full sentences"
+    },
+    {
+     "ta": "வினைச்சொல்லைச் சரியான இடத்தில் வைத்தேன்",
+     "en": "I put the verb in the right place"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": {
+    "ta": "பகுதி 2: கேள்வியும் பதிலும் (Set 1)",
+    "en": "Part 2: Ask and answer (set 1)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு சொல் அட்டைக்கும் ஒரு கேள்வி கேளுங்கள். பிறகு நீங்களே பதில் சொல்லுங்கள்.",
+    "en": "Ask a question for each word card, then answer it yourself."
+   },
+   "prepSeconds": 30,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "Thema Essen: Frühstück",
+     "gloss": {
+      "ta": "தலைப்பு உணவு: காலை உணவு",
+      "en": "Food: breakfast"
+     }
+    },
+    {
+     "q": "Thema Essen: Obst",
+     "gloss": {
+      "ta": "பழம்",
+      "en": "Fruit"
+     }
+    },
+    {
+     "q": "Thema Essen: Sonntag",
+     "gloss": {
+      "ta": "ஞாயிறு",
+      "en": "Sunday"
+     }
+    }
+   ],
+   "model": "Was essen Sie zum Frühstück? Ich esse Brot und trinke Tee. Essen Sie gern Obst? Ja, ich esse gern Bananen. Was kochen Sie am Sonntag? Am Sonntag koche ich Reis.",
+   "checklist": [
+    {
+     "ta": "முழு வாக்கியங்களில் பேசினேன்",
+     "en": "I spoke in full sentences"
+    },
+    {
+     "ta": "வினைச்சொல்லைச் சரியான இடத்தில் வைத்தேன்",
+     "en": "I put the verb in the right place"
+    },
+    {
+     "ta": "எல்லா அட்டைகளையும் பயன்படுத்தினேன்",
+     "en": "I used every card"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": {
+    "ta": "பகுதி 3: கோரிக்கைகள் (Set 1)",
+    "en": "Part 3: Requests (set 1)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு படத்துக்கும் பணிவாக ஒன்றைக் கேளுங்கள். பிறகு பதில் சொல்லுங்கள்.",
+    "en": "Ask politely for something for each picture, then reply."
+   },
+   "prepSeconds": 30,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "🪟",
+     "gloss": {
+      "ta": "ஜன்னல்",
+      "en": "window"
+     }
+    },
+    {
+     "q": "🖊️",
+     "gloss": {
+      "ta": "பேனா",
+      "en": "pen"
+     }
+    },
+    {
+     "q": "🥛",
+     "gloss": {
+      "ta": "தண்ணீர்",
+      "en": "a glass of water"
+     }
+    }
+   ],
+   "model": "Können Sie bitte das Fenster öffnen? Ja, gern. Haben Sie einen Stift für mich? Ja, hier bitte. Ein Glas Wasser, bitte. Natürlich, sofort.",
+   "checklist": [
+    {
+     "ta": "\"bitte\", \"danke\", \"Sie\" பயன்படுத்தினேன்",
+     "en": "I used \"bitte\", \"danke\" and \"Sie\""
+    },
+    {
+     "ta": "எல்லா அட்டைகளையும் பயன்படுத்தினேன்",
+     "en": "I used every card"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": {
+    "ta": "பகுதி 1: உங்களை அறிமுகப்படுத்துங்கள் (Set 2)",
+    "en": "Part 1: Introduce yourself (set 2)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு சொல்லுக்கும் ஒரு வாக்கியம் சொல்லுங்கள்.",
+    "en": "Say one sentence for each key word."
+   },
+   "prepSeconds": 0,
+   "talkSeconds": 60,
+   "prompts": [
+    {
+     "q": "Sprachen? Beruf? Hobby?",
+     "gloss": {
+      "ta": "மொழிகள்? வேலை? பொழுதுபோக்கு?",
+      "en": "Languages, job, hobby"
+     }
+    }
+   ],
+   "model": "Ich spreche Tamil und Englisch und ein bisschen Deutsch. Ich bin Ingenieurin von Beruf. Mein Hobby ist Kochen.",
+   "checklist": [
+    {
+     "ta": "முழு வாக்கியங்களில் பேசினேன்",
+     "en": "I spoke in full sentences"
+    },
+    {
+     "ta": "வினைச்சொல்லைச் சரியான இடத்தில் வைத்தேன்",
+     "en": "I put the verb in the right place"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": {
+    "ta": "பகுதி 2: கேள்வியும் பதிலும் (Set 2)",
+    "en": "Part 2: Ask and answer (set 2)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு சொல் அட்டைக்கும் ஒரு கேள்வி கேளுங்கள். பிறகு நீங்களே பதில் சொல்லுங்கள்.",
+    "en": "Ask a question for each word card, then answer it yourself."
+   },
+   "prepSeconds": 30,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "Thema Freizeit: Wochenende",
+     "gloss": {
+      "ta": "தலைப்பு ஓய்வு: வார இறுதி",
+      "en": "Free time: weekend"
+     }
+    },
+    {
+     "q": "Thema Freizeit: Sport",
+     "gloss": {
+      "ta": "விளையாட்டு",
+      "en": "Sport"
+     }
+    },
+    {
+     "q": "Thema Freizeit: Musik",
+     "gloss": {
+      "ta": "இசை",
+      "en": "Music"
+     }
+    }
+   ],
+   "model": "Was machen Sie am Wochenende? Am Wochenende besuche ich Freunde. Machen Sie Sport? Ja, ich spiele Badminton. Hören Sie gern Musik? Ja, sehr gern.",
+   "checklist": [
+    {
+     "ta": "முழு வாக்கியங்களில் பேசினேன்",
+     "en": "I spoke in full sentences"
+    },
+    {
+     "ta": "வினைச்சொல்லைச் சரியான இடத்தில் வைத்தேன்",
+     "en": "I put the verb in the right place"
+    },
+    {
+     "ta": "எல்லா அட்டைகளையும் பயன்படுத்தினேன்",
+     "en": "I used every card"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": {
+    "ta": "பகுதி 3: கோரிக்கைகள் (Set 2)",
+    "en": "Part 3: Requests (set 2)"
+   },
+   "how": {
+    "ta": "ஒவ்வொரு படத்துக்கும் பணிவாக ஒன்றைக் கேளுங்கள். பிறகு பதில் சொல்லுங்கள்.",
+    "en": "Ask politely for something for each picture, then reply."
+   },
+   "prepSeconds": 30,
+   "talkSeconds": 90,
+   "prompts": [
+    {
+     "q": "🚪",
+     "gloss": {
+      "ta": "கதவு",
+      "en": "door"
+     }
+    },
+    {
+     "q": "📱",
+     "gloss": {
+      "ta": "கைப்பேசி",
+      "en": "phone"
+     }
+    },
+    {
+     "q": "🕒",
+     "gloss": {
+      "ta": "நேரம்",
+      "en": "the time"
+     }
+    }
+   ],
+   "model": "Machen Sie bitte die Tür zu. Ja, natürlich. Darf ich kurz Ihr Handy benutzen? Ja, bitte. Können Sie mir sagen, wie spät es ist? Es ist drei Uhr.",
+   "checklist": [
+    {
+     "ta": "\"bitte\", \"danke\", \"Sie\" பயன்படுத்தினேன்",
+     "en": "I used \"bitte\", \"danke\" and \"Sie\""
+    },
+    {
+     "ta": "எல்லா அட்டைகளையும் பயன்படுத்தினேன்",
+     "en": "I used every card"
+    },
+    {
+     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது",
+     "en": "Every word can be heard clearly"
+    }
+   ]
+  }
+ ]
+}

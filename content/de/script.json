@@ -1,0 +1,136 @@
+{
+ "groups": [
+  {
+   "id": "g1",
+   "title": {
+    "ta": "புள்ளி உயிர்கள், ß",
+    "en": "Umlauts and ß"
+   },
+   "letters": [
+    {
+     "char": "ä",
+     "en": "e as in bed",
+     "ta": "எ",
+     "say": "Käse"
+    },
+    {
+     "char": "ö",
+     "en": "e with round lips",
+     "ta": "எ (உதடு குவித்து)",
+     "say": "schön"
+    },
+    {
+     "char": "ü",
+     "en": "ee with round lips",
+     "ta": "இ (உதடு குவித்து)",
+     "say": "für"
+    },
+    {
+     "char": "ß",
+     "en": "ss",
+     "ta": "ஸ்ஸ",
+     "say": "Straße"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "title": {
+    "ta": "இரட்டை உயிர்கள்",
+    "en": "Vowel pairs"
+   },
+   "letters": [
+    {
+     "char": "ei",
+     "en": "like eye",
+     "ta": "ஐ",
+     "say": "nein"
+    },
+    {
+     "char": "ie",
+     "en": "long ee",
+     "ta": "ஈ",
+     "say": "vier"
+    },
+    {
+     "char": "eu",
+     "en": "oy as in boy",
+     "ta": "ஓய்",
+     "say": "neun"
+    },
+    {
+     "char": "au",
+     "en": "ow as in now",
+     "ta": "அவ்",
+     "say": "Haus"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "title": {
+    "ta": "மாறும் எழுத்துகள்",
+    "en": "Letters that change"
+   },
+   "letters": [
+    {
+     "char": "w",
+     "en": "v",
+     "ta": "வ",
+     "say": "Wasser"
+    },
+    {
+     "char": "v",
+     "en": "f",
+     "ta": "ஃப",
+     "say": "Vater"
+    },
+    {
+     "char": "z",
+     "en": "ts",
+     "ta": "ட்ஸ",
+     "say": "zehn"
+    },
+    {
+     "char": "j",
+     "en": "y",
+     "ta": "ய",
+     "say": "ja"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "title": {
+    "ta": "கூட்டெழுத்துகள்",
+    "en": "Letter teams"
+   },
+   "letters": [
+    {
+     "char": "sch",
+     "en": "sh",
+     "ta": "ஷ",
+     "say": "Schule"
+    },
+    {
+     "char": "sp",
+     "en": "shp at the start",
+     "ta": "ஷ்ப",
+     "say": "Sport"
+    },
+    {
+     "char": "st",
+     "en": "sht at the start",
+     "ta": "ஷ்ட",
+     "say": "Stadt"
+    },
+    {
+     "char": "ch",
+     "en": "rough kh",
+     "ta": "க்ஹ",
+     "say": "Buch"
+    }
+   ]
+  }
+ ]
+}
