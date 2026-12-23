@@ -1,0 +1,269 @@
+{
+  "id": "ml-a0-07",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ml-a0-07-01",
+      "native": "ഇത് എന്റെ അമ്മയാണ്",
+      "roman": "ithu ente ammayaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-02",
+      "native": "ഇത് എന്റെ അച്ഛനാണ്",
+      "roman": "ithu ente achchanaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ithu ente achanaanu"
+      ]
+    },
+    {
+      "id": "ml-a0-07-03",
+      "native": "ചേട്ടൻ",
+      "roman": "chettan",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-04",
+      "native": "ചേച്ചി",
+      "roman": "chechi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-05",
+      "native": "അത് ആരാണ്?",
+      "roman": "athu aaraanu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "athaaranu"
+      ]
+    },
+    {
+      "id": "ml-a0-07-06",
+      "native": "അത് എന്റെ ചേട്ടനാണ്",
+      "roman": "athu ente chettanaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-07",
+      "native": "അത് എന്റെ ചേച്ചിയാണ്",
+      "roman": "athu ente chechiyaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-08",
+      "native": "നിങ്ങൾ എന്ത് ജോലിയാണ് ചെയ്യുന്നത്?",
+      "roman": "ningal enthu joliyaanu cheyyunnathu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enthu joli"
+      ]
+    },
+    {
+      "id": "ml-a0-07-09",
+      "native": "ജോലി",
+      "roman": "joli",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-10",
+      "native": "വീട്",
+      "roman": "veedu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-11",
+      "native": "സാരമില്ല",
+      "roman": "saaramilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-12",
+      "native": "എന്റെ കുടുംബം വലുതാണ്",
+      "roman": "ente kudumbam valuthaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-07-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-07-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-07-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-07-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-07-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-07-07"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-07-03",
+      "wrong": [
+        "ml-a0-07-04",
+        "ml-a0-07-09"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-07-05",
+      "wrong": [
+        "ml-a0-07-08",
+        "ml-a0-07-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ml-a0-07-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-07-08"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a0-07-08",
+      "extra": [
+        "എന്റെ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ml-a0-07-01",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ml-a0-07-06",
+      "swaps": [
+        {
+          "cue": "ml-a0-07-04",
+          "answer": "ml-a0-07-07"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-07-05",
+          "replies": [
+            {
+              "line": "ml-a0-07-06",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-07-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-07-11",
+              "next": null,
+              "ok": false,
+              "note": "who_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-07-08",
+          "replies": [
+            {
+              "line": "ml-a0-02-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-07-12",
+              "next": "n3",
+              "ok": true,
+              "note": "changed_subject"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-07-11",
+          "replies": [
+            {
+              "line": "ml-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

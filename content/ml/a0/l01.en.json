@@ -1,0 +1,85 @@
+{
+  "id": "ml-a0-01",
+  "title": "Hello, and please say it again",
+  "story": "You arrived in Kochi today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "notes": {
+    "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
+    "bye_early": "That means goodbye. You have only just met!",
+    "answer_how": "Riya asked how you are. Tell her how you are.",
+    "polite": "\"para\" is for friends. With people you do not know, ask \"parayaamo\"."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-01-01",
+      "pron": "na-mas-KAA-ram",
+      "meaning": "Hello",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-02",
+      "pron": "su-kha-MAA-no?",
+      "meaning": "How are you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-03",
+      "pron": "e-nik-ku su-kha-MAA-nu",
+      "meaning": "I am fine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-04",
+      "pron": "NAN-ni",
+      "meaning": "Thank you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-05",
+      "pron": "A-the",
+      "meaning": "Yes",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-06",
+      "pron": "IL-la",
+      "meaning": "No",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-07",
+      "pron": "on-nu-KOO-di pa-ra-YAA-mo?",
+      "meaning": "Please say it again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-08",
+      "pron": "pa-thuk-ke pa-ra-YAA-mo?",
+      "meaning": "Please speak slowly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-09",
+      "pron": "e-nik-ku ma-nas-si-LAA-yil-la",
+      "meaning": "I did not understand",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-10",
+      "pron": "SHA-ri, NAL-la-thu",
+      "meaning": "Okay, good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-11",
+      "pron": "PIN-ne KAA-naam",
+      "meaning": "See you again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-12",
+      "pron": "pa-THUK-ke",
+      "meaning": "Slowly",
+      "status": "ai_draft"
+    }
+  ]
+}

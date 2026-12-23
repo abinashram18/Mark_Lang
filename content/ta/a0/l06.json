@@ -1,0 +1,307 @@
+{
+  "id": "ta-a0-06",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ta-a0-06-01",
+      "native": "ஸ்டேஷன் எங்க இருக்கு?",
+      "roman": "station enga irukku?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "station enga iruku"
+      ]
+    },
+    {
+      "id": "ta-a0-06-02",
+      "native": "நேரா போங்க",
+      "roman": "neraa ponga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-03",
+      "native": "இடது பக்கம் திரும்புங்க",
+      "roman": "idadhu pakkam thirumbunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "left-la thirumbunga"
+      ]
+    },
+    {
+      "id": "ta-a0-06-04",
+      "native": "வலது பக்கம் திரும்புங்க",
+      "roman": "valadhu pakkam thirumbunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "right-la thirumbunga"
+      ]
+    },
+    {
+      "id": "ta-a0-06-05",
+      "native": "எவ்வளவு தூரம்?",
+      "roman": "evvalavu dhooram?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "evlo thooram"
+      ]
+    },
+    {
+      "id": "ta-a0-06-06",
+      "native": "பக்கத்துலயே இருக்கு",
+      "roman": "pakkathulaye irukku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pakkathula irukku"
+      ]
+    },
+    {
+      "id": "ta-a0-06-07",
+      "native": "மார்க்கெட் எங்க இருக்கு?",
+      "roman": "market enga irukku?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "market enga iruku"
+      ]
+    },
+    {
+      "id": "ta-a0-06-08",
+      "native": "எனக்கு வழி தெரியாது",
+      "roman": "enakku vazhi theriyaadhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enaku vazhi theriyathu"
+      ]
+    },
+    {
+      "id": "ta-a0-06-09",
+      "native": "ஒரு நிமிஷம் இருங்க",
+      "roman": "oru nimisham irunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "oru nimidam irunga"
+      ]
+    },
+    {
+      "id": "ta-a0-06-10",
+      "native": "பல்",
+      "roman": "pal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-11",
+      "native": "பால்",
+      "roman": "paal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-12",
+      "native": "ஆட்டோ எங்க இருக்கு?",
+      "roman": "auto enga irukku?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "auto enga iruku"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-06-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-06-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-06-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-06-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-06-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-06-03",
+      "wrong": [
+        "ta-a0-06-04",
+        "ta-a0-06-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-06-05",
+      "wrong": [
+        "ta-a0-06-06",
+        "ta-a0-06-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-06-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-06-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-06-02",
+      "extra": [
+        "ஆட்டோ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-06-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-06-01",
+      "swaps": [
+        {
+          "cue": "ta-a0-05-05",
+          "answer": "ta-a0-06-07"
+        },
+        {
+          "cue": "ta-a0-05-01",
+          "answer": "ta-a0-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-01-01",
+          "replies": [
+            {
+              "line": "ta-a0-06-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-06-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-06-08",
+              "next": null,
+              "ok": false,
+              "note": "ask_first"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-06-02",
+          "replies": [
+            {
+              "line": "ta-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-07",
+              "next": "n2b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2b",
+          "npc": "ta-a0-06-02",
+          "replies": [
+            {
+              "line": "ta-a0-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-04",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-06-06",
+          "replies": [
+            {
+              "line": "ta-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-06-03",
+              "next": null,
+              "ok": false,
+              "note": "not_thanks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

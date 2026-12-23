@@ -1,0 +1,310 @@
+{
+  "id": "ta-a0-02",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ta-a0-02-01",
+      "native": "உங்க பேர் என்ன?",
+      "roman": "unga per enna?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "unga peru enna",
+        "உங்கள் பெயர் என்ன"
+      ]
+    },
+    {
+      "id": "ta-a0-02-02",
+      "native": "என் பேர் அனு",
+      "roman": "en per Anu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en peru anu",
+        "என் பெயர் அனு"
+      ]
+    },
+    {
+      "id": "ta-a0-02-03",
+      "native": "நீங்க எந்த ஊர்?",
+      "roman": "neenga endha oor?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ninga entha ooru",
+        "நீங்கள் எந்த ஊர்"
+      ]
+    },
+    {
+      "id": "ta-a0-02-04",
+      "native": "நான் பெங்களூர்ல இருந்து வரேன்",
+      "roman": "naan bengaloorla irundhu varen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan bangalorela irunthu varen",
+        "நான் பெங்களூரிலிருந்து வருகிறேன்"
+      ]
+    },
+    {
+      "id": "ta-a0-02-05",
+      "native": "உங்களைப் பார்த்ததில் சந்தோஷம்",
+      "roman": "ungalai paarthadhil sandhosham",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungala pathathula santhosham"
+      ]
+    },
+    {
+      "id": "ta-a0-02-06",
+      "native": "நான் இங்க புதுசு",
+      "roman": "naan inga pudhusu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan inga puthusu",
+        "நான் இங்கே புதியவர்"
+      ]
+    },
+    {
+      "id": "ta-a0-02-07",
+      "native": "டெல்லி",
+      "roman": "delli",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "delhi",
+        "dilli"
+      ]
+    },
+    {
+      "id": "ta-a0-02-08",
+      "native": "நான் டெல்லில இருந்து வரேன்",
+      "roman": "naan dellila irundhu varen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan delhila irunthu varen"
+      ]
+    },
+    {
+      "id": "ta-a0-02-09",
+      "native": "மதுரை",
+      "roman": "madurai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-02-10",
+      "native": "நான் மதுரைல இருந்து வரேன்",
+      "roman": "naan maduraila irundhu varen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan maduraila irunthu varen"
+      ]
+    },
+    {
+      "id": "ta-a0-02-11",
+      "native": "உங்களுக்கு ஆங்கிலம் பேசத் தெரியுமா?",
+      "roman": "ungalukku aangilam pesa theriyumaa?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungaluku english theriyuma",
+        "ungalukku english pesa theriyuma"
+      ]
+    },
+    {
+      "id": "ta-a0-02-12",
+      "native": "ஆமா, கொஞ்சம் கொஞ்சம்",
+      "roman": "aamaa, konjam konjam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ஆமாம், கொஞ்சம் கொஞ்சம்"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-02-03"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-02-04"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-02-05"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-02-06"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-02-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-02-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-02-03",
+      "wrong": [
+        "ta-a0-02-01",
+        "ta-a0-02-05"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-02-05",
+      "wrong": [
+        "ta-a0-02-02",
+        "ta-a0-02-06"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-02-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-02-02"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-02-01",
+      "extra": [
+        "ஆமா"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-02-02",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-02-04",
+      "swaps": [
+        {
+          "cue": "ta-a0-02-07",
+          "answer": "ta-a0-02-08"
+        },
+        {
+          "cue": "ta-a0-02-09",
+          "answer": "ta-a0-02-10"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-02-01",
+          "replies": [
+            {
+              "line": "ta-a0-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-02-04",
+              "next": null,
+              "ok": false,
+              "note": "asked_name"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-02-03",
+          "replies": [
+            {
+              "line": "ta-a0-02-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-02-02",
+              "next": null,
+              "ok": false,
+              "note": "asked_place"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-02-11",
+          "replies": [
+            {
+              "line": "ta-a0-02-12",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-01-10",
+          "replies": [
+            {
+              "line": "ta-a0-02-05",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

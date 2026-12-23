@@ -1,0 +1,335 @@
+{
+  "id": "ta-a0-05",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ta-a0-05-01",
+      "native": "ஆட்டோ!",
+      "roman": "auto!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-05-02",
+      "native": "எங்க போகணும்?",
+      "roman": "enga poganum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "எங்கே போக வேண்டும்"
+      ]
+    },
+    {
+      "id": "ta-a0-05-03",
+      "native": "ஸ்டேஷனுக்குப் போங்க",
+      "roman": "station-ku ponga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "stationukku ponga",
+        "station ponga"
+      ]
+    },
+    {
+      "id": "ta-a0-05-04",
+      "native": "மார்க்கெட்டுக்குப் போங்க",
+      "roman": "market-ku ponga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "marketukku ponga",
+        "market ponga"
+      ]
+    },
+    {
+      "id": "ta-a0-05-05",
+      "native": "மார்க்கெட்",
+      "roman": "market",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-05-06",
+      "native": "எவ்வளவு ஆகும்?",
+      "roman": "evvalavu aagum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "evlo agum"
+      ]
+    },
+    {
+      "id": "ta-a0-05-07",
+      "native": "நூறு ரூபா",
+      "roman": "nooru roobaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nooru rupees",
+        "நூறு ரூபாய்"
+      ]
+    },
+    {
+      "id": "ta-a0-05-08",
+      "native": "மீட்டர் போட்டுப் போங்க",
+      "roman": "meter pottu ponga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-05-09",
+      "native": "இங்க நிறுத்துங்க",
+      "roman": "inga niruthunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "inge niruthunga",
+        "இங்கே நிறுத்துங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-05-10",
+      "native": "சீக்கிரம் போங்க",
+      "roman": "seekkiram ponga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sikiram ponga"
+      ]
+    },
+    {
+      "id": "ta-a0-05-11",
+      "native": "வந்தாச்சு!",
+      "roman": "vandhaachu!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vanthachu",
+        "வந்துவிட்டோம்"
+      ]
+    },
+    {
+      "id": "ta-a0-05-12",
+      "native": "என் பேர் அனு, நான் பெங்களூர்ல இருந்து வரேன்",
+      "roman": "en per Anu, naan bengaloorla irundhu varen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en peru anu naan bangalorela irunthu varen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-05-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-05-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-05-06",
+      "wrong": [
+        "ta-a0-05-02",
+        "ta-a0-05-09"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-05-09",
+      "wrong": [
+        "ta-a0-05-10",
+        "ta-a0-05-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-05-05"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-05-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-05-08"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-05-08",
+      "extra": [
+        "என்"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-05-09",
+      "mistakes": [
+        {
+          "answer": "inga niruthu",
+          "note": "polite"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-05-03",
+      "swaps": [
+        {
+          "cue": "ta-a0-05-05",
+          "answer": "ta-a0-05-04"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-05-02",
+          "replies": [
+            {
+              "line": "ta-a0-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-05-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "not_moving"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-05-07",
+          "replies": [
+            {
+              "line": "ta-a0-05-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-11",
+              "next": "n3",
+              "ok": true,
+              "note": "no_bargain"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-01-10",
+          "replies": [
+            {
+              "line": "ta-a0-05-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "just_started"
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-05-11",
+          "replies": [
+            {
+              "line": "ta-a0-05-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "intro",
+      "seconds": 30,
+      "checklist": [
+        "c_hello",
+        "c_name",
+        "c_city"
+      ],
+      "models": [
+        "ta-a0-01-01",
+        "ta-a0-05-12",
+        "ta-a0-02-05"
+      ]
+    }
+  ]
+}

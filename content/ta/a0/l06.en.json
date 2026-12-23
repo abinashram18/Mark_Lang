@@ -1,0 +1,84 @@
+{
+  "id": "ta-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "ta-a0-06-01",
+      "pron": "STAY-shan EN-ga i-RUK-ku?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-02",
+      "pron": "NEY-raa PON-ga",
+      "meaning": "Please go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-03",
+      "pron": "i-DA-dhu PAK-kam thi-RUM-bun-ga",
+      "meaning": "Please turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-04",
+      "pron": "va-LA-dhu PAK-kam thi-RUM-bun-ga",
+      "meaning": "Please turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-05",
+      "pron": "ev-va-LA-vu DHOO-ram?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-06",
+      "pron": "PAK-kat-thu-la-yey i-RUK-ku",
+      "meaning": "It is very close",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-07",
+      "pron": "MAAR-ket EN-ga i-RUK-ku?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-08",
+      "pron": "e-NAK-ku VA-zhi the-ri-YAA-dhu",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-09",
+      "pron": "O-ru ni-MI-sham i-RUN-ga",
+      "meaning": "Please wait a minute",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-10",
+      "pron": "pul",
+      "meaning": "Tooth",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-11",
+      "pron": "paal",
+      "meaning": "Milk",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-06-12",
+      "pron": "AAT-to EN-ga i-RUK-ku?",
+      "meaning": "Where is the auto?",
+      "status": "ai_draft"
+    }
+  ]
+}

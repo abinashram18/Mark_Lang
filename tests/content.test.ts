@@ -57,7 +57,8 @@ describe('loading', () => {
   it('offers every target except the base language', () => {
     expect(courseOptions('ta').map((o) => o.lang)).toEqual(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'])
     expect(courseOptions('en').map((o) => o.lang)).toEqual(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])
-    expect(courseOptions('ta').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi'])
+    expect(courseOptions('ta').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'en', 'ml'])
+    expect(courseOptions('en').filter((o) => o.ready).map((o) => o.lang)).toEqual(['hi', 'ta', 'ml'])
   })
 
   it('marks a line verified only when both parts are verified', () => {
@@ -266,5 +267,120 @@ describe('Hindi lessons read by a learner', () => {
   it('does not promise that someone will check a disputed answer', () => {
     expect(t('en', 'saved_for_check')).not.toMatch(/native speaker/i)
     expect(t('ta', 'saved_for_check')).toContain('என் தவறுகள்')
+  })
+})
+
+describe.each([
+  ['en', 'ta', 'en-IN', /^[\p{Script=Latin}\P{L}]+$/u],
+  ['ta', 'en', 'ta-IN', /\p{Script=Tamil}/u],
+  ['ml', 'ta', 'ml-IN', /\p{Script=Malayalam}/u],
+  ['ml', 'en', 'ml-IN', /\p{Script=Malayalam}/u],
+] as const)('the %s course explained in %s', (lang, base, tag, script) => {
+  const load = () => loadCourse(lang, base)!
+
+  it('has 10 lessons in the right language, each with 8-12 lines and the full mix', () => {
+    const course = load()
+    expect(course.course.ttsTag).toBe(tag)
+    expect(course.lessons).toHaveLength(10)
+    for (const lesson of course.lessons) {
+      expect(lesson.lineIds.length, lesson.id).toBeGreaterThanOrEqual(8)
+      expect(lesson.lineIds.length, lesson.id).toBeLessThanOrEqual(12)
+      for (const id of lesson.lineIds) expect(lesson.line(id).native, id).toMatch(script)
+      for (const type of ['listen', 'choice', 'tiles', 'type', 'drill']) {
+        expect(lesson.steps.some((s) => s.type === type), `${lesson.id} ${type}`).toBe(true)
+      }
+    }
+    for (const at of [4, 9]) {
+      expect(course.lessons[at].steps.some((s) => s.type === 'talk')).toBe(true)
+      expect(course.lessons[at].ending).toBeTruthy()
+    }
+  })
+
+  it('never asks for a one-word sentence to be built from tiles', () => {
+    for (const lesson of load().lessons) {
+      for (const step of lesson.steps) {
+        if (step.type === 'tiles') expect(lesson.line(step.line).native.split(' ').length, step.line).toBeGreaterThan(1)
+      }
+    }
+  })
+
+  it('accepts the Roman spelling it shows, for every line the learner types', () => {
+    for (const lesson of load().lessons) {
+      const ids = lesson.steps.flatMap((s) =>
+        s.type === 'type' ? [s.line] : s.type === 'drill' ? s.swaps.map((w) => w.answer) : [],
+      )
+      for (const id of ids) {
+        const line = lesson.line(id)
+        expect(checkAnswer(typed(line.roman), line).kind, `${id} ${typed(line.roman)}`).toBe('correct')
+      }
+    }
+  })
+
+  it('has 4 sound pairs that are two different words', () => {
+    const course = load()
+    expect(course.course.soundTwins).toHaveLength(4)
+    for (const [a, b] of course.course.soundTwins) expect(course.line(a).native).not.toBe(course.line(b).native)
+  })
+
+  it('never refuses a rescue line and never echoes the learner in a scene', () => {
+    const rescue = ['07', '08', '09'].map((n) => `${lang}-a0-01-${n}`)
+    for (const lesson of load().lessons) {
+      for (const step of lesson.steps) {
+        if (step.type !== 'roleplay') continue
+        for (const node of step.nodes) {
+          for (const reply of node.replies) {
+            if (rescue.includes(reply.line)) expect(reply.ok, `${lesson.id} ${node.id}`).toBe(true)
+            if (reply.ok) expect(step.nodes.find((n) => n.id === reply.next)?.npc, lesson.id).not.toBe(reply.line)
+          }
+        }
+      }
+    }
+  })
+})
+
+describe('typing in the new languages', () => {
+  const line = (native: string, roman: string, accept: string[] = []) => ({
+    id: 'x', native, roman, register: 'neutral', pron: 'p', meaning: 'm', verified: false, accept,
+  })
+
+  it('treats "dont" and "don\'t" as the same English', () => {
+    expect(checkAnswer('I dont understand', line("I don't understand", "I don't understand")).kind).toBe('correct')
+    expect(checkAnswer('I don’t understand', line("I don't understand", "I don't understand")).kind).toBe('correct')
+  })
+
+  it('still tells "ship" from "sheep"', () => {
+    expect(checkAnswer('sheep', line('ship', 'ship')).kind).toBe('unknown')
+  })
+
+  it('accepts the older way Malayalam keyboards write a final consonant', () => {
+    const now = 'ഞാൻ' // one letter for the final n
+    const before = 'ഞാന\u0d4d\u200d' // three code points from older keyboards
+    expect(checkAnswer(before, line(now, 'njan')).kind).toBe('correct')
+  })
+
+  it('does not apply Hindi spelling rules to other scripts', () => {
+    expect(checkAnswer('yeh', line('ஏ', 'ye')).kind).toBe('unknown')
+  })
+
+  it('accepts the usual Tamil and Malayalam Roman spellings', () => {
+    const ta = loadCourse('ta', 'en')!
+    const ml = loadCourse('ml', 'en')!
+    for (const [course, id, typedText] of [
+      [ta, 'ta-a0-01-01', 'vanakam'],
+      [ta, 'ta-a0-01-04', 'nanri'],
+      [ta, 'ta-a0-01-02', 'eppadi irukinga'],
+      [ml, 'ml-a0-01-04', 'nanni'],
+      [ml, 'ml-a0-01-02', 'sukhamano'],
+    ] as const) {
+      expect(checkAnswer(typedText, course.line(id)).kind, typedText).toBe('correct')
+    }
+  })
+})
+
+describe('menu text for any language', () => {
+  it.each(['ta', 'en'] as const)('names the language being learned (%s)', (base) => {
+    for (const key of ['type_this', 'voice_help_title'] as const) {
+      expect(t(base, key, { lang: 'XYZ' })).toContain('XYZ')
+    }
   })
 })

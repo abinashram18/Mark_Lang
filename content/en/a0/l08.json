@@ -1,0 +1,290 @@
+{
+  "id": "en-a0-08",
+  "lang": "en",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "en-a0-08-01",
+      "native": "What time is it?",
+      "roman": "What time is it?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "what's the time",
+        "what is the time"
+      ]
+    },
+    {
+      "id": "en-a0-08-02",
+      "native": "It is five o'clock",
+      "roman": "It is five o'clock",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "it's five o'clock",
+        "it is 5 o'clock"
+      ]
+    },
+    {
+      "id": "en-a0-08-03",
+      "native": "Today",
+      "roman": "Today",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-04",
+      "native": "Tomorrow",
+      "roman": "Tomorrow",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-05",
+      "native": "Today is Monday",
+      "roman": "Today is Monday",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-06",
+      "native": "See you tomorrow",
+      "roman": "See you tomorrow",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-07",
+      "native": "Morning",
+      "roman": "Morning",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-08",
+      "native": "Evening",
+      "roman": "Evening",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-09",
+      "native": "Please come this evening",
+      "roman": "Please come this evening",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-08-10",
+      "native": "Sorry, I am late",
+      "roman": "Sorry, I am late",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sorry I'm late"
+      ]
+    },
+    {
+      "id": "en-a0-08-11",
+      "native": "It is two o'clock",
+      "roman": "It is two o'clock",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "it's two o'clock",
+        "it is 2 o'clock"
+      ]
+    },
+    {
+      "id": "en-a0-08-12",
+      "native": "Vest",
+      "roman": "Vest",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "en-a0-08-03",
+      "wrong": [
+        "en-a0-08-04",
+        "en-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "en-a0-08-08",
+      "wrong": [
+        "en-a0-08-07",
+        "en-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "en-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "en-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a0-08-09",
+      "extra": [
+        "Vest"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "en-a0-08-06",
+      "mistakes": [
+        {
+          "answer": "see you on tomorrow",
+          "note": "on"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "en-a0-08-02",
+      "swaps": [
+        {
+          "cue": "en-a0-04-09",
+          "answer": "en-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a0-01-02",
+          "replies": [
+            {
+              "line": "en-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a0-01-10",
+          "replies": [
+            {
+              "line": "en-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a0-08-02",
+          "replies": [
+            {
+              "line": "en-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "en-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "en-a0-01-10",
+          "replies": [
+            {
+              "line": "en-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-02",
+  "title": "What is your name?",
+  "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "notes": {
+    "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
+    "asked_name": "Kabir asked your name, not your city.",
+    "asked_place": "Kabir asked where you are from, not your name."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-02-01",
+      "pron": "nin-nga-LU-de PEY-ru en-THAA-nu?",
+      "meaning": "What is your name?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-02",
+      "pron": "EN-de PEY-ru A-nu",
+      "meaning": "My name is Anu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-03",
+      "pron": "nin-NGAL e-vi-de nin-NAA-nu?",
+      "meaning": "Where are you from?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-04",
+      "pron": "NYAAN chen-nai-yil nin-NAA-nu",
+      "meaning": "I am from Chennai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-05",
+      "pron": "nin-nga-le KAN-da-thil san-THO-sham",
+      "meaning": "Nice to meet you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-06",
+      "pron": "NYAAN i-vi-de pu-thi-ya-THAA-nu",
+      "meaning": "I am new here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-07",
+      "pron": "DEL-hi",
+      "meaning": "Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-08",
+      "pron": "NYAAN del-hi-yil nin-NAA-nu",
+      "meaning": "I am from Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-09",
+      "pron": "MA-dhu-ra",
+      "meaning": "Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-10",
+      "pron": "NYAAN ma-dhu-ra-yil nin-NAA-nu",
+      "meaning": "I am from Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-11",
+      "pron": "nin-NGAL-kku tha-MIZH a-ri-YAA-mo?",
+      "meaning": "Do you speak Tamil?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-02-12",
+      "pron": "A-the, ku-RA-chu ku-RA-chu",
+      "meaning": "Yes, a little",
+      "status": "ai_draft"
+    }
+  ]
+}

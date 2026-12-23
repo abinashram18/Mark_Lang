@@ -1,0 +1,311 @@
+{
+  "id": "ml-a0-09",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ml-a0-09-01",
+      "native": "എനിക്ക് ഇത് വേണം",
+      "roman": "enikku ithu venam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikkithu venam"
+      ]
+    },
+    {
+      "id": "ml-a0-09-02",
+      "native": "വേറെ ഒന്ന് കാണിക്കൂ",
+      "roman": "vere onnu kaanikkoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vere onnu kanikku"
+      ]
+    },
+    {
+      "id": "ml-a0-09-03",
+      "native": "അവസാന വില എത്രയാണ്?",
+      "roman": "avasaana vila ethrayaanu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "last price ethrayanu"
+      ]
+    },
+    {
+      "id": "ml-a0-09-04",
+      "native": "ഞാൻ വാങ്ങില്ല",
+      "roman": "njaan vaangilla",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "njan vangunnilla"
+      ]
+    },
+    {
+      "id": "ml-a0-09-05",
+      "native": "പഴം",
+      "roman": "pazham",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-06",
+      "native": "മല",
+      "roman": "mala",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-07",
+      "native": "മഴ",
+      "roman": "mazha",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-08",
+      "native": "കറി",
+      "roman": "kari",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-09",
+      "native": "കരി",
+      "roman": "kari",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-10",
+      "native": "ചുവപ്പ് കാണിക്കൂ",
+      "roman": "chuvappu kaanikkoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "chuvappu kanikku"
+      ]
+    },
+    {
+      "id": "ml-a0-09-11",
+      "native": "സഞ്ചിയിൽ ഇട്ട് തരൂ",
+      "roman": "sanchiyil ittu tharoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bagil ittu tharu",
+        "sanchiyil ittu tharu"
+      ]
+    },
+    {
+      "id": "ml-a0-09-12",
+      "native": "എനിക്ക് പഴം വേണം",
+      "roman": "enikku pazham venam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-09-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-09-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-09-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-09-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-09-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-09-07"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-09-05",
+      "wrong": [
+        "ml-a0-09-06",
+        "ml-a0-09-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-09-02",
+      "wrong": [
+        "ml-a0-09-10",
+        "ml-a0-09-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ml-a0-09-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-09-08"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a0-09-10",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ml-a0-09-01",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ml-a0-09-01",
+      "swaps": [
+        {
+          "cue": "ml-a0-09-05",
+          "answer": "ml-a0-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-04-05",
+          "replies": [
+            {
+              "line": "ml-a0-09-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-09-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-09-04",
+              "next": null,
+              "ok": false,
+              "note": "too_soon"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-03-08",
+          "replies": [
+            {
+              "line": "ml-a0-09-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-03-06",
+          "replies": [
+            {
+              "line": "ml-a0-03-11",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-09-04",
+              "next": "n3b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3b",
+          "npc": "ml-a0-03-04",
+          "replies": [
+            {
+              "line": "ml-a0-03-11",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ml-a0-04-11",
+          "replies": [
+            {
+              "line": "ml-a0-09-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a0-04-12",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

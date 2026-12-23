@@ -1,0 +1,327 @@
+{
+  "id": "ml-a0-01",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ml-a0-01-01",
+      "native": "നമസ്കാരം",
+      "roman": "namaskaaram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-02",
+      "native": "സുഖമാണോ?",
+      "roman": "sukhamaano?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sugamano",
+        "sukham aano"
+      ]
+    },
+    {
+      "id": "ml-a0-01-03",
+      "native": "എനിക്ക് സുഖമാണ്",
+      "roman": "enikku sukhamaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enik sukhamanu",
+        "sukham thanne"
+      ]
+    },
+    {
+      "id": "ml-a0-01-04",
+      "native": "നന്ദി",
+      "roman": "nandi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanni"
+      ]
+    },
+    {
+      "id": "ml-a0-01-05",
+      "native": "അതെ",
+      "roman": "athe",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "athey"
+      ]
+    },
+    {
+      "id": "ml-a0-01-06",
+      "native": "ഇല്ല",
+      "roman": "illa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "alla"
+      ]
+    },
+    {
+      "id": "ml-a0-01-07",
+      "native": "ഒന്നുകൂടി പറയാമോ?",
+      "roman": "onnukoodi parayaamo?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "onnu koodi parayamo",
+        "onnude parayamo"
+      ]
+    },
+    {
+      "id": "ml-a0-01-08",
+      "native": "പതുക്കെ പറയാമോ?",
+      "roman": "pathukke parayaamo?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pathuke parayamo",
+        "പതുക്കെ പറയൂ"
+      ]
+    },
+    {
+      "id": "ml-a0-01-09",
+      "native": "എനിക്ക് മനസ്സിലായില്ല",
+      "roman": "enikku manassilaayilla",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku manasilayilla",
+        "manasilayilla"
+      ]
+    },
+    {
+      "id": "ml-a0-01-10",
+      "native": "ശരി, നല്ലത്",
+      "roman": "shari, nallathu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sari nallathu"
+      ]
+    },
+    {
+      "id": "ml-a0-01-11",
+      "native": "പിന്നെ കാണാം",
+      "roman": "pinne kaanaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-01-12",
+      "native": "പതുക്കെ",
+      "roman": "pathukke",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pathuke",
+        "payye"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-01-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-01-03",
+      "wrong": [
+        "ml-a0-01-04",
+        "ml-a0-01-06"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-01-04",
+      "wrong": [
+        "ml-a0-01-01",
+        "ml-a0-01-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a0-01-09",
+      "wrong": [
+        "ml-a0-01-07",
+        "ml-a0-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-01-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-01-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-01-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-01-10"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-01-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "ml-a0-01-12"
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a0-01-07",
+      "extra": [
+        "പതുക്കെ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a0-01-07",
+      "mistakes": [
+        {
+          "answer": "onnukoodi para",
+          "note": "polite"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a0-01-07",
+      "swaps": [
+        {
+          "cue": "ml-a0-01-12",
+          "answer": "ml-a0-01-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-01-01",
+          "replies": [
+            {
+              "line": "ml-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "bye_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-01-02",
+          "replies": [
+            {
+              "line": "ml-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-09",
+              "next": "n2slow",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n2slow",
+          "npc": "ml-a0-01-02",
+          "replies": [
+            {
+              "line": "ml-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-01-10",
+          "replies": [
+            {
+              "line": "ml-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

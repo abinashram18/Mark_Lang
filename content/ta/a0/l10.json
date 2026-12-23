@@ -1,0 +1,406 @@
+{
+  "id": "ta-a0-10",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ta-a0-10-01",
+      "native": "பிறந்தநாள் வாழ்த்துக்கள்!",
+      "roman": "pirandhanaal vaazhthukkal!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "happy birthday",
+        "பிறந்தநாள் வாழ்த்துகள்"
+      ]
+    },
+    {
+      "id": "ta-a0-10-02",
+      "native": "எனக்குக் கொஞ்சம் கொஞ்சம் தமிழ் தெரியும்",
+      "roman": "enakku konjam konjam thamizh theriyum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enaku konjam konjam tamil theriyum"
+      ]
+    },
+    {
+      "id": "ta-a0-10-03",
+      "native": "உங்களுக்கு என்ன பிடிக்கும்?",
+      "roman": "ungalukku enna pidikkum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungaluku enna pidikum"
+      ]
+    },
+    {
+      "id": "ta-a0-10-04",
+      "native": "எனக்குப் பாட்டு பிடிக்கும்",
+      "roman": "enakku paattu pidikkum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enaku pattu pidikum"
+      ]
+    },
+    {
+      "id": "ta-a0-10-05",
+      "native": "எனக்குச் சாப்பாடு பிடிக்கும்",
+      "roman": "enakku saappaadu pidikkum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enaku sapadu pidikum"
+      ]
+    },
+    {
+      "id": "ta-a0-10-06",
+      "native": "நாம நண்பர்கள்",
+      "roman": "naama nanbargal",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naama friends",
+        "நாம் நண்பர்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-10-07",
+      "native": "உங்க ஃபோன் நம்பர் என்ன?",
+      "roman": "unga phone number enna?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "உங்கள் தொலைபேசி எண் என்ன"
+      ]
+    },
+    {
+      "id": "ta-a0-10-08",
+      "native": "மறுபடி எப்போ பார்க்கலாம்?",
+      "roman": "marubadi eppo paarkkalaam?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "marupadi eppo pakkalam"
+      ]
+    },
+    {
+      "id": "ta-a0-10-09",
+      "native": "கண்டிப்பா!",
+      "roman": "kandippaa!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kandippaga",
+        "கண்டிப்பாக"
+      ]
+    },
+    {
+      "id": "ta-a0-10-10",
+      "native": "உங்ககிட்ட பேசினதுல சந்தோஷம்",
+      "roman": "ungakitta pesinadhula sandhosham",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungakitta pesunathula santhosham"
+      ]
+    },
+    {
+      "id": "ta-a0-10-11",
+      "native": "கறி",
+      "roman": "kari",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-10-12",
+      "native": "சாப்பாடு",
+      "roman": "saappaadu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sapadu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-10-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-10-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-10-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-10-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-10-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-10-04",
+      "wrong": [
+        "ta-a0-10-05",
+        "ta-a0-10-02"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-10-08",
+      "wrong": [
+        "ta-a0-10-07",
+        "ta-a0-10-09"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-10-02"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-10-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-10-02",
+      "extra": [
+        "சாப்பாடு"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-10-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-10-04",
+      "swaps": [
+        {
+          "cue": "ta-a0-10-12",
+          "answer": "ta-a0-10-05"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-01-01",
+          "replies": [
+            {
+              "line": "ta-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "too_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-02-01",
+          "replies": [
+            {
+              "line": "ta-a0-02-02",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-07",
+              "next": "n2again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n2again",
+          "npc": "ta-a0-02-01",
+          "replies": [
+            {
+              "line": "ta-a0-02-02",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-02-03",
+          "replies": [
+            {
+              "line": "ta-a0-02-04",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-02-10",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-10-03",
+          "replies": [
+            {
+              "line": "ta-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-10-05",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-09",
+              "next": "n4again",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4again",
+          "npc": "ta-a0-10-03",
+          "replies": [
+            {
+              "line": "ta-a0-10-04",
+              "next": "n5",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-10-05",
+              "next": "n5",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n5",
+          "npc": "ta-a0-10-06",
+          "replies": [
+            {
+              "line": "ta-a0-10-09",
+              "next": "n7",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n6",
+          "npc": "ta-a0-08-06",
+          "replies": [
+            {
+              "line": "ta-a0-10-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-10-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n7",
+          "npc": "ta-a0-10-10",
+          "replies": [
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-10-08",
+              "next": "n6",
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "friend",
+      "seconds": 60,
+      "checklist": [
+        "c_hello",
+        "c_name_city",
+        "c_family",
+        "c_like",
+        "c_bye"
+      ],
+      "models": [
+        "ta-a0-01-01",
+        "ta-a0-05-12",
+        "ta-a0-07-12",
+        "ta-a0-10-04",
+        "ta-a0-10-10"
+      ]
+    }
+  ]
+}

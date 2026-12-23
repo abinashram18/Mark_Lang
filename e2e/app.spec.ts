@@ -1,9 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
+import type { BaseLang } from '../src/content/types.ts'
 import { t, type StringKey } from '../src/i18n/index.ts'
 
-const read = (path: string) => JSON.parse(readFileSync(new URL(`../content/hi/a0/${path}`, import.meta.url), 'utf8'))
+/** The course being played: the language learned and the language of the menus. */
+let course: { lang: string; base: BaseLang } = { lang: 'hi', base: 'ta' }
+const read = (path: string) =>
+  JSON.parse(readFileSync(new URL(`../content/${course.lang}/a0/${path}`, import.meta.url), 'utf8'))
 const ta = (key: StringKey, vars?: Record<string, string | number>) => t('ta', key, vars)
+const ui = (key: StringKey, vars?: Record<string, string | number>) => t(course.base, key, vars)
 
 interface Line {
   native: string
@@ -11,15 +16,15 @@ interface Line {
   meaning: string
 }
 
-/** A lesson as the learner sees it, with Tamil meanings. */
+/** A lesson as the learner sees it. */
 function lesson(number: number) {
   const name = `l${String(number).padStart(2, '0')}`
   const target = read(`${name}.json`)
-  const text = read(`${name}.ta.json`)
+  const text = read(`${name}.${course.base}.json`)
   const lines = new Map<string, Line>()
   for (let n = 1; n <= number; n++) {
     const earlier = `l${String(n).padStart(2, '0')}`
-    const meanings = new Map<string, string>(read(`${earlier}.ta.json`).lines.map((l: any) => [l.id, l.meaning]))
+    const meanings = new Map<string, string>(read(`${earlier}.${course.base}.json`).lines.map((l: any) => [l.id, l.meaning]))
     for (const l of read(`${earlier}.json`).lines) lines.set(l.id, { ...l, meaning: meanings.get(l.id)! })
   }
   return { title: text.title as string, steps: target.steps as any[], line: (id: string) => lines.get(id)! }
@@ -31,9 +36,9 @@ const words = (sentence: string) => sentence.replace(/[।॥?!.,]/g, ' ').split
 
 async function type(page: Page, answer: string) {
   await page.getByRole('textbox').fill(answer)
-  await exactly(page, ta('check')).click()
-  await expect(page.getByText(ta('correct'))).toBeVisible()
-  await exactly(page, ta('next')).click()
+  await exactly(page, ui('check')).click()
+  await expect(page.getByText(ui('correct'))).toBeVisible()
+  await exactly(page, ui('next')).click()
 }
 
 /** Answers every step of a lesson correctly. */
@@ -41,23 +46,23 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
   const { steps, line, title } = lesson(number)
   await button(page, title).click()
   for (const [at, step] of steps.entries()) {
-    await expect(page.getByText(ta('step_count', { n: at + 1, total: steps.length }))).toBeVisible()
+    await expect(page.getByText(ui('step_count', { n: at + 1, total: steps.length }))).toBeVisible()
     switch (step.type) {
       case 'listen':
-        await button(page, ta('rate_good')).or(button(page, ta('said_it'))).first().click()
+        await button(page, ui('rate_good')).or(button(page, ui('said_it'))).first().click()
         break
       case 'choice':
         await exactly(page, line(step.line).meaning).click()
-        await expect(page.getByText(ta('correct'))).toBeVisible()
-        await exactly(page, ta('next')).click()
+        await expect(page.getByText(ui('correct'))).toBeVisible()
+        await exactly(page, ui('next')).click()
         break
       case 'tiles':
         for (const word of words(line(step.line).native)) {
           await page.locator('.row:not(.card)').getByRole('button', { name: word, exact: true }).first().click()
         }
-        await exactly(page, ta('check')).click()
-        await expect(page.getByText(ta('correct'))).toBeVisible()
-        await exactly(page, ta('next')).click()
+        await exactly(page, ui('check')).click()
+        await expect(page.getByText(ui('correct'))).toBeVisible()
+        await exactly(page, ui('next')).click()
         break
       case 'type':
         await type(page, line(step.line).roman)
@@ -72,7 +77,7 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
           await page.locator('.stack button').filter({ hasText: line(reply.line).native }).first().click()
           node = step.nodes.find((n: any) => n.id === reply.next)
         }
-        await exactly(page, ta('next')).click()
+        await exactly(page, ui('next')).click()
         break
       }
       case 'talk':
@@ -80,21 +85,21 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
         break
     }
   }
-  await expect(page.getByRole('heading', { name: ta('lesson_done') })).toBeVisible()
+  await expect(page.getByRole('heading', { name: ui('lesson_done') })).toBeVisible()
 }
 
 /** Restores a backup in which the first `done` lessons are finished. */
 async function restore(page: Page, done: number) {
   await button(page, ta('tab_me')).click()
-  const completed = Array.from({ length: done }, (_, i) => `hi-a0-${String(i + 1).padStart(2, '0')}`)
+  const completed = Array.from({ length: done }, (_, i) => `${course.lang}-a0-${String(i + 1).padStart(2, '0')}`)
   const backup = {
     app: 'mozhi',
     version: 1,
     exportedAt: new Date().toISOString(),
     data: {
-      settings: { base: 'ta', target: 'hi', sound: false, motion: true, voiceRate: 0.9, reminderTime: '19:00', diaryConsent: 'unasked', lastBackupAt: null },
+      settings: { base: course.base, target: course.lang, sound: false, motion: true, voiceRate: 0.9, reminderTime: '19:00', diaryConsent: 'unasked', lastBackupAt: null },
       profile: { streak: 1, lastStudy: null, restPass: false, points: 10, badges: [] },
-      courses: [{ lang: 'hi', completed, testsPassed: [], resume: null }],
+      courses: [{ lang: course.lang, completed, testsPassed: [], resume: null }],
       cards: [],
       mistakes: [],
       speaking: {},
@@ -105,15 +110,16 @@ async function restore(page: Page, done: number) {
     mimeType: 'application/json',
     buffer: Buffer.from(JSON.stringify(backup)),
   })
-  await expect(page.getByText(ta('restored'))).toBeVisible()
-  await button(page, ta('tab_home')).click()
+  await expect(page.getByText(ui('restored'))).toBeVisible()
+  await button(page, ui('tab_home')).click()
 }
 
 test.beforeEach(async ({ page }) => {
-  // Test machines have no Hindi voice, so a silent one stands in for it.
+  course = { lang: 'hi', base: 'ta' }
+  // Test machines have none of these voices, so silent ones stand in for them.
   await page.addInitScript(() => {
     const synth = new EventTarget() as any
-    synth.getVoices = () => [{ lang: 'hi-IN', name: 'test' }]
+    synth.getVoices = () => ['hi-IN', 'en-IN', 'ta-IN', 'ml-IN'].map((lang) => ({ lang, name: lang }))
     synth.cancel = () => {}
     synth.speak = (u: any) => setTimeout(() => u.onend?.(new Event('end')), 10)
     Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true })
@@ -225,21 +231,24 @@ test('a recording that a phone call cuts off can still be stopped', async ({ pag
   await expect(button(page, ta('play_mine'))).toBeVisible({ timeout: 3000 })
 })
 
-test('every lesson can be played to the end', async ({ page }) => {
-  test.setTimeout(180_000)
-  await page.addInitScript(() => {
-    navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
-  })
-  await page.goto('./')
-  await restore(page, 10)
-  for (let number = 1; number <= 10; number++) {
-    await play(page, number, {
-      async talk() {
-        await button(page, ta('record')).click()
-        await exactly(page, ta('said_it')).click()
-        await exactly(page, ta('done')).click()
-      },
+for (const [lang, base] of [['hi', 'ta'], ['en', 'ta'], ['ml', 'ta'], ['hi', 'en'], ['ta', 'en'], ['ml', 'en']] as const) {
+  test(`every ${lang} lesson can be played to the end, explained in ${base}`, async ({ page }) => {
+    test.setTimeout(180_000)
+    await page.addInitScript(() => {
+      navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
     })
-    await button(page, ta('back_home')).click()
-  }
-})
+    await page.goto('./')
+    course = { lang, base }
+    await restore(page, 10)
+    for (let number = 1; number <= 10; number++) {
+      await play(page, number, {
+        async talk() {
+          await button(page, ui('record')).click()
+          await exactly(page, ui('said_it')).click()
+          await exactly(page, ui('done')).click()
+        },
+      })
+      await button(page, ui('back_home')).click()
+    }
+  })
+}

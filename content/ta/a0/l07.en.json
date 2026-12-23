@@ -1,0 +1,84 @@
+{
+  "id": "ta-a0-07",
+  "title": "This is my mother",
+  "story": "Riya's aunt Vimla asks about everyone: your mother, your father, your brothers, your salary. You only need to answer the first three.",
+  "notes": {
+    "rp_goal": "Vimla aunty is looking at your family photo. Answer her.",
+    "who_asked": "She asked \"who is that?\". Say who it is.",
+    "changed_subject": "Nice escape! You dodged the job question."
+  },
+  "lines": [
+    {
+      "id": "ta-a0-07-01",
+      "pron": "i-VAN-ga en AM-maa",
+      "meaning": "This is my mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-02",
+      "pron": "I-var en AP-paa",
+      "meaning": "This is my father",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-03",
+      "pron": "AN-nan",
+      "meaning": "Elder brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-04",
+      "pron": "AK-kaa",
+      "meaning": "Elder sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-05",
+      "pron": "a-VAN-ga YAA-ru?",
+      "meaning": "Who is that?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-06",
+      "pron": "A-var en AN-nan",
+      "meaning": "That is my brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-07",
+      "pron": "a-VAN-ga en AK-kaa",
+      "meaning": "That is my sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-08",
+      "pron": "NEEN-ga EN-na VEY-lai PAAR-ka-reen-ga?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-09",
+      "pron": "VEY-lai",
+      "meaning": "Work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-10",
+      "pron": "VEE-du",
+      "meaning": "House",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-11",
+      "pron": "pa-ra-VAA-yil-la",
+      "meaning": "No problem",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-07-12",
+      "pron": "en ku-DUM-bam PE-ri-su",
+      "meaning": "My family is big",
+      "status": "ai_draft"
+    }
+  ]
+}

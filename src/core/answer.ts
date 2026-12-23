@@ -2,6 +2,10 @@ import type { Line } from '../content/types.ts'
 
 export type Verdict = { kind: 'correct' } | { kind: 'mistake'; note: string } | { kind: 'unknown' }
 
+const CHILLU: Record<string, string> = {
+  '\u0d23': '\u0d7a', '\u0d28': '\u0d7b', '\u0d30': '\u0d7c', '\u0d32': '\u0d7d', '\u0d33': '\u0d7e', '\u0d15': '\u0d7f',
+}
+
 /** Makes two answers comparable. Hindi vowel signs are kept; only Latin long marks are dropped. */
 export function normalise(text: string): string {
   return text
@@ -9,7 +13,11 @@ export function normalise(text: string): string {
     .replace(/(\p{Script=Latin})\p{M}+/gu, '$1')
     .normalize('NFC')
     .toLowerCase()
+    // Older Malayalam keyboards write a final consonant as three code points.
+    .replace(/([\u0d23\u0d28\u0d30\u0d32\u0d33\u0d15])\u0d4d\u200d/g, (_, consonant: string) => CHILLU[consonant])
     .replace(/[\u200c\u200d]/g, '')
+    // "don't" and "dont" are the same word.
+    .replace(/(?<=\p{Script=Latin})['’‘ʼ](?=\p{Script=Latin})/gu, '')
     .replace(/[\p{P}\p{S}]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim()
@@ -50,7 +58,8 @@ export function checkAnswer(input: string, line: Line, mistakes: { answer: strin
   if (!given) return { kind: 'unknown' }
   // Only for another script typed in any way: in English, "ship" is not "sheep".
   const otherScript = /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(line.native)
-  const written = (answer: string) => (otherScript ? spelling(normalise(answer)) : normalise(answer))
+  const hindi = /\p{Script=Devanagari}/u.test(line.native)
+  const written = (answer: string) => (hindi ? spelling(normalise(answer)) : normalise(answer))
   const loose = (answer: string) => (otherScript ? foldVowels(written(answer)) : written(answer))
   if ([line.native, line.roman, ...line.accept].some((answer) => loose(answer) === loose(input))) return { kind: 'correct' }
   // A listed mistake keeps its vowel lengths, because a long vowel may be the mistake itself.

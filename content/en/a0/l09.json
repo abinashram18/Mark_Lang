@@ -1,0 +1,315 @@
+{
+  "id": "en-a0-09",
+  "lang": "en",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "en-a0-09-01",
+      "native": "I want this",
+      "roman": "I want this",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I would like this"
+      ]
+    },
+    {
+      "id": "en-a0-09-02",
+      "native": "Please show me another one",
+      "roman": "Please show me another one",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "show me another one"
+      ]
+    },
+    {
+      "id": "en-a0-09-03",
+      "native": "What is your last price?",
+      "roman": "What is your last price?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "what's your last price"
+      ]
+    },
+    {
+      "id": "en-a0-09-04",
+      "native": "I will not buy it",
+      "roman": "I will not buy it",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I won't buy it"
+      ]
+    },
+    {
+      "id": "en-a0-09-05",
+      "native": "Fruit",
+      "roman": "Fruit",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-06",
+      "native": "Thin",
+      "roman": "Thin",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-07",
+      "native": "Tin",
+      "roman": "Tin",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-08",
+      "native": "Fan",
+      "roman": "Fan",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-09",
+      "native": "Pan",
+      "roman": "Pan",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-10",
+      "native": "Please show me the red one",
+      "roman": "Please show me the red one",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "show me the red one"
+      ]
+    },
+    {
+      "id": "en-a0-09-11",
+      "native": "Please put it in a bag",
+      "roman": "Please put it in a bag",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-09-12",
+      "native": "I want fruit",
+      "roman": "I want fruit",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I want some fruit"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a0-09-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a0-09-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a0-09-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a0-09-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a0-09-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a0-09-07"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "en-a0-09-05",
+      "wrong": [
+        "en-a0-09-06",
+        "en-a0-09-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "en-a0-09-02",
+      "wrong": [
+        "en-a0-09-10",
+        "en-a0-09-01"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "en-a0-09-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "en-a0-09-08"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a0-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a0-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a0-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a0-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a0-09-10",
+      "extra": [
+        "I"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "en-a0-09-01",
+      "mistakes": [
+        {
+          "answer": "I am wanting this",
+          "note": "ing"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "en-a0-09-01",
+      "swaps": [
+        {
+          "cue": "en-a0-09-05",
+          "answer": "en-a0-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a0-04-05",
+          "replies": [
+            {
+              "line": "en-a0-09-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-09-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-09-04",
+              "next": null,
+              "ok": false,
+              "note": "too_soon"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a0-03-08",
+          "replies": [
+            {
+              "line": "en-a0-09-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-03-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a0-03-06",
+          "replies": [
+            {
+              "line": "en-a0-03-11",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "en-a0-09-04",
+              "next": "n3b",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3b",
+          "npc": "en-a0-03-04",
+          "replies": [
+            {
+              "line": "en-a0-03-11",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "en-a0-04-11",
+          "replies": [
+            {
+              "line": "en-a0-09-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a0-04-12",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

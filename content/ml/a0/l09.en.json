@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a sari from the market. Jose chettan offers a special price, only for you. He says that to everyone.",
+  "notes": {
+    "rp_goal": "Bargain with Jose chettan and buy a sari.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Jose chettan will close early today."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-09-01",
+      "pron": "e-nik-ku I-thu VEY-nam",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-02",
+      "pron": "VEY-re ON-nu kaa-ni-KKOO",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-03",
+      "pron": "a-va-SAA-na VI-la eth-ra-YAA-nu?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-04",
+      "pron": "NYAAN vaan-NGIL-la",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-05",
+      "pron": "PA-zham",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-06",
+      "pron": "MA-la",
+      "meaning": "Hill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-07",
+      "pron": "MA-zha",
+      "meaning": "Rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-08",
+      "pron": "KA-ṟi (rolled r)",
+      "meaning": "Curry",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-09",
+      "pron": "KA-ri (soft r)",
+      "meaning": "Soot",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-10",
+      "pron": "chu-VAP-pu kaa-ni-KKOO",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-11",
+      "pron": "SAN-chi-yil IT-tu tha-ROO",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-09-12",
+      "pron": "e-nik-ku PA-zham VEY-nam",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}

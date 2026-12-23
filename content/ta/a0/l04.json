@@ -1,0 +1,326 @@
+{
+  "id": "ta-a0-04",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ta-a0-04-01",
+      "native": "ஒரு டீ கொடுங்க",
+      "roman": "oru tea kodunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "oru dee kodunga",
+        "ஒரு டீ கொடுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-04-02",
+      "native": "ரெண்டு டீ கொடுங்க",
+      "roman": "rendu tea kodunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "இரண்டு டீ கொடுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-04-03",
+      "native": "காபி",
+      "roman": "kaapi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "coffee"
+      ]
+    },
+    {
+      "id": "ta-a0-04-04",
+      "native": "ஒரு காபி கொடுங்க",
+      "roman": "oru kaapi kodunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "oru coffee kodunga",
+        "ஒரு காபி கொடுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-04-05",
+      "native": "உங்களுக்கு என்ன வேணும்?",
+      "roman": "ungalukku enna venum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungaluku enna venum",
+        "உங்களுக்கு என்ன வேண்டும்"
+      ]
+    },
+    {
+      "id": "ta-a0-04-06",
+      "native": "தண்ணி கொடுங்க",
+      "roman": "thanni kodunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "தண்ணீர் கொடுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-04-07",
+      "native": "சர்க்கரை கம்மியா",
+      "roman": "sakkarai kammiyaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sugar kammiya",
+        "சர்க்கரை குறைவாக"
+      ]
+    },
+    {
+      "id": "ta-a0-04-08",
+      "native": "ரொம்ப நல்லா இருக்கு!",
+      "roman": "romba nallaa irukku!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "romba nalla iruku"
+      ]
+    },
+    {
+      "id": "ta-a0-04-09",
+      "native": "ரெண்டு",
+      "roman": "rendu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "irandu",
+        "இரண்டு"
+      ]
+    },
+    {
+      "id": "ta-a0-04-10",
+      "native": "மொத்தம் எவ்வளவு ஆச்சு?",
+      "roman": "motham evvalavu aachu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "motham evlo achu"
+      ]
+    },
+    {
+      "id": "ta-a0-04-11",
+      "native": "வேற ஏதாவது?",
+      "roman": "vera edhaavadhu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vera ethavathu"
+      ]
+    },
+    {
+      "id": "ta-a0-04-12",
+      "native": "அவ்வளவுதான்",
+      "roman": "avvalavudhaan",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "avlodhan",
+        "avlothan"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-04-02"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-04-03"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-04-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-04-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-04-07"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-04-11"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-04-07",
+      "wrong": [
+        "ta-a0-04-08",
+        "ta-a0-04-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-04-11",
+      "wrong": [
+        "ta-a0-04-10",
+        "ta-a0-04-12"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-04-01"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-04-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-04-08"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-04-09"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-04-10"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-04-01",
+      "extra": [
+        "அவ்வளவுதான்"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-04-01",
+      "mistakes": [
+        {
+          "answer": "oru tea kodu",
+          "note": "polite"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-04-01",
+      "swaps": [
+        {
+          "cue": "ta-a0-04-03",
+          "answer": "ta-a0-04-04"
+        },
+        {
+          "cue": "ta-a0-04-09",
+          "answer": "ta-a0-04-02"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-04-05",
+          "replies": [
+            {
+              "line": "ta-a0-04-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-04-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-04-08",
+              "next": null,
+              "ok": false,
+              "note": "order_first"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-04-11",
+          "replies": [
+            {
+              "line": "ta-a0-04-07",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-04-12",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-03-06",
+          "replies": [
+            {
+              "line": "ta-a0-03-11",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-09",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-01-04",
+          "replies": [
+            {
+              "line": "ta-a0-04-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

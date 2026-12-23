@@ -1,0 +1,83 @@
+{
+  "id": "ta-a0-08",
+  "title": "What time is it?",
+  "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "notes": {
+    "rp_goal": "Say sorry for being late and fix the next meeting.",
+    "not_time": "She asked how you are, not the time."
+  },
+  "lines": [
+    {
+      "id": "ta-a0-08-01",
+      "pron": "MA-ni EN-na?",
+      "meaning": "What time is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-02",
+      "pron": "AN-ju MA-ni",
+      "meaning": "It is five o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-03",
+      "pron": "IN-nik-ku",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-04",
+      "pron": "NAA-laik-ku",
+      "meaning": "Tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-05",
+      "pron": "IN-nik-ku thin-gat-ki-zha-mai",
+      "meaning": "Today is Monday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-06",
+      "pron": "NAA-laik-ku paar-ka-LAAM",
+      "meaning": "See you tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-07",
+      "pron": "KAA-lai-la",
+      "meaning": "Morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-08",
+      "pron": "SAA-yan-gaa-lam",
+      "meaning": "Evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-09",
+      "pron": "IN-nik-ku SAA-yan-gaa-lam VAAN-ga",
+      "meaning": "Please come this evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-10",
+      "pron": "MAN-nik-ka-num, LATE AA-yi-du-chu",
+      "meaning": "Sorry, I am late",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-11",
+      "pron": "REN-du MA-ni",
+      "meaning": "It is two o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-12",
+      "pron": "KA-ri (soft r)",
+      "meaning": "Charcoal",
+      "status": "ai_draft"
+    }
+  ]
+}

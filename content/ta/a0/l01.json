@@ -1,0 +1,342 @@
+{
+  "id": "ta-a0-01",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ta-a0-01-01",
+      "native": "வணக்கம்",
+      "roman": "vanakkam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vanakam"
+      ]
+    },
+    {
+      "id": "ta-a0-01-02",
+      "native": "எப்படி இருக்கீங்க?",
+      "roman": "eppadi irukkeenga?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "eppadi irukinga",
+        "eppadi irukkinga",
+        "epdi irukinga",
+        "எப்படி இருக்கிறீர்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-03",
+      "native": "நான் நல்லா இருக்கேன்",
+      "roman": "naan nallaa irukken",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nan nalla iruken",
+        "நான் நன்றாக இருக்கிறேன்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-04",
+      "native": "நன்றி",
+      "roman": "nandri",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanri"
+      ]
+    },
+    {
+      "id": "ta-a0-01-05",
+      "native": "ஆமா",
+      "roman": "aamaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aamaam",
+        "ஆமாம்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-06",
+      "native": "இல்ல",
+      "roman": "illa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "illai",
+        "இல்லை"
+      ]
+    },
+    {
+      "id": "ta-a0-01-07",
+      "native": "மறுபடியும் சொல்லுங்க",
+      "roman": "marubadiyum sollunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "marupadiyum sollunga",
+        "thirumba sollunga",
+        "மறுபடியும் சொல்லுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-08",
+      "native": "மெதுவா சொல்லுங்க",
+      "roman": "medhuvaa sollunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "methuva sollunga",
+        "மெதுவா பேசுங்க",
+        "மெதுவாகச் சொல்லுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-09",
+      "native": "எனக்குப் புரியல",
+      "roman": "enakku puriyala",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enaku puriyala",
+        "puriyala",
+        "புரியல",
+        "எனக்குப் புரியவில்லை"
+      ]
+    },
+    {
+      "id": "ta-a0-01-10",
+      "native": "சரி, நல்லது",
+      "roman": "sari, nalladhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sari nallathu"
+      ]
+    },
+    {
+      "id": "ta-a0-01-11",
+      "native": "அப்புறம் பார்க்கலாம்",
+      "roman": "appuram paarkkalaam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "appuram pakkalam",
+        "அப்புறம் பார்ப்போம்"
+      ]
+    },
+    {
+      "id": "ta-a0-01-12",
+      "native": "மெதுவா",
+      "roman": "medhuvaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "methuva",
+        "மெதுவாக"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-01-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-01-03",
+      "wrong": [
+        "ta-a0-01-04",
+        "ta-a0-01-06"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-01-04",
+      "wrong": [
+        "ta-a0-01-01",
+        "ta-a0-01-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a0-01-09",
+      "wrong": [
+        "ta-a0-01-07",
+        "ta-a0-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-01-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-01-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-01-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-01-10"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-01-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "ta-a0-01-12"
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a0-01-07",
+      "extra": [
+        "மெதுவா"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a0-01-07",
+      "mistakes": [
+        {
+          "answer": "marubadiyum sollu",
+          "note": "polite"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a0-01-07",
+      "swaps": [
+        {
+          "cue": "ta-a0-01-12",
+          "answer": "ta-a0-01-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-01-01",
+          "replies": [
+            {
+              "line": "ta-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "bye_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-01-02",
+          "replies": [
+            {
+              "line": "ta-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-09",
+              "next": "n2slow",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n2slow",
+          "npc": "ta-a0-01-02",
+          "replies": [
+            {
+              "line": "ta-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-01-10",
+          "replies": [
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

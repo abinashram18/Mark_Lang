@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-07",
+  "title": "This is my mother",
+  "story": "Riya's aunt Vimla asks about everyone: your mother, your father, your brothers, your salary. You only need to answer the first three.",
+  "notes": {
+    "rp_goal": "Vimla aunty is looking at your family photo. Answer her.",
+    "who_asked": "She asked \"who is that?\". Say who it is.",
+    "changed_subject": "Nice escape! You dodged the job question."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-07-01",
+      "pron": "I-thu EN-de am-ma-YAA-nu",
+      "meaning": "This is my mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-02",
+      "pron": "I-thu EN-de ach-cha-NAA-nu",
+      "meaning": "This is my father",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-03",
+      "pron": "CHEYT-tan",
+      "meaning": "Elder brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-04",
+      "pron": "CHEY-chi",
+      "meaning": "Elder sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-05",
+      "pron": "A-thu aa-RAA-nu?",
+      "meaning": "Who is that?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-06",
+      "pron": "A-thu EN-de cheyt-ta-NAA-nu",
+      "meaning": "That is my brother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-07",
+      "pron": "A-thu EN-de chey-chi-YAA-nu",
+      "meaning": "That is my sister",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-08",
+      "pron": "nin-NGAL EN-thu jo-li-YAA-nu chey-yun-na-thu?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-09",
+      "pron": "JO-li",
+      "meaning": "Work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-10",
+      "pron": "VEE-du",
+      "meaning": "House",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-11",
+      "pron": "SAA-ra-mil-la",
+      "meaning": "No problem",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-07-12",
+      "pron": "EN-de ku-dum-bam va-lu-THAA-nu",
+      "meaning": "My family is big",
+      "status": "ai_draft"
+    }
+  ]
+}

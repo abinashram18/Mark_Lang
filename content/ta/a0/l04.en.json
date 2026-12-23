@@ -1,0 +1,84 @@
+{
+  "id": "ta-a0-04",
+  "title": "One tea, please",
+  "story": "Selvam anna's tea stall. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Selvam anna.",
+    "order_first": "You have not had anything yet! Order first.",
+    "polite": "\"kodu\" is for friends. At a stall, \"kodunga\" is polite."
+  },
+  "lines": [
+    {
+      "id": "ta-a0-04-01",
+      "pron": "O-ru TEE ko-DUN-ga",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-02",
+      "pron": "REN-du TEE ko-DUN-ga",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-03",
+      "pron": "KAA-pi",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-04",
+      "pron": "O-ru KAA-pi ko-DUN-ga",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-05",
+      "pron": "un-ga-LUK-ku EN-na VEY-num?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-06",
+      "pron": "THAN-ni ko-DUN-ga",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-07",
+      "pron": "SAK-ka-rai KAM-mi-yaa",
+      "meaning": "Less sugar, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-08",
+      "pron": "ROM-ba NAL-laa i-RUK-ku!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-09",
+      "pron": "REN-du",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-10",
+      "pron": "MOT-tham ev-va-LA-vu AA-chu?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-11",
+      "pron": "VEY-ra ey-DHAA-va-dhu?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-04-12",
+      "pron": "av-va-LA-vu-dhaan",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

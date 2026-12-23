@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-06-01",
+      "pron": "STAY-shan e-vi-de-YAA-nu?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-02",
+      "pron": "NEY-re po-KOO",
+      "meaning": "Please go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-03",
+      "pron": "I-dath-thot-tu thi-ri-YOO",
+      "meaning": "Please turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-04",
+      "pron": "VA-lath-thot-tu thi-ri-YOO",
+      "meaning": "Please turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-05",
+      "pron": "ETH-ra DOO-ra-mun-du?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-06",
+      "pron": "A-duth-thu than-ne-YAA-nu",
+      "meaning": "It is very close",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-07",
+      "pron": "CHAN-tha e-vi-de-YAA-nu?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-08",
+      "pron": "e-nik-ku VA-zhi a-ri-YIL-la",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-09",
+      "pron": "O-ru NI-mi-sham nil-KKOO",
+      "meaning": "Please wait a minute",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-10",
+      "pron": "PAL-lu",
+      "meaning": "Tooth",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-11",
+      "pron": "PAAL",
+      "meaning": "Milk",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-06-12",
+      "pron": "OAT-to e-vi-de-YAA-nu?",
+      "meaning": "Where is the auto?",
+      "status": "ai_draft"
+    }
+  ]
+}

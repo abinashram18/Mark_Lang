@@ -51,7 +51,7 @@ describe('home', () => {
     fireEvent.change(iSpeak(), { target: { value: 'en' } })
     await waitFor(() => expect([...learning().options].map((o) => o.value)).toContain('ta'))
     fireEvent.change(learning(), { target: { value: 'ta' } })
-    await screen.findByText(t('en', 'coming_soon_lang'))
+    await waitFor(() => expect(learning().value).toBe('ta'))
     fireEvent.change(iSpeak(), { target: { value: 'ta' } })
     await waitFor(() => expect(learning().value).toBe('hi'))
     expect((await deps.store.getSettings()).target).toBe('hi')

@@ -3,11 +3,11 @@ import { AnswerBox } from './AnswerBox.tsx'
 import type { ExerciseProps } from './types.ts'
 
 export function TypeAnswer({ step, lesson, onDone }: ExerciseProps<'type'>) {
-  const { tr } = useApp()
+  const { tr, settings } = useApp()
   const line = lesson.line(step.line)
   return (
     <>
-      <h2>{tr('type_this')}</h2>
+      <h2>{tr(settings.target === 'en' ? 'type_this_en' : 'type_this', { lang: tr(`lang_${settings.target}`) })}</h2>
       <p class="card">{line.meaning}</p>
       <AnswerBox
         line={line}

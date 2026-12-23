@@ -194,6 +194,21 @@ describe('LineCard', () => {
     expect(await screen.findByText(ta('pron_key'))).toBeTruthy()
   })
 
+  it('does not print an English line twice', async () => {
+    const same: Deps['courses'] = (lang, base) => {
+      const course = fixtureCourses(1, listens(1))(lang, base)
+      if (course) {
+        const line = course.line
+        const english = (id: string) => ({ ...line(id), native: 'Good morning', roman: 'Good morning' })
+        course.line = english
+        course.lessons[0].line = english
+      }
+      return course
+    }
+    await openLesson(listens(1), { courses: same })
+    expect(await screen.findAllByText('Good morning')).toHaveLength(1)
+  })
+
   it('has nothing to explain when there are no marks', async () => {
     await openLesson(listens(1), { courses: withPron('நமஸ்தே') })
     await screen.findByText('நமஸ்தே')

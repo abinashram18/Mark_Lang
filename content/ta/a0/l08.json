@@ -1,0 +1,305 @@
+{
+  "id": "ta-a0-08",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ta-a0-08-01",
+      "native": "மணி என்ன?",
+      "roman": "mani enna?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "time enna"
+      ]
+    },
+    {
+      "id": "ta-a0-08-02",
+      "native": "அஞ்சு மணி",
+      "roman": "anju mani",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ஐந்து மணி"
+      ]
+    },
+    {
+      "id": "ta-a0-08-03",
+      "native": "இன்னிக்கு",
+      "roman": "innikku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "indru",
+        "இன்று"
+      ]
+    },
+    {
+      "id": "ta-a0-08-04",
+      "native": "நாளைக்கு",
+      "roman": "naalaikku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naalai",
+        "நாளை"
+      ]
+    },
+    {
+      "id": "ta-a0-08-05",
+      "native": "இன்னிக்குத் திங்கட்கிழமை",
+      "roman": "innikku thingatkizhamai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "innikku monday",
+        "இன்று திங்கட்கிழமை"
+      ]
+    },
+    {
+      "id": "ta-a0-08-06",
+      "native": "நாளைக்குப் பார்க்கலாம்",
+      "roman": "naalaikku paarkkalaam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nalaiku pakkalam"
+      ]
+    },
+    {
+      "id": "ta-a0-08-07",
+      "native": "காலைல",
+      "roman": "kaalaila",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kaalai",
+        "காலை"
+      ]
+    },
+    {
+      "id": "ta-a0-08-08",
+      "native": "சாயங்காலம்",
+      "roman": "saayangaalam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "maalai",
+        "மாலை"
+      ]
+    },
+    {
+      "id": "ta-a0-08-09",
+      "native": "இன்னிக்கு சாயங்காலம் வாங்க",
+      "roman": "innikku saayangaalam vaanga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-08-10",
+      "native": "மன்னிக்கணும், லேட் ஆயிடுச்சு",
+      "roman": "mannikkanum, late aayiduchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sorry late ayiduchu"
+      ]
+    },
+    {
+      "id": "ta-a0-08-11",
+      "native": "ரெண்டு மணி",
+      "roman": "rendu mani",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "இரண்டு மணி"
+      ]
+    },
+    {
+      "id": "ta-a0-08-12",
+      "native": "கரி",
+      "roman": "kari",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-08-03",
+      "wrong": [
+        "ta-a0-08-04",
+        "ta-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-08-08",
+      "wrong": [
+        "ta-a0-08-07",
+        "ta-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ta-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a0-08-09",
+      "extra": [
+        "கரி"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-08-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ta-a0-08-02",
+      "swaps": [
+        {
+          "cue": "ta-a0-04-09",
+          "answer": "ta-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-01-02",
+          "replies": [
+            {
+              "line": "ta-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-01-10",
+          "replies": [
+            {
+              "line": "ta-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-08-02",
+          "replies": [
+            {
+              "line": "ta-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-01-10",
+          "replies": [
+            {
+              "line": "ta-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

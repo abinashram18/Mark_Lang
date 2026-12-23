@@ -1,0 +1,322 @@
+{
+  "id": "en-a0-05",
+  "lang": "en",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "en-a0-05-01",
+      "native": "Auto!",
+      "roman": "Auto!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-02",
+      "native": "Where do you want to go?",
+      "roman": "Where do you want to go?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-03",
+      "native": "Please go to the station",
+      "roman": "Please go to the station",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-04",
+      "native": "Please go to the market",
+      "roman": "Please go to the market",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-05",
+      "native": "Market",
+      "roman": "Market",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-06",
+      "native": "How much will it cost?",
+      "roman": "How much will it cost?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-05-07",
+      "native": "A hundred rupees",
+      "roman": "A hundred rupees",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "one hundred rupees",
+        "100 rupees"
+      ]
+    },
+    {
+      "id": "en-a0-05-08",
+      "native": "Please go by the meter",
+      "roman": "Please go by the meter",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "please use the meter"
+      ]
+    },
+    {
+      "id": "en-a0-05-09",
+      "native": "Please stop here",
+      "roman": "Please stop here",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "stop here please"
+      ]
+    },
+    {
+      "id": "en-a0-05-10",
+      "native": "Please hurry up",
+      "roman": "Please hurry up",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "please hurry"
+      ]
+    },
+    {
+      "id": "en-a0-05-11",
+      "native": "We have arrived!",
+      "roman": "We have arrived!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "we've arrived"
+      ]
+    },
+    {
+      "id": "en-a0-05-12",
+      "native": "My name is Anu and I am from Chennai",
+      "roman": "My name is Anu and I am from Chennai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "my name is Anu and I'm from Chennai"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a0-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a0-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a0-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a0-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a0-05-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a0-05-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "en-a0-05-06",
+      "wrong": [
+        "en-a0-05-02",
+        "en-a0-05-09"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "en-a0-05-09",
+      "wrong": [
+        "en-a0-05-10",
+        "en-a0-05-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "en-a0-05-05"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "en-a0-05-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a0-05-08"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a0-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a0-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a0-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a0-05-08",
+      "extra": [
+        "My"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "en-a0-05-09",
+      "mistakes": [
+        {
+          "answer": "please stop hear",
+          "note": "hear"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "en-a0-05-03",
+      "swaps": [
+        {
+          "cue": "en-a0-05-05",
+          "answer": "en-a0-05-04"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a0-05-02",
+          "replies": [
+            {
+              "line": "en-a0-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-05-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "not_moving"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a0-05-07",
+          "replies": [
+            {
+              "line": "en-a0-05-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-03-11",
+              "next": "n3",
+              "ok": true,
+              "note": "no_bargain"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a0-01-10",
+          "replies": [
+            {
+              "line": "en-a0-05-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "en-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "just_started"
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "en-a0-05-11",
+          "replies": [
+            {
+              "line": "en-a0-05-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "intro",
+      "seconds": 30,
+      "checklist": [
+        "c_hello",
+        "c_name",
+        "c_city"
+      ],
+      "models": [
+        "en-a0-01-01",
+        "en-a0-05-12",
+        "en-a0-02-05"
+      ]
+    }
+  ]
+}

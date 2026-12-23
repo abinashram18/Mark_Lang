@@ -1,0 +1,84 @@
+{
+  "id": "ta-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a sari from the market. Kumar anna offers a special price, only for you. He says that to everyone.",
+  "notes": {
+    "rp_goal": "Bargain with Kumar anna and buy a sari.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Kumar anna will close early today."
+  },
+  "lines": [
+    {
+      "id": "ta-a0-09-01",
+      "pron": "e-NAK-ku I-dhu VEY-num",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-02",
+      "pron": "VEY-ra ON-nu KAAT-tun-ga",
+      "meaning": "Please show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-03",
+      "pron": "ka-DAI-si VI-lai EN-na?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-04",
+      "pron": "naan VAAN-ga MAAT-ten",
+      "meaning": "I will not buy it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-05",
+      "pron": "PA-zham",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-06",
+      "pron": "PU-li (light l)",
+      "meaning": "Tiger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-07",
+      "pron": "PU-Li (curled L)",
+      "meaning": "Tamarind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-08",
+      "pron": "MA-lai",
+      "meaning": "Hill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-09",
+      "pron": "MA-zhai",
+      "meaning": "Rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-10",
+      "pron": "si-VAP-pu KA-lar KAAT-tun-ga",
+      "meaning": "Please show me the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-11",
+      "pron": "PAI-la POT-tu ko-DUN-ga",
+      "meaning": "Please put it in a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-09-12",
+      "pron": "e-NAK-ku PA-zham VEY-num",
+      "meaning": "I want fruit",
+      "status": "ai_draft"
+    }
+  ]
+}

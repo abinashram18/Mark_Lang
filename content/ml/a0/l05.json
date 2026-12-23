@@ -1,0 +1,332 @@
+{
+  "id": "ml-a0-05",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ml-a0-05-01",
+      "native": "ഓട്ടോ!",
+      "roman": "auto!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "auto"
+      ]
+    },
+    {
+      "id": "ml-a0-05-02",
+      "native": "എവിടെ പോകണം?",
+      "roman": "evide pokanam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-05-03",
+      "native": "സ്റ്റേഷനിലേക്ക് പോകൂ",
+      "roman": "station-ilekku pokoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "stationilekku poku",
+        "station pokanam"
+      ]
+    },
+    {
+      "id": "ml-a0-05-04",
+      "native": "ചന്തയിലേക്ക് പോകൂ",
+      "roman": "chanthayilekku pokoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "chanthayilekku poku"
+      ]
+    },
+    {
+      "id": "ml-a0-05-05",
+      "native": "ചന്ത",
+      "roman": "chantha",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "market"
+      ]
+    },
+    {
+      "id": "ml-a0-05-06",
+      "native": "എത്ര ആകും?",
+      "roman": "ethra aakum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ethrayakum"
+      ]
+    },
+    {
+      "id": "ml-a0-05-07",
+      "native": "നൂറ് രൂപ",
+      "roman": "nooru roopa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-05-08",
+      "native": "മീറ്റർ ഇട്ട് പോകൂ",
+      "roman": "meter ittu pokoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "meter ittu poku"
+      ]
+    },
+    {
+      "id": "ml-a0-05-09",
+      "native": "ഇവിടെ നിർത്തൂ",
+      "roman": "ivide nirthoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ivide nirthu",
+        "ivide nirthamo"
+      ]
+    },
+    {
+      "id": "ml-a0-05-10",
+      "native": "വേഗം പോകൂ",
+      "roman": "vegam pokoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vegam poku"
+      ]
+    },
+    {
+      "id": "ml-a0-05-11",
+      "native": "നമ്മൾ എത്തി!",
+      "roman": "nammal ethi!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ethi"
+      ]
+    },
+    {
+      "id": "ml-a0-05-12",
+      "native": "എന്റെ പേര് അനു, ഞാൻ ചെന്നൈയിൽ നിന്നാണ്",
+      "roman": "ente peru Anu, njaan chennaiyil ninnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-05-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-05-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-05-06",
+      "wrong": [
+        "ml-a0-05-02",
+        "ml-a0-05-09"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-05-09",
+      "wrong": [
+        "ml-a0-05-10",
+        "ml-a0-05-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ml-a0-05-05"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-05-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-05-08"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a0-05-08",
+      "extra": [
+        "എന്റെ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ml-a0-05-09",
+      "mistakes": [
+        {
+          "answer": "ivide nirthu da",
+          "note": "polite"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ml-a0-05-03",
+      "swaps": [
+        {
+          "cue": "ml-a0-05-05",
+          "answer": "ml-a0-05-04"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-05-02",
+          "replies": [
+            {
+              "line": "ml-a0-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-05-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "not_moving"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-05-07",
+          "replies": [
+            {
+              "line": "ml-a0-05-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-11",
+              "next": "n3",
+              "ok": true,
+              "note": "no_bargain"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-01-10",
+          "replies": [
+            {
+              "line": "ml-a0-05-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-05-09",
+              "next": null,
+              "ok": false,
+              "note": "just_started"
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ml-a0-05-11",
+          "replies": [
+            {
+              "line": "ml-a0-05-09",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "talk",
+      "prompt": "intro",
+      "seconds": 30,
+      "checklist": [
+        "c_hello",
+        "c_name",
+        "c_city"
+      ],
+      "models": [
+        "ml-a0-01-01",
+        "ml-a0-05-12",
+        "ml-a0-02-05"
+      ]
+    }
+  ]
+}

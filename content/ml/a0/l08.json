@@ -1,0 +1,279 @@
+{
+  "id": "ml-a0-08",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "ml-a0-08-01",
+      "native": "സമയം എത്രയായി?",
+      "roman": "samayam ethrayaayi?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "time ethrayayi"
+      ]
+    },
+    {
+      "id": "ml-a0-08-02",
+      "native": "അഞ്ച് മണിയായി",
+      "roman": "anchu maniyaayi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-03",
+      "native": "ഇന്ന്",
+      "roman": "innu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-04",
+      "native": "നാളെ",
+      "roman": "naale",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-05",
+      "native": "ഇന്ന് തിങ്കളാഴ്ചയാണ്",
+      "roman": "innu thinkalaazhchayaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-06",
+      "native": "നാളെ കാണാം",
+      "roman": "naale kaanaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-07",
+      "native": "രാവിലെ",
+      "roman": "raavile",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-08",
+      "native": "വൈകുന്നേരം",
+      "roman": "vaikunneram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-09",
+      "native": "ഇന്ന് വൈകുന്നേരം വരൂ",
+      "roman": "innu vaikunneram varoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "innu vaikunneram varu"
+      ]
+    },
+    {
+      "id": "ml-a0-08-10",
+      "native": "ക്ഷമിക്കണം, വൈകിപ്പോയി",
+      "roman": "kshamikkanam, vaikippoyi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sorry vaiki"
+      ]
+    },
+    {
+      "id": "ml-a0-08-11",
+      "native": "രണ്ട് മണിയായി",
+      "roman": "randu maniyaayi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-08-12",
+      "native": "പനി",
+      "roman": "pani",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-08-08"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-08-03",
+      "wrong": [
+        "ml-a0-08-04",
+        "ml-a0-08-07"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-08-08",
+      "wrong": [
+        "ml-a0-08-07",
+        "ml-a0-08-03"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "ml-a0-08-06"
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-08-07"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a0-08-09",
+      "extra": [
+        "പനി"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ml-a0-08-06",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "drill",
+      "model": "ml-a0-08-02",
+      "swaps": [
+        {
+          "cue": "ml-a0-04-09",
+          "answer": "ml-a0-08-11"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-01-02",
+          "replies": [
+            {
+              "line": "ml-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-01-10",
+          "replies": [
+            {
+              "line": "ml-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-08-02",
+          "replies": [
+            {
+              "line": "ml-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ml-a0-01-10",
+          "replies": [
+            {
+              "line": "ml-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

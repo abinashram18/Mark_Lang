@@ -9,16 +9,24 @@ Mozhi is a playful speaking coach. You listen, you speak, and you play.
 
 ## What works now
 
-- Hindi, level A0: 10 lessons, with Tamil or English explanations.
+- Four languages at level A0, with 10 lessons each:
+
+  | You learn | Explained in |
+  |---|---|
+  | Hindi | Tamil or English |
+  | English | Tamil |
+  | Tamil | English |
+  | Malayalam | Tamil or English |
+
 - Listen and repeat, choose the meaning, build a sentence, type the answer,
   change one word, short role-plays and a self-introduction.
 - Two games: Echo Beat and Sound Twins.
 - Review of old lines, a mistake journal, a level test, backup and a daily reminder.
 
-Other languages show "Coming soon". The AI speaking test is visible but switched off.
+Telugu, Kannada, German and French show "Coming soon". The AI speaking test is visible but switched off.
 
-**The Hindi lessons are not checked by a Hindi speaker yet.** The app shows
-"Not verified" on each line. Ask a friend who speaks Hindi to check them.
+**No native speaker has checked these lessons yet.** The app shows "Not
+verified" on each line. Ask a friend who speaks the language to check them.
 
 ## Run it on Windows
 
@@ -89,9 +97,9 @@ your recordings, because those stay on your phone.
 
 1. Open your `.pages.dev` address in Chrome on the phone.
 2. Open the Chrome menu (three dots) and tap **Add to Home screen** or **Install app**.
-3. Install a **Hindi voice**, so the app can speak:
+3. Install a **voice for the language you learn**, so the app can speak:
    - Android: Settings, search for "Text-to-speech", tap the gear next to the
-     Google engine, then "Install voice data" and choose Hindi.
+     Google engine, then "Install voice data" and choose the language.
    - Windows: Settings, Time & language, Speech, Add voices.
 4. When the app asks for the microphone, tap **Allow**. You can still finish
    lessons without it.
@@ -111,7 +119,7 @@ These need a real phone. The automated tests cannot prove them.
 
 - [ ] The app installs from Chrome.
 - [ ] It opens with mobile data and Wi-Fi off.
-- [ ] The Hindi voice speaks.
+- [ ] The voice of each language you learn speaks.
 - [ ] Recording your voice and playing it back works.
 - [ ] "Share" on a recording opens your apps.
 - [ ] The "Add to calendar" file creates a daily reminder.
@@ -125,7 +133,8 @@ These need a real phone. The automated tests cannot prove them.
 | `npm run build` | Checks everything and builds the app into `dist` |
 | `npm run e2e` | Tests the built app in a real browser. Run `npx playwright install chromium` once first. |
 
-Lessons are in `content/hi/`. Each lesson has one Hindi file (`l01.json`), one
-Tamil file (`l01.ta.json`) and one English file (`l01.en.json`).
+Lessons are in `content/`, one folder per language: `hi`, `en`, `ta` and `ml`.
+Each lesson has one file with the sentences to learn (`l01.json`) and one file of
+explanations for each base language (`l01.ta.json`, `l01.en.json`).
 
 The design and the plan are in `docs/superpowers/`.

@@ -1,0 +1,309 @@
+{
+  "id": "ta-a0-03",
+  "lang": "ta",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ta-a0-03-01",
+      "native": "ஒண்ணு, ரெண்டு, மூணு, நாலு, அஞ்சு",
+      "roman": "onnu, rendu, moonu, naalu, anju",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-03-02",
+      "native": "ஆறு, ஏழு, எட்டு, ஒன்பது, பத்து",
+      "roman": "aaru, ezhu, ettu, onbadhu, pathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-03-03",
+      "native": "இது எவ்வளவு?",
+      "roman": "idhu evvalavu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "idhu evlo",
+        "ithu evlo",
+        "இது என்ன விலை"
+      ]
+    },
+    {
+      "id": "ta-a0-03-04",
+      "native": "பத்து ரூபா",
+      "roman": "pathu roobaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pathu rupees",
+        "பத்து ரூபாய்"
+      ]
+    },
+    {
+      "id": "ta-a0-03-05",
+      "native": "இருபது",
+      "roman": "irubadhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "irupathu"
+      ]
+    },
+    {
+      "id": "ta-a0-03-06",
+      "native": "இருபது ரூபா",
+      "roman": "irubadhu roobaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "irupathu rupees",
+        "இருபது ரூபாய்"
+      ]
+    },
+    {
+      "id": "ta-a0-03-07",
+      "native": "ஐம்பது",
+      "roman": "aimbadhu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-03-08",
+      "native": "ஐம்பது ரூபா",
+      "roman": "aimbadhu roobaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aimbathu rupees",
+        "ஐம்பது ரூபாய்"
+      ]
+    },
+    {
+      "id": "ta-a0-03-09",
+      "native": "விலை ரொம்ப அதிகம்!",
+      "roman": "vilai romba adhigam!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vila romba athigam"
+      ]
+    },
+    {
+      "id": "ta-a0-03-10",
+      "native": "கொஞ்சம் குறைச்சுக்கோங்க",
+      "roman": "konjam koraichukkonga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "konjam kuraichikonga",
+        "கொஞ்சம் குறைத்துக்கொள்ளுங்கள்"
+      ]
+    },
+    {
+      "id": "ta-a0-03-11",
+      "native": "சரி",
+      "roman": "sari",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a0-03-12",
+      "native": "இது என்ன?",
+      "roman": "idhu enna?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ithu enna"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a0-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a0-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a0-03-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a0-03-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a0-03-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a0-03-10"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ta-a0-03-04",
+      "wrong": [
+        "ta-a0-03-08",
+        "ta-a0-03-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ta-a0-03-06",
+      "wrong": [
+        "ta-a0-03-04",
+        "ta-a0-03-08"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "tiles",
+      "line": "ta-a0-03-10",
+      "extra": [
+        "இது"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ta-a0-03-03"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a0-03-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a0-03-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a0-03-09"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a0-03-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "ta-a0-03-12"
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ta-a0-03-03",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "choice",
+      "line": "ta-a0-03-09",
+      "wrong": [
+        "ta-a0-03-11",
+        "ta-a0-03-10"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a0-03-04",
+      "swaps": [
+        {
+          "cue": "ta-a0-03-05",
+          "answer": "ta-a0-03-06"
+        },
+        {
+          "cue": "ta-a0-03-07",
+          "answer": "ta-a0-03-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a0-01-01",
+          "replies": [
+            {
+              "line": "ta-a0-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-12",
+              "next": null,
+              "ok": false,
+              "note": "want_price"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a0-03-08",
+          "replies": [
+            {
+              "line": "ta-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a0-03-06",
+          "replies": [
+            {
+              "line": "ta-a0-03-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ta-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ta-a0-03-04",
+          "replies": [
+            {
+              "line": "ta-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

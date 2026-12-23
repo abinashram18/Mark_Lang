@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-03",
+  "title": "How much? Too much!",
+  "story": "Meera chechi sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "notes": {
+    "rp_goal": "Ask Meera chechi the price of a mango and bring it down.",
+    "want_price": "That asks what it is. You want to know the price.",
+    "paid_full": "You paid fifty! Meera chechi is delighted."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-03-01",
+      "pron": "ON-nu, RAN-du, MOON-nu, NAA-lu, AN-chu",
+      "meaning": "One, two, three, four, five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-02",
+      "pron": "AA-ru, EY-zhu, ET-tu, OM-ba-thu, PATH-thu",
+      "meaning": "Six, seven, eight, nine, ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-03",
+      "pron": "I-thi-nu eth-ra-YAA-nu?",
+      "meaning": "How much is this?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-04",
+      "pron": "PATH-thu ROO-pa",
+      "meaning": "Ten rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-05",
+      "pron": "I-ru-pa-thu",
+      "meaning": "Twenty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-06",
+      "pron": "I-ru-pa-thu ROO-pa",
+      "meaning": "Twenty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-07",
+      "pron": "AM-ba-thu",
+      "meaning": "Fifty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-08",
+      "pron": "AM-ba-thu ROO-pa",
+      "meaning": "Fifty rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-09",
+      "pron": "VI-la va-la-re koo-du-tha-LAA-nu!",
+      "meaning": "That is too expensive!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-10",
+      "pron": "ku-RA-chu ku-ray-KKAA-mo?",
+      "meaning": "Please reduce the price a little",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-11",
+      "pron": "SHA-ri",
+      "meaning": "Okay",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-12",
+      "pron": "I-thu en-THAA-nu?",
+      "meaning": "What is this?",
+      "status": "ai_draft"
+    }
+  ]
+}

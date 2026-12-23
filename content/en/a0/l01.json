@@ -1,0 +1,332 @@
+{
+  "id": "en-a0-01",
+  "lang": "en",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "en-a0-01-01",
+      "native": "Hello",
+      "roman": "Hello",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "hi"
+      ]
+    },
+    {
+      "id": "en-a0-01-02",
+      "native": "How are you?",
+      "roman": "How are you?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "how're you"
+      ]
+    },
+    {
+      "id": "en-a0-01-03",
+      "native": "I am fine",
+      "roman": "I am fine",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I'm fine",
+        "I am good",
+        "I'm good"
+      ]
+    },
+    {
+      "id": "en-a0-01-04",
+      "native": "Thank you",
+      "roman": "Thank you",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "thanks"
+      ]
+    },
+    {
+      "id": "en-a0-01-05",
+      "native": "Yes",
+      "roman": "Yes",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "yeah"
+      ]
+    },
+    {
+      "id": "en-a0-01-06",
+      "native": "No",
+      "roman": "No",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a0-01-07",
+      "native": "Please say it again",
+      "roman": "Please say it again",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "please say that again",
+        "can you say it again",
+        "can you repeat that",
+        "please repeat"
+      ]
+    },
+    {
+      "id": "en-a0-01-08",
+      "native": "Please speak slowly",
+      "roman": "Please speak slowly",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "can you speak slowly"
+      ]
+    },
+    {
+      "id": "en-a0-01-09",
+      "native": "I didn't understand",
+      "roman": "I didn't understand",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "I did not understand",
+        "I don't understand",
+        "I do not understand"
+      ]
+    },
+    {
+      "id": "en-a0-01-10",
+      "native": "Okay, good",
+      "roman": "Okay, good",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ok good"
+      ]
+    },
+    {
+      "id": "en-a0-01-11",
+      "native": "See you again",
+      "roman": "See you again",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "see you"
+      ]
+    },
+    {
+      "id": "en-a0-01-12",
+      "native": "Slowly",
+      "roman": "Slowly",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a0-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a0-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a0-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a0-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a0-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a0-01-09"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "en-a0-01-03",
+      "wrong": [
+        "en-a0-01-04",
+        "en-a0-01-06"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "en-a0-01-04",
+      "wrong": [
+        "en-a0-01-01",
+        "en-a0-01-11"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a0-01-09",
+      "wrong": [
+        "en-a0-01-07",
+        "en-a0-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "en-a0-01-06"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a0-01-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a0-01-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a0-01-10"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a0-01-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "en-a0-01-12"
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a0-01-07",
+      "extra": [
+        "Slowly"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a0-01-07",
+      "mistakes": [
+        {
+          "answer": "please tell again",
+          "note": "say"
+        },
+        {
+          "answer": "please say again",
+          "note": "say"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a0-01-07",
+      "swaps": [
+        {
+          "cue": "en-a0-01-12",
+          "answer": "en-a0-01-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a0-01-01",
+          "replies": [
+            {
+              "line": "en-a0-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-11",
+              "next": null,
+              "ok": false,
+              "note": "bye_early"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a0-01-02",
+          "replies": [
+            {
+              "line": "en-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-09",
+              "next": "n2slow",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n2slow",
+          "npc": "en-a0-01-02",
+          "replies": [
+            {
+              "line": "en-a0-01-03",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-06",
+              "next": null,
+              "ok": false,
+              "note": "answer_how"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a0-01-10",
+          "replies": [
+            {
+              "line": "en-a0-01-11",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a0-01-04",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

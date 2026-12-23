@@ -15,7 +15,7 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
           <p>{tr('pron_key')}</p>
         </details>
       )}
-      <p class="roman">{line.roman}</p>
+      {line.roman !== line.native && <p class="roman">{line.roman}</p>}
       {!hideMeaning && <p class="meaning">{line.meaning}</p>}
       <div class="row">
         <button onClick={() => void say(line)}>

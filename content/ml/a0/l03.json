@@ -1,0 +1,291 @@
+{
+  "id": "ml-a0-03",
+  "lang": "ml",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "ml-a0-03-01",
+      "native": "ഒന്ന്, രണ്ട്, മൂന്ന്, നാല്, അഞ്ച്",
+      "roman": "onnu, randu, moonnu, naalu, anchu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-02",
+      "native": "ആറ്, ഏഴ്, എട്ട്, ഒമ്പത്, പത്ത്",
+      "roman": "aaru, ezhu, ettu, ombathu, pathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-03",
+      "native": "ഇതിന് എത്രയാണ്?",
+      "roman": "ithinu ethrayaanu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ithinethra"
+      ]
+    },
+    {
+      "id": "ml-a0-03-04",
+      "native": "പത്ത് രൂപ",
+      "roman": "pathu roopa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-05",
+      "native": "ഇരുപത്",
+      "roman": "irupathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-06",
+      "native": "ഇരുപത് രൂപ",
+      "roman": "irupathu roopa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-07",
+      "native": "അമ്പത്",
+      "roman": "ampathu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-08",
+      "native": "അമ്പത് രൂപ",
+      "roman": "ampathu roopa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-09",
+      "native": "വില വളരെ കൂടുതലാണ്!",
+      "roman": "vila valare kooduthalaanu!",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-03-10",
+      "native": "കുറച്ച് കുറയ്ക്കാമോ?",
+      "roman": "kurachu kuraykkaamo?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kurachu kurakkamo"
+      ]
+    },
+    {
+      "id": "ml-a0-03-11",
+      "native": "ശരി",
+      "roman": "shari",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sari"
+      ]
+    },
+    {
+      "id": "ml-a0-03-12",
+      "native": "ഇത് എന്താണ്?",
+      "roman": "ithu enthaanu?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ithenthanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a0-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a0-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a0-03-04"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a0-03-05"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a0-03-06"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a0-03-10"
+    },
+    {
+      "id": "s7",
+      "type": "choice",
+      "line": "ml-a0-03-04",
+      "wrong": [
+        "ml-a0-03-08",
+        "ml-a0-03-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "choice",
+      "line": "ml-a0-03-06",
+      "wrong": [
+        "ml-a0-03-04",
+        "ml-a0-03-08"
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "tiles",
+      "line": "ml-a0-03-10",
+      "extra": [
+        "ഇത്"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "listen",
+      "line": "ml-a0-03-03"
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a0-03-07"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a0-03-08"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a0-03-09"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a0-03-11"
+    },
+    {
+      "id": "s15",
+      "type": "listen",
+      "line": "ml-a0-03-12"
+    },
+    {
+      "id": "s16",
+      "type": "type",
+      "line": "ml-a0-03-03",
+      "mistakes": []
+    },
+    {
+      "id": "s17",
+      "type": "choice",
+      "line": "ml-a0-03-09",
+      "wrong": [
+        "ml-a0-03-11",
+        "ml-a0-03-10"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a0-03-04",
+      "swaps": [
+        {
+          "cue": "ml-a0-03-05",
+          "answer": "ml-a0-03-06"
+        },
+        {
+          "cue": "ml-a0-03-07",
+          "answer": "ml-a0-03-08"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a0-01-01",
+          "replies": [
+            {
+              "line": "ml-a0-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-12",
+              "next": null,
+              "ok": false,
+              "note": "want_price"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a0-03-08",
+          "replies": [
+            {
+              "line": "ml-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a0-03-06",
+          "replies": [
+            {
+              "line": "ml-a0-03-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "ml-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "ml-a0-03-04",
+          "replies": [
+            {
+              "line": "ml-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ml-a0-04",
+  "title": "One tea, please",
+  "story": "Thomas chettan's tea stall. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Thomas chettan.",
+    "order_first": "You have not had anything yet! Order first.",
+    "polite": "\"thaa\" is for friends. At a stall, \"tharoo\" is polite."
+  },
+  "lines": [
+    {
+      "id": "ml-a0-04-01",
+      "pron": "O-ru CHAA-ya tha-ROO",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-02",
+      "pron": "RAN-du CHAA-ya tha-ROO",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-03",
+      "pron": "KAAP-pi",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-04",
+      "pron": "O-ru KAAP-pi tha-ROO",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-05",
+      "pron": "nin-NGAL-kku en-thaa-nu VEN-da-thu?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-06",
+      "pron": "VEL-lam tha-ROO",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-07",
+      "pron": "PAN-cha-saa-ra ku-RA-chu",
+      "meaning": "Less sugar, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-08",
+      "pron": "VA-la-re nan-naa-yit-TUN-du!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-09",
+      "pron": "RAN-du",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-10",
+      "pron": "AA-ke eth-ra-YAA-yi?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-11",
+      "pron": "VEY-re en-then-ki-lum?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a0-04-12",
+      "pron": "ath-ra-MAATH-ram",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

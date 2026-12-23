@@ -114,7 +114,7 @@ export function Me({ onJournal }: { onJournal(): void }) {
       )}
 
       <details class="card">
-        <summary>{tr('voice_help_title')}</summary>
+        <summary>{tr('voice_help_title', { lang: tr(`lang_${settings.target}`) })}</summary>
         <VoiceHelp />
       </details>
     </>

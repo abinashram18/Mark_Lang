@@ -50,7 +50,8 @@ export const en = {
   mic_unsupported: 'This phone cannot record here. Say it aloud anyway.',
   what_means: 'What does this mean?',
   build_sentence: 'Build this sentence',
-  type_this: 'Type this (Hindi or English letters)',
+  type_this: 'Type this ({lang} or English letters)',
+  type_this_en: 'Type this in English',
   type_here: 'Type here',
   correct: 'Correct!',
   not_quite: 'Not quite',
@@ -137,7 +138,7 @@ export const en = {
   my_recordings: 'My recordings',
   no_recordings: 'No saved recordings yet.',
   share: 'Share',
-  voice_help_title: 'No Hindi voice? How to add one',
+  voice_help_title: 'No {lang} voice? How to add one',
   pron_help: 'What do the small marks mean?',
   pron_key: '² = with a puff of air (க² is like "kh"). ³ = voiced (க³ is like "g"). ⁴ = voiced with air (க⁴ is like "gh"). (≈) = Tamil has no exact sound, so listen and copy.',
 }
