@@ -1,0 +1,91 @@
+{
+  "id": "hi-a0-05",
+  "title": "An auto ride",
+  "story": "A message from Riya: \"Come to the market, NOW.\" The only auto outside belongs to Gappu bhaiya, whose meter has been \"broken\" since 1998.",
+  "ending": "At the market, Riya stands beside a very big suitcase and six relatives. All of them are looking at you… to be continued.",
+  "notes": {
+    "rp_goal": "Take Gappu bhaiya's auto to the market or the station.",
+    "roko": "\"roko\" is for friends. To a driver, say \"rokiye\".",
+    "not_moving": "The auto has not even started! Say where you want to go.",
+    "no_bargain": "You agreed to a hundred rupees. Gappu bhaiya is smiling.",
+    "just_started": "You only just set off! Riya is waiting.",
+    "intro": "Introduce yourself in 30 seconds: hello, your name, your city. Use your own name and city.",
+    "c_hello": "I started with a greeting",
+    "c_name": "I said my name",
+    "c_city": "I said my city"
+  },
+  "lines": [
+    {
+      "id": "hi-a0-05-01",
+      "pron": "AW-to!",
+      "meaning": "Auto!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-02",
+      "pron": "ka-HAAN JAA-naa hai?",
+      "meaning": "Where do you want to go?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-03",
+      "pron": "STAY-shan CHA-li-yay",
+      "meaning": "To the station, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-04",
+      "pron": "baa-ZAAR CHA-li-yay",
+      "meaning": "To the market, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-05",
+      "pron": "baa-ZAAR",
+      "meaning": "Market",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-06",
+      "pron": "KIT-naa la-GAY-gaa?",
+      "meaning": "How much will it cost?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-07",
+      "pron": "sau ru-PA-yay",
+      "meaning": "A hundred rupees",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-08",
+      "pron": "MEE-tar say CHA-li-yay",
+      "meaning": "Please go by the meter",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-09",
+      "pron": "ya-HAAN RO-ki-yay",
+      "meaning": "Please stop here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-10",
+      "pron": "JAL-dee KEE-ji-yay",
+      "meaning": "Please hurry",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-11",
+      "pron": "RI-yaa AAP-kaa in-ta-ZAAR kar ra-HEE hai!",
+      "meaning": "Riya is waiting for you!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-05-12",
+      "pron": "MAY-raa naam A-nu hai, main CHEN-nai say hoon",
+      "meaning": "My name is Anu, I am from Chennai",
+      "status": "ai_draft"
+    }
+  ]
+}

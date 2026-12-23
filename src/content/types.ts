@@ -52,6 +52,8 @@ export interface LessonText {
   id: string
   title: string
   story: string
+  /** Shown when the lesson is done: the cliff-hanger at the end of a unit. */
+  ending?: string
   notes: Record<string, string>
   lines: BaseLine[]
 }
@@ -83,6 +85,7 @@ export interface LoadedLesson {
   level: Level
   title: string
   story: string
+  ending?: string
   steps: Step[]
   notes: Record<string, string>
   lineIds: string[]

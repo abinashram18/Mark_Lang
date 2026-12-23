@@ -94,6 +94,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
         <Kili mood="cheer" badges={badges} />
         <h2>{tr('lesson_done')}</h2>
         <p>{tr('points_earned', { n: earned })}</p>
+        {lesson.ending && <p class="card warn">{lesson.ending}</p>}
         <button class="big" onClick={onExit}>
           {tr(inFlow ? 'continue' : 'back_home')}
         </button>

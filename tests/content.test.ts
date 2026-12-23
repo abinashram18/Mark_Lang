@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { courseOptions, loadCourse, mergeLine } from '../src/content/load.ts'
 import { validateContent } from '../src/content/validate.ts'
+import { checkAnswer } from '../src/core/answer.ts'
 
 /** A small valid content set. Each test breaks one thing in a copy of it. */
 function fixture(): Record<string, any> {
@@ -81,5 +82,55 @@ describe('content checker', () => {
 
   it.each(cases)('reports %s', (_name, change, expected) => {
     expect(errorsAfter(change).join('\n')).toMatch(expected)
+  })
+})
+
+/** How a learner is likely to type Hindi in Roman letters. */
+const typed = (roman: string) =>
+  roman
+    .normalize('NFD')
+    .replace(/([aiu])\u0304?\u0303/g, '$1\u0304n')
+    .replace(/a\u0304/g, 'aa')
+    .replace(/i\u0304/g, 'ee')
+    .replace(/u\u0304/g, 'oo')
+    .replace(/\p{M}/gu, '')
+
+describe('Hindi A0 lessons', () => {
+  const course = loadCourse('hi', 'en')!
+  const count = (lesson: (typeof course.lessons)[number], type: string) => lesson.steps.filter((s) => s.type === type).length
+
+  it('has at least the 5 lessons of unit 1', () => {
+    expect(course.lessons.length).toBeGreaterThanOrEqual(5)
+  })
+
+  it('gives every lesson 8-12 lines and the full exercise mix', () => {
+    for (const lesson of course.lessons) {
+      expect(lesson.lineIds.length, lesson.id).toBeGreaterThanOrEqual(8)
+      expect(lesson.lineIds.length, lesson.id).toBeLessThanOrEqual(12)
+      for (const type of ['listen', 'choice', 'tiles', 'type', 'drill']) {
+        expect(count(lesson, type), `${lesson.id} ${type}`).toBeGreaterThanOrEqual(1)
+      }
+    }
+  })
+
+  it('ends unit 1 with a scene, a self-introduction and a cliff-hanger', () => {
+    const five = course.lessons[4]
+    expect(count(five, 'roleplay')).toBe(1)
+    const talk = five.steps.find((s) => s.type === 'talk')
+    expect(talk).toMatchObject({ seconds: 30 })
+    expect(five.ending).toBeTruthy()
+    expect(loadCourse('hi', 'ta')!.lessons[4].ending).toBeTruthy()
+  })
+
+  it('accepts the usual Roman spellings for every line the learner types', () => {
+    for (const lesson of course.lessons) {
+      const ids = lesson.steps.flatMap((s) =>
+        s.type === 'type' ? [s.line] : s.type === 'drill' ? s.swaps.map((w) => w.answer) : [],
+      )
+      for (const id of ids) {
+        const line = lesson.line(id)
+        expect(checkAnswer(typed(line.roman), line).kind, `${id} ${typed(line.roman)}`).toBe('correct')
+      }
+    }
   })
 })

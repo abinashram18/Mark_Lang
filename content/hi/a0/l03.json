@@ -1,0 +1,274 @@
+{
+  "id": "hi-a0-03",
+  "lang": "hi",
+  "level": "A0",
+  "unit": 1,
+  "lines": [
+    {
+      "id": "hi-a0-03-01",
+      "native": "एक, दो, तीन, चार, पाँच",
+      "roman": "ek, do, tīn, chār, pā̃ch",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ek, do, tīn, chār, pānch"
+      ]
+    },
+    {
+      "id": "hi-a0-03-02",
+      "native": "छह, सात, आठ, नौ, दस",
+      "roman": "chhah, sāt, āṭh, nau, das",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "che saat aath nau das",
+        "chhe saat aath nau das"
+      ]
+    },
+    {
+      "id": "hi-a0-03-03",
+      "native": "कितने का है?",
+      "roman": "kitne kā hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-03-04",
+      "native": "दस रुपये",
+      "roman": "das rupaye",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "das rupay",
+        "das rupees"
+      ]
+    },
+    {
+      "id": "hi-a0-03-05",
+      "native": "बीस",
+      "roman": "bīs",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-03-06",
+      "native": "बीस रुपये",
+      "roman": "bīs rupaye",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bees rupay",
+        "bees rupees"
+      ]
+    },
+    {
+      "id": "hi-a0-03-07",
+      "native": "पचास",
+      "roman": "pachās",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-03-08",
+      "native": "पचास रुपये",
+      "roman": "pachās rupaye",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pachas rupay",
+        "pachas rupees"
+      ]
+    },
+    {
+      "id": "hi-a0-03-09",
+      "native": "बहुत महँगा है!",
+      "roman": "bahut mahãgā hai!",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bahut mehenga hai",
+        "bahut mahnga hai",
+        "bahut mahāngā hai"
+      ]
+    },
+    {
+      "id": "hi-a0-03-10",
+      "native": "थोड़ा कम कीजिए",
+      "roman": "thoṛā kam kījiye",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "thoda kam kijiye"
+      ]
+    },
+    {
+      "id": "hi-a0-03-11",
+      "native": "ठीक है",
+      "roman": "ṭhīk hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-03-12",
+      "native": "यह क्या है?",
+      "roman": "yeh kyā hai?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ye kya hai"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a0-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a0-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a0-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "choice",
+      "line": "hi-a0-03-04",
+      "wrong": [
+        "hi-a0-03-08",
+        "hi-a0-03-12"
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "choice",
+      "line": "hi-a0-03-06",
+      "wrong": [
+        "hi-a0-03-04",
+        "hi-a0-03-08"
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "tiles",
+      "line": "hi-a0-03-10",
+      "extra": [
+        "है"
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "type",
+      "line": "hi-a0-03-03",
+      "mistakes": [
+        {
+          "answer": "kitna ka hai",
+          "note": "kitne"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a0-03-09"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a0-03-09",
+      "wrong": [
+        "hi-a0-03-11",
+        "hi-a0-03-10"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "drill",
+      "model": "hi-a0-03-04",
+      "swaps": [
+        {
+          "cue": "hi-a0-03-05",
+          "answer": "hi-a0-03-06"
+        },
+        {
+          "cue": "hi-a0-03-07",
+          "answer": "hi-a0-03-08"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a0-01-01",
+          "replies": [
+            {
+              "line": "hi-a0-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-03-12",
+              "next": null,
+              "ok": false,
+              "note": "want_price"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a0-03-08",
+          "replies": [
+            {
+              "line": "hi-a0-03-09",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-03-11",
+              "next": null,
+              "ok": true,
+              "note": "paid_full"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a0-03-06",
+          "replies": [
+            {
+              "line": "hi-a0-03-10",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "hi-a0-03-04",
+          "replies": [
+            {
+              "line": "hi-a0-03-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

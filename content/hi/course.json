@@ -1,7 +1,16 @@
 {
   "lang": "hi",
   "ttsTag": "hi-IN",
-  "basesReady": ["ta", "en"],
-  "lessons": ["hi-a0-01"],
+  "basesReady": [
+    "ta",
+    "en"
+  ],
+  "lessons": [
+    "hi-a0-01",
+    "hi-a0-02",
+    "hi-a0-03",
+    "hi-a0-04",
+    "hi-a0-05"
+  ],
   "soundTwins": []
 }

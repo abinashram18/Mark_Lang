@@ -62,6 +62,7 @@ export const lessonTextSchema = z.strictObject({
   id: text,
   title: text,
   story: text,
+  ending: text.optional(),
   notes: z.record(z.string(), text),
   lines: z.array(z.strictObject({ id: text, pron: text, meaning: text, status })),
 })

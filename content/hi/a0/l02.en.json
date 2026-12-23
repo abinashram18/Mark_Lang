@@ -1,0 +1,85 @@
+{
+  "id": "hi-a0-02",
+  "title": "What is your name?",
+  "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "notes": {
+    "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
+    "hai": "With \"my name\" the sentence ends in \"hai\". \"hoon\" goes only with \"I\".",
+    "asked_name": "Kabir asked your name, not your city.",
+    "asked_place": "Kabir asked where you are from, not your name."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-02-01",
+      "pron": "AAP-kaa naam kyaa hai?",
+      "meaning": "What is your name?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-02",
+      "pron": "MAY-raa naam A-nu hai",
+      "meaning": "My name is Anu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-03",
+      "pron": "aap ka-HAAN say hain?",
+      "meaning": "Where are you from?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-04",
+      "pron": "main CHEN-nai say hoon",
+      "meaning": "I am from Chennai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-05",
+      "pron": "AAP-say MIL-kar uch-CHHAA la-GAA",
+      "meaning": "Nice to meet you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-06",
+      "pron": "main ya-HAAN na-YAA hoon",
+      "meaning": "I am new here",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-07",
+      "pron": "DIL-lee",
+      "meaning": "Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-08",
+      "pron": "main DIL-lee say hoon",
+      "meaning": "I am from Delhi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-09",
+      "pron": "MA-du-rai",
+      "meaning": "Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-10",
+      "pron": "main MA-du-rai say hoon",
+      "meaning": "I am from Madurai",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-11",
+      "pron": "kyaa aap TA-mil BOL-tay hain?",
+      "meaning": "Do you speak Tamil?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-02-12",
+      "pron": "haan, THO-ree THO-ree",
+      "meaning": "Yes, a little",
+      "status": "ai_draft"
+    }
+  ]
+}

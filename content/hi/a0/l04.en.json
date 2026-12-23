@@ -1,0 +1,84 @@
+{
+  "id": "hi-a0-04",
+  "title": "One tea, please",
+  "story": "Sharma ji's tea stall. Riya says nobody leaves here without a second cup.",
+  "notes": {
+    "rp_goal": "Buy a tea or a coffee from Sharma ji.",
+    "do_casual": "\"do\" (give) is for friends. At a stall, \"deejiye\" is polite.",
+    "order_first": "You have not had anything yet! Order first."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-04-01",
+      "pron": "ek chaai DEE-ji-yay",
+      "meaning": "One tea, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-02",
+      "pron": "do chaai DEE-ji-yay",
+      "meaning": "Two teas, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-03",
+      "pron": "KAW-fee",
+      "meaning": "Coffee",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-04",
+      "pron": "ek KAW-fee DEE-ji-yay",
+      "meaning": "One coffee, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-05",
+      "pron": "kyaa CHAA-hi-yay?",
+      "meaning": "What would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-06",
+      "pron": "PAA-nee DEE-ji-yay",
+      "meaning": "Water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-07",
+      "pron": "CHEE-nee kam",
+      "meaning": "Less sugar",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-08",
+      "pron": "ba-HUT uch-CHHEE hai!",
+      "meaning": "It is very good!",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-09",
+      "pron": "do",
+      "meaning": "Two",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-10",
+      "pron": "KIT-nay PAI-say HU-ay?",
+      "meaning": "How much is it altogether?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-11",
+      "pron": "aur kuchh?",
+      "meaning": "Anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-04-12",
+      "pron": "bas, IT-naa hee",
+      "meaning": "That is all",
+      "status": "ai_draft"
+    }
+  ]
+}

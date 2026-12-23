@@ -33,6 +33,16 @@ describe('checkAnswer', () => {
     expect(checkAnswer(' ?! ', name).kind).toBe('unknown')
   })
 
+  it('accepts mixed long and short spellings for a Hindi line', () => {
+    const plain = line({ native: 'आपका नाम क्या है?', roman: 'āpkā nām kyā hai?' })
+    expect(checkAnswer('aapka naam kya hai', plain).kind).toBe('correct')
+    expect(checkAnswer('dheere boliye', line({ native: 'धीरे बोलिए', roman: 'dhīre boliye' })).kind).toBe('correct')
+  })
+
+  it('keeps vowel spellings apart for a language written in Latin letters', () => {
+    expect(checkAnswer('ship', line({ native: 'sheep', roman: 'sheep' })).kind).toBe('unknown')
+  })
+
   it('recognises a listed mistake and gives its note', () => {
     const food = line({ native: 'खाना', roman: 'khānā' })
     expect(checkAnswer('kana', food, [{ answer: 'kana', note: 'aspirate' }])).toEqual({ kind: 'mistake', note: 'aspirate' })

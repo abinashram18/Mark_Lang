@@ -43,6 +43,19 @@ describe('lesson player', () => {
     await waitFor(() => expect(stop.getAttribute('data-state')).toBe('current'))
   })
 
+  it('shows the ending of the story when the lesson has one', async () => {
+    const courses = fixtureCourses(1)
+    await openLesson(listens(1), {
+      courses: (lang, base) => {
+        const course = courses(lang, base)
+        if (course) course.lessons[0].ending = 'a knock at the door…'
+        return course
+      },
+    })
+    await press(ta('rate_good'))
+    expect(await screen.findByText('a knock at the door…')).toBeTruthy()
+  })
+
   it('resumes at the same step after closing, with no extra points or cards', async () => {
     const deps = await openLesson(listens(3))
     await press(ta('rate_good'))
