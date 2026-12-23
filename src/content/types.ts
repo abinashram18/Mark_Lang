@@ -1,0 +1,95 @@
+export type TargetLang = 'hi' | 'en' | 'ta' | 'ml' | 'te' | 'kn' | 'de' | 'fr'
+export type BaseLang = 'ta' | 'en'
+export type Level = 'A0' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
+export type Register = 'formal' | 'neutral' | 'casual' | 'slang'
+export type Status = 'ai_draft' | 'verified'
+
+export interface TargetLine {
+  id: string
+  native: string
+  roman: string
+  register: Register
+  status: Status
+  accept?: string[]
+  safety?: 'safe' | 'friends_only' | 'offensive'
+  audio?: string
+}
+
+export interface BaseLine {
+  id: string
+  pron: string
+  meaning: string
+  status: Status
+}
+
+export interface RoleNode {
+  id: string
+  npc: string
+  replies: { line: string; next: string | null; ok: boolean; note?: string }[]
+}
+
+export type Step =
+  | { id: string; type: 'listen'; line: string }
+  | { id: string; type: 'choice'; line: string; wrong: string[] }
+  | { id: string; type: 'tiles'; line: string; extra: string[] }
+  | { id: string; type: 'type'; line: string; mistakes: { answer: string; note: string }[] }
+  | { id: string; type: 'drill'; model: string; swaps: { cue: string; answer: string }[] }
+  | { id: string; type: 'roleplay'; goal: string; start: string; nodes: RoleNode[] }
+  | { id: string; type: 'talk'; prompt: string; seconds: number; checklist: string[]; models: string[] }
+
+export type StepType = Step['type']
+
+export interface Lesson {
+  id: string
+  lang: TargetLang
+  level: Level
+  unit: number
+  lines: TargetLine[]
+  steps: Step[]
+}
+
+export interface LessonText {
+  id: string
+  title: string
+  story: string
+  notes: Record<string, string>
+  lines: BaseLine[]
+}
+
+export interface Course {
+  lang: TargetLang
+  ttsTag: string
+  basesReady: BaseLang[]
+  lessons: string[]
+  soundTwins: [string, string][]
+}
+
+/** A target line joined with its explanation in the base language. */
+export interface Line {
+  id: string
+  native: string
+  roman: string
+  register: string
+  pron: string
+  meaning: string
+  verified: boolean
+  accept: string[]
+  audio?: string
+}
+
+export interface LoadedLesson {
+  id: string
+  unit: number
+  level: Level
+  title: string
+  story: string
+  steps: Step[]
+  notes: Record<string, string>
+  line(id: string): Line
+}
+
+export interface LoadedCourse {
+  course: Course
+  lessons: LoadedLesson[]
+  line(id: string): Line
+}

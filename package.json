@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "npm run check:content && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "check:content": "node scripts/check-content.ts",

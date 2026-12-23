@@ -1,0 +1,155 @@
+import { courseSchema, lessonSchema, lessonTextSchema } from './schema.ts'
+import type { BaseLang, Course, Lesson, LessonText, RoleNode, Step } from './types.ts'
+
+/** Path of a lesson file under content/, for example "hi/a0/l01.json". */
+export function lessonPath(lessonId: string, base?: BaseLang): string {
+  const [lang, level, number] = lessonId.split('-')
+  return `${lang}/${level}/l${number}${base ? `.${base}` : ''}.json`
+}
+
+/** Returns one message per problem. An empty list means the content is good. */
+export function validateContent(files: Record<string, unknown>): string[] {
+  const errors: string[] = []
+
+  function parse<T>(path: string, schema: { safeParse(v: unknown): { success: boolean; data?: unknown; error?: { issues: { path: PropertyKey[]; message: string }[] } } }): T | null {
+    if (!(path in files)) {
+      errors.push(`${path}: file is missing`)
+      return null
+    }
+    const result = schema.safeParse(files[path])
+    if (result.success) return result.data as T
+    for (const issue of result.error!.issues) errors.push(`${path}: ${issue.path.join('.')}: ${issue.message}`)
+    return null
+  }
+
+  for (const coursePath of Object.keys(files).filter((p) => p.endsWith('course.json'))) {
+    const course = parse<Course>(coursePath, courseSchema)
+    if (!course) continue
+
+    const lessons = course.lessons
+      .map((id) => ({ id, lesson: parse<Lesson>(lessonPath(id), lessonSchema) }))
+      .flatMap(({ id, lesson }) => (lesson ? [{ id, lesson }] : []))
+
+    const lines = new Map<string, Lesson['lines'][number]>()
+    for (const { id, lesson } of lessons) {
+      if (lesson.id !== id) errors.push(`${lessonPath(id)}: id is ${lesson.id}, expected ${id}`)
+      for (const line of lesson.lines) {
+        if (lines.has(line.id)) errors.push(`${lessonPath(id)}: repeated id ${line.id}`)
+        if (!line.id.startsWith(`${id}-`)) errors.push(`${lessonPath(id)}: line id ${line.id} must start with ${id}-`)
+        lines.set(line.id, line)
+      }
+      const stepIds = new Set<string>()
+      for (const step of lesson.steps) {
+        if (stepIds.has(step.id)) errors.push(`${lessonPath(id)}: repeated step id ${step.id}`)
+        stepIds.add(step.id)
+      }
+    }
+
+    const texts = new Map<string, LessonText>()
+    for (const base of course.basesReady) {
+      for (const { id, lesson } of lessons) {
+        const path = lessonPath(id, base)
+        const text = parse<LessonText>(path, lessonTextSchema)
+        if (!text) continue
+        texts.set(path, text)
+        const byId = new Map(text.lines.map((l) => [l.id, l]))
+        for (const line of lesson.lines) {
+          const explained = byId.get(line.id)
+          if (!explained) errors.push(`${path}: no explanation for ${line.id}`)
+          else if (base === 'ta' && !/\p{Script=Tamil}/u.test(explained.pron)) {
+            errors.push(`${path}: pronunciation has no Tamil letters: ${line.id}`)
+          } else if (base === 'en' && [...explained.pron.matchAll(/\p{L}/gu)].some(([c]) => !/\p{Script=Latin}/u.test(c))) {
+            errors.push(`${path}: pronunciation must use Latin letters: ${line.id}`)
+          }
+        }
+        for (const step of lesson.steps) {
+          for (const key of noteKeys(step)) {
+            if (!text.notes[key]) errors.push(`${path}: missing note "${key}"`)
+          }
+        }
+      }
+    }
+
+    for (const { id, lesson } of lessons) {
+      const path = lessonPath(id)
+      for (const step of lesson.steps) {
+        for (const lineId of lineIds(step)) {
+          const line = lines.get(lineId)
+          if (!line) errors.push(`${path}: step ${step.id} uses unknown line ${lineId}`)
+          else if (line.safety === 'offensive') errors.push(`${path}: step ${step.id} uses offensive line ${lineId}`)
+        }
+        if (step.type === 'roleplay') checkRolePlay(path, step.id, step.start, step.nodes, errors)
+        if (step.type === 'choice') {
+          for (const base of course.basesReady) {
+            const text = texts.get(lessonPath(id, base))
+            const meaning = (lineId: string) => text?.lines.find((l) => l.id === lineId)?.meaning
+            for (const wrong of step.wrong) {
+              if (meaning(wrong) && meaning(wrong) === meaning(step.line)) {
+                errors.push(`${path}: step ${step.id} has two choices with the same meaning (${base}): ${wrong}`)
+              }
+            }
+          }
+        }
+      }
+    }
+
+    for (const pair of course.soundTwins) {
+      for (const lineId of pair) if (!lines.has(lineId)) errors.push(`${coursePath}: sound pair uses unknown line ${lineId}`)
+    }
+  }
+
+  return errors
+}
+
+function lineIds(step: Step): string[] {
+  switch (step.type) {
+    case 'listen':
+    case 'tiles':
+    case 'type':
+      return [step.line]
+    case 'choice':
+      return [step.line, ...step.wrong]
+    case 'drill':
+      return [step.model, ...step.swaps.flatMap((s) => [s.cue, s.answer])]
+    case 'roleplay':
+      return step.nodes.flatMap((n) => [n.npc, ...n.replies.map((r) => r.line)])
+    case 'talk':
+      return step.models
+  }
+}
+
+function noteKeys(step: Step): string[] {
+  switch (step.type) {
+    case 'type':
+      return step.mistakes.map((m) => m.note)
+    case 'roleplay':
+      return [step.goal, ...step.nodes.flatMap((n) => n.replies.flatMap((r) => (r.note ? [r.note] : [])))]
+    case 'talk':
+      return [step.prompt, ...step.checklist]
+    default:
+      return []
+  }
+}
+
+function checkRolePlay(path: string, stepId: string, start: string, nodes: RoleNode[], errors: string[]) {
+  const byId = new Map(nodes.map((n) => [n.id, n]))
+  if (!byId.has(start)) errors.push(`${path}: step ${stepId} starts at unknown node ${start}`)
+  for (const node of nodes) {
+    for (const reply of node.replies) {
+      if (reply.next !== null && !byId.has(reply.next)) errors.push(`${path}: step ${stepId} goes to unknown node ${reply.next}`)
+    }
+  }
+  // A scene ends when a reply that is ok leads to null. Only ok replies move the scene forward.
+  const seen = new Set<string>()
+  const queue = [start]
+  while (queue.length > 0) {
+    const node = byId.get(queue.pop()!)
+    if (!node || seen.has(node.id)) continue
+    seen.add(node.id)
+    for (const reply of node.replies.filter((r) => r.ok)) {
+      if (reply.next === null) return
+      queue.push(reply.next)
+    }
+  }
+  errors.push(`${path}: role-play never ends: step ${stepId}`)
+}

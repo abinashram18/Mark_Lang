@@ -1,0 +1,85 @@
+{
+  "id": "hi-a0-01",
+  "title": "Hello, and please say it again",
+  "story": "You arrived in Delhi today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "notes": {
+    "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
+    "bolo": "\"bolo\" is for friends. With people you do not know, say \"boliye\".",
+    "bye_early": "That means goodbye. You have only just met!",
+    "answer_how": "Riya asked how you are. Tell her how you are."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-01-01",
+      "pron": "na-MUS-tay",
+      "meaning": "Hello",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-02",
+      "pron": "aap KAI-say hain?",
+      "meaning": "How are you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-03",
+      "pron": "main THEEK hoon",
+      "meaning": "I am fine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-04",
+      "pron": "DHUN-ya-vaad",
+      "meaning": "Thank you",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-05",
+      "pron": "haan",
+      "meaning": "Yes",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-06",
+      "pron": "na-HEEN",
+      "meaning": "No",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-07",
+      "pron": "phir say BO-li-yay",
+      "meaning": "Please say it again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-08",
+      "pron": "DHEE-ray BO-li-yay",
+      "meaning": "Please speak slowly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-09",
+      "pron": "sa-MUJH na-HEEN AA-ya",
+      "meaning": "I did not understand",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-10",
+      "pron": "uch-CHHAA",
+      "meaning": "Okay, good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-11",
+      "pron": "phir mi-LEN-gay",
+      "meaning": "See you again",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-01-12",
+      "pron": "DHEE-ray",
+      "meaning": "slowly",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+import { z } from 'zod'
+
+const status = z.enum(['ai_draft', 'verified'])
+const text = z.string().min(1)
+const lang = z.enum(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])
+const base = z.enum(['ta', 'en'])
+
+const targetLine = z.strictObject({
+  id: text,
+  native: text,
+  roman: text,
+  register: z.enum(['formal', 'neutral', 'casual', 'slang']),
+  status,
+  accept: z.array(text).optional(),
+  safety: z.enum(['safe', 'friends_only', 'offensive']).optional(),
+  audio: text.optional(),
+})
+
+const roleNode = z.strictObject({
+  id: text,
+  npc: text,
+  replies: z.array(z.strictObject({ line: text, next: text.nullable(), ok: z.boolean(), note: text.optional() })).min(1),
+})
+
+const step = z.discriminatedUnion('type', [
+  z.strictObject({ id: text, type: z.literal('listen'), line: text }),
+  z.strictObject({ id: text, type: z.literal('choice'), line: text, wrong: z.array(text).min(1) }),
+  z.strictObject({ id: text, type: z.literal('tiles'), line: text, extra: z.array(text) }),
+  z.strictObject({
+    id: text,
+    type: z.literal('type'),
+    line: text,
+    mistakes: z.array(z.strictObject({ answer: text, note: text })),
+  }),
+  z.strictObject({
+    id: text,
+    type: z.literal('drill'),
+    model: text,
+    swaps: z.array(z.strictObject({ cue: text, answer: text })).min(1),
+  }),
+  z.strictObject({ id: text, type: z.literal('roleplay'), goal: text, start: text, nodes: z.array(roleNode).min(1) }),
+  z.strictObject({
+    id: text,
+    type: z.literal('talk'),
+    prompt: text,
+    seconds: z.number().int().positive(),
+    checklist: z.array(text),
+    models: z.array(text).min(1),
+  }),
+])
+
+export const lessonSchema = z.strictObject({
+  id: text,
+  lang,
+  level: z.enum(['A0', 'A1', 'A2', 'B1', 'B2', 'C1']),
+  unit: z.number().int().positive(),
+  lines: z.array(targetLine).min(1),
+  steps: z.array(step).min(1),
+})
+
+export const lessonTextSchema = z.strictObject({
+  id: text,
+  title: text,
+  story: text,
+  notes: z.record(z.string(), text),
+  lines: z.array(z.strictObject({ id: text, pron: text, meaning: text, status })),
+})
+
+export const courseSchema = z.strictObject({
+  lang,
+  ttsTag: text,
+  basesReady: z.array(base),
+  lessons: z.array(text),
+  soundTwins: z.array(z.tuple([text, text])),
+})
