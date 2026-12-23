@@ -66,6 +66,29 @@ export interface Course {
   soundTwins: [string, string][]
 }
 
+export interface Letter {
+  char: string
+  /** The sound, written for English readers. */
+  en: string
+  /** The sound in Tamil letters. */
+  ta?: string
+  /** What the voice says, when the letter alone is not enough. */
+  say?: string
+}
+
+/** Text written once for each base language. */
+export type Words = Record<BaseLang, string>
+
+export interface ScriptGroup {
+  id: string
+  title: Words
+  letters: Letter[]
+}
+
+export interface Script {
+  groups: ScriptGroup[]
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -96,4 +119,5 @@ export interface LoadedCourse {
   course: Course
   lessons: LoadedLesson[]
   line(id: string): Line
+  script?: Script
 }

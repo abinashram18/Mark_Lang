@@ -83,3 +83,10 @@ summary {
   padding: 12px 8px;
 }
 button[aria-pressed='true'] { background: var(--green); color: #fff; }
+
+.letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
+.letters button { display: flex; flex-direction: column; align-items: center; padding: 8px 4px; }
+.glyph { font-size: 2rem; line-height: 1.5; }
+.big-glyph { display: block; text-align: center; font-size: 5rem; }
+.trace { display: block; width: 100%; max-width: 300px; margin: 0 auto; touch-action: none; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

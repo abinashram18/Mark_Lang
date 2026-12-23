@@ -37,6 +37,7 @@ const data = z.object({
       lang,
       completed: z.array(z.string()),
       testsPassed: z.array(level),
+      scripts: z.array(z.string()).optional(),
       resume: z.object({ lessonId: z.string(), step: z.number().int().nonnegative() }).nullable(),
     }),
   ),

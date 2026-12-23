@@ -1,5 +1,5 @@
-import { courseSchema, lessonSchema, lessonTextSchema } from './schema.ts'
-import type { BaseLang, Course, Lesson, LessonText, RoleNode, Step } from './types.ts'
+import { courseSchema, lessonSchema, lessonTextSchema, scriptSchema } from './schema.ts'
+import type { BaseLang, Course, Lesson, LessonText, RoleNode, Script, Step } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -111,12 +111,34 @@ export function validateContent(files: Record<string, unknown>): string[] {
       }
     }
 
+    const scriptPath = `${course.lang}/script.json`
+    const script = scriptPath in files ? parse<Script>(scriptPath, scriptSchema) : null
+    if (script) checkScript(scriptPath, script, course.basesReady, errors)
+
     for (const pair of course.soundTwins) {
       for (const lineId of pair) if (!lines.has(lineId)) errors.push(`${coursePath}: sound pair uses unknown line ${lineId}`)
     }
   }
 
   return errors
+}
+
+/** A quiz needs sounds that can be told apart. */
+function checkScript(path: string, script: Script, bases: BaseLang[], errors: string[]) {
+  for (const group of script.groups) {
+    for (const base of bases) {
+      const seen = new Set<string>()
+      for (const letter of group.letters) {
+        const sound = letter[base]
+        if (base === 'ta' && !/\p{Script=Tamil}/u.test(sound ?? '')) {
+          errors.push(`${path}: group ${group.id}: ${letter.char} needs its sound in Tamil letters`)
+        }
+        if (!sound) continue
+        if (seen.has(sound)) errors.push(`${path}: group ${group.id}: two letters sound the same (${base}): ${sound}`)
+        seen.add(sound)
+      }
+    }
+  }
 }
 
 function lineIds(step: Step): string[] {

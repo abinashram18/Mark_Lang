@@ -8,6 +8,7 @@ import type { Deps } from './deps.ts'
 import { Exam } from './Exam.tsx'
 import { Home } from './Home.tsx'
 import { Journal } from './Journal.tsx'
+import { Letters } from './Letters.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { Me } from './Me.tsx'
 import { Play } from './Play.tsx'
@@ -15,7 +16,7 @@ import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -110,6 +111,8 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
         ) : view.name === 'me' ? (
           <Me go={go} />
+        ) : view.name === 'letters' ? (
+          <Letters />
         ) : view.name === 'check' ? (
           <Checker />
         ) : view.name === 'exam' ? (

@@ -7,6 +7,7 @@ import type {
   Line,
   LoadedCourse,
   LoadedLesson,
+  Script,
   TargetLang,
   TargetLine,
 } from './types.ts'
@@ -64,7 +65,7 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
     }
   })
 
-  return { course, lessons, line }
+  return { course, lessons, line, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the course has no lessons for this base language yet. */

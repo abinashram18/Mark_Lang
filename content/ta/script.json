@@ -1,0 +1,213 @@
+{
+ "groups": [
+  {
+   "id": "g1",
+   "title": {
+    "ta": "உயிரெழுத்துகள்",
+    "en": "Vowels"
+   },
+   "letters": [
+    {
+     "char": "அ",
+     "en": "a"
+    },
+    {
+     "char": "ஆ",
+     "en": "aa"
+    },
+    {
+     "char": "இ",
+     "en": "i"
+    },
+    {
+     "char": "ஈ",
+     "en": "ee"
+    },
+    {
+     "char": "உ",
+     "en": "u"
+    },
+    {
+     "char": "ஊ",
+     "en": "oo"
+    },
+    {
+     "char": "எ",
+     "en": "e"
+    },
+    {
+     "char": "ஏ",
+     "en": "E"
+    },
+    {
+     "char": "ஐ",
+     "en": "ai"
+    },
+    {
+     "char": "ஒ",
+     "en": "o"
+    },
+    {
+     "char": "ஓ",
+     "en": "O"
+    },
+    {
+     "char": "ஔ",
+     "en": "au"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "title": {
+    "ta": "முதல் ஆறு",
+    "en": "Consonants 1"
+   },
+   "letters": [
+    {
+     "char": "க",
+     "en": "ka"
+    },
+    {
+     "char": "ங",
+     "en": "nga"
+    },
+    {
+     "char": "ச",
+     "en": "cha/sa"
+    },
+    {
+     "char": "ஞ",
+     "en": "nya"
+    },
+    {
+     "char": "ட",
+     "en": "Ta"
+    },
+    {
+     "char": "ண",
+     "en": "Na"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "title": {
+    "ta": "அடுத்த ஆறு",
+    "en": "Consonants 2"
+   },
+   "letters": [
+    {
+     "char": "த",
+     "en": "tha"
+    },
+    {
+     "char": "ந",
+     "en": "na(start)"
+    },
+    {
+     "char": "ப",
+     "en": "pa"
+    },
+    {
+     "char": "ம",
+     "en": "ma"
+    },
+    {
+     "char": "ய",
+     "en": "ya"
+    },
+    {
+     "char": "ர",
+     "en": "ra"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "title": {
+    "ta": "கடைசி ஆறு",
+    "en": "Consonants 3"
+   },
+   "letters": [
+    {
+     "char": "ல",
+     "en": "la"
+    },
+    {
+     "char": "வ",
+     "en": "va"
+    },
+    {
+     "char": "ழ",
+     "en": "zha"
+    },
+    {
+     "char": "ள",
+     "en": "La"
+    },
+    {
+     "char": "ற",
+     "en": "Ra"
+    },
+    {
+     "char": "ன",
+     "en": "na(end)"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "title": {
+    "ta": "உயிர்க் குறிகள்",
+    "en": "Vowel signs"
+   },
+   "letters": [
+    {
+     "char": "கா",
+     "en": "kaa"
+    },
+    {
+     "char": "கி",
+     "en": "ki"
+    },
+    {
+     "char": "கீ",
+     "en": "kee"
+    },
+    {
+     "char": "கு",
+     "en": "ku"
+    },
+    {
+     "char": "கூ",
+     "en": "koo"
+    },
+    {
+     "char": "கெ",
+     "en": "ke"
+    },
+    {
+     "char": "கே",
+     "en": "kE"
+    },
+    {
+     "char": "கை",
+     "en": "kai"
+    },
+    {
+     "char": "கொ",
+     "en": "ko"
+    },
+    {
+     "char": "கோ",
+     "en": "kO"
+    },
+    {
+     "char": "கௌ",
+     "en": "kau"
+    }
+   ]
+  }
+ ]
+}

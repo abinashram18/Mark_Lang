@@ -39,6 +39,8 @@ export interface CourseProgress {
   completed: string[]
   testsPassed: Level[]
   resume: { lessonId: string; step: number } | null
+  /** Letter groups whose quiz was passed. */
+  scripts?: string[]
 }
 
 export interface Mistake {

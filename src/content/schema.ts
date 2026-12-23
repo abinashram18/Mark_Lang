@@ -67,6 +67,20 @@ export const lessonTextSchema = z.strictObject({
   lines: z.array(z.strictObject({ id: text, pron: text, meaning: text, status })),
 })
 
+const words = z.strictObject({ ta: text, en: text })
+
+export const scriptSchema = z.strictObject({
+  groups: z
+    .array(
+      z.strictObject({
+        id: text,
+        title: words,
+        letters: z.array(z.strictObject({ char: text, en: text, ta: text.optional(), say: text.optional() })).min(4),
+      }),
+    )
+    .min(1),
+})
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,
