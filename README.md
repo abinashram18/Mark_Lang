@@ -43,7 +43,25 @@ You need this only to change the app. To just use it, see "Put it on your phone"
 
 6. Open the address it shows (usually <http://localhost:5173>).
 
-## Publish it for free
+## Publish it on GitHub
+
+GitHub Pages puts your app at `https://abinashram18.github.io/Mark_Lang/`.
+
+On the free GitHub plan, the repository (your project folder on GitHub) must
+be **public**. That means anyone can read the code. With GitHub Pro (paid), it
+can stay private. In both cases, anyone with the link can open the app.
+
+1. Free plan only: open the repository, then **Settings → General → Danger Zone
+   → Change visibility → Change to public**.
+2. Open **Settings → Pages**. Under **Source**, choose **GitHub Actions**.
+3. Open the **Actions** tab, choose **Publish to GitHub Pages**, then
+   **Run workflow**.
+4. Wait for the green tick. Then open the address above.
+
+After this, every change to `main` is tested and published by itself.
+
+## Or publish it with Cloudflare
+
 
 We use **Cloudflare Pages**. It puts your app on the internet. The free plan
 allows 500 builds a month, which is far more than you need.
