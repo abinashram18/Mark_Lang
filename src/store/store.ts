@@ -1,0 +1,232 @@
+import type { DefaultSchedulerCard } from 'ts-fsrs'
+import { openDB } from 'idb'
+import type { BaseLang, Level, TargetLang } from '../content/types.ts'
+
+export interface Settings {
+  base: BaseLang
+  target: TargetLang
+  sound: boolean
+  motion: boolean
+  voiceRate: number
+  reminderTime: string
+  diaryConsent: 'unasked' | 'yes' | 'no'
+  lastBackupAt: string | null
+}
+
+export const DEFAULT_SETTINGS: Settings = {
+  base: 'ta',
+  target: 'hi',
+  sound: true,
+  motion: true,
+  voiceRate: 0.9,
+  reminderTime: '19:00',
+  diaryConsent: 'unasked',
+  lastBackupAt: null,
+}
+
+export interface Profile {
+  streak: number
+  lastStudy: string | null
+  restPass: boolean
+  points: number
+  badges: string[]
+}
+
+export const DEFAULT_PROFILE: Profile = { streak: 0, lastStudy: null, restPass: false, points: 0, badges: [] }
+
+export interface CourseProgress {
+  lang: TargetLang
+  completed: string[]
+  testsPassed: Level[]
+  resume: { lessonId: string; step: number } | null
+}
+
+export interface Mistake {
+  lineId: string
+  lang: TargetLang
+  given: string
+  note?: string
+  count: number
+  lastAt: Date
+  disputed: boolean
+}
+
+export interface Recording {
+  id: string
+  lang: TargetLang
+  promptId: string
+  at: Date
+  blob: Blob
+}
+
+export interface StoredCard {
+  id: string
+  lang: TargetLang
+  card: DefaultSchedulerCard
+}
+
+export interface BackupData {
+  settings: Settings
+  profile: Profile
+  courses: CourseProgress[]
+  cards: StoredCard[]
+  mistakes: Mistake[]
+  speaking: Record<string, number>
+}
+
+export interface Store {
+  persistent: boolean
+  getSettings(): Promise<Settings>
+  saveSettings(s: Settings): Promise<void>
+  getProfile(): Promise<Profile>
+  saveProfile(p: Profile): Promise<void>
+  getCourse(lang: TargetLang): Promise<CourseProgress>
+  saveCourse(c: CourseProgress): Promise<void>
+  getCards(lang: TargetLang): Promise<StoredCard[]>
+  putCard(c: StoredCard): Promise<void>
+  getMistakes(lang: TargetLang): Promise<Mistake[]>
+  addMistake(m: Omit<Mistake, 'count'>): Promise<void>
+  getSpeaking(): Promise<Record<string, number>>
+  addSpeaking(date: string, seconds: number): Promise<void>
+  getRecordings(lang: TargetLang): Promise<Recording[]>
+  saveRecording(r: Recording): Promise<void>
+  deleteRecording(id: string): Promise<void>
+  dump(): Promise<BackupData>
+  replace(data: BackupData): Promise<void>
+}
+
+const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings'] as const
+type Table = (typeof TABLES)[number]
+type Row = { table: Table; key: string; value: unknown }
+
+/** The few things the store needs from a database. IndexedDB and memory both provide them. */
+interface Backend {
+  get<T>(table: Table, key: string): Promise<T | undefined>
+  all<T>(table: Table): Promise<T[]>
+  keys(table: Table): Promise<string[]>
+  put(table: Table, key: string, value: unknown): Promise<void>
+  delete(table: Table, key: string): Promise<void>
+  /** Empties the given tables and writes the rows, all or nothing. */
+  replace(tables: Table[], rows: Row[]): Promise<void>
+}
+
+async function idbBackend(name: string): Promise<Backend> {
+  const db = await openDB(name, 1, {
+    upgrade(database) {
+      for (const table of TABLES) database.createObjectStore(table)
+    },
+  })
+  return {
+    get: (table, key) => db.get(table, key),
+    all: (table) => db.getAll(table),
+    keys: async (table) => (await db.getAllKeys(table)).map(String),
+    async put(table, key, value) {
+      await db.put(table, value, key)
+    },
+    async delete(table, key) {
+      await db.delete(table, key)
+    },
+    async replace(tables, rows) {
+      const tx = db.transaction(tables, 'readwrite')
+      for (const table of tables) void tx.objectStore(table).clear()
+      for (const row of rows) void tx.objectStore(row.table).put(row.value, row.key)
+      await tx.done
+    },
+  }
+}
+
+function memoryBackend(): Backend {
+  const data = Object.fromEntries(TABLES.map((t) => [t, new Map<string, unknown>()])) as Record<Table, Map<string, unknown>>
+  return {
+    get: async <T>(table: Table, key: string) => data[table].get(key) as T | undefined,
+    all: async <T>(table: Table) => [...data[table].keys()].sort().map((k) => data[table].get(k) as T),
+    keys: async (table) => [...data[table].keys()].sort(),
+    async put(table, key, value) {
+      data[table].set(key, value)
+    },
+    async delete(table, key) {
+      data[table].delete(key)
+    },
+    async replace(tables, rows) {
+      for (const table of tables) data[table].clear()
+      for (const row of rows) data[row.table].set(row.key, row.value)
+    },
+  }
+}
+
+const mistakeKey = (m: { lang: string; lineId: string; given: string }) => `${m.lang}|${m.lineId}|${m.given}`
+const cardKey = (c: StoredCard) => `${c.lang}|${c.id}`
+
+function storeOn(backend: Backend, persistent: boolean): Store {
+  const ofLang = async <T extends { lang: TargetLang }>(table: Table, lang: TargetLang) =>
+    (await backend.all<T>(table)).filter((row) => row.lang === lang)
+
+  async function getSpeaking() {
+    const days = await backend.keys('speaking')
+    const entries = await Promise.all(days.map(async (d) => [d, (await backend.get<number>('speaking', d))!] as const))
+    return Object.fromEntries(entries)
+  }
+
+  const store: Store = {
+    persistent,
+    getSettings: async () => ({ ...DEFAULT_SETTINGS, ...(await backend.get<Settings>('settings', 'me')) }),
+    saveSettings: (s) => backend.put('settings', 'me', s),
+    getProfile: async () => ({ ...DEFAULT_PROFILE, ...(await backend.get<Profile>('profile', 'me')) }),
+    saveProfile: (p) => backend.put('profile', 'me', p),
+    getCourse: async (lang) =>
+      (await backend.get<CourseProgress>('courses', lang)) ?? { lang, completed: [], testsPassed: [], resume: null },
+    saveCourse: (c) => backend.put('courses', c.lang, c),
+    getCards: (lang) => ofLang<StoredCard>('cards', lang),
+    putCard: (c) => backend.put('cards', cardKey(c), c),
+    getMistakes: (lang) => ofLang<Mistake>('mistakes', lang),
+    async addMistake(m) {
+      const old = await backend.get<Mistake>('mistakes', mistakeKey(m))
+      await backend.put('mistakes', mistakeKey(m), {
+        ...m,
+        count: (old?.count ?? 0) + 1,
+        disputed: m.disputed || (old?.disputed ?? false),
+      })
+    },
+    getSpeaking,
+    async addSpeaking(date, seconds) {
+      await backend.put('speaking', date, ((await backend.get<number>('speaking', date)) ?? 0) + seconds)
+    },
+    getRecordings: (lang) => ofLang<Recording>('recordings', lang),
+    saveRecording: (r) => backend.put('recordings', r.id, r),
+    deleteRecording: (id) => backend.delete('recordings', id),
+    async dump() {
+      return {
+        settings: await store.getSettings(),
+        profile: await store.getProfile(),
+        courses: await backend.all<CourseProgress>('courses'),
+        cards: await backend.all<StoredCard>('cards'),
+        mistakes: await backend.all<Mistake>('mistakes'),
+        speaking: await getSpeaking(),
+      }
+    },
+    replace(data) {
+      const rows: Row[] = [
+        { table: 'settings', key: 'me', value: data.settings },
+        { table: 'profile', key: 'me', value: data.profile },
+        ...data.courses.map((c): Row => ({ table: 'courses', key: c.lang, value: c })),
+        ...data.cards.map((c): Row => ({ table: 'cards', key: cardKey(c), value: c })),
+        ...data.mistakes.map((m): Row => ({ table: 'mistakes', key: mistakeKey(m), value: m })),
+        ...Object.entries(data.speaking).map(([d, s]): Row => ({ table: 'speaking', key: d, value: s })),
+      ]
+      return backend.replace(TABLES.filter((t) => t !== 'recordings'), rows)
+    },
+  }
+  return store
+}
+
+/** Opens the on-phone store. If the phone refuses, data lives in memory and `persistent` is false. */
+export async function openStore(name = 'mozhi'): Promise<Store> {
+  try {
+    const backend = await idbBackend(name)
+    // Ask the phone not to clear our data when space is low. Refusal is fine.
+    void globalThis.navigator?.storage?.persist?.()
+    return storeOn(backend, true)
+  } catch {
+    return storeOn(memoryBackend(), false)
+  }
+}
