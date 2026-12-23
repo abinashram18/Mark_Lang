@@ -7,6 +7,7 @@ import type { Deps } from './deps.ts'
 import { Home } from './Home.tsx'
 import { Journal } from './Journal.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
+import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
 
@@ -101,6 +102,8 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Today onExit={() => go({ name: 'home' })} />
         ) : view.name === 'review' ? (
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
+        ) : view.name === 'play' ? (
+          <Play />
         ) : view.name === 'journal' ? (
           <Journal />
         ) : (

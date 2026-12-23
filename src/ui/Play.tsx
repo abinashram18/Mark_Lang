@@ -1,0 +1,50 @@
+import { useState } from 'preact/hooks'
+import type { Line } from '../content/types.ts'
+import { shuffle } from '../core/shuffle.ts'
+import { useApp, useLoad } from './context.ts'
+import { EchoBeat } from './games/EchoBeat.tsx'
+import { SoundTwins } from './games/SoundTwins.tsx'
+import { findLine } from './lines.ts'
+
+type Game = 'echo' | 'twins'
+
+/** The game shelf. With `game` set (the daily flow) it opens that game at once. */
+export function Play({ game, onDone }: { game?: Game; onDone?(): void }) {
+  const { deps, settings, course, voice, tr } = useApp()
+  const [playing, setPlaying] = useState<Game | null>(game ?? null)
+
+  // Echo Beat uses lines the learner has met; a new learner gets lesson 1.
+  const lines = useLoad(async (): Promise<Line[]> => {
+    if (!course) return []
+    const cards = await deps.store.getCards(settings.target)
+    const met = cards.flatMap((c) => findLine(course, c.id) ?? [])
+    const first = course.lessons[0].steps.flatMap((s) => (s.type === 'listen' ? [course.line(s.line)] : []))
+    const pool = met.length > 0 ? met : first.length > 0 ? first : [course.line(`${course.lessons[0].id}-01`)]
+    return shuffle(pool, deps.random)
+  }, [course, playing])
+
+  if (!course) return <p class="card">{tr('coming_soon_lang')}</p>
+
+  const pairs = course.course.soundTwins
+  const twinsBlocked = voice === false ? 'twins_need_voice' : pairs.length === 0 ? 'twins_none' : null
+  const stop = () => (onDone ? onDone() : setPlaying(null))
+  // The daily flow must not stall on a game this phone cannot play.
+  const now = playing === 'twins' && (twinsBlocked || voice === null) ? (game && voice !== null ? 'echo' : null) : playing
+
+  if (now === 'echo') return lines && lines.length > 0 ? <EchoBeat lines={lines} onDone={stop} /> : <p>{tr('loading')}</p>
+  if (now === 'twins') return <SoundTwins pairs={pairs} onDone={stop} />
+  if (game) return <p>{tr('loading')}</p>
+
+  return (
+    <div class="stack">
+      <button class="big" onClick={() => setPlaying('echo')}>
+        {tr('echo_title')}
+      </button>
+      <p>{tr('echo_help')}</p>
+      <button class="big" disabled={voice !== true || pairs.length === 0} onClick={() => setPlaying('twins')}>
+        {tr('twins_title')}
+      </button>
+      <p>{tr(twinsBlocked ?? 'twins_help')}</p>
+    </div>
+  )
+}

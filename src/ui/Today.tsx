@@ -5,6 +5,7 @@ import { useApp, useLoad } from './context.ts'
 import { Kili } from './kili/Kili.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { findLine } from './lines.ts'
+import { Play } from './Play.tsx'
 import { Review } from './Review.tsx'
 
 type Stage = 'review' | 'lesson' | 'game' | 'recap'
@@ -47,6 +48,7 @@ export function Today({ onExit }: { onExit(): void }) {
     return (
       <>
         <h2>{tr('game_title')}</h2>
+        <Play game={plan.game} onDone={() => setStage('recap')} />
         <button class="plain" onClick={() => setStage('recap')}>
           {tr('skip_game')}
         </button>

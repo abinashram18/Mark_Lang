@@ -9,6 +9,7 @@ export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFa
   const { deps, tr } = useApp()
   const [state, setState] = useState<State>('idle')
   const [url, setUrl] = useState<string | null>(null)
+  const [left, setLeft] = useState(max ?? 0)
   const alive = useRef(true)
   const active = useRef(false)
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
@@ -23,6 +24,12 @@ export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFa
     }
   }, [])
   useEffect(() => () => void (url && URL.revokeObjectURL?.(url)), [url])
+  useEffect(() => {
+    if (!max || state !== 'recording') return
+    setLeft(max)
+    const tick = setInterval(() => setLeft((n) => Math.max(0, n - 1)), 1000)
+    return () => clearInterval(tick)
+  }, [state])
 
   async function start() {
     setState('starting')
@@ -73,6 +80,7 @@ export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFa
           {tr('record')}
         </button>
       )}
+      {max && state === 'recording' && <span class="badge">{tr('seconds_left', { n: left })}</span>}
       {url && state === 'done' && (
         <button onClick={() => void new Audio(url).play()?.catch(() => {})}>
           <span aria-hidden="true">▶ </span>
