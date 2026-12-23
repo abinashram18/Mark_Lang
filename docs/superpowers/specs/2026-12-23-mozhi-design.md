@@ -152,7 +152,8 @@ Non-goals (version 1)
 - Free chat, "how do I say" for any sentence, live interpreter.
 - Automatic pronunciation scoring or speech recognition.
 - A working AI speaking test (only the disabled card).
-- Accounts, friends online, leaderboards, payments.
+- Accounts, friends online, leaderboards, chat with other learners, payments.
+  These need a server and someone to watch for abuse.
 
 Anti-goals (the product fails if this happens)
 - Games that collect points but never make the learner speak.
@@ -183,8 +184,26 @@ Anti-goals (the product fails if this happens)
 7. **Phrasebook** (formal, casual, slang) and **slang lab** (register, safety,
    region, freshness).
 8. **Exam room:** exam packs, partner mode, and the disabled AI speaking test.
-9. **Settings:** languages, slang level, dialect, voice speed, sound,
-   animation, backup.
+9. **Listening Lab:** short original dialogues at slow and normal speed, with
+   "what did they mean" and "catch the slang" questions. The text stays hidden
+   until the learner answers.
+10. **Speaking progress:** minutes spent recording speech, per day and week. If
+    the learner agrees, the first talk on a topic is kept, and after 30 days
+    they record it again and compare.
+11. **I need it now:** tap a situation (auto, shop, doctor, lost) and get a
+    phrase in big letters with a play button. Works offline.
+12. **My words:** type a word or sentence heard outside, with its meaning, and
+    it joins the review. Marked as the learner's own, not checked.
+13. **Culture notes:** gestures, politeness, food, festivals and what is rude.
+14. **Rescue lines:** "Please say it again", "Please speak slowly", "I did not
+    understand". Taught in the first unit of every language.
+15. **Checker mode:** for a native speaker. They open a lesson, mark each target
+    line and explanation right or wrong, add a note, and may record the line in
+    their own voice. They export one file and send it. An import script adds it
+    to the repository and marks approved items as verified. Their voice is
+    published with the app, so ask their permission first.
+16. **Settings:** languages, slang level, dialect, voice speed, sound,
+    animation, backup.
 
 ## 10. Checking answers without AI
 
@@ -203,7 +222,8 @@ Anti-goals (the product fails if this happens)
 - At first start the app checks which voices the phone has and explains how to
   install a missing one.
 - The learner's recordings are thrown away unless they choose to save or share
-  one (for a teacher).
+  one (for a teacher, or the 30-day comparison). Saved ones stay on the phone
+  and can be deleted.
 
 ## 12. Content
 
@@ -250,15 +270,16 @@ course at a time. Checking by native speakers is the slowest part.
 Each step ends with something usable, and waits for an OK.
 
 1. App engine with the playful shell (Kili, journey map, streak, points),
-   the exam room with the disabled AI card,
-   both base languages and the runtime switcher, lessons, review, mistake
-   journal, A0 level test, settings, backup, reminder file, two games (Echo
-   Beat, Sound Twins), and Hindi A0 (10 lessons). Published to the phone.
-2. English course with the IELTS speaking pack, the placement test, partner
-   mode.
+   the exam room with the disabled AI card, both base languages and the runtime
+   switcher, lessons, review, mistake journal, speaking progress, rescue lines,
+   A0 level test, settings, backup, reminder file, two games (Echo Beat, Sound
+   Twins), and Hindi A0 (10 lessons). Published to the phone.
+2. Checker mode and Listening Lab, then the English course with the IELTS
+   speaking pack, the placement test and partner mode.
 3. German A0 and A1, with the first Goethe speaking pack.
 4. Telugu, Kannada, Malayalam and Tamil A0.
-5. French A0, script trainer, phrasebook, slang lab, more games.
+5. French A0, script trainer, phrasebook, slang lab, "I need it now", My words,
+   culture notes, more games.
 6. Higher levels, language by language.
 7. Only when you ask: the AI speaking test.
 
@@ -272,6 +293,9 @@ Each step ends with something usable, and waits for an OK.
 - Lesson exercise types work: listen and repeat, meaning choice, word tiles,
   type the answer, pattern drill, role-play.
 - A missed item comes back in review on a later day.
+- The first Hindi unit teaches the rescue lines.
+- Speaking minutes go up after recording, and the first self-introduction can
+  be saved and played again.
 - The AI speaking test card is visible, greyed out, and does nothing.
 - Backup and restore work. Sound and animation can be turned off.
 - The content check and automated tests pass.
