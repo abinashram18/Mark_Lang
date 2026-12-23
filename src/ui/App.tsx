@@ -1,7 +1,108 @@
-export function App() {
+import { useEffect, useMemo, useState } from 'preact/hooks'
+import type { Line } from '../content/types.ts'
+import { t } from '../i18n/index.ts'
+import type { Settings } from '../store/store.ts'
+import { AppContext, useApp, type AppState } from './context.ts'
+import type { Deps } from './deps.ts'
+import { Home } from './Home.tsx'
+
+export type View =
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' }
+  | { name: 'lesson'; id: string }
+
+const TABS = [
+  ['home', 'tab_home', '🏠'],
+  ['play', 'tab_play', '🎮'],
+  ['review', 'tab_review', '🔁'],
+  ['me', 'tab_me', '🙂'],
+] as const
+
+export function App({ deps }: { deps: Deps }) {
+  const [settings, setSettings] = useState<Settings | null>(null)
+  const [voice, setVoice] = useState<boolean | null>(null)
+  const [view, setView] = useState<View>({ name: 'home' })
+
+  useEffect(() => {
+    void deps.store.getSettings().then(setSettings)
+  }, [deps])
+
+  const course = useMemo(
+    () => (settings ? deps.courses(settings.target, settings.base) : null),
+    [deps, settings?.target, settings?.base],
+  )
+
+  useEffect(() => {
+    let current = true
+    setVoice(null)
+    if (course) void deps.speaker.available(course.course.ttsTag).then((ok) => current && setVoice(ok))
+    return () => {
+      current = false
+    }
+  }, [deps, course?.course.ttsTag])
+
+  useEffect(() => {
+    if (!settings) return
+    document.documentElement.lang = settings.base
+    document.documentElement.dataset.motion = settings.motion ? 'on' : 'off'
+  }, [settings?.base, settings?.motion])
+
+  if (!settings) {
+    return (
+      <main>
+        <h1>Mozhi</h1>
+        <p>{t('en', 'loading')}</p>
+      </main>
+    )
+  }
+
+  const state: AppState = {
+    deps,
+    settings,
+    course,
+    voice,
+    async update(part) {
+      const next = { ...settings, ...part }
+      // A course cannot teach the language you already speak.
+      if ((next.target as string) === next.base) next.target = 'hi'
+      setSettings(next)
+      await deps.store.saveSettings(next)
+    },
+    say: (line: Line) =>
+      course ? deps.speaker.say(line, course.course.ttsTag, settings.voiceRate) : Promise.resolve(),
+  }
+
   return (
-    <main>
-      <h1>Mozhi</h1>
-    </main>
+    <AppContext.Provider value={state}>
+      <Screen view={view} go={setView} />
+    </AppContext.Provider>
+  )
+}
+
+function Screen({ view, go }: { view: View; go(view: View): void }) {
+  const { tr } = useApp()
+  return (
+    <>
+      <main>
+        {view.name === 'home' ? (
+          <Home go={go} />
+        ) : (
+          <>
+            <button class="back" onClick={() => go({ name: 'home' })}>
+              <span aria-hidden="true">← </span>
+              {tr('back')}
+            </button>
+            <p>{tr('coming_soon')}</p>
+          </>
+        )}
+      </main>
+      <nav class="tabs">
+        {TABS.map(([name, label, icon]) => (
+          <button key={name} aria-current={view.name === name ? 'page' : undefined} onClick={() => go({ name })}>
+            <span aria-hidden="true">{icon}</span>
+            {tr(label)}
+          </button>
+        ))}
+      </nav>
+    </>
   )
 }

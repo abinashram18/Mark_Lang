@@ -1,0 +1,73 @@
+:root {
+  --bg: #fff8e8;
+  --ink: #1c1c28;
+  --green: #11875d;
+  --green-dark: #0b6444;
+  --yellow: #f2a900;
+  --red: #d63d2e;
+  --card: #ffffff;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-size: 17px; line-height: 1.5; }
+main { max-width: 32rem; margin: 0 auto; padding: 1rem 1rem calc(5.5rem + env(safe-area-inset-bottom)); }
+h1 { margin: 0; color: var(--green); font-size: 1.8rem; }
+h2 { font-size: 1.2rem; margin: 1.4rem 0 0.6rem; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button {
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--green);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 3px 0 var(--green-dark);
+  cursor: pointer;
+}
+button:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 var(--green-dark); }
+button:disabled { opacity: 0.45; box-shadow: none; cursor: default; }
+button.big { width: 100%; font-size: 1.25rem; font-weight: 700; background: var(--green); color: #fff; }
+button.plain { width: 100%; margin-top: 1rem; }
+button.back { border: 0; box-shadow: none; background: none; padding-left: 0; }
+button.chosen { background: #d8f3e7; }
+select, input, textarea { min-height: 48px; width: 100%; padding: 0.4rem; border: 2px solid #d9cfae; border-radius: 10px; background: var(--card); }
+input[type='checkbox'] { width: 24px; min-height: 24px; height: 24px; }
+.pickers { display: flex; gap: 0.6rem; margin-top: 0.4rem; }
+.pickers label { flex: 1; font-size: 0.85rem; }
+.hero { display: flex; align-items: center; gap: 0.6rem; margin: 0.8rem 0; }
+.kili { width: 7rem; flex: none; }
+.bubble { margin: 0; padding: 0.7rem 0.9rem; border-radius: 16px; background: var(--card); border: 2px solid var(--yellow); }
+.stats { display: flex; justify-content: space-between; font-weight: 700; }
+.small { font-size: 0.85rem; margin: 0.3rem 0 0.8rem; }
+.card { background: var(--card); border: 2px solid #eadfba; border-radius: 16px; padding: 0.9rem; margin: 0.8rem 0; }
+.card.warn { border-color: var(--yellow); background: #fff3c4; }
+.card.good { border-color: var(--green); background: #e3f6ee; }
+.card.bad { border-color: var(--red); background: #ffe9e5; }
+.banner { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.6rem 0; }
+.row > button { flex: 1; }
+.stack { display: flex; flex-direction: column; gap: 0.6rem; margin: 0.6rem 0; }
+.native { font-size: 1.7rem; margin: 0; }
+.pron { font-size: 1.15rem; margin: 0.1rem 0; color: var(--green-dark); }
+.roman, .meaning { margin: 0.1rem 0; }
+.badge { display: inline-block; font-size: 0.75rem; padding: 0 0.5rem; border-radius: 8px; background: #ffe2a8; }
+.map { list-style: none; margin: 0; padding: 0; }
+.map li { margin-bottom: 0.7rem; }
+.map li:nth-child(even) { padding-left: 2rem; }
+.map li:nth-child(odd) { padding-right: 2rem; }
+.map button { width: 100%; display: flex; align-items: center; gap: 0.6rem; text-align: left; }
+.map .icon { font-size: 1.6rem; }
+.map .title { flex: 1; }
+.map .state { font-size: 0.75rem; }
+.map [data-state='done'] .state { border: 2px dashed var(--red); border-radius: 50%; padding: 0.3rem 0.4rem; color: var(--red); transform: rotate(-8deg); }
+.map [data-state='current'] button { background: #fff3c4; border-color: var(--yellow); }
+.tabs { position: fixed; inset: auto 0 0 0; display: flex; background: var(--card); border-top: 2px solid #eadfba; padding-bottom: env(safe-area-inset-bottom); }
+.tabs button { flex: 1; display: flex; flex-direction: column; align-items: center; border: 0; border-radius: 0; box-shadow: none; font-size: 0.75rem; padding: 0.4rem; }
+.tabs button[aria-current] { color: var(--green); font-weight: 700; }
+.kili { animation: bob 2.4s ease-in-out infinite; }
+.kili-cheer { animation: hop 0.7s ease-in-out 3; }
+@keyframes bob { 50% { transform: translateY(-4px); } }
+@keyframes hop { 40% { transform: translateY(-14px) rotate(-6deg); } }
+html[data-motion='off'] * { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

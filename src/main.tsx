@@ -1,4 +1,34 @@
 import { render } from 'preact'
+import { createRecorder } from './audio/recorder.ts'
+import { createSpeaker } from './audio/speaker.ts'
+import { loadCourse } from './content/load.ts'
+import { createSrs } from './core/srs.ts'
+import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
+import './ui/theme.css'
+import { watchForUpdates } from './updates.ts'
 
-render(<App />, document.getElementById('app')!)
+const root = document.getElementById('app')!
+const updates = watchForUpdates()
+
+Promise.all([openStore(), createSrs()]).then(
+  ([store, srs]) =>
+    render(
+      <App
+        deps={{
+          store,
+          srs,
+          speaker: createSpeaker(),
+          recorder: createRecorder(),
+          now: () => new Date(),
+          random: Math.random,
+          courses: loadCourse,
+          updates,
+        }}
+      />,
+      root,
+    ),
+  (error: unknown) => {
+    root.textContent = `Mozhi could not start: ${String(error)}`
+  },
+)
