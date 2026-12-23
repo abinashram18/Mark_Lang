@@ -5,8 +5,13 @@ import { t, type StringKey } from '../src/i18n/index.ts'
 
 /** The course being played: the language learned and the language of the menus. */
 let course: { lang: string; base: BaseLang } = { lang: 'hi', base: 'ta' }
-const read = (path: string) =>
-  JSON.parse(readFileSync(new URL(`../content/${course.lang}/a0/${path}`, import.meta.url), 'utf8'))
+const read = (path: string) => JSON.parse(readFileSync(new URL(`../content/${course.lang}/${path}`, import.meta.url), 'utf8'))
+/** Lessons 1-10 are A0, the ones after are A1. */
+const folder = (number: number) => {
+  const [level, n] = number <= 10 ? ['a0', number] : ['a1', number - 10]
+  return `${level}/l${String(n).padStart(2, '0')}`
+}
+const lessonId = (number: number) => `${course.lang}-${folder(number).replace('/l', '-')}`
 const ta = (key: StringKey, vars?: Record<string, string | number>) => t('ta', key, vars)
 const ui = (key: StringKey, vars?: Record<string, string | number>) => t(course.base, key, vars)
 
@@ -18,12 +23,12 @@ interface Line {
 
 /** A lesson as the learner sees it. */
 function lesson(number: number) {
-  const name = `l${String(number).padStart(2, '0')}`
+  const name = folder(number)
   const target = read(`${name}.json`)
   const text = read(`${name}.${course.base}.json`)
   const lines = new Map<string, Line>()
   for (let n = 1; n <= number; n++) {
-    const earlier = `l${String(n).padStart(2, '0')}`
+    const earlier = folder(n)
     const meanings = new Map<string, string>(read(`${earlier}.${course.base}.json`).lines.map((l: any) => [l.id, l.meaning]))
     for (const l of read(`${earlier}.json`).lines) lines.set(l.id, { ...l, meaning: meanings.get(l.id)! })
   }
@@ -91,7 +96,7 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
 /** Restores a backup in which the first `done` lessons are finished. */
 async function restore(page: Page, done: number) {
   await button(page, ta('tab_me')).click()
-  const completed = Array.from({ length: done }, (_, i) => `${course.lang}-a0-${String(i + 1).padStart(2, '0')}`)
+  const completed = Array.from({ length: done }, (_, i) => lessonId(i + 1))
   const backup = {
     app: 'mozhi',
     version: 1,
@@ -119,7 +124,7 @@ test.beforeEach(async ({ page }) => {
   // Test machines have none of these voices, so silent ones stand in for them.
   await page.addInitScript(() => {
     const synth = new EventTarget() as any
-    synth.getVoices = () => ['hi-IN', 'en-IN', 'ta-IN', 'ml-IN'].map((lang) => ({ lang, name: lang }))
+    synth.getVoices = () => ['hi-IN', 'en-IN', 'ta-IN', 'ml-IN', 'te-IN', 'kn-IN', 'de-DE', 'fr-FR'].map((lang) => ({ lang, name: lang }))
     synth.cancel = () => {}
     synth.speak = (u: any) => setTimeout(() => u.onend?.(new Event('end')), 10)
     Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true })
@@ -158,15 +163,15 @@ test('a new learner finishes lesson 1 without a microphone, and nothing leaves t
 
   await play(page, 1)
   await button(page, ta('back_home')).click()
-  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
+  await expect(page.locator('.map li[data-state]').first()).toHaveAttribute('data-state', 'done')
 
   await page.getByTestId('pick-base').selectOption('en')
-  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
-  await expect(page.locator('.map li').nth(1)).toHaveAttribute('data-state', 'current')
+  await expect(page.locator('.map li[data-state]').first()).toHaveAttribute('data-state', 'done')
+  await expect(page.locator('.map li[data-state]').nth(1)).toHaveAttribute('data-state', 'current')
 
   await page.reload()
   await expect(page.getByTestId('pick-base')).toHaveValue('en')
-  await expect(page.locator('.map li').first()).toHaveAttribute('data-state', 'done')
+  await expect(page.locator('.map li[data-state]').first()).toHaveAttribute('data-state', 'done')
 
   expect(elsewhere).toEqual([])
   expect(errors).toEqual([])
@@ -231,16 +236,26 @@ test('a recording that a phone call cuts off can still be stopped', async ({ pag
   await expect(button(page, ta('play_mine'))).toBeVisible({ timeout: 3000 })
 })
 
-for (const [lang, base] of [['hi', 'ta'], ['en', 'ta'], ['ml', 'ta'], ['hi', 'en'], ['ta', 'en'], ['ml', 'en']] as const) {
+const COURSES = [
+  ...(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'ta'] as const),
+  ...(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'en'] as const),
+]
+
+const noMicrophone = (page: Page) =>
+  page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
+  })
+
+for (const [lang, base] of COURSES) {
   test(`every ${lang} lesson can be played to the end, explained in ${base}`, async ({ page }) => {
-    test.setTimeout(180_000)
-    await page.addInitScript(() => {
-      navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('no', 'NotAllowedError'))
-    })
+    test.setTimeout(300_000)
+    await noMicrophone(page)
     await page.goto('./')
     course = { lang, base }
+    const total: number = read('course.json').lessons.length
     await restore(page, 10)
-    for (let number = 1; number <= 10; number++) {
+    // The ten A0 lessons from the start, then the A1 lessons that follow them.
+    const play1 = async (number: number) => {
       await play(page, number, {
         async talk() {
           await button(page, ui('record')).click()
@@ -250,5 +265,39 @@ for (const [lang, base] of [['hi', 'ta'], ['en', 'ta'], ['ml', 'ta'], ['hi', 'en
       })
       await button(page, ui('back_home')).click()
     }
+    for (let number = 1; number <= total; number++) await play1(number)
+  })
+
+  test(`every extra screen opens for ${lang}, explained in ${base}`, async ({ page }) => {
+    await noMicrophone(page)
+    const errors: string[] = []
+    page.on('pageerror', (error) => errors.push(error.message))
+    await page.goto('./')
+    course = { lang, base }
+    await restore(page, 1)
+
+    for (const [key, heading] of [['letters', 'letters'], ['listening', 'listening'], ['need_now', 'need_now'], ['my_words', 'my_words'], ['culture', 'culture']] as const) {
+      // Tamil, Hindi, Malayalam, Telugu, Kannada, German and French have letters or sounds; English has none.
+      if (key === 'letters' && lang === 'en') continue
+      await button(page, ui(key)).first().click()
+      await expect(page.getByRole('heading', { name: ui(heading) })).toBeVisible()
+      await button(page, ui('tab_home')).click()
+    }
+
+    await button(page, ui('tab_play')).click()
+    await button(page, ui('bargain_title')).click()
+    await expect(page.getByRole('heading', { name: ui('bargain_title') })).toBeVisible()
+    await button(page, ui('tab_home')).click()
+
+    if (lang === 'en' || lang === 'de') {
+      const { name, parts } = read('exam.json')
+      await button(page, ui('exam_room')).click()
+      await button(page, ui('speaking_practice', { name })).click()
+      await button(page, parts[1].title[base]).click()
+      await expect(page.getByText(parts[1].prompts[0].q, { exact: true })).toBeVisible()
+      await button(page, ui('show_model')).click()
+      await expect(page.getByText(parts[1].model, { exact: true })).toBeVisible()
+    }
+    expect(errors).toEqual([])
   })
 }

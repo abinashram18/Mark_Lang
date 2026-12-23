@@ -9,24 +9,49 @@ Mozhi is a playful speaking coach. You listen, you speak, and you play.
 
 ## What works now
 
-- Four languages at level A0, with 10 lessons each:
+| You learn | Explained in | Levels |
+|---|---|---|
+| Hindi | Tamil or English | A0 (10 lessons), A1 (5 lessons) |
+| English | Tamil | A0, A1 |
+| Tamil | English | A0, A1 |
+| Malayalam | Tamil or English | A0, A1 |
+| Telugu, Kannada, German, French | Tamil or English | A0 |
 
-  | You learn | Explained in |
-  |---|---|
-  | Hindi | Tamil or English |
-  | English | Tamil |
-  | Tamil | English |
-  | Malayalam | Tamil or English |
-
-- Listen and repeat, choose the meaning, build a sentence, type the answer,
-  change one word, short role-plays and a self-introduction.
-- Two games: Echo Beat and Sound Twins.
+- **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
+  answer, change one word, short role-plays and a self-introduction.
+- **Games:** Echo Beat, Sound Twins and Auto Bargain.
+- **Letters:** letters for Hindi, Tamil, Malayalam, Telugu and Kannada, and the
+  special sounds of German and French.
+- **Listening Lab:** short talks at normal or slow speed, with a question.
+- **I need it now:** phrases for help, health, travel, shops and friends.
+- **My words:** save your own words and review them.
+- **Culture notes:** short tips on polite behaviour.
+- **Speaking practice:** our own tasks in the shape of the IELTS (English) and
+  Goethe A1 (German) speaking tests, with timers and recording. They are not real
+  exam papers and give no score.
 - Review of old lines, a mistake journal, a level test, backup and a daily reminder.
 
-Telugu, Kannada, German and French show "Coming soon". The AI speaking test is visible but switched off.
+The AI speaking test is visible but switched off.
 
 **No native speaker has checked these lessons yet.** The app shows "Not
-verified" on each line. Ask a friend who speaks the language to check them.
+verified" on each line. The app also speaks with your phone's voice, so how it
+sounds depends on the phone.
+
+## Ask a friend to check the lessons
+
+1. Give your friend the app address. They open **Me → Checker mode**.
+2. They mark each sentence and explanation right or wrong, and write a note.
+3. They can record their own voice, only after they tick the consent box.
+4. They tap the export button and send you the file.
+5. On your computer, in the project folder, run this with the file's name:
+
+   ```
+   npm run import:check -- mozhi-check-hi-ta.json
+   ```
+
+6. Publish the change. Lines marked right lose the "Not verified" label.
+
+Recordings from your friend become part of the public app. Ask them first.
 
 ## Run it on Windows
 
@@ -95,7 +120,7 @@ your recordings, because those stay on your phone.
 
 ## Put it on your phone
 
-1. Open your `.pages.dev` address in Chrome on the phone.
+1. Open your app address in Chrome on the phone.
 2. Open the Chrome menu (three dots) and tap **Add to Home screen** or **Install app**.
 3. Install a **voice for the language you learn**, so the app can speak:
    - Android: Settings, search for "Text-to-speech", tap the gear next to the
@@ -133,7 +158,8 @@ These need a real phone. The automated tests cannot prove them.
 | `npm run build` | Checks everything and builds the app into `dist` |
 | `npm run e2e` | Tests the built app in a real browser. Run `npx playwright install chromium` once first. |
 
-Lessons are in `content/`, one folder per language: `hi`, `en`, `ta` and `ml`.
+Lessons are in `content/`, one folder per language (`hi`, `en`, `ta`, `ml`, `te`,
+`kn`, `de`, `fr`), with `shared` for the listening talks and the bargain game.
 Each lesson has one file with the sentences to learn (`l01.json`) and one file of
 explanations for each base language (`l01.ta.json`, `l01.en.json`).
 
