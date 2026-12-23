@@ -13,7 +13,9 @@ beginner, mid-range Android phone and Windows laptop, 20-30 minutes a day.
 
 ## 2. Decisions
 
-- The app has **no AI inside**. No AI service, model, API key or server.
+- Version 1 has **no AI inside**. No AI service, model, API key or server.
+- One AI feature, the **AI speaking test**, is **visible but disabled** in the
+  app, so it can be built later (section 6).
 - AI helps **write the content files** while we build. Every item starts as
   `ai_draft` and shows a "Not verified" badge until a native speaker checks it.
 - It is an **installable website** (PWA) that works offline after first load.
@@ -118,6 +120,15 @@ did I use past tense, and so on).
 **Partner mode:** hand the phone to a friend or teacher. It shows them the
 examiner's questions, the timer and a simple scoring sheet.
 
+**AI speaking test (later, disabled now).** A card in the exam room reads
+"AI speaking test - coming later". It is greyed out, cannot be started, and
+sends nothing. When built, it would listen to a recorded answer and give
+feedback. It will then need a small server to keep the AI key secret,
+internet, payment per use, and the learner's permission to send their voice.
+Its score would be a practice estimate, not an official one. To make this
+easier later, each speaking task has an id, a level and a checklist, and each
+recording is linked to its task.
+
 Exam packs (original practice material, never copied from real papers; check
 the official exam pages before writing each pack):
 - **IELTS Speaking:** three parts, about 11-14 minutes; short questions, a cue
@@ -140,6 +151,7 @@ Goals
 Non-goals (version 1)
 - Free chat, "how do I say" for any sentence, live interpreter.
 - Automatic pronunciation scoring or speech recognition.
+- A working AI speaking test (only the disabled card).
 - Accounts, friends online, leaderboards, payments.
 
 Anti-goals (the product fails if this happens)
@@ -170,7 +182,7 @@ Anti-goals (the product fails if this happens)
 6. **Mistake journal** with the reason when we have one.
 7. **Phrasebook** (formal, casual, slang) and **slang lab** (register, safety,
    region, freshness).
-8. **Exam room:** exam packs and partner mode.
+8. **Exam room:** exam packs, partner mode, and the disabled AI speaking test.
 9. **Settings:** languages, slang level, dialect, voice speed, sound,
    animation, backup.
 
@@ -238,6 +250,7 @@ course at a time. Checking by native speakers is the slowest part.
 Each step ends with something usable, and waits for an OK.
 
 1. App engine with the playful shell (Kili, journey map, streak, points),
+   the exam room with the disabled AI card,
    both base languages and the runtime switcher, lessons, review, mistake
    journal, A0 level test, settings, backup, reminder file, two games (Echo
    Beat, Sound Twins), and Hindi A0 (10 lessons). Published to the phone.
@@ -247,6 +260,7 @@ Each step ends with something usable, and waits for an OK.
 4. Telugu, Kannada, Malayalam and Tamil A0.
 5. French A0, script trainer, phrasebook, slang lab, more games.
 6. Higher levels, language by language.
+7. Only when you ask: the AI speaking test.
 
 ## 15. Step 1 is done when
 
@@ -258,6 +272,7 @@ Each step ends with something usable, and waits for an OK.
 - Lesson exercise types work: listen and repeat, meaning choice, word tiles,
   type the answer, pattern drill, role-play.
 - A missed item comes back in review on a later day.
+- The AI speaking test card is visible, greyed out, and does nothing.
 - Backup and restore work. Sound and animation can be turned off.
 - The content check and automated tests pass.
 - The README lets a beginner run it on Windows.
