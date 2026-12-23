@@ -1,6 +1,6 @@
 {
   "id": "de-a0-05",
-  "title": "An taxi ride",
+  "title": "A taxi ride",
   "story": "A message from Riya: \"Come to the market, NOW.\" The only taxi outside belongs to Herr Fischer, who likes to drive very slowly.",
   "ending": "At the market, Riya stands beside a very big suitcase and six relatives. All of them are looking at you… to be continued.",
   "notes": {
@@ -17,7 +17,7 @@
     {
       "id": "de-a0-05-01",
       "pron": "TAK-see!",
-      "meaning": "Auto!",
+      "meaning": "Taxi!",
       "status": "ai_draft"
     },
     {
@@ -53,7 +53,7 @@
     {
       "id": "de-a0-05-07",
       "pron": "HOON-dert OY-ro",
-      "meaning": "A hundred rupees",
+      "meaning": "A hundred euros",
       "status": "ai_draft"
     },
     {

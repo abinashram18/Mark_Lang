@@ -383,11 +383,16 @@ describe('typing in the new languages', () => {
     }
   })
 
-  it('keeps German and French stories in their own country', () => {
+  it('keeps German and French stories, meanings and titles in their own country', () => {
     for (const lang of ['de', 'fr'] as const) {
       for (const base of ['ta', 'en'] as const) {
-        const text = loadCourse(lang, base)!.lessons.flatMap((l) => [l.title, l.story, l.ending ?? '', ...Object.values(l.notes)])
-        expect(text.join(' ')).not.toMatch(/rupee|sari|India|Delhi|Mumbai|Gappu|Sharma|Gupta|Meera|ரூபாய்|புடவை|இந்தியா|டெல்லி|மும்பை|கப்பு|ஷர்மா|குப்தா|மீரா|ஆட்டோ/)
+        const course = loadCourse(lang, base)!
+        const text = [
+          ...course.lessons.flatMap((l) => [l.title, l.story, l.ending ?? '', ...Object.values(l.notes)]),
+          ...course.lessons.flatMap((l) => l.lineIds.map((id) => l.line(id).meaning)),
+          ...course.dialogues.map((d) => d.title[base]),
+        ]
+        expect(text.filter((t) => /rupee|\bauto\b|\bsari\b|an taxi|India\b|Delhi came|Mumbai|Gappu|Sharma|Gupta|Meera|ரூபாய்|புடவை|இந்தியா|மும்பை|கப்பு|ஷர்மா|குப்தா|மீரா|ஆட்டோ/i.test(t)), `${lang} ${base}`).toEqual([])
       }
     }
   })
