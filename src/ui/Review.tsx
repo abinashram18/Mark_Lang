@@ -11,7 +11,8 @@ export function Review({ lineIds, onDone }: { lineIds: string[]; onDone(): void 
   const [index, setIndex] = useState(0)
   const [shown, setShown] = useState(false)
   const saving = useRef(false)
-  const line = course && findLine(course, lineIds[index])
+  const words = useLoad(() => deps.store.getWords(settings.target), [settings.target])
+  const line = course && words && findLine(course, lineIds[index], words)
 
   async function grade(correct: boolean) {
     if (saving.current) return
@@ -73,7 +74,8 @@ export function ReviewTab({ onJournal }: { onJournal(): void }) {
   const [round, setRound] = useState(0)
   const due = useLoad(
     async () => {
-      const cards = (await deps.store.getCards(settings.target)).filter((c) => course && findLine(course, c.id))
+      const words = await deps.store.getWords(settings.target)
+      const cards = (await deps.store.getCards(settings.target)).filter((c) => course && findLine(course, c.id, words))
       return { round, ids: dueCards(cards, deps.now()).map((c) => c.id) }
     },
     [settings.target, course, round],

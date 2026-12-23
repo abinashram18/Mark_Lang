@@ -12,12 +12,14 @@ import { Letters } from './Letters.tsx'
 import { Listening } from './Listening.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { Me } from './Me.tsx'
+import { Phrases } from './Phrases.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
+import { Words } from './Words.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -112,6 +114,10 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
         ) : view.name === 'me' ? (
           <Me go={go} />
+        ) : view.name === 'phrases' ? (
+          <Phrases />
+        ) : view.name === 'words' ? (
+          <Words />
         ) : view.name === 'listening' ? (
           <Listening />
         ) : view.name === 'letters' ? (

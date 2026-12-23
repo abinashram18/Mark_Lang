@@ -8,7 +8,7 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
       <p class="native" lang={settings.target}>
         {line.native}
       </p>
-      <p class="pron">{line.pron}</p>
+      {line.pron && <p class="pron">{line.pron}</p>}
       {/[²³⁴≈]/.test(line.pron) && (
         <details class="small">
           <summary aria-label={tr('pron_help')}>?</summary>
@@ -23,7 +23,8 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
           {tr('play')}
         </button>
       </div>
-      {!line.verified && <span class="badge">{tr('not_verified')}</span>}
+      {line.safety === 'friends_only' && <p class="small warn">{tr('friends_only')}</p>}
+      {!line.verified && <span class="badge">{tr(line.own ? 'own_word' : 'not_verified')}</span>}
     </div>
   )
 }

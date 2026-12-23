@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "id": "ml-ph-01",
+   "group": "help",
+   "native": "രക്ഷിക്കൂ!",
+   "roman": "rakshikkoo!",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-02",
+   "group": "help",
+   "native": "എനിക്ക് വഴി തെറ്റി",
+   "roman": "enikku vazhi thetti",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-03",
+   "group": "help",
+   "native": "പോലീസിനെ വിളിക്കൂ",
+   "roman": "police-ine vilikkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-04",
+   "group": "help",
+   "native": "എന്റെ ഫോൺ പോയി",
+   "roman": "ente phone poyi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-05",
+   "group": "help",
+   "native": "എന്നെ സഹായിക്കാമോ?",
+   "roman": "enne sahaayikkaamo?",
+   "register": "formal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-06",
+   "group": "help",
+   "native": "ടോയ്‌ലറ്റ് എവിടെയാണ്?",
+   "roman": "toilet evideyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-07",
+   "group": "health",
+   "native": "എനിക്ക് ഡോക്ടറെ കാണണം",
+   "roman": "enikku doctor-e kaananam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-08",
+   "group": "health",
+   "native": "ആശുപത്രി എവിടെയാണ്?",
+   "roman": "aashupathri evideyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-09",
+   "group": "health",
+   "native": "എനിക്ക് പനിയാണ്",
+   "roman": "enikku paniyaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-10",
+   "group": "health",
+   "native": "എനിക്ക് തലവേദനയാണ്",
+   "roman": "enikku thalavedanayaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-11",
+   "group": "health",
+   "native": "എനിക്ക് വയറുവേദനയാണ്",
+   "roman": "enikku vayaruvedanayaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-12",
+   "group": "health",
+   "native": "മരുന്നുകട എവിടെയാണ്?",
+   "roman": "marunnukada evideyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-13",
+   "group": "travel",
+   "native": "ബസ് സ്റ്റോപ്പ് എവിടെയാണ്?",
+   "roman": "bus stop evideyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-14",
+   "group": "travel",
+   "native": "ഈ ബസ് സ്റ്റേഷനിൽ പോകുമോ?",
+   "roman": "ee bus station-il pokumo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-15",
+   "group": "travel",
+   "native": "ഒരു ടിക്കറ്റ് തരൂ",
+   "roman": "oru ticket tharoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-16",
+   "group": "travel",
+   "native": "ഏത് പ്ലാറ്റ്ഫോം?",
+   "roman": "ethu platform?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-17",
+   "group": "shop",
+   "native": "കാർഡ് കൊണ്ട് പണം കൊടുക്കാമോ?",
+   "roman": "card kondu panam kodukkaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-18",
+   "group": "shop",
+   "native": "ബിൽ തരൂ",
+   "roman": "bill tharoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-19",
+   "group": "casual",
+   "native": "എന്തൊക്കെയുണ്ട്?",
+   "roman": "enthokkeyundu?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-20",
+   "group": "casual",
+   "native": "അടിപൊളി!",
+   "roman": "adipoli!",
+   "register": "slang",
+   "status": "ai_draft",
+   "safety": "friends_only"
+  },
+  {
+   "id": "ml-ph-21",
+   "group": "casual",
+   "native": "വാ, പോകാം",
+   "roman": "vaa, pokaam",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-22",
+   "group": "casual",
+   "native": "സാരമില്ല",
+   "roman": "saaramilla",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-23",
+   "group": "casual",
+   "native": "ആണോ?",
+   "roman": "aano?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-24",
+   "group": "casual",
+   "native": "ശരി, കാണാം",
+   "roman": "shari, kaanaam",
+   "register": "casual",
+   "status": "ai_draft"
+  }
+ ]
+}

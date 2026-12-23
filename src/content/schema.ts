@@ -92,6 +92,12 @@ export const listeningSchema = z.strictObject({
   ),
 })
 
+export const phraseSchema = z.strictObject({
+  lines: z.array(targetLine.extend({ group: z.enum(['help', 'health', 'travel', 'shop', 'casual']) })),
+})
+
+export const phraseTextSchema = z.strictObject({ lines: lessonTextSchema.shape.lines })
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,

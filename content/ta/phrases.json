@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "id": "ta-ph-01",
+   "group": "help",
+   "native": "காப்பாத்துங்க!",
+   "roman": "kaappaathunga!",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-02",
+   "group": "help",
+   "native": "நான் வழி தவறிட்டேன்",
+   "roman": "naan vazhi thavaritten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-03",
+   "group": "help",
+   "native": "போலீஸைக் கூப்பிடுங்க",
+   "roman": "police-ai kooppidunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-04",
+   "group": "help",
+   "native": "என் போன் தொலைஞ்சு போச்சு",
+   "roman": "en phone tholainju pochu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-05",
+   "group": "help",
+   "native": "எனக்கு உதவ முடியுமா?",
+   "roman": "enakku udhava mudiyuma?",
+   "register": "formal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-06",
+   "group": "help",
+   "native": "டாய்லெட் எங்கே இருக்கு?",
+   "roman": "toilet enge irukku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-07",
+   "group": "health",
+   "native": "எனக்கு டாக்டர் வேணும்",
+   "roman": "enakku doctor venum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-08",
+   "group": "health",
+   "native": "ஆஸ்பத்திரி எங்கே?",
+   "roman": "aaspathiri enge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-09",
+   "group": "health",
+   "native": "எனக்குக் காய்ச்சல்",
+   "roman": "enakku kaaichal",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-10",
+   "group": "health",
+   "native": "எனக்குத் தலைவலி",
+   "roman": "enakku thalaivali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-11",
+   "group": "health",
+   "native": "எனக்கு வயிறு வலிக்குது",
+   "roman": "enakku vayiru valikkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-12",
+   "group": "health",
+   "native": "மருந்துக் கடை எங்கே?",
+   "roman": "marundhu kadai enge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-13",
+   "group": "travel",
+   "native": "பஸ் ஸ்டாப் எங்கே?",
+   "roman": "bus stop enge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-14",
+   "group": "travel",
+   "native": "இந்த பஸ் ஸ்டேஷனுக்குப் போகுமா?",
+   "roman": "indha bus station-ukku pogumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-15",
+   "group": "travel",
+   "native": "ஒரு டிக்கெட் குடுங்க",
+   "roman": "oru ticket kudunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-16",
+   "group": "travel",
+   "native": "எந்த பிளாட்பாரம்?",
+   "roman": "endha platform?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-17",
+   "group": "shop",
+   "native": "கார்டுல பணம் கட்டலாமா?",
+   "roman": "card-la panam kattalaamaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-18",
+   "group": "shop",
+   "native": "பில் குடுங்க",
+   "roman": "bill kudunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-19",
+   "group": "casual",
+   "native": "எப்படிப் போகுது?",
+   "roman": "eppadi pogudhu?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-20",
+   "group": "casual",
+   "native": "செம!",
+   "roman": "sema!",
+   "register": "slang",
+   "status": "ai_draft",
+   "safety": "friends_only"
+  },
+  {
+   "id": "ta-ph-21",
+   "group": "casual",
+   "native": "வா, போலாம்",
+   "roman": "vaa, polaam",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-22",
+   "group": "casual",
+   "native": "கவலைப்படாதீங்க",
+   "roman": "kavalaippadaadheenga",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-23",
+   "group": "casual",
+   "native": "அப்படியா?",
+   "roman": "appadiyaa?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-ph-24",
+   "group": "casual",
+   "native": "சரி, பாக்கலாம்",
+   "roman": "sari, paakkalaam",
+   "register": "casual",
+   "status": "ai_draft"
+  }
+ ]
+}

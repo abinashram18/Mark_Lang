@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "ml-ph-01",
+   "pron": "ரக்ஷிக்கூ!",
+   "meaning": "உதவுங்கள்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-02",
+   "pron": "எனிக்கு வழி தெற்றி",
+   "meaning": "நான் வழி தவறிவிட்டேன்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-03",
+   "pron": "போலீஸினெ விளிக்கூ",
+   "meaning": "போலீஸைக் கூப்பிடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-04",
+   "pron": "என்டெ³ ஃபோண் போயி",
+   "meaning": "என் போன் தொலைந்துவிட்டது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-05",
+   "pron": "என்னெ ஸஹாயிக்காமோ?",
+   "meaning": "எனக்கு உதவ முடியுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-06",
+   "pron": "டோய்லெட் எவிடெ³யாணு?",
+   "meaning": "கழிப்பறை எங்கே இருக்கிறது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-07",
+   "pron": "எனிக்கு டோ³க்டறெ காணணம்",
+   "meaning": "எனக்கு டாக்டர் வேண்டும்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-08",
+   "pron": "ஆஶுபத்ரி எவிடெ³யாணு?",
+   "meaning": "ஆஸ்பத்திரி எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-09",
+   "pron": "எனிக்கு பனியாணு",
+   "meaning": "எனக்குக் காய்ச்சல்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-10",
+   "pron": "எனிக்கு தலவேத³னயாணு",
+   "meaning": "எனக்குத் தலைவலி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-11",
+   "pron": "எனிக்கு வயறுவேத³னயாணு",
+   "meaning": "எனக்கு வயிறு வலிக்கிறது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-12",
+   "pron": "மருன்னுகட³ எவிடெ³யாணு?",
+   "meaning": "மருந்துக் கடை எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-13",
+   "pron": "ப³ஸ் ஸ்டோப்பு எவிடெ³யாணு?",
+   "meaning": "பஸ் ஸ்டாப் எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-14",
+   "pron": "ஈ ப³ஸ் ஸ்டேஷனில் போகுமோ?",
+   "meaning": "இந்த பஸ் ஸ்டேஷனுக்குப் போகுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-15",
+   "pron": "ஒரு டிக்கற்று தரூ",
+   "meaning": "ஒரு டிக்கெட் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-16",
+   "pron": "ஏது ப்ளாட்ஃபோம்?",
+   "meaning": "எந்த பிளாட்பாரம்?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-17",
+   "pron": "கார்ட் கொண்டு³ பணம் கொடு³க்காமோ?",
+   "meaning": "கார்டில் பணம் கட்டலாமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-18",
+   "pron": "பி³ல் தரூ",
+   "meaning": "பில் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-19",
+   "pron": "எந்தொக்கெயுண்டு³?",
+   "meaning": "எப்படிப் போகுது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-20",
+   "pron": "அடி³பொளி!",
+   "meaning": "சூப்பர்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-21",
+   "pron": "வா, போகாம்",
+   "meaning": "வா, போகலாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-22",
+   "pron": "ஸாரமில்ல",
+   "meaning": "கவலை வேண்டாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-23",
+   "pron": "ஆணோ?",
+   "meaning": "அப்படியா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-24",
+   "pron": "ஶரி, காணாம்",
+   "meaning": "சரி, பார்க்கலாம்",
+   "status": "ai_draft"
+  }
+ ]
+}

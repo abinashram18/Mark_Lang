@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "id": "hi-ph-01",
+   "group": "help",
+   "native": "बचाओ!",
+   "roman": "bachaao!",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-02",
+   "group": "help",
+   "native": "मैं रास्ता भूल गया हूँ",
+   "roman": "main raasta bhool gaya hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-03",
+   "group": "help",
+   "native": "पुलिस को बुलाइए",
+   "roman": "pulis ko bulaaiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-04",
+   "group": "help",
+   "native": "मेरा फ़ोन खो गया है",
+   "roman": "mera fon kho gaya hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-05",
+   "group": "help",
+   "native": "क्या आप मेरी मदद करेंगे?",
+   "roman": "kya aap meri madad karenge?",
+   "register": "formal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-06",
+   "group": "help",
+   "native": "शौचालय कहाँ है?",
+   "roman": "shauchaalay kahaan hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-07",
+   "group": "health",
+   "native": "मुझे डॉक्टर चाहिए",
+   "roman": "mujhe doctor chaahiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-08",
+   "group": "health",
+   "native": "अस्पताल कहाँ है?",
+   "roman": "aspataal kahaan hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-09",
+   "group": "health",
+   "native": "मुझे बुखार है",
+   "roman": "mujhe bukhaar hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-10",
+   "group": "health",
+   "native": "मेरे सिर में दर्द है",
+   "roman": "mere sir mein dard hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-11",
+   "group": "health",
+   "native": "मेरे पेट में दर्द है",
+   "roman": "mere pet mein dard hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-12",
+   "group": "health",
+   "native": "दवा की दुकान कहाँ है?",
+   "roman": "dava ki dukaan kahaan hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-13",
+   "group": "travel",
+   "native": "बस स्टॉप कहाँ है?",
+   "roman": "bas stop kahaan hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-14",
+   "group": "travel",
+   "native": "क्या यह बस स्टेशन जाती है?",
+   "roman": "kya yah bas station jaati hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-15",
+   "group": "travel",
+   "native": "एक टिकट दीजिए",
+   "roman": "ek tikat deejiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-16",
+   "group": "travel",
+   "native": "कौन सा प्लेटफ़ॉर्म?",
+   "roman": "kaun sa platform?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-17",
+   "group": "shop",
+   "native": "क्या कार्ड से पैसे दे सकते हैं?",
+   "roman": "kya card se paise de sakte hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-18",
+   "group": "shop",
+   "native": "बिल दीजिए",
+   "roman": "bill deejiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-19",
+   "group": "casual",
+   "native": "क्या हाल है?",
+   "roman": "kya haal hai?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-20",
+   "group": "casual",
+   "native": "मस्त!",
+   "roman": "mast!",
+   "register": "slang",
+   "status": "ai_draft",
+   "safety": "friends_only"
+  },
+  {
+   "id": "hi-ph-21",
+   "group": "casual",
+   "native": "चलो, चलते हैं",
+   "roman": "chalo, chalte hain",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-22",
+   "group": "casual",
+   "native": "कोई बात नहीं",
+   "roman": "koi baat nahin",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-23",
+   "group": "casual",
+   "native": "सच में?",
+   "roman": "sach mein?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-24",
+   "group": "casual",
+   "native": "ठीक है, मिलते हैं",
+   "roman": "theek hai, milte hain",
+   "register": "casual",
+   "status": "ai_draft"
+  }
+ ]
+}

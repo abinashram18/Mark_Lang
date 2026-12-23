@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "en-ph-01",
+   "pron": "ஹெல்ப்!",
+   "meaning": "உதவுங்கள்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-02",
+   "pron": "ஐ ஆம் லாஸ்ட்",
+   "meaning": "நான் வழி தவறிவிட்டேன்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-03",
+   "pron": "ப்ளீஸ் கால் த⁴ போலீஸ்",
+   "meaning": "போலீஸைக் கூப்பிடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-04",
+   "pron": "ஐ ஹேவ் லாஸ்ட் மை ஃபோன்",
+   "meaning": "என் போன் தொலைந்துவிட்டது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-05",
+   "pron": "கேன் யூ ஹெல்ப் மீ?",
+   "meaning": "எனக்கு உதவ முடியுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-06",
+   "pron": "வேர் இஸ் த⁴ டாய்லெட்?",
+   "meaning": "கழிப்பறை எங்கே இருக்கிறது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-07",
+   "pron": "ஐ நீட்³ அ டா³க்டர்",
+   "meaning": "எனக்கு டாக்டர் வேண்டும்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-08",
+   "pron": "வேர் இஸ் த⁴ ஹாஸ்பிடல்?",
+   "meaning": "ஆஸ்பத்திரி எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-09",
+   "pron": "ஐ ஹேவ் அ ஃபீவர்",
+   "meaning": "எனக்குக் காய்ச்சல்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-10",
+   "pron": "ஐ ஹேவ் அ ஹெட்³ஏக்",
+   "meaning": "எனக்குத் தலைவலி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-11",
+   "pron": "மை ஸ்டமக் ஹர்ட்ஸ்",
+   "meaning": "எனக்கு வயிறு வலிக்கிறது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-12",
+   "pron": "வேர் இஸ் த⁴ ஃபார்மஸி?",
+   "meaning": "மருந்துக் கடை எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-13",
+   "pron": "வேர் இஸ் த⁴ ப³ஸ் ஸ்டாப்?",
+   "meaning": "பஸ் ஸ்டாப் எங்கே?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-14",
+   "pron": "ட³ஸ் தி⁴ஸ் ப³ஸ் கோ³ டு த⁴ ஸ்டேஷன்?",
+   "meaning": "இந்த பஸ் ஸ்டேஷனுக்குப் போகுமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-15",
+   "pron": "ஒன் டிக்கெட், ப்ளீஸ்",
+   "meaning": "ஒரு டிக்கெட் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-16",
+   "pron": "விச் ப்ளாட்ஃபார்ம்?",
+   "meaning": "எந்த பிளாட்பாரம்?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-17",
+   "pron": "கேன் ஐ பே பை³ கார்ட்³?",
+   "meaning": "கார்டில் பணம் கட்டலாமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-18",
+   "pron": "த⁴ பி³ல், ப்ளீஸ்",
+   "meaning": "பில் கொடுங்கள்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-19",
+   "pron": "ஹவ் இஸ் இட் கோ³யிங்?",
+   "meaning": "எப்படிப் போகுது?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-20",
+   "pron": "ஆஸம்!",
+   "meaning": "சூப்பர்!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-21",
+   "pron": "கம் ஆன், லெட்ஸ் கோ³",
+   "meaning": "வா, போகலாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-22",
+   "pron": "நோ வரீஸ்",
+   "meaning": "கவலை வேண்டாம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-23",
+   "pron": "ரியலி?",
+   "meaning": "அப்படியா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-24",
+   "pron": "பை³, ஸீ யூ",
+   "meaning": "சரி, பார்க்கலாம்",
+   "status": "ai_draft"
+  }
+ ]
+}

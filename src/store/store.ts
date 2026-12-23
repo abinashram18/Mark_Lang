@@ -74,6 +74,15 @@ export interface Check {
   audio?: Blob
 }
 
+/** A word or sentence the learner heard outside. */
+export interface MyWord {
+  id: string
+  lang: TargetLang
+  native: string
+  meaning: string
+  at: Date
+}
+
 export interface StoredCard {
   id: string
   lang: TargetLang
@@ -87,6 +96,7 @@ export interface BackupData {
   cards: StoredCard[]
   mistakes: Mistake[]
   speaking: Record<string, number>
+  words: MyWord[]
 }
 
 export interface Store {
@@ -108,11 +118,14 @@ export interface Store {
   deleteRecording(id: string): Promise<void>
   getChecks(lang: TargetLang, base: BaseLang): Promise<Check[]>
   saveCheck(c: Check): Promise<void>
+  getWords(lang: TargetLang): Promise<MyWord[]>
+  saveWord(w: MyWord): Promise<void>
+  deleteWord(id: string): Promise<void>
   dump(): Promise<BackupData>
   replace(data: BackupData): Promise<void>
 }
 
-const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks'] as const
+const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks', 'words'] as const
 type Table = (typeof TABLES)[number]
 type Row = { table: Table; key: string; value: unknown }
 
@@ -128,8 +141,8 @@ interface Backend {
 }
 
 async function idbBackend(name: string): Promise<Backend> {
-  // Version 2 added the checker's marks. Older data stays as it is.
-  const db = await openDB(name, 2, {
+  // Version 2 added the checker's marks and 3 the learner's own words. Older data stays as it is.
+  const db = await openDB(name, 3, {
     upgrade(database) {
       for (const table of TABLES) {
         if (!database.objectStoreNames.contains(table)) database.createObjectStore(table)
@@ -216,6 +229,9 @@ function storeOn(backend: Backend, persistent: boolean): Store {
     deleteRecording: (id) => backend.delete('recordings', id),
     getChecks: async (lang, base) => (await ofLang<Check>('checks', lang)).filter((c) => c.base === base),
     saveCheck: (c) => backend.put('checks', `${c.lang}|${c.base}|${c.id}`, c),
+    getWords: async (lang) => (await ofLang<MyWord>('words', lang)).sort((a, b) => a.at.getTime() - b.at.getTime()),
+    saveWord: (w) => backend.put('words', w.id, w),
+    deleteWord: (id) => backend.delete('words', id),
     async dump() {
       return {
         settings: await store.getSettings(),
@@ -224,6 +240,7 @@ function storeOn(backend: Backend, persistent: boolean): Store {
         cards: await backend.all<StoredCard>('cards'),
         mistakes: await backend.all<Mistake>('mistakes'),
         speaking: await getSpeaking(),
+        words: await backend.all<MyWord>('words'),
       }
     },
     replace(data) {
@@ -233,6 +250,7 @@ function storeOn(backend: Backend, persistent: boolean): Store {
         ...data.courses.map((c): Row => ({ table: 'courses', key: c.lang, value: c })),
         ...data.cards.map((c): Row => ({ table: 'cards', key: cardKey(c), value: c })),
         ...data.mistakes.map((m): Row => ({ table: 'mistakes', key: mistakeKey(m), value: m })),
+        ...data.words.map((w): Row => ({ table: 'words', key: w.id, value: w })),
         ...Object.entries(data.speaking).map(([d, s]): Row => ({ table: 'speaking', key: d, value: s })),
       ]
       return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks'), rows)

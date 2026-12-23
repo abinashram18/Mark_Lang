@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "ml-ph-01",
+   "pron": "rak-shik-KOO!",
+   "meaning": "Help!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-02",
+   "pron": "e-NIK-ku VA-zhi THET-ti",
+   "meaning": "I am lost",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-03",
+   "pron": "po-LEE-si-ne vi-lik-KOO",
+   "meaning": "Please call the police",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-04",
+   "pron": "EN-de PHONE PO-yi",
+   "meaning": "I have lost my phone",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-05",
+   "pron": "EN-ne sa-haa-yik-KAA-mo?",
+   "meaning": "Can you help me?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-06",
+   "pron": "TOI-let e-vi-de-YAA-nu?",
+   "meaning": "Where is the toilet?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-07",
+   "pron": "e-NIK-ku DOC-ta-re KAA-na-nam",
+   "meaning": "I need a doctor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-08",
+   "pron": "AA-shu-path-ri e-vi-de-YAA-nu?",
+   "meaning": "Where is the hospital?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-09",
+   "pron": "e-NIK-ku pa-ni-YAA-nu",
+   "meaning": "I have a fever",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-10",
+   "pron": "e-NIK-ku tha-la-VE-da-na-yaa-nu",
+   "meaning": "I have a headache",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-11",
+   "pron": "e-NIK-ku va-ya-ru-VE-da-na-yaa-nu",
+   "meaning": "My stomach hurts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-12",
+   "pron": "ma-RUN-nu-ka-da e-vi-de-YAA-nu?",
+   "meaning": "Where is the pharmacy?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-13",
+   "pron": "BUS stop e-vi-de-YAA-nu?",
+   "meaning": "Where is the bus stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-14",
+   "pron": "EE BUS STAY-sha-nil PO-ku-mo?",
+   "meaning": "Does this bus go to the station?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-15",
+   "pron": "O-ru TIC-ket tha-ROO",
+   "meaning": "One ticket, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-16",
+   "pron": "E-thu PLAT-form?",
+   "meaning": "Which platform?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-17",
+   "pron": "CARD kon-du PA-nam ko-duk-KAA-mo?",
+   "meaning": "Can I pay by card?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-18",
+   "pron": "BILL tha-ROO",
+   "meaning": "The bill, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-19",
+   "pron": "en-THOK-ke-yun-du?",
+   "meaning": "How is it going?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-20",
+   "pron": "a-di-PO-li!",
+   "meaning": "Awesome!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-21",
+   "pron": "VAA, PO-kaam",
+   "meaning": "Come on, let us go",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-22",
+   "pron": "SAA-ra-mil-la",
+   "meaning": "No worries",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-23",
+   "pron": "AA-no?",
+   "meaning": "Really?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-ph-24",
+   "pron": "SHA-ri, KAA-naam",
+   "meaning": "Bye, see you",
+   "status": "ai_draft"
+  }
+ ]
+}

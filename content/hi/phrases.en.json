@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "id": "hi-ph-01",
+   "pron": "ba-CHAA-o!",
+   "meaning": "Help!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-02",
+   "pron": "main RAAS-taa BHOOL ga-YAA hoon",
+   "meaning": "I am lost",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-03",
+   "pron": "PU-lis ko bu-LAA-i-ye",
+   "meaning": "Please call the police",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-04",
+   "pron": "ME-raa FON kho ga-YAA hai",
+   "meaning": "I have lost my phone",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-05",
+   "pron": "kyaa AAP me-ree MA-dad ka-REN-ge?",
+   "meaning": "Can you help me?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-06",
+   "pron": "shau-CHAA-lay ka-HAAN hai?",
+   "meaning": "Where is the toilet?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-07",
+   "pron": "MU-jhe DOC-tar CHAA-hi-ye",
+   "meaning": "I need a doctor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-08",
+   "pron": "as-pa-TAAL ka-HAAN hai?",
+   "meaning": "Where is the hospital?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-09",
+   "pron": "MU-jhe bu-KHAAR hai",
+   "meaning": "I have a fever",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-10",
+   "pron": "ME-re SIR mein DARD hai",
+   "meaning": "I have a headache",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-11",
+   "pron": "ME-re PET mein DARD hai",
+   "meaning": "My stomach hurts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-12",
+   "pron": "da-VAA kee du-KAAN ka-HAAN hai?",
+   "meaning": "Where is the pharmacy?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-13",
+   "pron": "BAS stop ka-HAAN hai?",
+   "meaning": "Where is the bus stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-14",
+   "pron": "kyaa yeh BAS STAY-shan JAA-tee hai?",
+   "meaning": "Does this bus go to the station?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-15",
+   "pron": "EK ti-KAT DEE-ji-ye",
+   "meaning": "One ticket, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-16",
+   "pron": "KAUN saa PLAT-form?",
+   "meaning": "Which platform?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-17",
+   "pron": "kyaa CARD se PAI-se de SAK-te hain?",
+   "meaning": "Can I pay by card?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-18",
+   "pron": "BILL DEE-ji-ye",
+   "meaning": "The bill, please",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-19",
+   "pron": "kyaa HAAL hai?",
+   "meaning": "How is it going?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-20",
+   "pron": "MAST!",
+   "meaning": "Awesome!",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-21",
+   "pron": "CHA-lo, CHAL-te hain",
+   "meaning": "Come on, let us go",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-22",
+   "pron": "KO-ee BAAT na-HEEN",
+   "meaning": "No worries",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-23",
+   "pron": "SACH mein?",
+   "meaning": "Really?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-ph-24",
+   "pron": "THEEK hai, MIL-te hain",
+   "meaning": "Bye, see you",
+   "status": "ai_draft"
+  }
+ ]
+}

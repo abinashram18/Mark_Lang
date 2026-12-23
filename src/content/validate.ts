@@ -1,5 +1,13 @@
-import { courseSchema, lessonSchema, lessonTextSchema, listeningSchema, scriptSchema } from './schema.ts'
-import type { BaseLang, Course, Lesson, LessonText, RoleNode, Script, SharedDialogue, Step } from './types.ts'
+import {
+  courseSchema,
+  lessonSchema,
+  lessonTextSchema,
+  listeningSchema,
+  phraseSchema,
+  phraseTextSchema,
+  scriptSchema,
+} from './schema.ts'
+import type { BaseLang, BaseLine, Course, Lesson, LessonText, RoleNode, Script, SharedDialogue, Step } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -54,13 +62,7 @@ export function validateContent(files: Record<string, unknown>): string[] {
         texts.set(path, text)
         const byId = new Map(text.lines.map((l) => [l.id, l]))
         for (const line of lesson.lines) {
-          const explained = byId.get(line.id)
-          if (!explained) errors.push(`${path}: no explanation for ${line.id}`)
-          else if (base === 'ta' && !/\p{Script=Tamil}/u.test(explained.pron)) {
-            errors.push(`${path}: pronunciation has no Tamil letters: ${line.id}`)
-          } else if (base === 'en' && [...explained.pron.matchAll(/\p{L}/gu)].some(([c]) => !/\p{Script=Latin}/u.test(c))) {
-            errors.push(`${path}: pronunciation must use Latin letters: ${line.id}`)
-          }
+          checkExplanation(path, base, line.id, byId.get(line.id), errors)
         }
         for (const step of lesson.steps) {
           for (const key of noteKeys(step)) {
@@ -115,6 +117,16 @@ export function validateContent(files: Record<string, unknown>): string[] {
     const script = scriptPath in files ? parse<Script>(scriptPath, scriptSchema) : null
     if (script) checkScript(scriptPath, script, course.basesReady, errors)
 
+    const phrasePath = `${course.lang}/phrases.json`
+    if (phrasePath in files) {
+      const phrases = parse<{ lines: Lesson['lines'] }>(phrasePath, phraseSchema)?.lines ?? []
+      for (const base of course.basesReady) {
+        const path = `${course.lang}/phrases.${base}.json`
+        const byId = new Map(parse<{ lines: BaseLine[] }>(path, phraseTextSchema)?.lines.map((l) => [l.id, l]))
+        for (const line of phrases) checkExplanation(path, base, line.id, byId.get(line.id), errors)
+      }
+    }
+
     const listeningPath = 'shared/listening.json'
     if (listeningPath in files) {
       const shared = parse<{ dialogues: SharedDialogue[] }>(listeningPath, listeningSchema)
@@ -135,6 +147,15 @@ export function validateContent(files: Record<string, unknown>): string[] {
   }
 
   return errors
+}
+
+function checkExplanation(path: string, base: BaseLang, lineId: string, explained: BaseLine | undefined, errors: string[]) {
+  if (!explained) errors.push(`${path}: no explanation for ${lineId}`)
+  else if (base === 'ta' && !/\p{Script=Tamil}/u.test(explained.pron)) {
+    errors.push(`${path}: pronunciation has no Tamil letters: ${lineId}`)
+  } else if (base === 'en' && [...explained.pron.matchAll(/\p{L}/gu)].some(([c]) => !/\p{Script=Latin}/u.test(c))) {
+    errors.push(`${path}: pronunciation must use Latin letters: ${lineId}`)
+  }
 }
 
 /** A quiz needs sounds that can be told apart. */

@@ -55,6 +55,7 @@ const data = z.object({
     }),
   ),
   speaking: z.record(z.string(), z.number().nonnegative()),
+  words: z.array(z.object({ id: z.string(), lang, native: z.string(), meaning: z.string(), at: date })).default([]),
 })
 
 export async function exportBackup(store: Store, now: Date): Promise<string> {

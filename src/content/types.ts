@@ -102,6 +102,12 @@ export interface Dialogue extends Omit<SharedDialogue, 'turns'> {
   turns: Line[]
 }
 
+export type PhraseGroup = 'help' | 'health' | 'travel' | 'shop' | 'casual'
+
+export interface Phrase extends Line {
+  group: PhraseGroup
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -113,6 +119,9 @@ export interface Line {
   verified: boolean
   accept: string[]
   audio?: string
+  safety?: string
+  /** The learner's own word, which nobody checks. */
+  own?: boolean
 }
 
 export interface LoadedLesson {
@@ -134,4 +143,5 @@ export interface LoadedCourse {
   line(id: string): Line
   script?: Script
   dialogues: Dialogue[]
+  phrases: Phrase[]
 }

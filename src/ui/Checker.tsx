@@ -29,7 +29,10 @@ export function Checker() {
   if (!course) return <p class="card">{tr('coming_soon_lang')}</p>
   if (!saved) return <p>{tr('loading')}</p>
 
-  const groups = course.lessons.map((l) => ({ title: l.title, lines: l.lineIds.map(l.line) }))
+  const groups = [
+    ...course.lessons.map((l) => ({ title: l.title, lines: l.lineIds.map(l.line) })),
+    ...(course.phrases.length ? [{ title: tr('need_now'), lines: course.phrases as Line[] }] : []),
+  ]
   const lines: Line[] = groups[group].lines
   const line = lines[index]
   const mark = marks[line.id] ?? { id: line.id, lang: settings.target, base }

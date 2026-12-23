@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "id": "en-ph-01",
+   "group": "help",
+   "native": "Help!",
+   "roman": "Help!",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-02",
+   "group": "help",
+   "native": "I am lost",
+   "roman": "I am lost",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-03",
+   "group": "help",
+   "native": "Please call the police",
+   "roman": "Please call the police",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-04",
+   "group": "help",
+   "native": "I have lost my phone",
+   "roman": "I have lost my phone",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-05",
+   "group": "help",
+   "native": "Can you help me?",
+   "roman": "Can you help me?",
+   "register": "formal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-06",
+   "group": "help",
+   "native": "Where is the toilet?",
+   "roman": "Where is the toilet?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-07",
+   "group": "health",
+   "native": "I need a doctor",
+   "roman": "I need a doctor",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-08",
+   "group": "health",
+   "native": "Where is the hospital?",
+   "roman": "Where is the hospital?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-09",
+   "group": "health",
+   "native": "I have a fever",
+   "roman": "I have a fever",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-10",
+   "group": "health",
+   "native": "I have a headache",
+   "roman": "I have a headache",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-11",
+   "group": "health",
+   "native": "My stomach hurts",
+   "roman": "My stomach hurts",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-12",
+   "group": "health",
+   "native": "Where is the pharmacy?",
+   "roman": "Where is the pharmacy?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-13",
+   "group": "travel",
+   "native": "Where is the bus stop?",
+   "roman": "Where is the bus stop?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-14",
+   "group": "travel",
+   "native": "Does this bus go to the station?",
+   "roman": "Does this bus go to the station?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-15",
+   "group": "travel",
+   "native": "One ticket, please",
+   "roman": "One ticket, please",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-16",
+   "group": "travel",
+   "native": "Which platform?",
+   "roman": "Which platform?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-17",
+   "group": "shop",
+   "native": "Can I pay by card?",
+   "roman": "Can I pay by card?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-18",
+   "group": "shop",
+   "native": "The bill, please",
+   "roman": "The bill, please",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-19",
+   "group": "casual",
+   "native": "How is it going?",
+   "roman": "How is it going?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-20",
+   "group": "casual",
+   "native": "Awesome!",
+   "roman": "Awesome!",
+   "register": "slang",
+   "status": "ai_draft",
+   "safety": "friends_only"
+  },
+  {
+   "id": "en-ph-21",
+   "group": "casual",
+   "native": "Come on, let's go",
+   "roman": "Come on, let's go",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-22",
+   "group": "casual",
+   "native": "No worries",
+   "roman": "No worries",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-23",
+   "group": "casual",
+   "native": "Really?",
+   "roman": "Really?",
+   "register": "casual",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-ph-24",
+   "group": "casual",
+   "native": "Bye, see you",
+   "roman": "Bye, see you",
+   "register": "casual",
+   "status": "ai_draft"
+  }
+ ]
+}

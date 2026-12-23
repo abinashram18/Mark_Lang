@@ -7,6 +7,7 @@ import type {
   Line,
   LoadedCourse,
   LoadedLesson,
+  PhraseGroup,
   Script,
   SharedDialogue,
   TargetLang,
@@ -32,6 +33,7 @@ export function mergeLine(target: TargetLine, base: BaseLine): Line {
     verified: target.status === 'verified' && base.status === 'verified',
     accept: target.accept ?? [],
     audio: target.audio,
+    safety: target.safety,
   }
 }
 
@@ -68,7 +70,14 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
 
   const shared = source['shared/listening.json'] as { dialogues: SharedDialogue[] } | undefined
   const dialogues = (shared?.dialogues ?? []).map((d) => ({ ...d, turns: d.turns.map((ref) => line(`${lang}-a0-${ref}`)) }))
-  return { course, lessons, line, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
+  const extra = source[`${lang}/phrases.json`] as { lines: (TargetLine & { group: PhraseGroup })[] } | undefined
+  const extraText = source[`${lang}/phrases.${base}.json`] as { lines: BaseLine[] } | undefined
+  const phrases = (extra?.lines ?? []).map((target) => ({
+    ...mergeLine(target, extraText!.lines.find((l) => l.id === target.id)!),
+    group: target.group,
+  }))
+
+  return { course, lessons, line, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the course has no lessons for this base language yet. */

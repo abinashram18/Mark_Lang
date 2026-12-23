@@ -26,7 +26,8 @@ export function Today({ onExit }: { onExit(): void }) {
     void (async () => {
       if (!course) return
       const { store } = deps
-      const cards = (await store.getCards(settings.target)).filter((c) => findLine(course, c.id))
+      const words = await store.getWords(settings.target)
+      const cards = (await store.getCards(settings.target)).filter((c) => findLine(course, c.id, words))
       const progress = await store.getCourse(settings.target)
       const made = dailyPlan({
         due: dueCards(cards, deps.now()),
