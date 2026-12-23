@@ -1,0 +1,79 @@
+{
+  "id": "hi-a0-09",
+  "title": "Last price?",
+  "story": "It is Riya's birthday. You need a dupatta from the market. Gupta ji offers a special price, only for you. He says that to everyone.",
+  "notes": {
+    "rp_goal": "Bargain with Gupta ji and buy a dupatta.",
+    "mujhe": "\"I want\" is \"mujhe chahiye\". \"main\" (I) does not go here.",
+    "too_soon": "You have not even asked the price! First say what you want.",
+    "paid_full": "You agreed to fifty. Gupta ji will close early today."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-09-01",
+      "pron": "mu-JHAY yeh CHAA-hi-yay",
+      "meaning": "I want this",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-02",
+      "pron": "DOOS-raa di-KHAA-i-yay",
+      "meaning": "Show me another one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-03",
+      "pron": "AA-khi-ree daam kyaa hai?",
+      "meaning": "What is your last price?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-04",
+      "pron": "main na-HEEN LOON-gaa",
+      "meaning": "I will not take it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-05",
+      "pron": "phal (with a puff of air)",
+      "meaning": "Fruit",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-06",
+      "pron": "daal (tongue on the teeth)",
+      "meaning": "Lentils",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-07",
+      "pron": "bhaat",
+      "meaning": "Cooked rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-08",
+      "pron": "KAA-lee",
+      "meaning": "Black",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-09",
+      "pron": "KHAA-lee (with a puff of air)",
+      "meaning": "Empty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-10",
+      "pron": "KAA-lee VAA-lee di-KHAA-i-yay",
+      "meaning": "Show me the black one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-09-11",
+      "pron": "THAI-lee mayn DEE-ji-yay",
+      "meaning": "Please give it in a bag",
+      "status": "ai_draft"
+    }
+  ]
+}

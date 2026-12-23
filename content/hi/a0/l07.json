@@ -1,0 +1,267 @@
+{
+  "id": "hi-a0-07",
+  "lang": "hi",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "hi-a0-07-01",
+      "native": "यह मेरी माँ है",
+      "roman": "yeh merī mā̃ hai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ye meri maa hai",
+        "ye meri ma hai",
+        "yeh merī mān hai"
+      ]
+    },
+    {
+      "id": "hi-a0-07-02",
+      "native": "यह मेरे पिता हैं",
+      "roman": "yeh mere pitā haĩ",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ye mere pita hain",
+        "yeh mere pitā haīn"
+      ]
+    },
+    {
+      "id": "hi-a0-07-03",
+      "native": "भाई",
+      "roman": "bhāī",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-07-04",
+      "native": "बहन",
+      "roman": "bahan",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "behan",
+        "bahen"
+      ]
+    },
+    {
+      "id": "hi-a0-07-05",
+      "native": "वह कौन है?",
+      "roman": "voh kaun hai?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vo kaun hai",
+        "woh kaun hai"
+      ]
+    },
+    {
+      "id": "hi-a0-07-06",
+      "native": "वह मेरा भाई है",
+      "roman": "voh merā bhāī hai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vo mera bhai hai",
+        "woh mera bhai hai"
+      ]
+    },
+    {
+      "id": "hi-a0-07-07",
+      "native": "वह मेरी बहन है",
+      "roman": "voh merī bahan hai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "vo meri behan hai",
+        "woh meri behan hai",
+        "vo meri bahan hai"
+      ]
+    },
+    {
+      "id": "hi-a0-07-08",
+      "native": "आप क्या काम करते हैं?",
+      "roman": "āp kyā kām karte haĩ?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "आप क्या काम करती हैं",
+        "aap kya kaam karti hain",
+        "āp kyā kām karte haīn"
+      ]
+    },
+    {
+      "id": "hi-a0-07-09",
+      "native": "काम",
+      "roman": "kām",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-07-10",
+      "native": "बात",
+      "roman": "bāt",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-07-11",
+      "native": "कोई बात नहीं",
+      "roman": "koī bāt nahī̃",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "koī bāt nahīn"
+      ]
+    },
+    {
+      "id": "hi-a0-07-12",
+      "native": "मेरा परिवार बड़ा है",
+      "roman": "merā parivār baṛā hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a0-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a0-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "choice",
+      "line": "hi-a0-07-03",
+      "wrong": [
+        "hi-a0-07-04",
+        "hi-a0-07-09"
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "choice",
+      "line": "hi-a0-07-05",
+      "wrong": [
+        "hi-a0-07-08",
+        "hi-a0-07-11"
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a0-07-12"
+    },
+    {
+      "id": "s6",
+      "type": "tiles",
+      "line": "hi-a0-07-08",
+      "extra": [
+        "नाम"
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "type",
+      "line": "hi-a0-07-01",
+      "mistakes": [
+        {
+          "answer": "yeh mera maa hai",
+          "note": "meri"
+        },
+        {
+          "answer": "ye mera ma hai",
+          "note": "meri"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "drill",
+      "model": "hi-a0-07-06",
+      "swaps": [
+        {
+          "cue": "hi-a0-07-03",
+          "answer": "hi-a0-07-06"
+        },
+        {
+          "cue": "hi-a0-07-04",
+          "answer": "hi-a0-07-07"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "hi-a0-07-11"
+    },
+    {
+      "id": "s10",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a0-07-05",
+          "replies": [
+            {
+              "line": "hi-a0-07-06",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-07-07",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-07-11",
+              "next": null,
+              "ok": false,
+              "note": "who_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a0-07-08",
+          "replies": [
+            {
+              "line": "hi-a0-02-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-07-12",
+              "next": "n3",
+              "ok": true,
+              "note": "changed_subject"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a0-07-11",
+          "replies": [
+            {
+              "line": "hi-a0-01-04",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

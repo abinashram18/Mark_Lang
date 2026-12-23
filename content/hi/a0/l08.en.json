@@ -1,0 +1,85 @@
+{
+  "id": "hi-a0-08",
+  "title": "What time is it?",
+  "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "notes": {
+    "rp_goal": "Say sorry for being late and fix the next meeting.",
+    "milte": "\"See you\" is \"milte hain\". \"milta hai\" means \"is available\".",
+    "hain": "The plural is \"hain\" (हैं), with a nasal sound.",
+    "not_time": "She asked how you are, not the time."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-08-01",
+      "pron": "KIT-nay BA-jay hain?",
+      "meaning": "What time is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-02",
+      "pron": "paanch BA-jay hain",
+      "meaning": "It is five o'clock",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-03",
+      "pron": "aaj",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-04",
+      "pron": "kal",
+      "meaning": "Tomorrow (also yesterday)",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-05",
+      "pron": "aaj SOM-vaar hai",
+      "meaning": "Today is Monday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-06",
+      "pron": "kal MIL-tay hain",
+      "meaning": "See you tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-07",
+      "pron": "SU-bah",
+      "meaning": "Morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-08",
+      "pron": "shaam",
+      "meaning": "Evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-09",
+      "pron": "aaj shaam ko AA-i-yay",
+      "meaning": "Come this evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-10",
+      "pron": "maaf KEE-ji-yay, dayr ho ga-EE",
+      "meaning": "Sorry, I am late",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-11",
+      "pron": "gam",
+      "meaning": "Sorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-12",
+      "pron": "kam",
+      "meaning": "Less",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "hi-a0-08",
+  "lang": "hi",
+  "level": "A0",
+  "unit": 2,
+  "lines": [
+    {
+      "id": "hi-a0-08-01",
+      "native": "कितने बजे हैं?",
+      "roman": "kitne baje haĩ?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kitne baje haīn"
+      ]
+    },
+    {
+      "id": "hi-a0-08-02",
+      "native": "पाँच बजे हैं",
+      "roman": "pā̃ch baje haĩ",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pānch baje haīn"
+      ]
+    },
+    {
+      "id": "hi-a0-08-03",
+      "native": "आज",
+      "roman": "āj",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-04",
+      "native": "कल",
+      "roman": "kal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-05",
+      "native": "आज सोमवार है",
+      "roman": "āj somvār hai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aaj somwar hai"
+      ]
+    },
+    {
+      "id": "hi-a0-08-06",
+      "native": "कल मिलते हैं",
+      "roman": "kal milte haĩ",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kal milte haīn"
+      ]
+    },
+    {
+      "id": "hi-a0-08-07",
+      "native": "सुबह",
+      "roman": "subah",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-08",
+      "native": "शाम",
+      "roman": "shām",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-09",
+      "native": "आज शाम को आइए",
+      "roman": "āj shām ko āiye",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-10",
+      "native": "माफ़ कीजिए, देर हो गई",
+      "roman": "māf kījiye, der ho gaī",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "maaf kijiye der ho gayi"
+      ]
+    },
+    {
+      "id": "hi-a0-08-11",
+      "native": "गम",
+      "roman": "gam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-08-12",
+      "native": "कम",
+      "roman": "kam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a0-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a0-08-05"
+    },
+    {
+      "id": "s3",
+      "type": "choice",
+      "line": "hi-a0-08-03",
+      "wrong": [
+        "hi-a0-08-04",
+        "hi-a0-08-07"
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "choice",
+      "line": "hi-a0-08-08",
+      "wrong": [
+        "hi-a0-08-07",
+        "hi-a0-08-03"
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a0-08-10"
+    },
+    {
+      "id": "s6",
+      "type": "tiles",
+      "line": "hi-a0-08-09",
+      "extra": [
+        "कल"
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "type",
+      "line": "hi-a0-08-06",
+      "mistakes": [
+        {
+          "answer": "kal milta hai",
+          "note": "milte"
+        },
+        {
+          "answer": "kal milte hai",
+          "note": "hain"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "drill",
+      "model": "hi-a0-08-02",
+      "swaps": [
+        {
+          "cue": "hi-a0-08-07",
+          "answer": "hi-a0-08-07"
+        },
+        {
+          "cue": "hi-a0-08-08",
+          "answer": "hi-a0-08-08"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "listen",
+      "line": "hi-a0-08-09"
+    },
+    {
+      "id": "s10",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a0-01-02",
+          "replies": [
+            {
+              "line": "hi-a0-08-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_time"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a0-01-10",
+          "replies": [
+            {
+              "line": "hi-a0-08-01",
+              "next": "n3",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a0-08-02",
+          "replies": [
+            {
+              "line": "hi-a0-08-09",
+              "next": "n4",
+              "ok": true
+            },
+            {
+              "line": "hi-a0-08-06",
+              "next": "n4",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "npc": "hi-a0-01-10",
+          "replies": [
+            {
+              "line": "hi-a0-08-06",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a0-01-11",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "hi-a0-06",
+  "title": "Where is the station?",
+  "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "notes": {
+    "rp_goal": "Ask someone on the road where the station or the market is.",
+    "he_hai": "\"hee\" (ही) adds stress, like \"very\". \"hai\" (है) means \"is\".",
+    "ask_first": "First ask where you want to go.",
+    "not_thanks": "They have finished telling you the way. Now say thank you."
+  },
+  "lines": [
+    {
+      "id": "hi-a0-06-01",
+      "pron": "STAY-shan ka-HAAN hai?",
+      "meaning": "Where is the station?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-02",
+      "pron": "SEE-dhay JAA-i-yay",
+      "meaning": "Go straight",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-03",
+      "pron": "BAA-ayn MU-ri-yay",
+      "meaning": "Turn left",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-04",
+      "pron": "DAA-ayn MU-ri-yay",
+      "meaning": "Turn right",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-05",
+      "pron": "KIT-nee door hai?",
+      "meaning": "How far is it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-06",
+      "pron": "paas hee hai",
+      "meaning": "It is very near",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-07",
+      "pron": "baa-ZAAR ka-HAAN hai?",
+      "meaning": "Where is the market?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-08",
+      "pron": "mu-JHAY RAAS-taa na-HEEN pa-TAA",
+      "meaning": "I do not know the way",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-09",
+      "pron": "ek pal RU-ki-yay",
+      "meaning": "Wait a moment",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-10",
+      "pron": "pal",
+      "meaning": "Moment",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a0-06-11",
+      "pron": "daal (tongue curled back)",
+      "meaning": "Branch of a tree",
+      "status": "ai_draft"
+    }
+  ]
+}

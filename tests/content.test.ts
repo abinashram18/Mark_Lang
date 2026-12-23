@@ -133,4 +133,25 @@ describe('Hindi A0 lessons', () => {
       }
     }
   })
+
+  it('has 10 lessons and 6 sound pairs that resolve', () => {
+    expect(course.lessons).toHaveLength(10)
+    const twins = course.course.soundTwins.map((pair) => pair.map((id) => course.line(id).native))
+    expect(twins).toEqual([
+      ['काली', 'खाली'],
+      ['कम', 'गम'],
+      ['दाल', 'डाल'],
+      ['पल', 'फल'],
+      ['बात', 'भात'],
+      ['कम', 'काम'],
+    ])
+  })
+
+  it('ends unit 2 with a scene, a minute of talking and a cliff-hanger', () => {
+    const ten = course.lessons[9]
+    expect(count(ten, 'roleplay')).toBe(1)
+    expect(ten.steps.find((s) => s.type === 'talk')).toMatchObject({ seconds: 60 })
+    expect(ten.ending).toBeTruthy()
+    expect(loadCourse('hi', 'ta')!.lessons[9].ending).toBeTruthy()
+  })
 })
