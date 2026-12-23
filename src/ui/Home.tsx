@@ -3,6 +3,7 @@ import { courseOptions } from '../content/load.ts'
 import type { BaseLang, TargetLang } from '../content/types.ts'
 import { lessonState, localDate, speakingTotals } from '../core/progress.ts'
 import type { View } from './App.tsx'
+import { Compare } from './Compare.tsx'
 import { useApp, useLoad } from './context.ts'
 import { Kili, type Mood } from './kili/Kili.tsx'
 import { kiliLine } from './kili/lines.ts'
@@ -105,6 +106,8 @@ export function Home({ go }: { go(view: View): void }) {
           ) : (
             data && <p class="card">{tr('all_done')}</p>
           )}
+
+          <Compare />
 
           <h2>{tr('map_title')}</h2>
           <ol class="map">

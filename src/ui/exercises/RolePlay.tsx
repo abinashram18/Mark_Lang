@@ -1,0 +1,90 @@
+import { useEffect, useState } from 'preact/hooks'
+import { countableSeconds } from '../../core/progress.ts'
+import { useApp } from '../context.ts'
+import { Record } from './Record.tsx'
+import type { ExerciseProps, LineResult } from './types.ts'
+
+/** A short scene: the other person speaks, the learner picks a reply and says it. */
+export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
+  const { tr, say } = useApp()
+  const [nodeId, setNodeId] = useState<string | null>(step.start)
+  const [results, setResults] = useState<LineResult[]>([])
+  const [said, setSaid] = useState<{ npc: string; reply: string }[]>([])
+  const [note, setNote] = useState<string | null>(null)
+  const [showMeaning, setShowMeaning] = useState(false)
+  const [seconds, setSeconds] = useState(0)
+  const node = step.nodes.find((n) => n.id === nodeId)
+  const npc = node ? lesson.line(node.npc) : null
+
+  useEffect(() => {
+    setShowMeaning(false)
+    if (npc) void say(npc)
+  }, [nodeId])
+
+  function choose(reply: NonNullable<typeof node>['replies'][number]) {
+    const line = lesson.line(reply.line)
+    if (!reply.ok) {
+      setNote(reply.note ? lesson.notes[reply.note] : '')
+      setResults([...results, { lineId: npc!.id, correct: false, given: line.native, note: reply.note && lesson.notes[reply.note] }])
+      return
+    }
+    setNote(null)
+    setResults([...results, { lineId: line.id, correct: true }])
+    setSaid([...said, { npc: npc!.native, reply: line.native }])
+    setNodeId(reply.next)
+  }
+
+  return (
+    <>
+      <h2>{tr('roleplay_title')}</h2>
+      <p class="card warn">{lesson.notes[step.goal]}</p>
+      {said.map((turn, i) => (
+        <div key={i} class="small">
+          <p>🗨 {turn.npc}</p>
+          <p class="reply">{turn.reply}</p>
+        </div>
+      ))}
+      {npc && node ? (
+        <>
+          <div class="card">
+            <p class="native">{npc.native}</p>
+            <p class="pron">{npc.pron}</p>
+            {showMeaning && <p class="meaning">{npc.meaning}</p>}
+            <div class="row">
+              <button onClick={() => void say(npc)}>
+                <span aria-hidden="true">🔊 </span>
+                {tr('play')}
+              </button>
+              {!showMeaning && <button onClick={() => setShowMeaning(true)}>{tr('show_meaning')}</button>}
+            </div>
+          </div>
+          {note !== null && (
+            <div class="card bad" role="status">
+              {note && <p>{note}</p>}
+              <p>{tr('try_again')}</p>
+            </div>
+          )}
+          <p>{tr('choose_reply')}</p>
+          <Record key={node.id} onTake={(take) => setSeconds((s) => s + countableSeconds(take.seconds))} />
+          <div class="stack">
+            {node.replies.map((reply) => {
+              const line = lesson.line(reply.line)
+              return (
+                <button key={reply.line} onClick={() => choose(reply)}>
+                  <span class="choice-native">{line.native}</span> <span class="small">{line.pron}</span>
+                </button>
+              )
+            })}
+          </div>
+        </>
+      ) : (
+        <div class="card good">
+          <p>{tr('scene_done')}</p>
+          <button class="big" onClick={() => onDone({ lines: results, speakingSeconds: seconds })}>
+            {tr('next')}
+          </button>
+        </div>
+      )}
+    </>
+  )
+}

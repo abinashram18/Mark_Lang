@@ -4,7 +4,10 @@ import type { LoadedLesson, Step } from '../content/types.ts'
 import { addBadges, awardPoints, localDate, recordStudy } from '../core/progress.ts'
 import { useApp } from './context.ts'
 import { Choice } from './exercises/Choice.tsx'
+import { Drill } from './exercises/Drill.tsx'
 import { Listen } from './exercises/Listen.tsx'
+import { RolePlay } from './exercises/RolePlay.tsx'
+import { Talk } from './exercises/Talk.tsx'
 import { Tiles } from './exercises/Tiles.tsx'
 import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
@@ -31,24 +34,29 @@ export function LessonPlayer({ lessonId, onExit }: { lessonId: string; onExit():
   const total = lesson.steps.length
   const finished = index >= total
 
-  async function save(result: ExerciseResult, at: number) {
+  async function save(result: ExerciseResult, stepIndex: number) {
     const { store, srs } = deps
     const lang = settings.target
     const now = deps.now()
     const today = localDate(now)
     const progress = await store.getCourse(lang)
-    const last = at + 1 >= total
+    const last = stepIndex + 1 >= total
     const first = last && !progress.completed.includes(lessonId)
     const completed = first ? [...progress.completed, lessonId] : progress.completed
 
     // The position is saved first: if the app is closed during saving, a step is
     // never done twice, so points and cards cannot double.
-    await store.saveCourse({ ...progress, completed, resume: last ? null : { lessonId, step: at + 1 } })
+    await store.saveCourse({ ...progress, completed, resume: last ? null : { lessonId, step: stepIndex + 1 } })
 
     const cards = await store.getCards(lang)
     for (const line of result.lines) {
       const card = cards.find((c) => c.id === line.lineId) ?? srs.add(line.lineId, lang, now)
-      await store.putCard(srs.grade(card, line.correct, now))
+      const graded = srs.grade(card, line.correct, now)
+      // The same line can be answered twice in one step; the second builds on the first.
+      const at = cards.findIndex((c) => c.id === line.lineId)
+      if (at >= 0) cards[at] = graded
+      else cards.push(graded)
+      await store.putCard(graded)
       if (!line.correct && line.given) {
         const { lineId, given, note, disputed = false } = line
         await store.addMistake({ lineId, lang, given, note, disputed, lastAt: now })
@@ -107,7 +115,6 @@ export function LessonPlayer({ lessonId, onExit }: { lessonId: string; onExit():
 }
 
 function Exercise({ step, lesson, onDone }: { step: Step; lesson: LoadedLesson; onDone(r: ExerciseResult): void }) {
-  const { tr } = useApp()
   switch (step.type) {
     case 'listen':
       return <Listen step={step} lesson={lesson} onDone={onDone} />
@@ -117,11 +124,11 @@ function Exercise({ step, lesson, onDone }: { step: Step; lesson: LoadedLesson; 
       return <Tiles step={step} lesson={lesson} onDone={onDone} />
     case 'type':
       return <TypeAnswer step={step} lesson={lesson} onDone={onDone} />
-    default:
-      return (
-        <button class="big" onClick={() => onDone({ lines: [], speakingSeconds: 0 })}>
-          {tr('next')}
-        </button>
-      )
+    case 'drill':
+      return <Drill step={step} lesson={lesson} onDone={onDone} />
+    case 'roleplay':
+      return <RolePlay step={step} lesson={lesson} onDone={onDone} />
+    case 'talk':
+      return <Talk step={step} lesson={lesson} onDone={onDone} />
   }
 }
