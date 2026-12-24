@@ -48,6 +48,10 @@ export interface Profile {
   badges: string[]
   /** The day the learner last did the mission. */
   missionDay?: string
+  /** Story endings the learner has reached, as "story/node". */
+  endings?: string[]
+  /** Fastest seconds for saying a tongue twister three times, by its text. */
+  bestTimes?: Record<string, number>
 }
 
 export const DEFAULT_PROFILE: Profile = { streak: 0, lastStudy: null, restPass: false, points: 0, badges: [] }

@@ -1,0 +1,46 @@
+{
+  "twisters": [
+    {
+      "native": "ആന അലറലോടലറൽ.",
+      "roman": "aana alaralotalaral.",
+      "pron": "ஆன அலறலோடலறல்.",
+      "say": "AA-na A-la-ra-lo-ta-la-ral.",
+      "ta": "யானை பிளிறலோடு பிளிறுகிறது.",
+      "en": "The elephant trumpets and trumpets."
+    },
+    {
+      "native": "പേരു മണി, പണി മണ്ണു പണി.",
+      "roman": "peru mani, pani mannu pani.",
+      "pron": "பேரு மணி, பணி மண்ணு பணி.",
+      "say": "PEY-ru MA-ni, PA-ni MAN-nu PA-ni.",
+      "ta": "பெயர் மணி, வேலை மண் வேலை.",
+      "en": "The name is Mani, the job is mud work."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "പലതുള്ളി പെരുവെള്ളം.",
+      "roman": "palathulli peruvellam.",
+      "pron": "பலதுள்ளி பெருவெள்ளம்.",
+      "say": "pa-la-THUL-li pe-ru-VEL-lam.",
+      "ta": "சிறு துளி பெரு வெள்ளம்.",
+      "en": "Many drops make a great flood."
+    },
+    {
+      "native": "ആനയ്ക്കും അടിതെറ്റും.",
+      "roman": "aanaykkum atithettum.",
+      "pron": "ஆனய்க்கும் அடிதெற்றும்.",
+      "say": "AA-nayk-kum a-ti-THET-tum.",
+      "ta": "யானைக்கும் அடி சறுக்கும்.",
+      "en": "Even an elephant can slip."
+    },
+    {
+      "native": "മിന്നുന്നതെല്ലാം പൊന്നല്ല.",
+      "roman": "minnunnathellaam ponnalla.",
+      "pron": "மின்னுன்னதெல்லாம் பொன்னல்ல.",
+      "say": "MIN-nun-na-thel-laam PON-nal-la.",
+      "ta": "மின்னுவதெல்லாம் பொன்னல்ல.",
+      "en": "All that glitters is not gold."
+    }
+  ]
+}

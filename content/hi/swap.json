@@ -1,0 +1,210 @@
+{
+  "patterns": {
+    "give": {
+      "native": "मुझे {x} दीजिए।",
+      "roman": "mujhe {x} deejie.",
+      "pron": "முஜே⁴ {x} தீ³ஜிஏ.",
+      "say": "MU-jhe {x} DEE-ji-e."
+    },
+    "have_you": {
+      "native": "क्या आपके पास {x} है?",
+      "roman": "kyaa aapke paas {x} hai?",
+      "pron": "க்யா ஆப்கே பாஸ் {x} ஹை?",
+      "say": "KYAA AAP-ke PAAS {x} hai?"
+    },
+    "want": {
+      "native": "मुझे {x} चाहिए।",
+      "roman": "mujhe {x} chaahie.",
+      "pron": "முஜே⁴ {x} சாஹிஏ.",
+      "say": "MU-jhe {x} CHAA-hi-e."
+    },
+    "i_have": {
+      "native": "मेरे पास {x} है।",
+      "roman": "mere paas {x} hai.",
+      "pron": "மேரே பாஸ் {x} ஹை.",
+      "say": "ME-re PAAS {x} hai."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "पानी",
+      "roman": "paani",
+      "pron": "பானீ",
+      "say": "PAA-nee"
+    },
+    "tea": {
+      "native": "चाय",
+      "roman": "chaay",
+      "pron": "சாய்",
+      "say": "CHAAY"
+    },
+    "coffee": {
+      "native": "कॉफ़ी",
+      "roman": "kofi",
+      "pron": "காஃபீ",
+      "say": "KO-fee"
+    },
+    "milk": {
+      "native": "दूध",
+      "roman": "doodh",
+      "pron": "தூ³த்⁴",
+      "say": "DOODH"
+    },
+    "rice": {
+      "native": "चावल",
+      "roman": "chaaval",
+      "pron": "சாவல்",
+      "say": "CHAA-val"
+    },
+    "bread": {
+      "native": "ब्रेड",
+      "roman": "bred",
+      "pron": "ப்³ரேட்³",
+      "say": "BRED"
+    },
+    "banana": {
+      "native": "एक केला",
+      "roman": "ek kelaa",
+      "pron": "ஏக் கேலா",
+      "say": "EK ke-LAA"
+    },
+    "apple": {
+      "native": "एक सेब",
+      "roman": "ek seb",
+      "pron": "ஏக் ஸேப்³",
+      "say": "EK SEB"
+    },
+    "egg": {
+      "native": "एक अंडा",
+      "roman": "ek andaa",
+      "pron": "ஏக் அண்டா³",
+      "say": "EK AN-daa"
+    },
+    "salt": {
+      "native": "नमक",
+      "roman": "namak",
+      "pron": "நமக்",
+      "say": "na-MAK"
+    },
+    "sugar": {
+      "native": "चीनी",
+      "roman": "cheeni",
+      "pron": "சீனீ",
+      "say": "CHEE-nee"
+    },
+    "medicine": {
+      "native": "दवा",
+      "roman": "davaa",
+      "pron": "த³வா",
+      "say": "da-VAA"
+    },
+    "ticket": {
+      "native": "एक टिकट",
+      "roman": "ek tikat",
+      "pron": "ஏக் டிகட்",
+      "say": "EK ti-KAT"
+    },
+    "map": {
+      "native": "एक नक्शा",
+      "roman": "ek nakshaa",
+      "pron": "ஏக் நக்ஶா",
+      "say": "EK NAK-shaa"
+    },
+    "room": {
+      "native": "एक कमरा",
+      "roman": "ek kamraa",
+      "pron": "ஏக் கம்ரா",
+      "say": "EK KAM-raa"
+    },
+    "key": {
+      "native": "एक चाबी",
+      "roman": "ek chaabi",
+      "pron": "ஏக் சாபீ³",
+      "say": "EK CHAA-bee"
+    },
+    "bag": {
+      "native": "एक थैला",
+      "roman": "ek thailaa",
+      "pron": "ஏக் தை²லா",
+      "say": "EK THAI-laa"
+    },
+    "pen": {
+      "native": "एक कलम",
+      "roman": "ek kalam",
+      "pron": "ஏக் கலம்",
+      "say": "EK ka-LAM"
+    },
+    "book": {
+      "native": "एक किताब",
+      "roman": "ek kitaab",
+      "pron": "ஏக் கிதாப்³",
+      "say": "EK ki-TAAB"
+    },
+    "towel": {
+      "native": "एक तौलिया",
+      "roman": "ek tauliyaa",
+      "pron": "ஏக் தௌலியா",
+      "say": "EK TAU-li-yaa"
+    },
+    "soap": {
+      "native": "साबुन",
+      "roman": "saabun",
+      "pron": "ஸாபு³ன்",
+      "say": "SAA-bun"
+    },
+    "umbrella": {
+      "native": "एक छाता",
+      "roman": "ek chhaataa",
+      "pron": "ஏக் சா²தா",
+      "say": "EK CHHAA-taa"
+    },
+    "charger": {
+      "native": "एक चार्जर",
+      "roman": "ek chaarjar",
+      "pron": "ஏக் சார்ஜர்",
+      "say": "EK CHAAR-jar"
+    },
+    "sim": {
+      "native": "एक सिम कार्ड",
+      "roman": "ek sim kaard",
+      "pron": "ஏக் ஸிம் கார்ட்³",
+      "say": "EK SIM KAARD"
+    },
+    "chair": {
+      "native": "एक कुर्सी",
+      "roman": "ek kursi",
+      "pron": "ஏக் குர்ஸீ",
+      "say": "EK KUR-see"
+    },
+    "table": {
+      "native": "एक मेज़",
+      "roman": "ek mez",
+      "pron": "ஏக் மேஜ்",
+      "say": "EK MEZ"
+    },
+    "door": {
+      "native": "एक दरवाज़ा",
+      "roman": "ek darvaazaa",
+      "pron": "ஏக் த³ர்வாஜா",
+      "say": "EK DAR-vaa-zaa"
+    },
+    "window": {
+      "native": "एक खिड़की",
+      "roman": "ek khidki",
+      "pron": "ஏக் கி²ட்³கீ",
+      "say": "EK KHID-kee"
+    },
+    "fan": {
+      "native": "एक पंखा",
+      "roman": "ek pankhaa",
+      "pron": "ஏக் பங்கா²",
+      "say": "EK PAN-khaa"
+    },
+    "cup": {
+      "native": "एक कप",
+      "roman": "ek kap",
+      "pron": "ஏக் கப்",
+      "say": "EK KAP"
+    }
+  }
+}

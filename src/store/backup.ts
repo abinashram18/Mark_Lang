@@ -38,6 +38,8 @@ const data = z.object({
     points: z.number().int().nonnegative(),
     badges: z.array(z.string()),
     missionDay: z.string().optional(),
+    endings: z.array(z.string()).optional(),
+    bestTimes: z.record(z.string(), z.number()).optional(),
   }),
   courses: z.array(
     z.object({

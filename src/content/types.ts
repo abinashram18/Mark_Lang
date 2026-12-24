@@ -168,6 +168,68 @@ export interface LifePack {
   likes: LifeSentence[]
 }
 
+/** A target-language sentence with what helps a learner read it out. */
+export interface Guided {
+  native: string
+  roman: string
+  /** In Tamil letters. */
+  pron?: string
+  /** In English sounds. */
+  say?: string
+}
+
+export type Meaning = { ta: string; en: string }
+
+export interface SwapShared {
+  patterns: ({ id: string } & Meaning)[]
+  words: ({ id: string; group: string } & Meaning)[]
+}
+
+export interface SwapText {
+  patterns: Record<string, Guided>
+  words: Record<string, Guided>
+}
+
+/** Sentence patterns, and the words that drop into their `{x}`. */
+export interface SwapPack {
+  patterns: ({ id: string } & Meaning & Guided)[]
+  words: ({ id: string; group: string } & Meaning & Guided)[]
+}
+
+export interface StoryNode {
+  /** The line the other person says. */
+  npc: string
+  choices?: { line: string; next: string }[]
+  /** Present on the last node of a path. */
+  end?: Meaning
+}
+
+export interface Story {
+  id: string
+  icon: string
+  title: Meaning
+  intro: Meaning
+  start: string
+  nodes: Record<string, StoryNode>
+}
+
+export interface StoryShared {
+  lines: Record<string, Meaning>
+  stories: Story[]
+}
+
+export interface StoryPack {
+  lines: Record<string, Meaning & Guided>
+  stories: Story[]
+}
+
+export type Saying = Meaning & Guided
+
+export interface SayingPack {
+  twisters: Saying[]
+  proverbs: Saying[]
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -210,4 +272,7 @@ export interface LoadedCourse {
   culture: CultureNote[]
   cousins: CousinWord[]
   life?: LifePack
+  swap?: SwapPack
+  stories?: StoryPack
+  sayings?: SayingPack
 }

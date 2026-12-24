@@ -24,6 +24,12 @@ job interview, with a minute of free speaking after every five lessons.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
+- **Stories:** a tea shop and an auto ride. You pick each reply, and the reply
+  changes how the story ends.
+- **Swap a word:** one sentence shape, thirty words. Say it, then check.
+- **Twisters and proverbs:** say a twister three times against the clock.
+- **Shadowing:** a line, then a silent gap just as long. Say it in the gap.
+- **Repeat loop:** your weakest lines again and again, for the bus or bedtime.
 - **Grammar tip:** one short tip in every lesson.
 - **Compare my voice:** one tap plays the right line, then your recording.
 - **Check my rhythm:** compares your loudness and tune with a friend's recording

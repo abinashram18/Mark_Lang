@@ -1,0 +1,210 @@
+{
+  "patterns": {
+    "give": {
+      "native": "Donnez-moi {x}, s’il vous plaît.",
+      "roman": "Donnez-moi {x}, s’il vous plaît.",
+      "pron": "தொனே-முவா {x}, ஸில் வூ ப்ளே.",
+      "say": "doh-NAY mwah {x}, seel voo PLEH."
+    },
+    "have_you": {
+      "native": "Avez-vous {x} ?",
+      "roman": "Avez-vous {x} ?",
+      "pron": "அவே-வூ {x}?",
+      "say": "ah-VAY voo {x}?"
+    },
+    "want": {
+      "native": "Je voudrais {x}.",
+      "roman": "Je voudrais {x}.",
+      "pron": "ஜ வூத்ரே {x}.",
+      "say": "zhuh voo-DREH {x}."
+    },
+    "i_have": {
+      "native": "J’ai {x}.",
+      "roman": "J’ai {x}.",
+      "pron": "ஜே {x}.",
+      "say": "zhay {x}."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "de l’eau",
+      "roman": "de l’eau",
+      "pron": "த லோ",
+      "say": "duh LOH"
+    },
+    "tea": {
+      "native": "un thé",
+      "roman": "un thé",
+      "pron": "அ(ன்) தே",
+      "say": "uh(n) TAY"
+    },
+    "coffee": {
+      "native": "un café",
+      "roman": "un café",
+      "pron": "அ(ன்) கஃபே",
+      "say": "uh(n) ka-FAY"
+    },
+    "milk": {
+      "native": "du lait",
+      "roman": "du lait",
+      "pron": "ட்யூ லே",
+      "say": "dew LEH"
+    },
+    "rice": {
+      "native": "du riz",
+      "roman": "du riz",
+      "pron": "ட்யூ ரீ",
+      "say": "dew REE"
+    },
+    "bread": {
+      "native": "du pain",
+      "roman": "du pain",
+      "pron": "ட்யூ பா(ன்)",
+      "say": "dew PA(N)"
+    },
+    "banana": {
+      "native": "une banane",
+      "roman": "une banane",
+      "pron": "யூன் பனான்",
+      "say": "ewn ba-NAN"
+    },
+    "apple": {
+      "native": "une pomme",
+      "roman": "une pomme",
+      "pron": "யூன் பொம்",
+      "say": "ewn POM"
+    },
+    "egg": {
+      "native": "un œuf",
+      "roman": "un œuf",
+      "pron": "அ(ன்) நஃப்",
+      "say": "uh(n) NUF"
+    },
+    "salt": {
+      "native": "du sel",
+      "roman": "du sel",
+      "pron": "ட்யூ ஸெல்",
+      "say": "dew SEL"
+    },
+    "sugar": {
+      "native": "du sucre",
+      "roman": "du sucre",
+      "pron": "ட்யூ ஸ்யூக்ர்",
+      "say": "dew SEW-kruh"
+    },
+    "medicine": {
+      "native": "des médicaments",
+      "roman": "des médicaments",
+      "pron": "தே மெதிகமா(ன்)",
+      "say": "day may-dee-ka-MAH(N)"
+    },
+    "ticket": {
+      "native": "un billet",
+      "roman": "un billet",
+      "pron": "அ(ன்) பியே",
+      "say": "uh(n) bee-YEH"
+    },
+    "map": {
+      "native": "un plan",
+      "roman": "un plan",
+      "pron": "அ(ன்) ப்ளா(ன்)",
+      "say": "uh(n) PLAH(N)"
+    },
+    "room": {
+      "native": "une chambre",
+      "roman": "une chambre",
+      "pron": "யூன் ஷா(ன்)ப்ர்",
+      "say": "ewn SHAH(N)-bruh"
+    },
+    "key": {
+      "native": "une clé",
+      "roman": "une clé",
+      "pron": "யூன் க்ளே",
+      "say": "ewn KLAY"
+    },
+    "bag": {
+      "native": "un sac",
+      "roman": "un sac",
+      "pron": "அ(ன்) ஸாக்",
+      "say": "uh(n) SAK"
+    },
+    "pen": {
+      "native": "un stylo",
+      "roman": "un stylo",
+      "pron": "அ(ன்) ஸ்தீலோ",
+      "say": "uh(n) stee-LOH"
+    },
+    "book": {
+      "native": "un livre",
+      "roman": "un livre",
+      "pron": "அ(ன்) லீவ்ர்",
+      "say": "uh(n) LEE-vruh"
+    },
+    "towel": {
+      "native": "une serviette",
+      "roman": "une serviette",
+      "pron": "யூன் ஸெர்வியெட்",
+      "say": "ewn ser-VYET"
+    },
+    "soap": {
+      "native": "du savon",
+      "roman": "du savon",
+      "pron": "ட்யூ ஸவோ(ன்)",
+      "say": "dew sa-VOH(N)"
+    },
+    "umbrella": {
+      "native": "un parapluie",
+      "roman": "un parapluie",
+      "pron": "அ(ன்) பராப்ளூயீ",
+      "say": "uh(n) pa-ra-PLWEE"
+    },
+    "charger": {
+      "native": "un chargeur",
+      "roman": "un chargeur",
+      "pron": "அ(ன்) ஷார்ஜர்",
+      "say": "uh(n) shar-ZHUR"
+    },
+    "sim": {
+      "native": "une carte SIM",
+      "roman": "une carte SIM",
+      "pron": "யூன் கார்த் ஸிம்",
+      "say": "ewn kart SEEM"
+    },
+    "chair": {
+      "native": "une chaise",
+      "roman": "une chaise",
+      "pron": "யூன் ஷெஸ்",
+      "say": "ewn SHEZ"
+    },
+    "table": {
+      "native": "une table",
+      "roman": "une table",
+      "pron": "யூன் தாப்ல்",
+      "say": "ewn TAH-bluh"
+    },
+    "door": {
+      "native": "une porte",
+      "roman": "une porte",
+      "pron": "யூன் போர்த்",
+      "say": "ewn PORT"
+    },
+    "window": {
+      "native": "une fenêtre",
+      "roman": "une fenêtre",
+      "pron": "யூன் ஃபனெத்ர்",
+      "say": "ewn fuh-NEH-truh"
+    },
+    "fan": {
+      "native": "un ventilateur",
+      "roman": "un ventilateur",
+      "pron": "அ(ன்) வா(ன்)திலதர்",
+      "say": "uh(n) vah(n)-tee-la-TUR"
+    },
+    "cup": {
+      "native": "une tasse",
+      "roman": "une tasse",
+      "pron": "யூன் தாஸ்",
+      "say": "ewn TASS"
+    }
+  }
+}

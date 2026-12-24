@@ -21,10 +21,14 @@ for (const entry of readdirSync(root, { recursive: true, withFileTypes: true }))
 
 errors.push(...validateContent(files))
 
-// A line that names a recording must have it.
+// A line that names a recording must have it. Some files key their lines by name; those carry no audio.
+function listed(content: unknown): { id: string; audio?: string }[] {
+  const { lines } = content as { lines?: unknown }
+  return Array.isArray(lines) ? lines : []
+}
 const published = fileURLToPath(new URL('../public', import.meta.url))
 for (const [path, content] of Object.entries(files)) {
-  for (const line of (content as { lines?: { id: string; audio?: string }[] }).lines ?? []) {
+  for (const line of listed(content)) {
     if (line.audio && !existsSync(join(published, line.audio))) errors.push(`${path}: recording is missing: ${line.audio}`)
   }
 }

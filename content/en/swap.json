@@ -1,0 +1,176 @@
+{
+  "patterns": {
+    "give": {
+      "native": "Please give me {x}.",
+      "roman": "Please give me {x}.",
+      "pron": "ப்ளீஸ் கிவ் மீ {x}."
+    },
+    "have_you": {
+      "native": "Do you have {x}?",
+      "roman": "Do you have {x}?",
+      "pron": "டூ யூ ஹேவ் {x}?"
+    },
+    "want": {
+      "native": "I want {x}.",
+      "roman": "I want {x}.",
+      "pron": "ஐ வாண்ட் {x}."
+    },
+    "i_have": {
+      "native": "I have {x}.",
+      "roman": "I have {x}.",
+      "pron": "ஐ ஹேவ் {x}."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "water",
+      "roman": "water",
+      "pron": "வாட்டர்"
+    },
+    "tea": {
+      "native": "tea",
+      "roman": "tea",
+      "pron": "டீ"
+    },
+    "coffee": {
+      "native": "coffee",
+      "roman": "coffee",
+      "pron": "காஃபி"
+    },
+    "milk": {
+      "native": "milk",
+      "roman": "milk",
+      "pron": "மில்க்"
+    },
+    "rice": {
+      "native": "rice",
+      "roman": "rice",
+      "pron": "ரைஸ்"
+    },
+    "bread": {
+      "native": "bread",
+      "roman": "bread",
+      "pron": "ப்ரெட்"
+    },
+    "banana": {
+      "native": "a banana",
+      "roman": "a banana",
+      "pron": "அ பனானா"
+    },
+    "apple": {
+      "native": "an apple",
+      "roman": "an apple",
+      "pron": "அன் ஆப்பிள்"
+    },
+    "egg": {
+      "native": "an egg",
+      "roman": "an egg",
+      "pron": "அன் எக்"
+    },
+    "salt": {
+      "native": "salt",
+      "roman": "salt",
+      "pron": "சால்ட்"
+    },
+    "sugar": {
+      "native": "sugar",
+      "roman": "sugar",
+      "pron": "ஷுகர்"
+    },
+    "medicine": {
+      "native": "medicine",
+      "roman": "medicine",
+      "pron": "மெடிசின்"
+    },
+    "ticket": {
+      "native": "a ticket",
+      "roman": "a ticket",
+      "pron": "அ டிக்கெட்"
+    },
+    "map": {
+      "native": "a map",
+      "roman": "a map",
+      "pron": "அ மேப்"
+    },
+    "room": {
+      "native": "a room",
+      "roman": "a room",
+      "pron": "அ ரூம்"
+    },
+    "key": {
+      "native": "a key",
+      "roman": "a key",
+      "pron": "அ கீ"
+    },
+    "bag": {
+      "native": "a bag",
+      "roman": "a bag",
+      "pron": "அ பேக்"
+    },
+    "pen": {
+      "native": "a pen",
+      "roman": "a pen",
+      "pron": "அ பென்"
+    },
+    "book": {
+      "native": "a book",
+      "roman": "a book",
+      "pron": "அ புக்"
+    },
+    "towel": {
+      "native": "a towel",
+      "roman": "a towel",
+      "pron": "அ டவல்"
+    },
+    "soap": {
+      "native": "soap",
+      "roman": "soap",
+      "pron": "சோப்"
+    },
+    "umbrella": {
+      "native": "an umbrella",
+      "roman": "an umbrella",
+      "pron": "அன் அம்ப்ரெல்லா"
+    },
+    "charger": {
+      "native": "a charger",
+      "roman": "a charger",
+      "pron": "அ சார்ஜர்"
+    },
+    "sim": {
+      "native": "a SIM card",
+      "roman": "a SIM card",
+      "pron": "அ சிம் கார்ட்"
+    },
+    "chair": {
+      "native": "a chair",
+      "roman": "a chair",
+      "pron": "அ சேர்"
+    },
+    "table": {
+      "native": "a table",
+      "roman": "a table",
+      "pron": "அ டேபிள்"
+    },
+    "door": {
+      "native": "a door",
+      "roman": "a door",
+      "pron": "அ டோர்"
+    },
+    "window": {
+      "native": "a window",
+      "roman": "a window",
+      "pron": "அ விண்டோ"
+    },
+    "fan": {
+      "native": "a fan",
+      "roman": "a fan",
+      "pron": "அ ஃபேன்"
+    },
+    "cup": {
+      "native": "a cup",
+      "roman": "a cup",
+      "pron": "அ கப்"
+    }
+  }
+}

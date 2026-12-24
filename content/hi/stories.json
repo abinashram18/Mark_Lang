@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "नमस्ते! क्या चाहिए?",
+      "roman": "namaste! kyaa chaahie?",
+      "pron": "நமஸ்தே! க்யா சாஹிஏ?",
+      "say": "na-MAS-te! KYAA CHAA-hi-e?"
+    },
+    "tea_please": {
+      "native": "एक चाय दीजिए।",
+      "roman": "ek chaay deejie.",
+      "pron": "ஏக் சாய் தீ³ஜிஏ.",
+      "say": "EK CHAAY DEE-ji-e."
+    },
+    "coffee_please": {
+      "native": "एक कॉफ़ी दीजिए।",
+      "roman": "ek kofi deejie.",
+      "pron": "ஏக் காஃபீ தீ³ஜிஏ.",
+      "say": "EK KO-fee DEE-ji-e."
+    },
+    "sugar_q": {
+      "native": "चीनी डालूँ?",
+      "roman": "cheeni daaloon?",
+      "pron": "சீனீ டா³லூன்?",
+      "say": "CHEE-nee DAA-loon?"
+    },
+    "little": {
+      "native": "हाँ, थोड़ी सी।",
+      "roman": "haan, thodi see.",
+      "pron": "ஹான், தோ²டீ³ ஸீ.",
+      "say": "HAAN, THO-dee SEE."
+    },
+    "no_sugar": {
+      "native": "बिना चीनी, कृपया।",
+      "roman": "binaa cheeni, kripyaa.",
+      "pron": "பி³னா சீனீ, க்ருப்யா.",
+      "say": "bi-NAA CHEE-nee, KRIP-yaa."
+    },
+    "hot": {
+      "native": "संभालिए, बहुत गरम है।",
+      "roman": "sambhaalie, bahut garam hai.",
+      "pron": "ஸம்பா⁴லிஏ, ப³ஹுத் க³ரம் ஹை.",
+      "say": "SAM-bhaa-li-e, ba-HUT ga-RAM hai."
+    },
+    "thanks": {
+      "native": "धन्यवाद।",
+      "roman": "dhanyavaad.",
+      "pron": "த⁴ன்யவாத்³.",
+      "say": "dha-nya-VAAD."
+    },
+    "water_please": {
+      "native": "थोड़ा पानी दीजिए।",
+      "roman": "thodaa paani deejie.",
+      "pron": "தோ²டா³ பானீ தீ³ஜிஏ.",
+      "say": "tho-DAA PAA-nee DEE-ji-e."
+    },
+    "snack_q": {
+      "native": "बिस्कुट भी लेंगे?",
+      "roman": "biskut bhee lenge?",
+      "pron": "பி³ஸ்குட் பீ⁴ லேங்கே³?",
+      "say": "BIS-kut BHEE LEN-ge?"
+    },
+    "yes_one": {
+      "native": "हाँ, एक दीजिए।",
+      "roman": "haan, ek deejie.",
+      "pron": "ஹான், ஏக் தீ³ஜிஏ.",
+      "say": "HAAN, EK DEE-ji-e."
+    },
+    "how_much": {
+      "native": "कितना हुआ?",
+      "roman": "kitnaa huaa?",
+      "pron": "கித்னா ஹுஆ?",
+      "say": "KIT-naa hu-AA?"
+    },
+    "new_q": {
+      "native": "आप यहाँ नए हैं?",
+      "roman": "aap yahaan nae hain?",
+      "pron": "ஆப் யஹான் நஏ ஹைன்?",
+      "say": "aap ya-HAAN NA-e hain?"
+    },
+    "yes_new": {
+      "native": "हाँ, मैं यहाँ नया हूँ।",
+      "roman": "haan, main yahaan nayaa hoon.",
+      "pron": "ஹான், மைன் யஹான் நயா ஹூன்.",
+      "say": "HAAN, main ya-HAAN na-YAA HOON."
+    },
+    "live_near": {
+      "native": "नहीं, मैं पास में ही रहता हूँ।",
+      "roman": "naheen, main paas mein hee rahtaa hoon.",
+      "pron": "நஹீன், மைன் பாஸ் மேன் ஹீ ரஹ்தா ஹூன்.",
+      "say": "na-HEEN, main PAAS mein HEE RAH-taa HOON."
+    },
+    "welcome": {
+      "native": "स्वागत है! रोज़ आइए।",
+      "roman": "svaagat hai! roz aaie.",
+      "pron": "ஸ்வாக³த் ஹை! ரோஜ் ஆஇஏ.",
+      "say": "SVAA-gat hai! ROZ AA-i-e."
+    },
+    "see_you": {
+      "native": "अच्छा! कल मिलते हैं।",
+      "roman": "acchhaa! kal milte hain.",
+      "pron": "அச்சா²! கல் மில்தே ஹைன்.",
+      "say": "ACH-chhaa! KAL MIL-te hain."
+    },
+    "price": {
+      "native": "बीस रुपये।",
+      "roman": "bees rupye.",
+      "pron": "பீ³ஸ் ருப்யே.",
+      "say": "BEES RUP-ye."
+    },
+    "here_money": {
+      "native": "ये लीजिए पैसे।",
+      "roman": "ye leejie paise.",
+      "pron": "யே லீஜிஏ பைஸே.",
+      "say": "ye LEE-ji-e PAI-se."
+    },
+    "too_much": {
+      "native": "यह तो बहुत ज़्यादा है!",
+      "roman": "yah to bahut zyaadaa hai!",
+      "pron": "யே தோ ப³ஹுத் ஜ்யாதா³ ஹை!",
+      "say": "yeh TO ba-HUT ZYAA-daa hai!"
+    },
+    "come_again": {
+      "native": "शुक्रिया, फिर आइए।",
+      "roman": "shukriyaa, phir aaie.",
+      "pron": "ஶுக்ரியா, பி²ர் ஆஇஏ.",
+      "say": "shu-kri-YAA, PHIR AA-i-e."
+    },
+    "discount": {
+      "native": "ठीक है, आपके लिए पंद्रह।",
+      "roman": "theek hai, aapke lie pandrah.",
+      "pron": "டீ²க் ஹை, ஆப்கே லிஏ பந்த்³ரஹ்.",
+      "say": "TEEK hai, AAP-ke LI-e PAN-drah."
+    },
+    "where": {
+      "native": "कहाँ जाना है?",
+      "roman": "kahaan jaanaa hai?",
+      "pron": "கஹான் ஜானா ஹை?",
+      "say": "ka-HAAN JAA-naa hai?"
+    },
+    "station": {
+      "native": "स्टेशन चलिए।",
+      "roman": "steshan chalie.",
+      "pron": "ஸ்டேஶன் சலிஏ.",
+      "say": "ste-SHAN CHA-li-e."
+    },
+    "hospital": {
+      "native": "अस्पताल चलिए।",
+      "roman": "aspataal chalie.",
+      "pron": "அஸ்பதால் சலிஏ.",
+      "say": "AS-pa-taal CHA-li-e."
+    },
+    "fare": {
+      "native": "सौ रुपये लगेंगे।",
+      "roman": "sau rupye lagenge.",
+      "pron": "ஸௌ ருப்யே லகே³ங்கே³.",
+      "say": "SAU RUP-ye la-GEN-ge."
+    },
+    "ok_go": {
+      "native": "ठीक है, चलिए।",
+      "roman": "theek hai, chalie.",
+      "pron": "டீ²க் ஹை, சலிஏ.",
+      "say": "TEEK hai, CHA-li-e."
+    },
+    "eighty": {
+      "native": "अस्सी। आख़िरी दाम।",
+      "roman": "assi. aakhiri daam.",
+      "pron": "அஸ்ஸீ. ஆகி²ரீ தா³ம்.",
+      "say": "AS-see. AA-khi-ree DAAM."
+    },
+    "no_bus": {
+      "native": "नहीं, मैं बस से जाऊँगा।",
+      "roman": "naheen, main bas se jaaoongaa.",
+      "pron": "நஹீன், மைன் ப³ஸ் ஸே ஜாஊங்கா³.",
+      "say": "na-HEEN, main BAS se JAA-oon-gaa."
+    },
+    "sick_q": {
+      "native": "कोई बीमार है? तेज़ चलूँ?",
+      "roman": "koi beemaar hai? tez chaloon?",
+      "pron": "கோஈ பீ³மார் ஹை? தேஜ் சலூன்?",
+      "say": "KO-ee BEE-maar hai? TEZ cha-LOON?"
+    },
+    "yes_fast": {
+      "native": "हाँ, जल्दी कीजिए!",
+      "roman": "haan, jaldi keejie!",
+      "pron": "ஹான், ஜல்தீ³ கீஜிஏ!",
+      "say": "HAAN, JAL-dee KEE-ji-e!"
+    },
+    "no_slow": {
+      "native": "नहीं, आराम से चलाइए।",
+      "roman": "naheen, aaraam se chalaaie.",
+      "pron": "நஹீன், ஆராம் ஸே சலாஇஏ.",
+      "say": "na-HEEN, AA-raam se cha-LAA-i-e."
+    },
+    "turn_q": {
+      "native": "यहाँ बाएँ या सीधे?",
+      "roman": "yahaan baaen yaa seedhe?",
+      "pron": "யஹான் பா³ஏன் யா ஸீதே⁴?",
+      "say": "ya-HAAN BAA-en YAA SEE-dhe?"
+    },
+    "go_left": {
+      "native": "बाएँ मुड़िए।",
+      "roman": "baaen mudie.",
+      "pron": "பா³ஏன் முடி³ஏ.",
+      "say": "BAA-en MU-di-e."
+    },
+    "go_straight": {
+      "native": "सीधे चलिए।",
+      "roman": "seedhe chalie.",
+      "pron": "ஸீதே⁴ சலிஏ.",
+      "say": "SEE-dhe CHA-li-e."
+    },
+    "arrived": {
+      "native": "आ गए।",
+      "roman": "aa gae.",
+      "pron": "ஆ க³ஏ.",
+      "say": "AA GA-e."
+    },
+    "take_money": {
+      "native": "ये लीजिए, धन्यवाद।",
+      "roman": "ye leejie, dhanyavaad.",
+      "pron": "யே லீஜிஏ, த⁴ன்யவாத்³.",
+      "say": "ye LEE-ji-e, dha-nya-VAAD."
+    },
+    "bus_there": {
+      "native": "ठीक है। बस उधर है।",
+      "roman": "theek hai. bas udhar hai.",
+      "pron": "டீ²க் ஹை. ப³ஸ் உத⁴ர் ஹை.",
+      "say": "TEEK hai. BAS u-DHAR hai."
+    },
+    "hold_tight": {
+      "native": "कसकर पकड़िए!",
+      "roman": "kaskar pakdie!",
+      "pron": "கஸ்கர் பக்டி³ஏ!",
+      "say": "KAS-kar PAK-di-e!"
+    },
+    "good_day": {
+      "native": "शुक्रिया। आपका दिन शुभ हो!",
+      "roman": "shukriyaa. aapkaa din shubh ho!",
+      "pron": "ஶுக்ரியா. ஆப்கா தி³ன் ஶுப்⁴ ஹோ!",
+      "say": "shu-kri-YAA. AAP-kaa DIN SHUBH HO!"
+    },
+    "welcome_but": {
+      "native": "कोई बात नहीं… पर मेरे पैसे?",
+      "roman": "koi baat naheen… par mere paise?",
+      "pron": "கோஈ பா³த் நஹீன்… பர் மேரே பைஸே?",
+      "say": "KO-ee BAAT na-HEEN… par ME-re PAI-se?"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "twisters": [
+    {
+      "native": "வியாழக்கிழமை கிழக்கிழவன் வாழைப்பழத் தோலில் வழுக்கி விழுந்தான்.",
+      "roman": "viyaazhakkizhamai kizhakkizhavan vaazhaippazha tholil vazhukki vizhundhaan.",
+      "say": "vi-YAA-zhak-ki-zha-mai ki-ZHAK-ki-zha-van VAA-zhaip-pa-zha THO-lil va-ZHUK-ki vi-ZHUN-dhaan.",
+      "ta": "வாழைப்பழத் தோல் வழுக்கிய கிழவர் (ழ பயிற்சி).",
+      "en": "An old man slipped on a banana peel on Thursday. Practises the zh sound."
+    },
+    {
+      "native": "யார் தச்ச சட்டை, எங்க தாத்தா தச்ச சட்டை.",
+      "roman": "yaar thacha sattai, enga thaathaa thacha sattai.",
+      "say": "YAAR THA-cha SAT-tai, EN-ga THAAT-thaa THA-cha SAT-tai.",
+      "ta": "யார் தைத்த சட்டை? தாத்தா தைத்த சட்டை.",
+      "en": "Whose stitched shirt? The shirt grandfather stitched."
+    },
+    {
+      "native": "ஓடுற நரியில ஒரு நரி கிழ நரி.",
+      "roman": "odura nariyila oru nari kizha nari.",
+      "say": "O-du-ra NA-ri-yi-la O-ru NA-ri KI-zha NA-ri.",
+      "ta": "ஓடும் நரிகளில் ஒரு கிழ நரி.",
+      "en": "Among the running foxes, one is an old fox."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "யானைக்கும் அடி சறுக்கும்.",
+      "roman": "yaanaikkum adi sarukkum.",
+      "say": "YAA-naik-kum A-di sa-RUK-kum.",
+      "ta": "பெரியவர்களும் தவறு செய்வார்கள்.",
+      "en": "Even an elephant can slip. Anyone can make a mistake."
+    },
+    {
+      "native": "சிறு துளி பெரு வெள்ளம்.",
+      "roman": "siru thuli peru vellam.",
+      "say": "SI-ru THU-li PE-ru VEL-lam.",
+      "ta": "சின்னச் சின்ன முயற்சிகள் பெரிதாகும்.",
+      "en": "Small drops make a great flood."
+    },
+    {
+      "native": "அகத்தின் அழகு முகத்தில் தெரியும்.",
+      "roman": "agathin azhagu mugathil theriyum.",
+      "say": "a-GAT-thin A-zha-gu mu-GAT-thil THE-ri-yum.",
+      "ta": "மனத்தில் உள்ளது முகத்தில் தெரியும்.",
+      "en": "The beauty of the heart shows on the face."
+    }
+  ]
+}

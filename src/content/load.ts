@@ -13,8 +13,15 @@ import type {
   LoadedCourse,
   LoadedLesson,
   PhraseGroup,
+  SayingPack,
   Script,
   SharedDialogue,
+  StoryPack,
+  StoryShared,
+  SwapPack,
+  SwapShared,
+  SwapText,
+  Guided,
   TargetLang,
   TargetLine,
 } from './types.ts'
@@ -122,7 +129,23 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
   const cousins = (source[`${lang}/cousins.json`] as { words: CousinWord[] } | undefined)?.words ?? []
   const life = source[`${lang}/life.json`] as LifePack | undefined
 
-  return { course, lessons, line, bargain, exam, culture, cousins, life, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
+  const swapText = source[`${lang}/swap.json`] as SwapText | undefined
+  const swapShared = source['shared/swap.json'] as SwapShared | undefined
+  const swap: SwapPack | undefined = swapText &&
+    swapShared && {
+      patterns: swapShared.patterns.map((p) => ({ ...p, ...swapText.patterns[p.id] })),
+      words: swapShared.words.map((w) => ({ ...w, ...swapText.words[w.id] })),
+    }
+  const storyText = source[`${lang}/stories.json`] as { lines: Record<string, Guided> } | undefined
+  const storyShared = source['shared/stories.json'] as StoryShared | undefined
+  const stories: StoryPack | undefined = storyText &&
+    storyShared && {
+      stories: storyShared.stories,
+      lines: Object.fromEntries(Object.entries(storyShared.lines).map(([key, m]) => [key, { ...m, ...storyText.lines[key] }])),
+    }
+  const sayings = source[`${lang}/sayings.json`] as SayingPack | undefined
+
+  return { swap, stories, sayings, course, lessons, line, bargain, exam, culture, cousins, life, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the language is not loaded or has no lessons for this base language yet. */

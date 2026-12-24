@@ -1,0 +1,54 @@
+{
+  "twisters": [
+    {
+      "native": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+      "roman": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+      "pron": "அ(ன்) ஷாஸர் ஸாஷா(ன்) ஷாஸே த்வா ஸவுவார் ஷாஸே ஸா(ன்) ஸோ(ன்) ஷியா(ன்).",
+      "say": "uh(n) sha-SUR sa-SHAH(N) sha-SAY dwah sa-VWAHR sha-SAY sah(n) soh(n) shyeh(n).",
+      "ta": "வேட்டையாடத் தெரிந்த வேட்டைக்காரன்.",
+      "en": "A hunter who knows how to hunt must hunt without the dog."
+    },
+    {
+      "native": "Les chaussettes de l’archiduchesse sont-elles sèches, archi-sèches ?",
+      "roman": "Les chaussettes de l’archiduchesse sont-elles sèches, archi-sèches ?",
+      "pron": "லே ஷோஸெத் த லார்ஷித்யூஷெஸ் ஸோ(ன்)தெல் ஸெஷ், அர்ஷி-ஸெஷ்?",
+      "say": "lay shoh-SET duh lar-shee-dew-SHESS sohn-TEL SESH, ar-shee-SESH?",
+      "ta": "அரசியின் காலுறைகள் காய்ந்தனவா?",
+      "en": "Are the archduchess’s socks dry, very dry?"
+    },
+    {
+      "native": "Six saucissons secs.",
+      "roman": "Six saucissons secs.",
+      "pron": "ஸீ ஸோஸிஸோ(ன்) ஸெக்.",
+      "say": "see soh-see-SOH(N) sek.",
+      "ta": "ஆறு காய்ந்த சாசேஜ்கள்.",
+      "en": "Six dry sausages."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "Petit à petit, l’oiseau fait son nid.",
+      "roman": "Petit à petit, l’oiseau fait son nid.",
+      "pron": "பதீ-த பதீ, லுவாஸோ ஃபே ஸோ(ன்) நீ.",
+      "say": "puh-TEE tah puh-TEE, lwa-ZOH feh soh(n) NEE.",
+      "ta": "சிறிது சிறிதாகப் பறவை கூடு கட்டும்.",
+      "en": "Little by little the bird builds its nest."
+    },
+    {
+      "native": "Mieux vaut tard que jamais.",
+      "roman": "Mieux vaut tard que jamais.",
+      "pron": "மியூ வோ தார் க ஜமே.",
+      "say": "myuh voh TAR kuh zha-MEH.",
+      "ta": "செய்யாமல் இருப்பதை விடத் தாமதம் நல்லது.",
+      "en": "Better late than never."
+    },
+    {
+      "native": "C’est en forgeant qu’on devient forgeron.",
+      "roman": "C’est en forgeant qu’on devient forgeron.",
+      "pron": "ஸேதா(ன்) ஃபோர்ஜா(ன்) கோ(ன்) தவியா(ன்) ஃபோர்ஜரோ(ன்).",
+      "say": "seh-tah(n) for-ZHAH(N) koh(n) duh-VYEH(N) for-zhuh-ROH(N).",
+      "ta": "அடித்து அடித்தே கொல்லன் ஆகிறான்.",
+      "en": "By forging you become a blacksmith."
+    }
+  ]
+}

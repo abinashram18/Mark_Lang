@@ -1,0 +1,54 @@
+{
+  "twisters": [
+    {
+      "native": "కాకీక కాకికి కాక కేకికా?",
+      "roman": "kaakeeka kaakiki kaaka kekikaa?",
+      "pron": "காகீக காகிகி காக கேகிகா?",
+      "say": "KAA-kee-ka KAA-ki-ki KAA-ka KEY-ki-kaa?",
+      "ta": "காக்கையின் இறகு காக்கைக்கா, மயிலுக்கா?",
+      "en": "Does a crow’s feather belong to the crow or to the peacock?"
+    },
+    {
+      "native": "నానీ, నా నూనె నీ నూనె అని నేనన్నానా?",
+      "roman": "naanee, naa noone nee noone ani nenannaanaa?",
+      "pron": "நானீ, நா நூனெ நீ நூனெ அனி நேனன்னானா?",
+      "say": "NAA-nee, NAA NOO-ne NEE NOO-ne A-ni NEY-nan-naa-naa?",
+      "ta": "என் எண்ணெய் உன் எண்ணெய் என்று நான் சொன்னேனா?",
+      "en": "Nani! Did I say my oil is your oil?"
+    },
+    {
+      "native": "నల్ల లారీ, ఎర్ర లారీ.",
+      "roman": "nalla laaree, erra laaree.",
+      "pron": "நல்ல லாரீ, எர்ர லாரீ.",
+      "say": "NAL-la LAA-ree, E-rra LAA-ree.",
+      "ta": "கருப்பு லாரி, சிவப்பு லாரி.",
+      "en": "Black lorry, red lorry."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "ఆలస్యం అమృతం విషం.",
+      "roman": "aalasyam amritam visham.",
+      "pron": "ஆலஸ்யம் அம்ருதம் விஷம்.",
+      "say": "AA-la-syam A-mri-tam VI-sham.",
+      "ta": "தாமதித்தால் அமுதமும் விஷமாகும்.",
+      "en": "Delay turns nectar into poison."
+    },
+    {
+      "native": "ఇంట గెలిచి రచ్చ గెలువు.",
+      "roman": "inta gelichi raccha geluvu.",
+      "pron": "இண்ட கெ³லிசி ரச்ச கெ³லுவு.",
+      "say": "IN-ta GE-li-chi RACH-cha GE-lu-vu.",
+      "ta": "வீட்டில் ஜெயித்து, பிறகு வெளியே ஜெயி.",
+      "en": "Win at home first, then win outside."
+    },
+    {
+      "native": "నిదానమే ప్రధానం.",
+      "roman": "nidaaname pradhaanam.",
+      "pron": "நிதா³னமே ப்ரதா⁴னம்.",
+      "say": "ni-DAA-na-me pra-DHAA-nam.",
+      "ta": "நிதானமே முக்கியம்.",
+      "en": "Going calmly is what matters most."
+    }
+  ]
+}

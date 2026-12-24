@@ -20,14 +20,17 @@ import { PassPhone } from './PassPhone.tsx'
 import { Phrases } from './Phrases.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
+import { Sayings } from './Sayings.tsx'
 import { Shadow } from './Shadow.tsx'
+import { Stories } from './Stories.tsx'
+import { Swap } from './Swap.tsx'
 import { Today } from './Today.tsx'
 import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'cousins' | 'life' | 'pass' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'cousins' | 'life' | 'pass' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -186,6 +189,12 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Shadow />
         ) : view.name === 'loop' ? (
           <Loop />
+        ) : view.name === 'stories' ? (
+          <Stories />
+        ) : view.name === 'swap' ? (
+          <Swap />
+        ) : view.name === 'sayings' ? (
+          <Sayings />
         ) : view.name === 'cousins' ? (
           <Cousins />
         ) : view.name === 'life' ? (

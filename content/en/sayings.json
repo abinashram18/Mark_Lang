@@ -1,0 +1,48 @@
+{
+  "twisters": [
+    {
+      "native": "She sells seashells by the seashore.",
+      "roman": "She sells seashells by the seashore.",
+      "pron": "ஷீ ஸெல்ஸ் ஸீஷெல்ஸ் பை த ஸீஷோர்.",
+      "ta": "அவள் கடற்கரையில் சிப்பிகள் விற்கிறாள்.",
+      "en": "Practises s and sh."
+    },
+    {
+      "native": "Red lorry, yellow lorry.",
+      "roman": "Red lorry, yellow lorry.",
+      "pron": "ரெட் லாரி, யெல்லோ லாரி.",
+      "ta": "சிவப்பு லாரி, மஞ்சள் லாரி.",
+      "en": "Practises r, l and y."
+    },
+    {
+      "native": "Peter Piper picked a peck of pickled peppers.",
+      "roman": "Peter Piper picked a peck of pickled peppers.",
+      "pron": "பீட்டர் பைப்பர் பிக்ட் அ பெக் ஆஃப் பிக்கிள்ட் பெப்பர்ஸ்.",
+      "ta": "பீட்டர் ஊறுகாய் மிளகாய் பறித்தார்.",
+      "en": "Practises the p sound."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "Practice makes perfect.",
+      "roman": "Practice makes perfect.",
+      "pron": "ப்ராக்டிஸ் மேக்ஸ் பெர்ஃபெக்ட்.",
+      "ta": "பயிற்சியே முழுமை தரும்.",
+      "en": "Keep doing it and you become good."
+    },
+    {
+      "native": "Better late than never.",
+      "roman": "Better late than never.",
+      "pron": "பெட்டர் லேட் தேன் நெவர்.",
+      "ta": "செய்யாமல் இருப்பதை விடத் தாமதமாகச் செய்வது நல்லது.",
+      "en": "It is better to do it late than not at all."
+    },
+    {
+      "native": "Actions speak louder than words.",
+      "roman": "Actions speak louder than words.",
+      "pron": "ஆக்‌ஷன்ஸ் ஸ்பீக் லௌடர் தேன் வேர்ட்ஸ்.",
+      "ta": "சொல்லை விடச் செயலே பெரிது.",
+      "en": "What you do matters more than what you say."
+    }
+  ]
+}

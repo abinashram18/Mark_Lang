@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "ನಮಸ್ಕಾರ! ಏನು ಬೇಕು?",
+      "roman": "namaskaara! enu beku?",
+      "pron": "நமஸ்கார! ஏனு பே³கு?",
+      "say": "na-mas-KAA-ra! EY-nu BEY-ku?"
+    },
+    "tea_please": {
+      "native": "ಒಂದು ಚಹಾ ಕೊಡಿ.",
+      "roman": "ondu chahaa kodi.",
+      "pron": "ஒந்து³ சஹா கொடி³.",
+      "say": "ON-du CHA-haa KO-di."
+    },
+    "coffee_please": {
+      "native": "ಒಂದು ಕಾಫಿ ಕೊಡಿ.",
+      "roman": "ondu kaafi kodi.",
+      "pron": "ஒந்து³ காஃபி கொடி³.",
+      "say": "ON-du KAA-fi KO-di."
+    },
+    "sugar_q": {
+      "native": "ಸಕ್ಕರೆ ಹಾಕಲಾ?",
+      "roman": "sakkare haakalaa?",
+      "pron": "ஸக்கரெ ஹாகலா?",
+      "say": "SAK-ka-re HAA-ka-laa?"
+    },
+    "little": {
+      "native": "ಹೌದು, ಸ್ವಲ್ಪ.",
+      "roman": "haudu, svalpa.",
+      "pron": "ஹௌது³, ஸ்வல்ப.",
+      "say": "HAU-du, SVAL-pa."
+    },
+    "no_sugar": {
+      "native": "ಸಕ್ಕರೆ ಬೇಡ.",
+      "roman": "sakkare beda.",
+      "pron": "ஸக்கரெ பே³ட³.",
+      "say": "SAK-ka-re BEY-da."
+    },
+    "hot": {
+      "native": "ಹುಷಾರು, ತುಂಬಾ ಬಿಸಿ ಇದೆ.",
+      "roman": "hushaaru, tumbaa bisi ide.",
+      "pron": "ஹுஷாரு, தும்பா³ பி³ஸி இதெ³.",
+      "say": "hu-SHAA-ru, TUM-baa BI-si I-de."
+    },
+    "thanks": {
+      "native": "ಧನ್ಯವಾದ.",
+      "roman": "dhanyavaada.",
+      "pron": "த⁴ன்யவாத³.",
+      "say": "dha-nya-VAA-da."
+    },
+    "water_please": {
+      "native": "ಸ್ವಲ್ಪ ನೀರು ಕೊಡಿ.",
+      "roman": "svalpa neeru kodi.",
+      "pron": "ஸ்வல்ப நீரு கொடி³.",
+      "say": "SVAL-pa NEE-ru KO-di."
+    },
+    "snack_q": {
+      "native": "ಬಿಸ್ಕತ್ ಕೂಡ ಬೇಕಾ?",
+      "roman": "biskat kooda bekaa?",
+      "pron": "பி³ஸ்கத் கூட³ பே³கா?",
+      "say": "BIS-kat KOO-da BEY-kaa?"
+    },
+    "yes_one": {
+      "native": "ಹೌದು, ಒಂದು ಕೊಡಿ.",
+      "roman": "haudu, ondu kodi.",
+      "pron": "ஹௌது³, ஒந்து³ கொடி³.",
+      "say": "HAU-du, ON-du KO-di."
+    },
+    "how_much": {
+      "native": "ಎಷ್ಟಾಯಿತು?",
+      "roman": "eshtaayitu?",
+      "pron": "எஷ்டாயிது?",
+      "say": "esh-TAA-yi-tu?"
+    },
+    "new_q": {
+      "native": "ಇಲ್ಲಿಗೆ ಹೊಸಬರಾ?",
+      "roman": "illige hosabaraa?",
+      "pron": "இல்லிகெ³ ஹொஸப³ரா?",
+      "say": "IL-li-ge HO-sa-ba-raa?"
+    },
+    "yes_new": {
+      "native": "ಹೌದು, ನಾನು ಇಲ್ಲಿಗೆ ಹೊಸಬ.",
+      "roman": "haudu, naanu illige hosaba.",
+      "pron": "ஹௌது³, நானு இல்லிகெ³ ஹொஸப³.",
+      "say": "HAU-du, NAA-nu IL-li-ge HO-sa-ba."
+    },
+    "live_near": {
+      "native": "ಇಲ್ಲ, ನಾನು ಹತ್ತಿರದಲ್ಲೇ ಇರುತ್ತೇನೆ.",
+      "roman": "illa, naanu hattiradalle iruttene.",
+      "pron": "இல்ல, நானு ஹத்திரத³ல்லே இருத்தேனெ.",
+      "say": "IL-la, NAA-nu HAT-ti-ra-dal-le i-rut-TEY-ne."
+    },
+    "welcome": {
+      "native": "ಸ್ವಾಗತ! ದಿನಾ ಬನ್ನಿ.",
+      "roman": "svaagata! dinaa banni.",
+      "pron": "ஸ்வாக³த! தி³னா ப³ன்னி.",
+      "say": "SVAA-ga-ta! DI-naa BAN-ni."
+    },
+    "see_you": {
+      "native": "ಹೌದಾ! ನಾಳೆ ಸಿಗೋಣ.",
+      "roman": "haudaa! naale sigona.",
+      "pron": "ஹௌதா³! நாளெ ஸிகோ³ண.",
+      "say": "HAU-daa! NAA-le SI-go-na."
+    },
+    "price": {
+      "native": "ಇಪ್ಪತ್ತು ರೂಪಾಯಿ.",
+      "roman": "ippattu roopaayi.",
+      "pron": "இப்பத்து ரூபாயி.",
+      "say": "IP-pat-tu ROO-paa-yi."
+    },
+    "here_money": {
+      "native": "ತಗೊಳ್ಳಿ ದುಡ್ಡು.",
+      "roman": "tagolli duddu.",
+      "pron": "தகொ³ள்ளி து³ட்³டு³.",
+      "say": "ta-GOL-li DUD-du."
+    },
+    "too_much": {
+      "native": "ಇದು ತುಂಬಾ ಜಾಸ್ತಿ!",
+      "roman": "idu tumbaa jaasti!",
+      "pron": "இது³ தும்பா³ ஜாஸ்தி!",
+      "say": "I-du TUM-baa JAAS-ti!"
+    },
+    "come_again": {
+      "native": "ಧನ್ಯವಾದ, ಮತ್ತೆ ಬನ್ನಿ.",
+      "roman": "dhanyavaada, matte banni.",
+      "pron": "த⁴ன்யவாத³, மத்தெ ப³ன்னி.",
+      "say": "dha-nya-VAA-da, MAT-te BAN-ni."
+    },
+    "discount": {
+      "native": "ಸರಿ, ನಿಮಗೆ ಹದಿನೈದು.",
+      "roman": "sari, nimage hadinaidu.",
+      "pron": "ஸரி, நிமகெ³ ஹதி³னைது³.",
+      "say": "SA-ri, NI-ma-ge ha-di-NAI-du."
+    },
+    "where": {
+      "native": "ಎಲ್ಲಿಗೆ ಹೋಗಬೇಕು?",
+      "roman": "ellige hogabeku?",
+      "pron": "எல்லிகெ³ ஹோக³பே³கு?",
+      "say": "EL-li-ge ho-ga-BEY-ku?"
+    },
+    "station": {
+      "native": "ಸ್ಟೇಷನ್‌ಗೆ ಹೋಗಿ.",
+      "roman": "steshange hogi.",
+      "pron": "ஸ்டேஷன்கெ³ ஹோகி³.",
+      "say": "STEY-shan-ge HO-gi."
+    },
+    "hospital": {
+      "native": "ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ.",
+      "roman": "aaspatrege hogi.",
+      "pron": "ஆஸ்பத்ரெகெ³ ஹோகி³.",
+      "say": "AAS-pa-tre-ge HO-gi."
+    },
+    "fare": {
+      "native": "ನೂರು ರೂಪಾಯಿ ಆಗುತ್ತೆ.",
+      "roman": "nooru roopaayi aagutte.",
+      "pron": "நூரு ரூபாயி ஆகு³த்தெ.",
+      "say": "NOO-ru ROO-paa-yi AA-gut-te."
+    },
+    "ok_go": {
+      "native": "ಸರಿ, ಹೋಗೋಣ.",
+      "roman": "sari, hogona.",
+      "pron": "ஸரி, ஹோகோ³ண.",
+      "say": "SA-ri, HO-go-na."
+    },
+    "eighty": {
+      "native": "ಎಂಬತ್ತು. ಕೊನೆಯ ಬೆಲೆ.",
+      "roman": "embattu. koneya bele.",
+      "pron": "எம்ப³த்து. கொனெய பெ³லெ.",
+      "say": "EM-bat-tu. KO-ne-ya BE-le."
+    },
+    "no_bus": {
+      "native": "ಬೇಡ, ನಾನು ಬಸ್‌ನಲ್ಲಿ ಹೋಗುತ್ತೇನೆ.",
+      "roman": "beda, naanu basnalli hoguttene.",
+      "pron": "பே³ட³, நானு ப³ஸ்னல்லி ஹோகு³த்தேனெ.",
+      "say": "BEY-da, NAA-nu BAS-nal-li ho-gut-TEY-ne."
+    },
+    "sick_q": {
+      "native": "ಯಾರಿಗಾದರೂ ಹುಷಾರಿಲ್ಲವಾ? ಬೇಗ ಹೋಗಲಾ?",
+      "roman": "yaarigaadaroo hushaarillavaa? bega hogalaa?",
+      "pron": "யாரிகா³த³ரூ ஹுஷாரில்லவா? பே³க³ ஹோக³லா?",
+      "say": "YAA-ri-gaa-da-roo hu-SHAA-ril-la-vaa? BEY-ga HO-ga-laa?"
+    },
+    "yes_fast": {
+      "native": "ಹೌದು, ಬೇಗ!",
+      "roman": "haudu, bega!",
+      "pron": "ஹௌது³, பே³க³!",
+      "say": "HAU-du, BEY-ga!"
+    },
+    "no_slow": {
+      "native": "ಇಲ್ಲ, ನಿಧಾನವಾಗಿ ಹೋಗಿ.",
+      "roman": "illa, nidhaanavaagi hogi.",
+      "pron": "இல்ல, நிதா⁴னவாகி³ ஹோகி³.",
+      "say": "IL-la, ni-DHAA-na-vaa-gi HO-gi."
+    },
+    "turn_q": {
+      "native": "ಇಲ್ಲಿ ಎಡಕ್ಕಾ, ನೇರವಾ?",
+      "roman": "illi edakkaa, neravaa?",
+      "pron": "இல்லி எட³க்கா, நேரவா?",
+      "say": "IL-li e-DAK-kaa, NEY-ra-vaa?"
+    },
+    "go_left": {
+      "native": "ಎಡಕ್ಕೆ ತಿರುಗಿ.",
+      "roman": "edakke tirugi.",
+      "pron": "எட³க்கெ திருகி³.",
+      "say": "e-DAK-ke TI-ru-gi."
+    },
+    "go_straight": {
+      "native": "ನೇರವಾಗಿ ಹೋಗಿ.",
+      "roman": "neravaagi hogi.",
+      "pron": "நேரவாகி³ ஹோகி³.",
+      "say": "NEY-ra-vaa-gi HO-gi."
+    },
+    "arrived": {
+      "native": "ಬಂದೇಬಿಟ್ಟೆವು.",
+      "roman": "bandebittevu.",
+      "pron": "ப³ந்தே³பி³ட்டெவு.",
+      "say": "ban-DEY-bit-te-vu."
+    },
+    "take_money": {
+      "native": "ತಗೊಳ್ಳಿ, ಧನ್ಯವಾದ.",
+      "roman": "tagolli, dhanyavaada.",
+      "pron": "தகொ³ள்ளி, த⁴ன்யவாத³.",
+      "say": "ta-GOL-li, dha-nya-VAA-da."
+    },
+    "bus_there": {
+      "native": "ಸರಿ. ಬಸ್ ಅಲ್ಲಿದೆ.",
+      "roman": "sari. bas allide.",
+      "pron": "ஸரி. ப³ஸ் அல்லிதெ³.",
+      "say": "SA-ri. BAS AL-li-de."
+    },
+    "hold_tight": {
+      "native": "ಗಟ್ಟಿಯಾಗಿ ಹಿಡ್ಕೊಳ್ಳಿ!",
+      "roman": "gattiyaagi hidkolli!",
+      "pron": "க³ட்டியாகி³ ஹிட்³கொள்ளி!",
+      "say": "gat-ti-YAA-gi HID-kol-li!"
+    },
+    "good_day": {
+      "native": "ಧನ್ಯವಾದ. ಶುಭ ದಿನ!",
+      "roman": "dhanyavaada. shubha dina!",
+      "pron": "த⁴ன்யவாத³. ஶுப⁴ தி³ன!",
+      "say": "dha-nya-VAA-da. SHU-bha DI-na!"
+    },
+    "welcome_but": {
+      "native": "ಪರವಾಗಿಲ್ಲ… ಆದರೆ ನನ್ನ ದುಡ್ಡು?",
+      "roman": "paravaagilla… aadare nanna duddu?",
+      "pron": "பரவாகி³ல்ல… ஆத³ரெ நன்ன து³ட்³டு³?",
+      "say": "pa-ra-VAA-gil-la… AA-da-re NAN-na DUD-du?"
+    }
+  }
+}

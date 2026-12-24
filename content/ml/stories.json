@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "നമസ്കാരം! എന്താണ് വേണ്ടത്?",
+      "roman": "namaskaaram! enthaanu ventathu?",
+      "pron": "நமஸ்காரம்! எந்தாணு வேண்டது?",
+      "say": "na-mas-KAA-ram! en-THAA-nu VEYN-ta-thu?"
+    },
+    "tea_please": {
+      "native": "ഒരു ചായ തരൂ.",
+      "roman": "oru chaaya tharoo.",
+      "pron": "ஒரு சாய தரூ.",
+      "say": "O-ru CHAA-ya THA-roo."
+    },
+    "coffee_please": {
+      "native": "ഒരു കാപ്പി തരൂ.",
+      "roman": "oru kaappi tharoo.",
+      "pron": "ஒரு காப்பி தரூ.",
+      "say": "O-ru KAAP-pi THA-roo."
+    },
+    "sugar_q": {
+      "native": "പഞ്ചസാര ഇടട്ടേ?",
+      "roman": "panjchasaara itatte?",
+      "pron": "பஞ்சஸார இடட்டே?",
+      "say": "pany-cha-SAA-ra i-TAT-te?"
+    },
+    "little": {
+      "native": "അതെ, കുറച്ച്.",
+      "roman": "athe, kurachu.",
+      "pron": "அதெ, குறச்சு.",
+      "say": "A-the, ku-RACH-chu."
+    },
+    "no_sugar": {
+      "native": "പഞ്ചസാര വേണ്ട.",
+      "roman": "panjchasaara venta.",
+      "pron": "பஞ்சஸார வேண்ட.",
+      "say": "pany-cha-SAA-ra VEYN-ta."
+    },
+    "hot": {
+      "native": "സൂക്ഷിക്കൂ, നല്ല ചൂടാണ്.",
+      "roman": "sookshikkoo, nalla chootaanu.",
+      "pron": "ஸூக்ஷிக்கூ, நல்ல சூடாணு.",
+      "say": "SOOK-shik-koo, NAL-la CHOO-taa-nu."
+    },
+    "thanks": {
+      "native": "നന്ദി.",
+      "roman": "nandi.",
+      "pron": "நந்தி³.",
+      "say": "NAN-di."
+    },
+    "water_please": {
+      "native": "കുറച്ച് വെള്ളം തരൂ.",
+      "roman": "kurachu vellam tharoo.",
+      "pron": "குறச்சு வெள்ளம் தரூ.",
+      "say": "ku-RACH-chu VEL-lam THA-roo."
+    },
+    "snack_q": {
+      "native": "ബിസ്കറ്റ് കൂടി വേണോ?",
+      "roman": "biskattu kooti veno?",
+      "pron": "பி³ஸ்கற்று கூடி வேணோ?",
+      "say": "BIS-kat-tu KOO-ti VEY-no?"
+    },
+    "yes_one": {
+      "native": "അതെ, ഒന്ന് തരൂ.",
+      "roman": "athe, onnu tharoo.",
+      "pron": "அதெ, ஒன்னு தரூ.",
+      "say": "A-the, ON-nu THA-roo."
+    },
+    "how_much": {
+      "native": "എത്രയായി?",
+      "roman": "ethrayaayi?",
+      "pron": "எத்ரயாயி?",
+      "say": "e-thra-YAA-yi?"
+    },
+    "new_q": {
+      "native": "ഇവിടെ പുതിയ ആളാണോ?",
+      "roman": "ivite puthiya aalaano?",
+      "pron": "இவிடெ புதிய ஆளாணோ?",
+      "say": "I-vi-te PU-thi-ya AA-laa-no?"
+    },
+    "yes_new": {
+      "native": "അതെ, ഞാൻ ഇവിടെ പുതിയ ആളാണ്.",
+      "roman": "athe, njaan ivite puthiya aalaanu.",
+      "pron": "அதெ, ஞான் இவிடெ புதிய ஆளாணு.",
+      "say": "A-the, NYAAN I-vi-te PU-thi-ya AA-laa-nu."
+    },
+    "live_near": {
+      "native": "ഇല്ല, ഞാൻ അടുത്താണ് താമസം.",
+      "roman": "illa, njaan atuthaanu thaamasam.",
+      "pron": "இல்ல, ஞான் அடுத்தாணு தாமஸம்.",
+      "say": "IL-la, NYAAN a-tuth-THAA-nu THAA-ma-sam."
+    },
+    "welcome": {
+      "native": "സ്വാഗതം! എന്നും വരണം.",
+      "roman": "svaagatham! ennum varanam.",
+      "pron": "ஸ்வாக³தம்! என்னும் வரணம்.",
+      "say": "SVAA-ga-tham! EN-num VA-ra-nam."
+    },
+    "see_you": {
+      "native": "ആഹാ! നാളെ കാണാം.",
+      "roman": "aahaa! naale kaanaam.",
+      "pron": "ஆஹா! நாளெ காணாம்.",
+      "say": "AA-haa! NAA-le KAA-naam."
+    },
+    "price": {
+      "native": "ഇരുപത് രൂപ.",
+      "roman": "irupathu roopa.",
+      "pron": "இருபது ரூப.",
+      "say": "I-ru-pa-thu ROO-pa."
+    },
+    "here_money": {
+      "native": "ഇതാ പണം.",
+      "roman": "ithaa panam.",
+      "pron": "இதா பணம்.",
+      "say": "I-thaa PA-nam."
+    },
+    "too_much": {
+      "native": "ഇത് വളരെ കൂടുതലാണ്!",
+      "roman": "ithu valare kootuthalaanu!",
+      "pron": "இது வளரெ கூடுதலாணு!",
+      "say": "I-thu VA-la-re KOO-tu-tha-laa-nu!"
+    },
+    "come_again": {
+      "native": "നന്ദി, വീണ്ടും വരണം.",
+      "roman": "nandi, veentum varanam.",
+      "pron": "நந்தி³, வீண்டும் வரணம்.",
+      "say": "NAN-di, VEEN-tum VA-ra-nam."
+    },
+    "discount": {
+      "native": "ശരി, നിങ്ങൾക്ക് പതിനഞ്ച്.",
+      "roman": "shari, ningalkku pathinanjchu.",
+      "pron": "ஶரி, நிங்ஙள்க்கு பதினஞ்சு.",
+      "say": "SHA-ri, NING-ngalk-ku pa-thi-NANY-chu."
+    },
+    "where": {
+      "native": "എങ്ങോട്ടാണ് പോകേണ്ടത്?",
+      "roman": "engottaanu pokentathu?",
+      "pron": "எங்ஙோட்டாணு போகேண்டது?",
+      "say": "eng-ngot-TAA-nu po-KEYN-ta-thu?"
+    },
+    "station": {
+      "native": "സ്റ്റേഷനിലേക്ക്.",
+      "roman": "srreshanilekku.",
+      "pron": "ஸ்ற்றேஷனிலேக்கு.",
+      "say": "SRREY-sha-ni-leyk-ku."
+    },
+    "hospital": {
+      "native": "ആശുപത്രിയിലേക്ക്.",
+      "roman": "aashupathriyilekku.",
+      "pron": "ஆஶுபத்ரியிலேக்கு.",
+      "say": "AA-shu-pa-thri-yi-leyk-ku."
+    },
+    "fare": {
+      "native": "നൂറു രൂപ ആകും.",
+      "roman": "nooru roopa aakum.",
+      "pron": "நூறு ரூப ஆகும்.",
+      "say": "NOO-ru ROO-pa AA-kum."
+    },
+    "ok_go": {
+      "native": "ശരി, പോകാം.",
+      "roman": "shari, pokaam.",
+      "pron": "ஶரி, போகாம்.",
+      "say": "SHA-ri, PO-kaam."
+    },
+    "eighty": {
+      "native": "എൺപത്. അവസാന വില.",
+      "roman": "enpathu. avasaana vila.",
+      "pron": "எண்பது. அவஸான வில.",
+      "say": "EN-pa-thu. a-va-SAA-na VI-la."
+    },
+    "no_bus": {
+      "native": "വേണ്ട, ഞാൻ ബസ്സിൽ പോകാം.",
+      "roman": "venta, njaan bassil pokaam.",
+      "pron": "வேண்ட, ஞான் ப³ஸ்ஸில் போகாம்.",
+      "say": "VEYN-ta, NYAAN BAS-sil PO-kaam."
+    },
+    "sick_q": {
+      "native": "ആർക്കെങ്കിലും അസുഖമാണോ? വേഗം പോകണോ?",
+      "roman": "aarkkengkilum asukhamaano? vegam pokano?",
+      "pron": "ஆர்க்கெங்கிலும் அஸுக²மாணோ? வேக³ம் போகணோ?",
+      "say": "AARK-keng-ki-lum a-su-kha-MAA-no? VEY-gam PO-ka-no?"
+    },
+    "yes_fast": {
+      "native": "അതെ, വേഗം!",
+      "roman": "athe, vegam!",
+      "pron": "அதெ, வேக³ம்!",
+      "say": "A-the, VEY-gam!"
+    },
+    "no_slow": {
+      "native": "ഇല്ല, പതുക്കെ പോയാൽ മതി.",
+      "roman": "illa, pathukke poyaal mathi.",
+      "pron": "இல்ல, பதுக்கெ போயால் மதி.",
+      "say": "IL-la, pa-THUK-ke PO-yaal MA-thi."
+    },
+    "turn_q": {
+      "native": "ഇവിടെ ഇടത്തോട്ടോ നേരെയോ?",
+      "roman": "ivite itathotto nereyo?",
+      "pron": "இவிடெ இடத்தோட்டோ நேரெயோ?",
+      "say": "I-vi-te i-TATH-thot-to NEY-re-yo?"
+    },
+    "go_left": {
+      "native": "ഇടത്തോട്ട് തിരിയൂ.",
+      "roman": "itathottu thiriyoo.",
+      "pron": "இடத்தோட்டு திரியூ.",
+      "say": "i-TATH-thot-tu THI-ri-yoo."
+    },
+    "go_straight": {
+      "native": "നേരെ പോകൂ.",
+      "roman": "nere pokoo.",
+      "pron": "நேரெ போகூ.",
+      "say": "NEY-re PO-koo."
+    },
+    "arrived": {
+      "native": "എത്തി.",
+      "roman": "ethi.",
+      "pron": "எத்தி.",
+      "say": "ETH-thi."
+    },
+    "take_money": {
+      "native": "ഇതാ, നന്ദി.",
+      "roman": "ithaa, nandi.",
+      "pron": "இதா, நந்தி³.",
+      "say": "I-thaa, NAN-di."
+    },
+    "bus_there": {
+      "native": "ശരി. ബസ് അവിടെയുണ്ട്.",
+      "roman": "shari. basu aviteyuntu.",
+      "pron": "ஶரி. ப³ஸு அவிடெயுண்டு.",
+      "say": "SHA-ri. BA-su a-vi-te-YUN-tu."
+    },
+    "hold_tight": {
+      "native": "മുറുകെ പിടിച്ചോ!",
+      "roman": "muruke piticho!",
+      "pron": "முறுகெ பிடிச்சோ!",
+      "say": "MU-ru-ke pi-TICH-cho!"
+    },
+    "good_day": {
+      "native": "നന്ദി. നല്ല ദിവസം!",
+      "roman": "nandi. nalla divasam!",
+      "pron": "நந்தி³. நல்ல தி³வஸம்!",
+      "say": "NAN-di. NAL-la DI-va-sam!"
+    },
+    "welcome_but": {
+      "native": "സാരമില്ല… പക്ഷേ എന്റെ പണം?",
+      "roman": "saaramilla… pakshe ente panam?",
+      "pron": "ஸாரமில்ல… பக்ஷே என்டெ³ பணம்?",
+      "say": "SAA-ra-mil-la… PAK-she EN-de PA-nam?"
+    }
+  }
+}

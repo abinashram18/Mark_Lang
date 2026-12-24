@@ -1,0 +1,412 @@
+{
+  "lines": {
+    "hello": {
+      "ta": "வணக்கம்! என்ன வேண்டும்?",
+      "en": "Hello! What would you like?"
+    },
+    "tea_please": {
+      "ta": "ஒரு டீ கொடுங்கள்.",
+      "en": "One tea, please."
+    },
+    "coffee_please": {
+      "ta": "ஒரு காபி கொடுங்கள்.",
+      "en": "One coffee, please."
+    },
+    "sugar_q": {
+      "ta": "சர்க்கரை வேண்டுமா?",
+      "en": "With sugar?"
+    },
+    "little": {
+      "ta": "ஆம், கொஞ்சம்.",
+      "en": "Yes, a little."
+    },
+    "no_sugar": {
+      "ta": "சர்க்கரை வேண்டாம்.",
+      "en": "No sugar, please."
+    },
+    "hot": {
+      "ta": "ஜாக்கிரதை, ரொம்ப சூடு.",
+      "en": "Careful, it is very hot."
+    },
+    "thanks": {
+      "ta": "நன்றி.",
+      "en": "Thank you."
+    },
+    "water_please": {
+      "ta": "கொஞ்சம் தண்ணீர் கொடுங்கள்.",
+      "en": "Some water, please."
+    },
+    "snack_q": {
+      "ta": "பிஸ்கட் வேண்டுமா?",
+      "en": "Would you like a biscuit too?"
+    },
+    "yes_one": {
+      "ta": "ஆம், ஒன்று கொடுங்கள்.",
+      "en": "Yes, give me one."
+    },
+    "how_much": {
+      "ta": "எவ்வளவு ஆச்சு?",
+      "en": "How much is it?"
+    },
+    "new_q": {
+      "ta": "ஊருக்குப் புதுசா?",
+      "en": "Are you new here?"
+    },
+    "yes_new": {
+      "ta": "ஆம், நான் புதுசு.",
+      "en": "Yes, I am new here."
+    },
+    "live_near": {
+      "ta": "இல்லை, பக்கத்தில்தான் இருக்கிறேன்.",
+      "en": "No, I live nearby."
+    },
+    "welcome": {
+      "ta": "வருக வருக! தினமும் வாருங்கள்.",
+      "en": "Welcome! Come every day."
+    },
+    "see_you": {
+      "ta": "அப்படியா! நாளை பார்க்கலாம்.",
+      "en": "Oh, I see! See you tomorrow."
+    },
+    "price": {
+      "ta": "இருபது.",
+      "en": "Twenty, please."
+    },
+    "here_money": {
+      "ta": "இந்தாங்க பணம்.",
+      "en": "Here is the money."
+    },
+    "too_much": {
+      "ta": "இது ரொம்ப அதிகம்!",
+      "en": "That is too much!"
+    },
+    "come_again": {
+      "ta": "நன்றி, மீண்டும் வாருங்கள்.",
+      "en": "Thank you, come again."
+    },
+    "discount": {
+      "ta": "சரி, உங்களுக்குப் பதினைந்து.",
+      "en": "All right, fifteen for you."
+    },
+    "where": {
+      "ta": "எங்கே போகணும்?",
+      "en": "Where do you want to go?"
+    },
+    "station": {
+      "ta": "ரயில் நிலையத்துக்கு.",
+      "en": "To the station, please."
+    },
+    "hospital": {
+      "ta": "மருத்துவமனைக்கு.",
+      "en": "To the hospital, please."
+    },
+    "fare": {
+      "ta": "நூறு ஆகும்.",
+      "en": "That will be one hundred."
+    },
+    "ok_go": {
+      "ta": "சரி, போகலாம்.",
+      "en": "Fine, let us go."
+    },
+    "eighty": {
+      "ta": "எண்பது. கடைசி விலை.",
+      "en": "Eighty. Last price."
+    },
+    "no_bus": {
+      "ta": "வேண்டாம், நான் பஸ்ஸில் போகிறேன்.",
+      "en": "No, I will take the bus."
+    },
+    "sick_q": {
+      "ta": "யாருக்காவது உடம்பு சரியில்லையா? வேகமாகப் போகவா?",
+      "en": "Is someone ill? Shall I go fast?"
+    },
+    "yes_fast": {
+      "ta": "ஆம், சீக்கிரம்!",
+      "en": "Yes, please hurry!"
+    },
+    "no_slow": {
+      "ta": "இல்லை, மெதுவாகப் போங்க.",
+      "en": "No, please drive slowly."
+    },
+    "turn_q": {
+      "ta": "இங்கே இடதா, நேராகவா?",
+      "en": "Left or straight here?"
+    },
+    "go_left": {
+      "ta": "இடது பக்கம் திரும்புங்கள்.",
+      "en": "Turn left, please."
+    },
+    "go_straight": {
+      "ta": "நேராகப் போங்க.",
+      "en": "Go straight on."
+    },
+    "arrived": {
+      "ta": "வந்துவிட்டோம்.",
+      "en": "We are here."
+    },
+    "take_money": {
+      "ta": "இந்தாங்க, நன்றி.",
+      "en": "Here you are. Thank you."
+    },
+    "bus_there": {
+      "ta": "சரி. பஸ் அங்கே இருக்கிறது.",
+      "en": "All right. The bus is over there."
+    },
+    "hold_tight": {
+      "ta": "கெட்டியாகப் பிடித்துக்கொள்ளுங்கள்!",
+      "en": "Hold on tight!"
+    },
+    "good_day": {
+      "ta": "நன்றி. நல்ல நாள்!",
+      "en": "Thank you. Good day!"
+    },
+    "welcome_but": {
+      "ta": "பரவாயில்லை… ஆனால் என் பணம்?",
+      "en": "You are welcome… but my money?"
+    }
+  },
+  "stories": [
+    {
+      "id": "tea",
+      "icon": "☕",
+      "title": {
+        "ta": "டீக்கடை",
+        "en": "The tea shop"
+      },
+      "intro": {
+        "ta": "நீங்கள் ஒரு சின்ன டீக்கடைக்கு வருகிறீர்கள். கடைக்காரருக்குப் பேச்சு ரொம்பப் பிடிக்கும்.",
+        "en": "You walk up to a small tea shop. The owner loves to talk."
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "npc": "hello",
+          "choices": [
+            {
+              "line": "tea_please",
+              "next": "sugar"
+            },
+            {
+              "line": "coffee_please",
+              "next": "hot"
+            }
+          ]
+        },
+        "sugar": {
+          "npc": "sugar_q",
+          "choices": [
+            {
+              "line": "little",
+              "next": "snack"
+            },
+            {
+              "line": "no_sugar",
+              "next": "snack"
+            }
+          ]
+        },
+        "hot": {
+          "npc": "hot",
+          "choices": [
+            {
+              "line": "thanks",
+              "next": "snack"
+            },
+            {
+              "line": "water_please",
+              "next": "snack"
+            }
+          ]
+        },
+        "snack": {
+          "npc": "snack_q",
+          "choices": [
+            {
+              "line": "yes_one",
+              "next": "new"
+            },
+            {
+              "line": "how_much",
+              "next": "price"
+            }
+          ]
+        },
+        "new": {
+          "npc": "new_q",
+          "choices": [
+            {
+              "line": "yes_new",
+              "next": "friend"
+            },
+            {
+              "line": "live_near",
+              "next": "regular"
+            }
+          ]
+        },
+        "price": {
+          "npc": "price",
+          "choices": [
+            {
+              "line": "here_money",
+              "next": "paid"
+            },
+            {
+              "line": "too_much",
+              "next": "cheap"
+            }
+          ]
+        },
+        "friend": {
+          "npc": "welcome",
+          "end": {
+            "ta": "புது நண்பர் கிடைத்தார்!",
+            "en": "You made a new friend!"
+          }
+        },
+        "regular": {
+          "npc": "see_you",
+          "end": {
+            "ta": "பக்கத்து வீட்டுக்காரர் என்று தெரிந்துகொண்டார்.",
+            "en": "Now the owner knows you are a neighbour."
+          }
+        },
+        "paid": {
+          "npc": "come_again",
+          "end": {
+            "ta": "நேர்த்தியான வாடிக்கையாளர்.",
+            "en": "A tidy customer."
+          }
+        },
+        "cheap": {
+          "npc": "discount",
+          "end": {
+            "ta": "பேரம் பேசி ஜெயித்தீர்கள்!",
+            "en": "You won the bargain!"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto",
+      "icon": "🛺",
+      "title": {
+        "ta": "ஆட்டோ பயணம்",
+        "en": "The auto ride"
+      },
+      "intro": {
+        "ta": "ஒரு ஆட்டோ உங்கள் பக்கத்தில் நிற்கிறது. ஓட்டுநர் சிரிக்கிறார்.",
+        "en": "An auto stops beside you. The driver smiles."
+      },
+      "start": "where",
+      "nodes": {
+        "where": {
+          "npc": "where",
+          "choices": [
+            {
+              "line": "station",
+              "next": "fare"
+            },
+            {
+              "line": "hospital",
+              "next": "sick"
+            }
+          ]
+        },
+        "fare": {
+          "npc": "fare",
+          "choices": [
+            {
+              "line": "ok_go",
+              "next": "turn"
+            },
+            {
+              "line": "too_much",
+              "next": "bargain"
+            }
+          ]
+        },
+        "bargain": {
+          "npc": "eighty",
+          "choices": [
+            {
+              "line": "ok_go",
+              "next": "turn"
+            },
+            {
+              "line": "no_bus",
+              "next": "bus"
+            }
+          ]
+        },
+        "sick": {
+          "npc": "sick_q",
+          "choices": [
+            {
+              "line": "yes_fast",
+              "next": "fast"
+            },
+            {
+              "line": "no_slow",
+              "next": "turn"
+            }
+          ]
+        },
+        "turn": {
+          "npc": "turn_q",
+          "choices": [
+            {
+              "line": "go_left",
+              "next": "arrive"
+            },
+            {
+              "line": "go_straight",
+              "next": "arrive"
+            }
+          ]
+        },
+        "arrive": {
+          "npc": "arrived",
+          "choices": [
+            {
+              "line": "take_money",
+              "next": "good"
+            },
+            {
+              "line": "thanks",
+              "next": "forgot"
+            }
+          ]
+        },
+        "bus": {
+          "npc": "bus_there",
+          "end": {
+            "ta": "இன்று பஸ் பயணம்.",
+            "en": "It is the bus today."
+          }
+        },
+        "fast": {
+          "npc": "hold_tight",
+          "end": {
+            "ta": "விரைவாகப் போய்ச் சேர்ந்தீர்கள்!",
+            "en": "You got there in a flash!"
+          }
+        },
+        "good": {
+          "npc": "good_day",
+          "end": {
+            "ta": "சரியான பயணம்!",
+            "en": "A perfect ride!"
+          }
+        },
+        "forgot": {
+          "npc": "welcome_but",
+          "end": {
+            "ta": "பணத்தை மறக்காதீர்கள்!",
+            "en": "Do not forget to pay!"
+          }
+        }
+      }
+    }
+  ]
+}

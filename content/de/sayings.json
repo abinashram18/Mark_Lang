@@ -1,0 +1,54 @@
+{
+  "twisters": [
+    {
+      "native": "Fischers Fritz fischt frische Fische.",
+      "roman": "Fischers Fritz fischt frische Fische.",
+      "pron": "ஃபிஷர்ஸ் ஃப்ரிட்ஸ் ஃபிஷ்ட் ஃப்ரிஷெ ஃபிஷெ.",
+      "say": "FISH-ers frits fisht FRISH-uh FISH-uh.",
+      "ta": "மீனவர் ஃபிரிட்ஸ் புதிய மீன் பிடிக்கிறார்.",
+      "en": "Fisher Fritz fishes fresh fish."
+    },
+    {
+      "native": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+      "roman": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+      "pron": "ப்ளௌக்ரௌட் ப்ளைப்ட் ப்ளௌக்ரௌட் உன்ட் ப்ரௌட்க்ளைட் ப்ளைப்ட் ப்ரௌட்க்ளைட்.",
+      "say": "BLOW-krowt blypt BLOW-krowt oont BROWT-klyt blypt BROWT-klyt.",
+      "ta": "நீல முட்டைக்கோஸும் மணப்பெண் உடையும்.",
+      "en": "Red cabbage stays red cabbage and a wedding dress stays a wedding dress."
+    },
+    {
+      "native": "Zehn zahme Ziegen zogen zehn Zentner Zucker zum Zoo.",
+      "roman": "Zehn zahme Ziegen zogen zehn Zentner Zucker zum Zoo.",
+      "pron": "ட்ஸேன் ட்ஸாமெ ட்ஸீகன் ட்ஸோகன் ட்ஸேன் ட்ஸென்ட்னர் ட்ஸுகர் ட்ஸும் ட்ஸோ.",
+      "say": "tsayn TSAH-muh TSEE-gen TSOH-gen tsayn TSENT-ner TSOO-ker tsoom tsoh.",
+      "ta": "பத்து ஆடுகள் பத்து மூட்டை சர்க்கரை இழுத்தன.",
+      "en": "Ten tame goats pulled ten hundredweight of sugar to the zoo."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "Übung macht den Meister.",
+      "roman": "Übung macht den Meister.",
+      "pron": "ய்யூபுங் மாக்ட் டேன் மைஸ்டர்.",
+      "say": "UE-boong mahkht dayn MICE-ter.",
+      "ta": "பயிற்சியே ஒருவரை வல்லவராக்கும்.",
+      "en": "Practice makes the master."
+    },
+    {
+      "native": "Aller Anfang ist schwer.",
+      "roman": "Aller Anfang ist schwer.",
+      "pron": "ஆலர் ஆன்ஃபாங் இஸ்ட் ஷ்வேர்.",
+      "say": "AH-ler AHN-fahng ist shvair.",
+      "ta": "எல்லாத் தொடக்கமும் கடினம்.",
+      "en": "Every beginning is hard."
+    },
+    {
+      "native": "Ende gut, alles gut.",
+      "roman": "Ende gut, alles gut.",
+      "pron": "என்டெ கூட், ஆலஸ் கூட்.",
+      "say": "EN-duh goot, AH-les goot.",
+      "ta": "முடிவு நன்றானால் எல்லாம் நன்று.",
+      "en": "All is well that ends well."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "Hallo! Was möchten Sie?",
+      "roman": "Hallo! Was möchten Sie?",
+      "pron": "ஹாலோ! வாஸ் மோஷ்டன் ஸீ?",
+      "say": "HAH-loh! vahs MERSH-ten zee?"
+    },
+    "tea_please": {
+      "native": "Einen Tee, bitte.",
+      "roman": "Einen Tee, bitte.",
+      "pron": "ஐனன் டே, பிட்டெ.",
+      "say": "EYE-nen TAY, BIT-uh."
+    },
+    "coffee_please": {
+      "native": "Einen Kaffee, bitte.",
+      "roman": "Einen Kaffee, bitte.",
+      "pron": "ஐனன் காஃபே, பிட்டெ.",
+      "say": "EYE-nen KAH-fay, BIT-uh."
+    },
+    "sugar_q": {
+      "native": "Mit Zucker?",
+      "roman": "Mit Zucker?",
+      "pron": "மிட் ட்ஸுகர்?",
+      "say": "mit TSOO-ker?"
+    },
+    "little": {
+      "native": "Ja, ein bisschen.",
+      "roman": "Ja, ein bisschen.",
+      "pron": "யா, ஐன் பிஸ்ஷன்.",
+      "say": "yah, ine BIS-khen."
+    },
+    "no_sugar": {
+      "native": "Ohne Zucker, bitte.",
+      "roman": "Ohne Zucker, bitte.",
+      "pron": "ஓனெ ட்ஸுகர், பிட்டெ.",
+      "say": "OH-nuh TSOO-ker, BIT-uh."
+    },
+    "hot": {
+      "native": "Vorsicht, sehr heiß!",
+      "roman": "Vorsicht, sehr heiß!",
+      "pron": "ஃபோர்ஸிஷ்ட், ஸேர் ஹைஸ்!",
+      "say": "FOHR-zisht, zair HICE!"
+    },
+    "thanks": {
+      "native": "Danke schön.",
+      "roman": "Danke schön.",
+      "pron": "டாங்கெ ஷோன்.",
+      "say": "DAHNG-kuh shurn."
+    },
+    "water_please": {
+      "native": "Etwas Wasser, bitte.",
+      "roman": "Etwas Wasser, bitte.",
+      "pron": "எட்வாஸ் வாஸர், பிட்டெ.",
+      "say": "ET-vahs VAH-ser, BIT-uh."
+    },
+    "snack_q": {
+      "native": "Auch einen Keks?",
+      "roman": "Auch einen Keks?",
+      "pron": "ஔக் ஐனன் கேக்ஸ்?",
+      "say": "owkh EYE-nen KAYKS?"
+    },
+    "yes_one": {
+      "native": "Ja, einen bitte.",
+      "roman": "Ja, einen bitte.",
+      "pron": "யா, ஐனன் பிட்டெ.",
+      "say": "yah, EYE-nen BIT-uh."
+    },
+    "how_much": {
+      "native": "Was kostet das?",
+      "roman": "Was kostet das?",
+      "pron": "வாஸ் கோஸ்டட் டாஸ்?",
+      "say": "vahs KOS-tet dahs?"
+    },
+    "new_q": {
+      "native": "Sind Sie neu hier?",
+      "roman": "Sind Sie neu hier?",
+      "pron": "ஸின்ட் ஸீ நாய் ஹீர்?",
+      "say": "zint zee NOY heer?"
+    },
+    "yes_new": {
+      "native": "Ja, ich bin neu hier.",
+      "roman": "Ja, ich bin neu hier.",
+      "pron": "யா, இஷ் பின் நாய் ஹீர்.",
+      "say": "yah, ish bin NOY heer."
+    },
+    "live_near": {
+      "native": "Nein, ich wohne in der Nähe.",
+      "roman": "Nein, ich wohne in der Nähe.",
+      "pron": "நைன், இஷ் வோனெ இன் டேர் நேஎ.",
+      "say": "nine, ish VOH-nuh in dair NAY-uh."
+    },
+    "welcome": {
+      "native": "Willkommen! Kommen Sie jeden Tag.",
+      "roman": "Willkommen! Kommen Sie jeden Tag.",
+      "pron": "வில்கோமன்! கோமன் ஸீ யேடன் டாக்.",
+      "say": "vil-KOM-en! KOM-en zee YAY-den tahk."
+    },
+    "see_you": {
+      "native": "Ach so! Bis morgen.",
+      "roman": "Ach so! Bis morgen.",
+      "pron": "ஆக் ஸோ! பிஸ் மோர்கன்.",
+      "say": "akh zoh! bis MOR-gen."
+    },
+    "price": {
+      "native": "Das macht zwanzig.",
+      "roman": "Das macht zwanzig.",
+      "pron": "டாஸ் மாக்ட் ட்ஸ்வான்ட்ஸிஷ்.",
+      "say": "dahs mahkht TSVAHN-tsish."
+    },
+    "here_money": {
+      "native": "Hier ist das Geld.",
+      "roman": "Hier ist das Geld.",
+      "pron": "ஹீர் இஸ்ட் டாஸ் கெல்ட்.",
+      "say": "heer ist dahs GELT."
+    },
+    "too_much": {
+      "native": "Das ist zu teuer!",
+      "roman": "Das ist zu teuer!",
+      "pron": "டாஸ் இஸ்ட் ட்ஸூ டாய்யர்!",
+      "say": "dahs ist tsoo TOY-er!"
+    },
+    "come_again": {
+      "native": "Danke, bis bald.",
+      "roman": "Danke, bis bald.",
+      "pron": "டாங்கெ, பிஸ் பால்ட்.",
+      "say": "DAHNG-kuh, bis BAHLT."
+    },
+    "discount": {
+      "native": "Gut, fünfzehn für Sie.",
+      "roman": "Gut, fünfzehn für Sie.",
+      "pron": "கூட், ஃப்யூன்ஃப்ட்ஸேன் ஃப்யூர் ஸீ.",
+      "say": "goot, FUENF-tsayn fuer zee."
+    },
+    "where": {
+      "native": "Wohin möchten Sie?",
+      "roman": "Wohin möchten Sie?",
+      "pron": "வோஹின் மோஷ்டன் ஸீ?",
+      "say": "voh-HIN MERSH-ten zee?"
+    },
+    "station": {
+      "native": "Zum Bahnhof, bitte.",
+      "roman": "Zum Bahnhof, bitte.",
+      "pron": "ட்ஸும் பான்ஹோஃப், பிட்டெ.",
+      "say": "tsoom BAHN-hohf, BIT-uh."
+    },
+    "hospital": {
+      "native": "Zum Krankenhaus, bitte.",
+      "roman": "Zum Krankenhaus, bitte.",
+      "pron": "ட்ஸும் க்ராங்கன்ஹௌஸ், பிட்டெ.",
+      "say": "tsoom KRAHNG-ken-hows, BIT-uh."
+    },
+    "fare": {
+      "native": "Das macht hundert.",
+      "roman": "Das macht hundert.",
+      "pron": "டாஸ் மாக்ட் ஹுண்டர்ட்.",
+      "say": "dahs mahkht HOON-dert."
+    },
+    "ok_go": {
+      "native": "Gut, fahren wir.",
+      "roman": "Gut, fahren wir.",
+      "pron": "கூட், ஃபாரன் வீர்.",
+      "say": "goot, FAH-ren veer."
+    },
+    "eighty": {
+      "native": "Achtzig. Letzter Preis.",
+      "roman": "Achtzig. Letzter Preis.",
+      "pron": "ஆக்ட்ஸிஷ். லெட்ஸ்டர் ப்ரைஸ்.",
+      "say": "AKHT-tsish. LETS-ter price."
+    },
+    "no_bus": {
+      "native": "Nein, ich nehme den Bus.",
+      "roman": "Nein, ich nehme den Bus.",
+      "pron": "நைன், இஷ் நேமெ டேன் புஸ்.",
+      "say": "nine, ish NAY-muh dayn BOOS."
+    },
+    "sick_q": {
+      "native": "Ist jemand krank? Soll ich schnell fahren?",
+      "roman": "Ist jemand krank? Soll ich schnell fahren?",
+      "pron": "இஸ்ட் யேமான்ட் க்ராங்க்? ஸோல் இஷ் ஷ்னெல் ஃபாரன்?",
+      "say": "ist YAY-mahnt KRAHNK? zol ish SHNEL FAH-ren?"
+    },
+    "yes_fast": {
+      "native": "Ja, schnell bitte!",
+      "roman": "Ja, schnell bitte!",
+      "pron": "யா, ஷ்னெல் பிட்டெ!",
+      "say": "yah, SHNEL BIT-uh!"
+    },
+    "no_slow": {
+      "native": "Nein, fahren Sie langsam.",
+      "roman": "Nein, fahren Sie langsam.",
+      "pron": "நைன், ஃபாரன் ஸீ லாங்ஸாம்.",
+      "say": "nine, FAH-ren zee LAHNG-zahm."
+    },
+    "turn_q": {
+      "native": "Hier links oder geradeaus?",
+      "roman": "Hier links oder geradeaus?",
+      "pron": "ஹீர் லிங்க்ஸ் ஓடர் கெராடெ-ஔஸ்?",
+      "say": "heer LINKS OH-der guh-RAH-duh-OWS?"
+    },
+    "go_left": {
+      "native": "Links, bitte.",
+      "roman": "Links, bitte.",
+      "pron": "லிங்க்ஸ், பிட்டெ.",
+      "say": "LINKS, BIT-uh."
+    },
+    "go_straight": {
+      "native": "Immer geradeaus.",
+      "roman": "Immer geradeaus.",
+      "pron": "இம்மர் கெராடெ-ஔஸ்.",
+      "say": "IM-er guh-RAH-duh-OWS."
+    },
+    "arrived": {
+      "native": "Wir sind da.",
+      "roman": "Wir sind da.",
+      "pron": "வீர் ஸின்ட் டா.",
+      "say": "veer zint DAH."
+    },
+    "take_money": {
+      "native": "Bitte sehr. Danke.",
+      "roman": "Bitte sehr. Danke.",
+      "pron": "பிட்டெ ஸேர். டாங்கெ.",
+      "say": "BIT-uh zair. DAHNG-kuh."
+    },
+    "bus_there": {
+      "native": "Gut. Der Bus ist da drüben.",
+      "roman": "Gut. Der Bus ist da drüben.",
+      "pron": "கூட். டேர் புஸ் இஸ்ட் டா ட்ர்யூபன்.",
+      "say": "goot. dair BOOS ist dah DRUE-ben."
+    },
+    "hold_tight": {
+      "native": "Gut festhalten!",
+      "roman": "Gut festhalten!",
+      "pron": "கூட் ஃபெஸ்ட்ஹால்டன்!",
+      "say": "goot FEST-hahl-ten!"
+    },
+    "good_day": {
+      "native": "Danke. Schönen Tag!",
+      "roman": "Danke. Schönen Tag!",
+      "pron": "டாங்கெ. ஷோனன் டாக்!",
+      "say": "DAHNG-kuh. SHUR-nen TAHK!"
+    },
+    "welcome_but": {
+      "native": "Gern geschehen… aber mein Geld?",
+      "roman": "Gern geschehen… aber mein Geld?",
+      "pron": "கெர்ன் கெஷேன்… ஆபர் மைன் கெல்ட்?",
+      "say": "gairn guh-SHAY-en… AH-ber mine GELT?"
+    }
+  }
+}

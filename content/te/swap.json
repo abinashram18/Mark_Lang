@@ -1,0 +1,210 @@
+{
+  "patterns": {
+    "give": {
+      "native": "{x} ఇవ్వండి.",
+      "roman": "{x} ivvandi.",
+      "pron": "{x} இவ்வண்டி³.",
+      "say": "{x} IV-van-di."
+    },
+    "have_you": {
+      "native": "{x} ఉందా?",
+      "roman": "{x} undaa?",
+      "pron": "{x} உந்தா³?",
+      "say": "{x} UN-daa?"
+    },
+    "want": {
+      "native": "నాకు {x} కావాలి.",
+      "roman": "naaku {x} kaavaali.",
+      "pron": "நாகு {x} காவாலி.",
+      "say": "NAA-ku {x} KAA-vaa-li."
+    },
+    "i_have": {
+      "native": "నా దగ్గర {x} ఉంది.",
+      "roman": "naa daggara {x} undi.",
+      "pron": "நா த³க்³க³ர {x} உந்தி³.",
+      "say": "NAA DAG-ga-ra {x} UN-di."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "నీళ్ళు",
+      "roman": "neellu",
+      "pron": "நீள்ளு",
+      "say": "NEEL-lu"
+    },
+    "tea": {
+      "native": "టీ",
+      "roman": "tee",
+      "pron": "டீ",
+      "say": "TEE"
+    },
+    "coffee": {
+      "native": "కాఫీ",
+      "roman": "kaafee",
+      "pron": "காஃபீ",
+      "say": "KAA-fee"
+    },
+    "milk": {
+      "native": "పాలు",
+      "roman": "paalu",
+      "pron": "பாலு",
+      "say": "PAA-lu"
+    },
+    "rice": {
+      "native": "బియ్యం",
+      "roman": "biyyam",
+      "pron": "பி³ய்யம்",
+      "say": "BI-yyam"
+    },
+    "bread": {
+      "native": "బ్రెడ్",
+      "roman": "bred",
+      "pron": "ப்³ரெட்³",
+      "say": "BRED"
+    },
+    "banana": {
+      "native": "ఒక అరటిపండు",
+      "roman": "oka aratipandu",
+      "pron": "ஒக அரடிபண்டு³",
+      "say": "O-ka a-ra-ti-PAN-du"
+    },
+    "apple": {
+      "native": "ఒక ఆపిల్",
+      "roman": "oka aapil",
+      "pron": "ஒக ஆபில்",
+      "say": "O-ka AA-pil"
+    },
+    "egg": {
+      "native": "ఒక గుడ్డు",
+      "roman": "oka guddu",
+      "pron": "ஒக கு³ட்³டு³",
+      "say": "O-ka GUD-du"
+    },
+    "salt": {
+      "native": "ఉప్పు",
+      "roman": "uppu",
+      "pron": "உப்பு",
+      "say": "UP-pu"
+    },
+    "sugar": {
+      "native": "చక్కెర",
+      "roman": "chakkera",
+      "pron": "சக்கெர",
+      "say": "CHAK-ke-ra"
+    },
+    "medicine": {
+      "native": "మందు",
+      "roman": "mandu",
+      "pron": "மந்து³",
+      "say": "MAN-du"
+    },
+    "ticket": {
+      "native": "ఒక టికెట్",
+      "roman": "oka tiket",
+      "pron": "ஒக டிகெட்",
+      "say": "O-ka TI-ket"
+    },
+    "map": {
+      "native": "ఒక పటం",
+      "roman": "oka patam",
+      "pron": "ஒக படம்",
+      "say": "O-ka PA-tam"
+    },
+    "room": {
+      "native": "ఒక గది",
+      "roman": "oka gadi",
+      "pron": "ஒக க³தி³",
+      "say": "O-ka GA-di"
+    },
+    "key": {
+      "native": "ఒక తాళంచెవి",
+      "roman": "oka taalanchevi",
+      "pron": "ஒக தாளஞ்செவி",
+      "say": "O-ka TAA-lan-che-vi"
+    },
+    "bag": {
+      "native": "ఒక సంచి",
+      "roman": "oka sanchi",
+      "pron": "ஒக ஸஞ்சி",
+      "say": "O-ka SAN-chi"
+    },
+    "pen": {
+      "native": "ఒక కలం",
+      "roman": "oka kalam",
+      "pron": "ஒக கலம்",
+      "say": "O-ka KA-lam"
+    },
+    "book": {
+      "native": "ఒక పుస్తకం",
+      "roman": "oka pustakam",
+      "pron": "ஒக புஸ்தகம்",
+      "say": "O-ka PUS-ta-kam"
+    },
+    "towel": {
+      "native": "ఒక తువ్వాలు",
+      "roman": "oka tuvvaalu",
+      "pron": "ஒக துவ்வாலு",
+      "say": "O-ka tuv-VAA-lu"
+    },
+    "soap": {
+      "native": "సబ్బు",
+      "roman": "sabbu",
+      "pron": "ஸப்³பு³",
+      "say": "SAB-bu"
+    },
+    "umbrella": {
+      "native": "ఒక గొడుగు",
+      "roman": "oka godugu",
+      "pron": "ஒக கொ³டு³கு³",
+      "say": "O-ka GO-du-gu"
+    },
+    "charger": {
+      "native": "ఒక ఛార్జర్",
+      "roman": "oka chhaarjar",
+      "pron": "ஒக சா²ர்ஜர்",
+      "say": "O-ka CHHAAR-jar"
+    },
+    "sim": {
+      "native": "ఒక సిమ్ కార్డ్",
+      "roman": "oka sim kaard",
+      "pron": "ஒக ஸிம் கார்ட்³",
+      "say": "O-ka SIM KAARD"
+    },
+    "chair": {
+      "native": "ఒక కుర్చీ",
+      "roman": "oka kurchee",
+      "pron": "ஒக குர்சீ",
+      "say": "O-ka KUR-chee"
+    },
+    "table": {
+      "native": "ఒక బల్ల",
+      "roman": "oka balla",
+      "pron": "ஒக ப³ல்ல",
+      "say": "O-ka BAL-la"
+    },
+    "door": {
+      "native": "ఒక తలుపు",
+      "roman": "oka talupu",
+      "pron": "ஒக தலுபு",
+      "say": "O-ka TA-lu-pu"
+    },
+    "window": {
+      "native": "ఒక కిటికీ",
+      "roman": "oka kitikee",
+      "pron": "ஒக கிடிகீ",
+      "say": "O-ka KI-ti-kee"
+    },
+    "fan": {
+      "native": "ఒక ఫ్యాన్",
+      "roman": "oka fyaan",
+      "pron": "ஒக ஃப்யான்",
+      "say": "O-ka FYAAN"
+    },
+    "cup": {
+      "native": "ఒక కప్పు",
+      "roman": "oka kappu",
+      "pron": "ஒக கப்பு",
+      "say": "O-ka KAP-pu"
+    }
+  }
+}

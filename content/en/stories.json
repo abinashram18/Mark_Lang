@@ -1,0 +1,209 @@
+{
+  "lines": {
+    "hello": {
+      "native": "Hello! What would you like?",
+      "roman": "Hello! What would you like?",
+      "pron": "ஹலோ! வாட் உட் யூ லைக்?"
+    },
+    "tea_please": {
+      "native": "One tea, please.",
+      "roman": "One tea, please.",
+      "pron": "வன் டீ, ப்ளீஸ்."
+    },
+    "coffee_please": {
+      "native": "One coffee, please.",
+      "roman": "One coffee, please.",
+      "pron": "வன் காஃபி, ப்ளீஸ்."
+    },
+    "sugar_q": {
+      "native": "With sugar?",
+      "roman": "With sugar?",
+      "pron": "வித் ஷுகர்?"
+    },
+    "little": {
+      "native": "Yes, a little.",
+      "roman": "Yes, a little.",
+      "pron": "யெஸ், அ லிட்டில்."
+    },
+    "no_sugar": {
+      "native": "No sugar, please.",
+      "roman": "No sugar, please.",
+      "pron": "நோ ஷுகர், ப்ளீஸ்."
+    },
+    "hot": {
+      "native": "Careful, it is very hot.",
+      "roman": "Careful, it is very hot.",
+      "pron": "கேர்ஃபுல், இட் இஸ் வெரி ஹாட்."
+    },
+    "thanks": {
+      "native": "Thank you.",
+      "roman": "Thank you.",
+      "pron": "தேங்க் யூ."
+    },
+    "water_please": {
+      "native": "Some water, please.",
+      "roman": "Some water, please.",
+      "pron": "ஸம் வாட்டர், ப்ளீஸ்."
+    },
+    "snack_q": {
+      "native": "Would you like a biscuit too?",
+      "roman": "Would you like a biscuit too?",
+      "pron": "உட் யூ லைக் அ பிஸ்கட் டூ?"
+    },
+    "yes_one": {
+      "native": "Yes, give me one.",
+      "roman": "Yes, give me one.",
+      "pron": "யெஸ், கிவ் மீ வன்."
+    },
+    "how_much": {
+      "native": "How much is it?",
+      "roman": "How much is it?",
+      "pron": "ஹௌ மச் இஸ் இட்?"
+    },
+    "new_q": {
+      "native": "Are you new here?",
+      "roman": "Are you new here?",
+      "pron": "ஆர் யூ ந்யூ ஹியர்?"
+    },
+    "yes_new": {
+      "native": "Yes, I am new here.",
+      "roman": "Yes, I am new here.",
+      "pron": "யெஸ், ஐ ஆம் ந்யூ ஹியர்."
+    },
+    "live_near": {
+      "native": "No, I live nearby.",
+      "roman": "No, I live nearby.",
+      "pron": "நோ, ஐ லிவ் நியர்பை."
+    },
+    "welcome": {
+      "native": "Welcome! Come every day.",
+      "roman": "Welcome! Come every day.",
+      "pron": "வெல்கம்! கம் எவ்ரி டே."
+    },
+    "see_you": {
+      "native": "Oh, I see! See you tomorrow.",
+      "roman": "Oh, I see! See you tomorrow.",
+      "pron": "ஓ, ஐ ஸீ! ஸீ யூ டுமாரோ."
+    },
+    "price": {
+      "native": "Twenty, please.",
+      "roman": "Twenty, please.",
+      "pron": "ட்வென்டி, ப்ளீஸ்."
+    },
+    "here_money": {
+      "native": "Here is the money.",
+      "roman": "Here is the money.",
+      "pron": "ஹியர் இஸ் த மனி."
+    },
+    "too_much": {
+      "native": "That is too much!",
+      "roman": "That is too much!",
+      "pron": "தேட் இஸ் டூ மச்!"
+    },
+    "come_again": {
+      "native": "Thank you, come again.",
+      "roman": "Thank you, come again.",
+      "pron": "தேங்க் யூ, கம் அகெய்ன்."
+    },
+    "discount": {
+      "native": "All right, fifteen for you.",
+      "roman": "All right, fifteen for you.",
+      "pron": "ஆல் ரைட், ஃபிஃப்டீன் ஃபார் யூ."
+    },
+    "where": {
+      "native": "Where do you want to go?",
+      "roman": "Where do you want to go?",
+      "pron": "வேர் டூ யூ வாண்ட் டூ கோ?"
+    },
+    "station": {
+      "native": "To the station, please.",
+      "roman": "To the station, please.",
+      "pron": "டூ த ஸ்டேஷன், ப்ளீஸ்."
+    },
+    "hospital": {
+      "native": "To the hospital, please.",
+      "roman": "To the hospital, please.",
+      "pron": "டூ த ஹாஸ்பிடல், ப்ளீஸ்."
+    },
+    "fare": {
+      "native": "That will be one hundred.",
+      "roman": "That will be one hundred.",
+      "pron": "தேட் வில் பீ வன் ஹண்ட்ரெட்."
+    },
+    "ok_go": {
+      "native": "Fine, let us go.",
+      "roman": "Fine, let us go.",
+      "pron": "ஃபைன், லெட் அஸ் கோ."
+    },
+    "eighty": {
+      "native": "Eighty. Last price.",
+      "roman": "Eighty. Last price.",
+      "pron": "எய்ட்டி. லாஸ்ட் ப்ரைஸ்."
+    },
+    "no_bus": {
+      "native": "No, I will take the bus.",
+      "roman": "No, I will take the bus.",
+      "pron": "நோ, ஐ வில் டேக் த பஸ்."
+    },
+    "sick_q": {
+      "native": "Is someone ill? Shall I go fast?",
+      "roman": "Is someone ill? Shall I go fast?",
+      "pron": "இஸ் ஸம்வன் இல்? ஷேல் ஐ கோ ஃபாஸ்ட்?"
+    },
+    "yes_fast": {
+      "native": "Yes, please hurry!",
+      "roman": "Yes, please hurry!",
+      "pron": "யெஸ், ப்ளீஸ் ஹர்ரி!"
+    },
+    "no_slow": {
+      "native": "No, please drive slowly.",
+      "roman": "No, please drive slowly.",
+      "pron": "நோ, ப்ளீஸ் ட்ரைவ் ஸ்லோலி."
+    },
+    "turn_q": {
+      "native": "Left or straight here?",
+      "roman": "Left or straight here?",
+      "pron": "லெஃப்ட் ஆர் ஸ்ட்ரெய்ட் ஹியர்?"
+    },
+    "go_left": {
+      "native": "Turn left, please.",
+      "roman": "Turn left, please.",
+      "pron": "டர்ன் லெஃப்ட், ப்ளீஸ்."
+    },
+    "go_straight": {
+      "native": "Go straight on.",
+      "roman": "Go straight on.",
+      "pron": "கோ ஸ்ட்ரெய்ட் ஆன்."
+    },
+    "arrived": {
+      "native": "We are here.",
+      "roman": "We are here.",
+      "pron": "வீ ஆர் ஹியர்."
+    },
+    "take_money": {
+      "native": "Here you are. Thank you.",
+      "roman": "Here you are. Thank you.",
+      "pron": "ஹியர் யூ ஆர். தேங்க் யூ."
+    },
+    "bus_there": {
+      "native": "All right. The bus is over there.",
+      "roman": "All right. The bus is over there.",
+      "pron": "ஆல் ரைட். த பஸ் இஸ் ஓவர் தேர்."
+    },
+    "hold_tight": {
+      "native": "Hold on tight!",
+      "roman": "Hold on tight!",
+      "pron": "ஹோல்ட் ஆன் டைட்!"
+    },
+    "good_day": {
+      "native": "Thank you. Good day!",
+      "roman": "Thank you. Good day!",
+      "pron": "தேங்க் யூ. குட் டே!"
+    },
+    "welcome_but": {
+      "native": "You are welcome… but my money?",
+      "roman": "You are welcome… but my money?",
+      "pron": "யூ ஆர் வெல்கம்… பட் மை மனி?"
+    }
+  }
+}

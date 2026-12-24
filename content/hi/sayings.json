@@ -1,0 +1,54 @@
+{
+  "twisters": [
+    {
+      "native": "कच्चा पापड़, पक्का पापड़।",
+      "roman": "kacchaa paapad, pakkaa paapad.",
+      "pron": "கச்சா பாபட்³, பக்கா பாபட்³.",
+      "say": "KACH-chaa PAA-pad, PAK-kaa PAA-pad.",
+      "ta": "பச்சை அப்பளம், பழுத்த அப்பளம்.",
+      "en": "Raw papad, cooked papad."
+    },
+    {
+      "native": "चंदू के चाचा ने चंदू की चाची को चाँदनी चौक में चाँदी के चम्मच से चटनी चटाई।",
+      "roman": "chandoo ke chaachaa ne chandoo kee chaachi ko chaandani chauk mein chaandi ke chammach se chatni chataai.",
+      "pron": "சந்தூ³ கே சாசா நே சந்தூ³ கீ சாசீ கோ சாந்த³னீ சௌக் மேன் சாந்தீ³ கே சம்மச் ஸே சட்னீ சடாஈ.",
+      "say": "CHAN-doo ke CHAA-chaa ne CHAN-doo KEE CHAA-chee ko CHAAN-da-nee CHAUK mein CHAAN-dee ke CHAM-mach se CHAT-nee cha-TAA-ee.",
+      "ta": "சந்துவின் மாமா வெள்ளிக் கரண்டியால் சட்னி ஊட்டினார்.",
+      "en": "Chandu’s uncle fed Chandu’s aunt chutney with a silver spoon in Chandni Chowk."
+    },
+    {
+      "native": "पके पेड़ पर पका पपीता।",
+      "roman": "pake ped par pakaa papeetaa.",
+      "pron": "பகே பேட்³ பர் பகா பபீதா.",
+      "say": "PA-ke PED par pa-KAA pa-PEE-taa.",
+      "ta": "பழுத்த மரத்தில் பழுத்த பப்பாளி.",
+      "en": "A ripe papaya on a ripe tree."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "बूँद-बूँद से घड़ा भरता है।",
+      "roman": "boond-boond se ghadaa bhartaa hai.",
+      "pron": "பூ³ந்த்³-பூ³ந்த்³ ஸே க⁴டா³ ப⁴ர்தா ஹை.",
+      "say": "BOOND-BOOND se gha-DAA BHAR-taa hai.",
+      "ta": "துளித்துளியாகக் குடம் நிரம்பும்.",
+      "en": "Drop by drop the pot fills."
+    },
+    {
+      "native": "जहाँ चाह, वहाँ राह।",
+      "roman": "jahaan chaah, vahaan raah.",
+      "pron": "ஜஹான் சாஹ், வஹான் ராஹ்.",
+      "say": "ja-HAAN CHAAH, va-HAAN RAAH.",
+      "ta": "மனம் இருந்தால் வழி உண்டு.",
+      "en": "Where there is a will, there is a way."
+    },
+    {
+      "native": "अब पछताए होत क्या जब चिड़िया चुग गई खेत।",
+      "roman": "ab pachhtaae hot kyaa jab chidiyaa chug gai khet.",
+      "pron": "அப்³ பச்²தாஏ ஹோத் க்யா ஜப்³ சிடி³யா சுக்³ க³ஈ கே²த்.",
+      "say": "AB PACHH-taa-e HOT KYAA JAB chi-di-YAA CHUG GA-ee KHET.",
+      "ta": "காலம் கடந்த பிறகு வருந்திப் பயனில்லை.",
+      "en": "No use regretting after the birds have eaten the field."
+    }
+  ]
+}

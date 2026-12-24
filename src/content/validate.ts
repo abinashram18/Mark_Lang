@@ -10,9 +10,14 @@ import {
   listeningSchema,
   phraseSchema,
   phraseTextSchema,
+  sayingSchema,
   scriptSchema,
+  storySharedSchema,
+  storyTextSchema,
+  swapSharedSchema,
+  swapTextSchema,
 } from './schema.ts'
-import type { BaseLang, BaseLine, Course, LifePack, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step } from './types.ts'
+import type { BaseLang, BaseLine, Course, LifePack, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step, Guided, SayingPack, Story, StoryShared, SwapShared, SwapText, TargetLang } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -160,6 +165,34 @@ export function validateContent(files: Record<string, unknown>): string[] {
       if (life) checkLife(lifePath, life, course.basesReady, errors)
     }
 
+    const swapPath = `${course.lang}/swap.json`
+    if (swapPath in files) {
+      const text = parse<SwapText>(swapPath, swapTextSchema)
+      const shared = parse<SwapShared>('shared/swap.json', swapSharedSchema)
+      if (text && shared) checkSwap(swapPath, shared, text, course.lang, course.basesReady, errors)
+    }
+
+    const storyPath = `${course.lang}/stories.json`
+    if (storyPath in files) {
+      const text = parse<{ lines: Record<string, Guided> }>(storyPath, storyTextSchema)
+      const shared = parse<StoryShared>('shared/stories.json', storySharedSchema)
+      if (text && shared) {
+        for (const key of Object.keys(shared.lines)) {
+          const line = text.lines[key]
+          if (!line) errors.push(`${storyPath}: no line ${key}`)
+          else checkGuide(storyPath, line, course.lang, course.basesReady, errors)
+        }
+      }
+    }
+
+    const sayingPath = `${course.lang}/sayings.json`
+    if (sayingPath in files) {
+      const pack = parse<SayingPack>(sayingPath, sayingSchema)
+      for (const saying of [...(pack?.twisters ?? []), ...(pack?.proverbs ?? [])]) {
+        checkGuide(sayingPath, saying, course.lang, course.basesReady, errors)
+      }
+    }
+
     for (const [name, schema] of [['exam', examSchema], ['culture', cultureSchema], ['cousins', cousinsSchema]] as const) {
       const path = `${course.lang}/${name}.json`
       if (path in files) parse(path, schema)
@@ -170,7 +203,54 @@ export function validateContent(files: Record<string, unknown>): string[] {
     }
   }
 
-  return errors
+  if ('shared/stories.json' in files) {
+    const shared = parse<StoryShared>('shared/stories.json', storySharedSchema)
+    for (const story of shared?.stories ?? []) checkStory(story, shared!, errors)
+  }
+
+  return [...new Set(errors)]
+}
+
+/** A learner who reads Tamil or English must be able to sound the sentence out. */
+function checkGuide(path: string, line: Guided, lang: TargetLang, bases: BaseLang[], errors: string[]) {
+  if (bases.includes('ta') && lang !== 'ta' && !/\p{Script=Tamil}/u.test(line.pron ?? '')) {
+    errors.push(`${path}: needs pronunciation in Tamil letters: ${line.native}`)
+  }
+  if (bases.includes('en') && lang !== 'en' && !line.say) errors.push(`${path}: needs pronunciation in English letters: ${line.native}`)
+}
+
+function checkSwap(path: string, shared: SwapShared, text: SwapText, lang: TargetLang, bases: BaseLang[], errors: string[]) {
+  for (const { id } of shared.patterns) {
+    const pattern = text.patterns[id]
+    if (!pattern) {
+      errors.push(`${path}: no pattern ${id}`)
+      continue
+    }
+    const forms = [pattern.native, pattern.roman, pattern.pron, pattern.say].filter((f) => f !== undefined)
+    if (forms.some((form) => !form.includes('{x}'))) errors.push(`${path}: pattern ${id} needs {x} in every form`)
+    checkGuide(path, pattern, lang, bases, errors)
+  }
+  for (const { id } of shared.words) {
+    const word = text.words[id]
+    if (!word) errors.push(`${path}: no word ${id}`)
+    else checkGuide(path, word, lang, bases, errors)
+  }
+}
+
+function checkStory(story: Story, shared: StoryShared, errors: string[]) {
+  const where = `shared/stories.json: story ${story.id}`
+  const line = (key: string) => {
+    if (!(key in shared.lines)) errors.push(`${where} uses unknown line ${key}`)
+  }
+  if (!(story.start in story.nodes)) errors.push(`${where} starts at unknown node ${story.start}`)
+  for (const [id, node] of Object.entries(story.nodes)) {
+    line(node.npc)
+    if (!node.choices === !node.end) errors.push(`${where}: node ${id} needs either replies or an ending`)
+    for (const choice of node.choices ?? []) {
+      line(choice.line)
+      if (!(choice.next in story.nodes)) errors.push(`${where} goes to unknown node ${choice.next}`)
+    }
+  }
 }
 
 function checkExplanation(path: string, base: BaseLang, lineId: string, explained: BaseLine | undefined, errors: string[]) {

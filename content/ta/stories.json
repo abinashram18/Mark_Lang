@@ -1,0 +1,209 @@
+{
+  "lines": {
+    "hello": {
+      "native": "வணக்கம்! என்ன வேண்டும்?",
+      "roman": "vanakkam! enna vendum?",
+      "say": "va-NAK-kam! EN-na VEYN-dum?"
+    },
+    "tea_please": {
+      "native": "ஒரு டீ கொடுங்கள்.",
+      "roman": "oru dee kodungal.",
+      "say": "O-ru DEE ko-DUN-gal."
+    },
+    "coffee_please": {
+      "native": "ஒரு காபி கொடுங்கள்.",
+      "roman": "oru kaabi kodungal.",
+      "say": "O-ru KAA-bi ko-DUN-gal."
+    },
+    "sugar_q": {
+      "native": "சர்க்கரை போடவா?",
+      "roman": "sarkkarai podavaa?",
+      "say": "SARK-ka-rai PO-da-vaa?"
+    },
+    "little": {
+      "native": "ஆமா, கொஞ்சம்.",
+      "roman": "aamaa, konjjam.",
+      "say": "AA-maa, KONJ-jam."
+    },
+    "no_sugar": {
+      "native": "சர்க்கரை வேண்டாம்.",
+      "roman": "sarkkarai vendaam.",
+      "say": "SARK-ka-rai VEYN-daam."
+    },
+    "hot": {
+      "native": "பார்த்து, ரொம்ப சூடு.",
+      "roman": "paarthu, romba soodu.",
+      "say": "PAART-thu, ROM-ba SOO-du."
+    },
+    "thanks": {
+      "native": "ரொம்ப நன்றி.",
+      "roman": "romba nandri.",
+      "say": "ROM-ba NAN-dri."
+    },
+    "water_please": {
+      "native": "கொஞ்சம் தண்ணீர் கொடுங்கள்.",
+      "roman": "konjjam thanneer kodungal.",
+      "say": "KONJ-jam THAN-neer ko-DUN-gal."
+    },
+    "snack_q": {
+      "native": "பிஸ்கட் வேணுமா?",
+      "roman": "piskad venumaa?",
+      "say": "PIS-kad VEY-nu-maa?"
+    },
+    "yes_one": {
+      "native": "ஆமா, ஒண்ணு கொடுங்கள்.",
+      "roman": "aamaa, onnu kodungal.",
+      "say": "AA-maa, ON-nu ko-DUN-gal."
+    },
+    "how_much": {
+      "native": "எவ்வளவு ஆச்சு?",
+      "roman": "evvalavu aachu?",
+      "say": "EV-va-la-vu AA-chu?"
+    },
+    "new_q": {
+      "native": "ஊருக்குப் புதுசா?",
+      "roman": "oorukku pudhusaa?",
+      "say": "OO-ruk-ku PU-dhu-saa?"
+    },
+    "yes_new": {
+      "native": "ஆமா, நான் ஊருக்குப் புதுசு.",
+      "roman": "aamaa, naan oorukku pudhusu.",
+      "say": "AA-maa, NAAN OO-ruk-ku PU-dhu-su."
+    },
+    "live_near": {
+      "native": "இல்லை, பக்கத்துலதான் இருக்கேன்.",
+      "roman": "illai, pakkathuladhaan irukken.",
+      "say": "IL-lai, PAK-kat-thu-la-dhaan i-RUK-keyn."
+    },
+    "welcome": {
+      "native": "வாங்க வாங்க! தினமும் வாங்க.",
+      "roman": "vaanga vaanga! thinamum vaanga.",
+      "say": "VAAN-ga VAAN-ga! THI-na-mum VAAN-ga."
+    },
+    "see_you": {
+      "native": "அப்படியா! நாளைக்குப் பார்க்கலாம்.",
+      "roman": "appadiyaa! naalaikku paarkkalaam.",
+      "say": "AP-pa-di-yaa! NAA-laik-ku PAARK-ka-laam."
+    },
+    "price": {
+      "native": "இருபது ரூபாய்.",
+      "roman": "irubadhu roobaay.",
+      "say": "I-ru-ba-dhu ROO-baay."
+    },
+    "here_money": {
+      "native": "இந்தாங்க காசு.",
+      "roman": "indhaanga kaasu.",
+      "say": "in-DHAAN-ga KAA-su."
+    },
+    "too_much": {
+      "native": "இது ரொம்ப அதிகம்!",
+      "roman": "idhu romba adhigam!",
+      "say": "I-dhu ROM-ba A-dhi-gam!"
+    },
+    "come_again": {
+      "native": "நன்றி, மறுபடியும் வாங்க.",
+      "roman": "nandri, marubadiyum vaanga.",
+      "say": "NAN-dri, MA-ru-ba-di-yum VAAN-ga."
+    },
+    "discount": {
+      "native": "சரி, உங்களுக்குப் பதினைந்து.",
+      "roman": "sari, ungalukku padhinaindhu.",
+      "say": "SA-ri, UN-ga-luk-ku pa-dhi-NAIN-dhu."
+    },
+    "where": {
+      "native": "எங்கே போகணும்?",
+      "roman": "enge poganum?",
+      "say": "EN-gey PO-ga-num?"
+    },
+    "station": {
+      "native": "ரயில்வே ஸ்டேஷன் போங்க.",
+      "roman": "rayilve sdeshan ponga.",
+      "say": "ra-YIL-vey SDEY-shan PON-ga."
+    },
+    "hospital": {
+      "native": "ஆஸ்பத்திரிக்குப் போங்க.",
+      "roman": "aaspathirikku ponga.",
+      "say": "AAS-pat-thi-rik-ku PON-ga."
+    },
+    "fare": {
+      "native": "நூறு ரூபாய் ஆகும்.",
+      "roman": "nooru roobaay aagum.",
+      "say": "NOO-ru ROO-baay AA-gum."
+    },
+    "ok_go": {
+      "native": "சரி, போகலாம்.",
+      "roman": "sari, pogalaam.",
+      "say": "SA-ri, PO-ga-laam."
+    },
+    "eighty": {
+      "native": "எண்பது. கடைசி விலை.",
+      "roman": "enbadhu. kadaisi vilai.",
+      "say": "EN-ba-dhu. ka-DAI-si VI-lai."
+    },
+    "no_bus": {
+      "native": "வேணாம், நான் பஸ்ஸுல போறேன்.",
+      "roman": "venaam, naan passula poren.",
+      "say": "VEY-naam, NAAN PAS-su-la PO-reyn."
+    },
+    "sick_q": {
+      "native": "யாருக்காச்சும் உடம்பு சரியில்லையா? வேகமா போகவா?",
+      "roman": "yaarukkaachum udambu sariyillaiyaa? vegamaa pogavaa?",
+      "say": "YAA-ruk-kaa-chum u-DAM-bu sa-ri-yil-LAI-yaa? VEY-ga-maa PO-ga-vaa?"
+    },
+    "yes_fast": {
+      "native": "ஆமா, சீக்கிரம்!",
+      "roman": "aamaa, seekkiram!",
+      "say": "AA-maa, SEEK-ki-ram!"
+    },
+    "no_slow": {
+      "native": "இல்லை, மெதுவா போங்க.",
+      "roman": "illai, medhuvaa ponga.",
+      "say": "IL-lai, ME-dhu-vaa PON-ga."
+    },
+    "turn_q": {
+      "native": "இங்கே இடதா, நேராவா?",
+      "roman": "inge idadhaa, neraavaa?",
+      "say": "IN-gey I-da-dhaa, NEY-raa-vaa?"
+    },
+    "go_left": {
+      "native": "லெஃப்ட்ல திரும்புங்க.",
+      "roman": "lefdla thirumbunga.",
+      "say": "LEFD-la thi-RUM-bun-ga."
+    },
+    "go_straight": {
+      "native": "நேரா போங்க.",
+      "roman": "neraa ponga.",
+      "say": "NEY-raa PON-ga."
+    },
+    "arrived": {
+      "native": "வந்தாச்சு.",
+      "roman": "vandhaachu.",
+      "say": "van-DHAA-chu."
+    },
+    "take_money": {
+      "native": "இந்தாங்க, நன்றி.",
+      "roman": "indhaanga, nandri.",
+      "say": "in-DHAAN-ga, NAN-dri."
+    },
+    "bus_there": {
+      "native": "சரி. பஸ் அங்கே இருக்கு.",
+      "roman": "sari. pas ange irukku.",
+      "say": "SA-ri. PAS AN-gey i-RUK-ku."
+    },
+    "hold_tight": {
+      "native": "கெட்டியா புடிச்சுக்கோங்க!",
+      "roman": "kettiyaa pudichukkonga!",
+      "say": "KET-ti-yaa pu-di-CHUK-kon-ga!"
+    },
+    "good_day": {
+      "native": "நன்றி. நல்ல நாள்!",
+      "roman": "nandri. nalla naal!",
+      "say": "NAN-dri. NAL-la NAAL!"
+    },
+    "welcome_but": {
+      "native": "பரவாயில்ல… ஆனா என் காசு?",
+      "roman": "paravaayilla… aanaa en kaasu?",
+      "say": "pa-ra-VAA-yil-la… AA-naa EN KAA-su?"
+    }
+  }
+}

@@ -144,6 +144,45 @@ export const lifeSchema = z.strictObject({
   likes: z.array(lifeSentence).min(1),
 })
 
+const guided = { native: text, roman: text, pron: text.optional(), say: text.optional() }
+const meaning = { ta: text, en: text }
+
+export const swapSharedSchema = z.strictObject({
+  patterns: z.array(z.strictObject({ id: text, ...meaning })).min(1),
+  words: z.array(z.strictObject({ id: text, group: text, ...meaning })).min(2),
+})
+
+export const swapTextSchema = z.strictObject({
+  patterns: z.record(text, z.strictObject(guided)),
+  words: z.record(text, z.strictObject(guided)),
+})
+
+export const storySharedSchema = z.strictObject({
+  lines: z.record(text, z.strictObject(meaning)),
+  stories: z.array(
+    z.strictObject({
+      id: text,
+      icon: text,
+      title: z.strictObject(meaning),
+      intro: z.strictObject(meaning),
+      start: text,
+      nodes: z.record(
+        text,
+        z.strictObject({
+          npc: text,
+          choices: z.array(z.strictObject({ line: text, next: text })).min(1).optional(),
+          end: z.strictObject(meaning).optional(),
+        }),
+      ),
+    }),
+  ),
+})
+
+export const storyTextSchema = z.strictObject({ lines: z.record(text, z.strictObject(guided)) })
+
+const saying = z.strictObject({ ...guided, ...meaning })
+export const sayingSchema = z.strictObject({ twisters: z.array(saying).min(1), proverbs: z.array(saying).min(1) })
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,

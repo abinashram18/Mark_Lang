@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "Bonjour ! Vous désirez ?",
+      "roman": "Bonjour ! Vous désirez ?",
+      "pron": "போ(ன்)ஜூர்! வூ தெஸிரே?",
+      "say": "bohn-ZHOOR! voo day-zee-RAY?"
+    },
+    "tea_please": {
+      "native": "Un thé, s’il vous plaît.",
+      "roman": "Un thé, s’il vous plaît.",
+      "pron": "அ(ன்) தே, ஸில் வூ ப்ளே.",
+      "say": "uh(n) TAY, seel voo PLEH."
+    },
+    "coffee_please": {
+      "native": "Un café, s’il vous plaît.",
+      "roman": "Un café, s’il vous plaît.",
+      "pron": "அ(ன்) கஃபே, ஸில் வூ ப்ளே.",
+      "say": "uh(n) ka-FAY, seel voo PLEH."
+    },
+    "sugar_q": {
+      "native": "Avec du sucre ?",
+      "roman": "Avec du sucre ?",
+      "pron": "அவெக் ட்யூ ஸ்யூக்ர்?",
+      "say": "a-VEK dew SEW-kruh?"
+    },
+    "little": {
+      "native": "Oui, un peu.",
+      "roman": "Oui, un peu.",
+      "pron": "வீ, அ(ன்) பூ.",
+      "say": "wee, uh(n) PUH."
+    },
+    "no_sugar": {
+      "native": "Sans sucre, s’il vous plaît.",
+      "roman": "Sans sucre, s’il vous plaît.",
+      "pron": "ஸா(ன்) ஸ்யூக்ர், ஸில் வூ ப்ளே.",
+      "say": "sah(n) SEW-kruh, seel voo PLEH."
+    },
+    "hot": {
+      "native": "Attention, c’est très chaud !",
+      "roman": "Attention, c’est très chaud !",
+      "pron": "அதா(ன்)ஸியோ(ன்), ஸே த்ரே ஷோ!",
+      "say": "a-tah(n)-SYOH(N), seh treh SHOH!"
+    },
+    "thanks": {
+      "native": "Merci beaucoup.",
+      "roman": "Merci beaucoup.",
+      "pron": "மெர்ஸி போகூ.",
+      "say": "mair-SEE boh-KOO."
+    },
+    "water_please": {
+      "native": "Un peu d’eau, s’il vous plaît.",
+      "roman": "Un peu d’eau, s’il vous plaît.",
+      "pron": "அ(ன்) பூ தோ, ஸில் வூ ப்ளே.",
+      "say": "uh(n) puh DOH, seel voo PLEH."
+    },
+    "snack_q": {
+      "native": "Un biscuit aussi ?",
+      "roman": "Un biscuit aussi ?",
+      "pron": "அ(ன்) பிஸ்க்வீ ஓஸி?",
+      "say": "uh(n) bees-KWEE oh-SEE?"
+    },
+    "yes_one": {
+      "native": "Oui, un, s’il vous plaît.",
+      "roman": "Oui, un, s’il vous plaît.",
+      "pron": "வீ, அ(ன்), ஸில் வூ ப்ளே.",
+      "say": "wee, UH(N), seel voo PLEH."
+    },
+    "how_much": {
+      "native": "C’est combien ?",
+      "roman": "C’est combien ?",
+      "pron": "ஸே கோ(ன்)பியா(ன்)?",
+      "say": "seh kohm-BYEH(N)?"
+    },
+    "new_q": {
+      "native": "Vous êtes nouveau ici ?",
+      "roman": "Vous êtes nouveau ici ?",
+      "pron": "வூஸெத் நூவோ இஸி?",
+      "say": "voo-ZET noo-VOH ee-SEE?"
+    },
+    "yes_new": {
+      "native": "Oui, je suis nouveau ici.",
+      "roman": "Oui, je suis nouveau ici.",
+      "pron": "வீ, ஜ ஸ்வீ நூவோ இஸி.",
+      "say": "wee, zhuh swee noo-VOH ee-SEE."
+    },
+    "live_near": {
+      "native": "Non, j’habite tout près.",
+      "roman": "Non, j’habite tout près.",
+      "pron": "நோ(ன்), ஜபீத் தூ ப்ரே.",
+      "say": "noh(n), zha-BEET too PREH."
+    },
+    "welcome": {
+      "native": "Bienvenue ! Venez tous les jours.",
+      "roman": "Bienvenue ! Venez tous les jours.",
+      "pron": "பியா(ன்)வனூ! வனே தூ லே ஜூர்.",
+      "say": "byeh(n)-vuh-NEW! vuh-NAY too lay ZHOOR."
+    },
+    "see_you": {
+      "native": "Ah bon ! À demain.",
+      "roman": "Ah bon ! À demain.",
+      "pron": "ஆ போ(ன்)! அ துமா(ன்).",
+      "say": "ah BOH(N)! ah duh-MEH(N)."
+    },
+    "price": {
+      "native": "Ça fait vingt.",
+      "roman": "Ça fait vingt.",
+      "pron": "ஸா ஃபே வா(ன்).",
+      "say": "sa feh VEH(N)."
+    },
+    "here_money": {
+      "native": "Voici l’argent.",
+      "roman": "Voici l’argent.",
+      "pron": "வுவாஸி லார்ஜா(ன்).",
+      "say": "vwa-SEE lar-ZHAH(N)."
+    },
+    "too_much": {
+      "native": "C’est trop cher !",
+      "roman": "C’est trop cher !",
+      "pron": "ஸே த்ரோ ஷேர்!",
+      "say": "seh troh SHAIR!"
+    },
+    "come_again": {
+      "native": "Merci, à bientôt.",
+      "roman": "Merci, à bientôt.",
+      "pron": "மெர்ஸி, அ பியா(ன்)தோ.",
+      "say": "mair-SEE, ah byeh(n)-TOH."
+    },
+    "discount": {
+      "native": "D’accord, quinze pour vous.",
+      "roman": "D’accord, quinze pour vous.",
+      "pron": "தகோர், கா(ன்)ஸ் பூர் வூ.",
+      "say": "da-KOR, KEH(N)Z poor voo."
+    },
+    "where": {
+      "native": "Vous allez où ?",
+      "roman": "Vous allez où ?",
+      "pron": "வூஸலே ஊ?",
+      "say": "voo-za-LAY OO?"
+    },
+    "station": {
+      "native": "À la gare, s’il vous plaît.",
+      "roman": "À la gare, s’il vous plaît.",
+      "pron": "அ ல கார், ஸில் வூ ப்ளே.",
+      "say": "ah la GAHR, seel voo PLEH."
+    },
+    "hospital": {
+      "native": "À l’hôpital, s’il vous plaît.",
+      "roman": "À l’hôpital, s’il vous plaît.",
+      "pron": "அ லோபிதால், ஸில் வூ ப்ளே.",
+      "say": "ah loh-pee-TAHL, seel voo PLEH."
+    },
+    "fare": {
+      "native": "Ça fera cent.",
+      "roman": "Ça fera cent.",
+      "pron": "ஸா ஃபெரா ஸா(ன்).",
+      "say": "sa fuh-RA SAH(N)."
+    },
+    "ok_go": {
+      "native": "D’accord, on y va.",
+      "roman": "D’accord, on y va.",
+      "pron": "தகோர், ஓ(ன்)னீ வா.",
+      "say": "da-KOR, oh(n)-nee VA."
+    },
+    "eighty": {
+      "native": "Quatre-vingts. Dernier prix.",
+      "roman": "Quatre-vingts. Dernier prix.",
+      "pron": "கத்ர்-வா(ன்). தெர்னியே ப்ரீ.",
+      "say": "ka-truh-VEH(N). dair-NYAY PREE."
+    },
+    "no_bus": {
+      "native": "Non, je prends le bus.",
+      "roman": "Non, je prends le bus.",
+      "pron": "நோ(ன்), ஜ ப்ரா(ன்) ல ப்யூஸ்.",
+      "say": "noh(n), zhuh PRAH(N) luh BEWS."
+    },
+    "sick_q": {
+      "native": "Quelqu’un est malade ? Je roule vite ?",
+      "roman": "Quelqu’un est malade ? Je roule vite ?",
+      "pron": "கெல்க(ன்) ஏ மலாத்? ஜ ரூல் வீத்?",
+      "say": "kel-KUH(N) eh ma-LAD? zhuh ROOL VEET?"
+    },
+    "yes_fast": {
+      "native": "Oui, vite, s’il vous plaît !",
+      "roman": "Oui, vite, s’il vous plaît !",
+      "pron": "வீ, வீத், ஸில் வூ ப்ளே!",
+      "say": "wee, VEET, seel voo PLEH!"
+    },
+    "no_slow": {
+      "native": "Non, roulez doucement.",
+      "roman": "Non, roulez doucement.",
+      "pron": "நோ(ன்), ரூலே தூஸ்மா(ன்).",
+      "say": "noh(n), roo-LAY doos-MAH(N)."
+    },
+    "turn_q": {
+      "native": "Ici à gauche ou tout droit ?",
+      "roman": "Ici à gauche ou tout droit ?",
+      "pron": "இஸி அ கோஷ் ஊ தூ த்ருவா?",
+      "say": "ee-SEE ah GOHSH oo too DRWAH?"
+    },
+    "go_left": {
+      "native": "Tournez à gauche.",
+      "roman": "Tournez à gauche.",
+      "pron": "தூர்னே அ கோஷ்.",
+      "say": "toor-NAY ah GOHSH."
+    },
+    "go_straight": {
+      "native": "Continuez tout droit.",
+      "roman": "Continuez tout droit.",
+      "pron": "கோ(ன்)தின்யூஏ தூ த்ருவா.",
+      "say": "koh(n)-tee-new-AY too DRWAH."
+    },
+    "arrived": {
+      "native": "On est arrivés.",
+      "roman": "On est arrivés.",
+      "pron": "ஓ(ன்)னே அரிவே.",
+      "say": "oh(n)-neh ta-ree-VAY."
+    },
+    "take_money": {
+      "native": "Voilà. Merci.",
+      "roman": "Voilà. Merci.",
+      "pron": "வுவாலா. மெர்ஸி.",
+      "say": "vwa-LA. mair-SEE."
+    },
+    "bus_there": {
+      "native": "Très bien. Le bus est là-bas.",
+      "roman": "Très bien. Le bus est là-bas.",
+      "pron": "த்ரே பியா(ன்). ல ப்யூஸ் ஏ லாபா.",
+      "say": "treh BYEH(N). luh BEWS eh la-BAH."
+    },
+    "hold_tight": {
+      "native": "Accrochez-vous !",
+      "roman": "Accrochez-vous !",
+      "pron": "அக்ரோஷே-வூ!",
+      "say": "a-kro-SHAY voo!"
+    },
+    "good_day": {
+      "native": "Merci. Bonne journée !",
+      "roman": "Merci. Bonne journée !",
+      "pron": "மெர்ஸி. பொன் ஜூர்னே!",
+      "say": "mair-SEE. bon zhoor-NAY!"
+    },
+    "welcome_but": {
+      "native": "De rien… mais mon argent ?",
+      "roman": "De rien… mais mon argent ?",
+      "pron": "த ரியா(ன்)… மே மோ(ன்)னார்ஜா(ன்)?",
+      "say": "duh RYEH(N)… meh moh(n)-nar-ZHAH(N)?"
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "patterns": {
+    "give": {
+      "native": "{x} ಕೊಡಿ.",
+      "roman": "{x} kodi.",
+      "pron": "{x} கொடி³.",
+      "say": "{x} KO-di."
+    },
+    "have_you": {
+      "native": "{x} ಇದೆಯಾ?",
+      "roman": "{x} ideyaa?",
+      "pron": "{x} இதெ³யா?",
+      "say": "{x} I-de-yaa?"
+    },
+    "want": {
+      "native": "ನನಗೆ {x} ಬೇಕು.",
+      "roman": "nanage {x} beku.",
+      "pron": "நனகெ³ {x} பே³கு.",
+      "say": "NA-na-ge {x} BEY-ku."
+    },
+    "i_have": {
+      "native": "ನನ್ನ ಹತ್ತಿರ {x} ಇದೆ.",
+      "roman": "nanna hattira {x} ide.",
+      "pron": "நன்ன ஹத்திர {x} இதெ³.",
+      "say": "NAN-na HAT-ti-ra {x} I-de."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "ನೀರು",
+      "roman": "neeru",
+      "pron": "நீரு",
+      "say": "NEE-ru"
+    },
+    "tea": {
+      "native": "ಚಹಾ",
+      "roman": "chahaa",
+      "pron": "சஹா",
+      "say": "CHA-haa"
+    },
+    "coffee": {
+      "native": "ಕಾಫಿ",
+      "roman": "kaafi",
+      "pron": "காஃபி",
+      "say": "KAA-fi"
+    },
+    "milk": {
+      "native": "ಹಾಲು",
+      "roman": "haalu",
+      "pron": "ஹாலு",
+      "say": "HAA-lu"
+    },
+    "rice": {
+      "native": "ಅಕ್ಕಿ",
+      "roman": "akki",
+      "pron": "அக்கி",
+      "say": "AK-ki"
+    },
+    "bread": {
+      "native": "ಬ್ರೆಡ್",
+      "roman": "bred",
+      "pron": "ப்³ரெட்³",
+      "say": "BRED"
+    },
+    "banana": {
+      "native": "ಒಂದು ಬಾಳೆಹಣ್ಣು",
+      "roman": "ondu baalehannu",
+      "pron": "ஒந்து³ பா³ளெஹண்ணு",
+      "say": "ON-du BAA-le-han-nu"
+    },
+    "apple": {
+      "native": "ಒಂದು ಸೇಬು",
+      "roman": "ondu sebu",
+      "pron": "ஒந்து³ ஸேபு³",
+      "say": "ON-du SEY-bu"
+    },
+    "egg": {
+      "native": "ಒಂದು ಮೊಟ್ಟೆ",
+      "roman": "ondu motte",
+      "pron": "ஒந்து³ மொட்டெ",
+      "say": "ON-du MOT-te"
+    },
+    "salt": {
+      "native": "ಉಪ್ಪು",
+      "roman": "uppu",
+      "pron": "உப்பு",
+      "say": "UP-pu"
+    },
+    "sugar": {
+      "native": "ಸಕ್ಕರೆ",
+      "roman": "sakkare",
+      "pron": "ஸக்கரெ",
+      "say": "SAK-ka-re"
+    },
+    "medicine": {
+      "native": "ಔಷಧಿ",
+      "roman": "aushadhi",
+      "pron": "ஔஷதி⁴",
+      "say": "AU-sha-dhi"
+    },
+    "ticket": {
+      "native": "ಒಂದು ಟಿಕೆಟ್",
+      "roman": "ondu tiket",
+      "pron": "ஒந்து³ டிகெட்",
+      "say": "ON-du TI-ket"
+    },
+    "map": {
+      "native": "ಒಂದು ನಕ್ಷೆ",
+      "roman": "ondu nakshe",
+      "pron": "ஒந்து³ நக்ஷெ",
+      "say": "ON-du NAK-she"
+    },
+    "room": {
+      "native": "ಒಂದು ಕೋಣೆ",
+      "roman": "ondu kone",
+      "pron": "ஒந்து³ கோணெ",
+      "say": "ON-du KO-ne"
+    },
+    "key": {
+      "native": "ಒಂದು ಕೀಲಿ",
+      "roman": "ondu keeli",
+      "pron": "ஒந்து³ கீலி",
+      "say": "ON-du KEE-li"
+    },
+    "bag": {
+      "native": "ಒಂದು ಚೀಲ",
+      "roman": "ondu cheela",
+      "pron": "ஒந்து³ சீல",
+      "say": "ON-du CHEE-la"
+    },
+    "pen": {
+      "native": "ಒಂದು ಪೆನ್",
+      "roman": "ondu pen",
+      "pron": "ஒந்து³ பென்",
+      "say": "ON-du PEN"
+    },
+    "book": {
+      "native": "ಒಂದು ಪುಸ್ತಕ",
+      "roman": "ondu pustaka",
+      "pron": "ஒந்து³ புஸ்தக",
+      "say": "ON-du PUS-ta-ka"
+    },
+    "towel": {
+      "native": "ಒಂದು ಟವೆಲ್",
+      "roman": "ondu tavel",
+      "pron": "ஒந்து³ டவெல்",
+      "say": "ON-du TA-vel"
+    },
+    "soap": {
+      "native": "ಸಾಬೂನು",
+      "roman": "saaboonu",
+      "pron": "ஸாபூ³னு",
+      "say": "SAA-boo-nu"
+    },
+    "umbrella": {
+      "native": "ಒಂದು ಕೊಡೆ",
+      "roman": "ondu kode",
+      "pron": "ஒந்து³ கொடெ³",
+      "say": "ON-du KO-de"
+    },
+    "charger": {
+      "native": "ಒಂದು ಚಾರ್ಜರ್",
+      "roman": "ondu chaarjar",
+      "pron": "ஒந்து³ சார்ஜர்",
+      "say": "ON-du CHAAR-jar"
+    },
+    "sim": {
+      "native": "ಒಂದು ಸಿಮ್ ಕಾರ್ಡ್",
+      "roman": "ondu sim kaard",
+      "pron": "ஒந்து³ ஸிம் கார்ட்³",
+      "say": "ON-du SIM KAARD"
+    },
+    "chair": {
+      "native": "ಒಂದು ಕುರ್ಚಿ",
+      "roman": "ondu kurchi",
+      "pron": "ஒந்து³ குர்சி",
+      "say": "ON-du KUR-chi"
+    },
+    "table": {
+      "native": "ಒಂದು ಮೇಜು",
+      "roman": "ondu meju",
+      "pron": "ஒந்து³ மேஜு",
+      "say": "ON-du MEY-ju"
+    },
+    "door": {
+      "native": "ಒಂದು ಬಾಗಿಲು",
+      "roman": "ondu baagilu",
+      "pron": "ஒந்து³ பா³கி³லு",
+      "say": "ON-du BAA-gi-lu"
+    },
+    "window": {
+      "native": "ಒಂದು ಕಿಟಕಿ",
+      "roman": "ondu kitaki",
+      "pron": "ஒந்து³ கிடகி",
+      "say": "ON-du KI-ta-ki"
+    },
+    "fan": {
+      "native": "ಒಂದು ಫ್ಯಾನ್",
+      "roman": "ondu fyaan",
+      "pron": "ஒந்து³ ஃப்யான்",
+      "say": "ON-du FYAAN"
+    },
+    "cup": {
+      "native": "ಒಂದು ಕಪ್",
+      "roman": "ondu kap",
+      "pron": "ஒந்து³ கப்",
+      "say": "ON-du KAP"
+    }
+  }
+}

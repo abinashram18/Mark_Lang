@@ -1,0 +1,210 @@
+{
+  "patterns": {
+    "give": {
+      "native": "Geben Sie mir bitte {x}.",
+      "roman": "Geben Sie mir bitte {x}.",
+      "pron": "கேபன் ஸீ மீர் பிட்டெ {x}.",
+      "say": "GAY-ben zee meer BIT-uh {x}."
+    },
+    "have_you": {
+      "native": "Haben Sie {x}?",
+      "roman": "Haben Sie {x}?",
+      "pron": "ஹாபன் ஸீ {x}?",
+      "say": "HAH-ben zee {x}?"
+    },
+    "want": {
+      "native": "Ich möchte {x}.",
+      "roman": "Ich möchte {x}.",
+      "pron": "இஷ் மோஷ்டெ {x}.",
+      "say": "ish MERSH-tuh {x}."
+    },
+    "i_have": {
+      "native": "Ich habe {x}.",
+      "roman": "Ich habe {x}.",
+      "pron": "இஷ் ஹாபெ {x}.",
+      "say": "ish HAH-buh {x}."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "Wasser",
+      "roman": "Wasser",
+      "pron": "வாஸர்",
+      "say": "VAH-ser"
+    },
+    "tea": {
+      "native": "einen Tee",
+      "roman": "einen Tee",
+      "pron": "ஐனன் டே",
+      "say": "EYE-nen TAY"
+    },
+    "coffee": {
+      "native": "einen Kaffee",
+      "roman": "einen Kaffee",
+      "pron": "ஐனன் காஃபே",
+      "say": "EYE-nen KAH-fay"
+    },
+    "milk": {
+      "native": "Milch",
+      "roman": "Milch",
+      "pron": "மில்ஷ்",
+      "say": "milsh"
+    },
+    "rice": {
+      "native": "Reis",
+      "roman": "Reis",
+      "pron": "ரைஸ்",
+      "say": "rice"
+    },
+    "bread": {
+      "native": "Brot",
+      "roman": "Brot",
+      "pron": "ப்ரோட்",
+      "say": "broht"
+    },
+    "banana": {
+      "native": "eine Banane",
+      "roman": "eine Banane",
+      "pron": "ஐனெ பனானெ",
+      "say": "EYE-nuh ba-NAH-nuh"
+    },
+    "apple": {
+      "native": "einen Apfel",
+      "roman": "einen Apfel",
+      "pron": "ஐனன் ஆப்ஃபெல்",
+      "say": "EYE-nen AP-fel"
+    },
+    "egg": {
+      "native": "ein Ei",
+      "roman": "ein Ei",
+      "pron": "ஐன் ஐ",
+      "say": "ine EYE"
+    },
+    "salt": {
+      "native": "Salz",
+      "roman": "Salz",
+      "pron": "ஸால்ட்ஸ்",
+      "say": "zalts"
+    },
+    "sugar": {
+      "native": "Zucker",
+      "roman": "Zucker",
+      "pron": "ட்ஸுகர்",
+      "say": "TSOO-ker"
+    },
+    "medicine": {
+      "native": "Medizin",
+      "roman": "Medizin",
+      "pron": "மெடிட்ஸீன்",
+      "say": "meh-dee-TSEEN"
+    },
+    "ticket": {
+      "native": "eine Fahrkarte",
+      "roman": "eine Fahrkarte",
+      "pron": "ஐனெ ஃபார்கார்டெ",
+      "say": "EYE-nuh FAHR-kar-tuh"
+    },
+    "map": {
+      "native": "einen Stadtplan",
+      "roman": "einen Stadtplan",
+      "pron": "ஐனன் ஷ்டாட்ப்ளான்",
+      "say": "EYE-nen SHTAT-plahn"
+    },
+    "room": {
+      "native": "ein Zimmer",
+      "roman": "ein Zimmer",
+      "pron": "ஐன் ட்ஸிமர்",
+      "say": "ine TSIM-er"
+    },
+    "key": {
+      "native": "einen Schlüssel",
+      "roman": "einen Schlüssel",
+      "pron": "ஐனன் ஷ்லூஸல்",
+      "say": "EYE-nen SHLUE-sel"
+    },
+    "bag": {
+      "native": "eine Tasche",
+      "roman": "eine Tasche",
+      "pron": "ஐனெ டாஷெ",
+      "say": "EYE-nuh TA-shuh"
+    },
+    "pen": {
+      "native": "einen Kuli",
+      "roman": "einen Kuli",
+      "pron": "ஐனன் கூலீ",
+      "say": "EYE-nen KOO-lee"
+    },
+    "book": {
+      "native": "ein Buch",
+      "roman": "ein Buch",
+      "pron": "ஐன் பூக்",
+      "say": "ine BOOKH"
+    },
+    "towel": {
+      "native": "ein Handtuch",
+      "roman": "ein Handtuch",
+      "pron": "ஐன் ஹான்ட்டூக்",
+      "say": "ine HANT-tookh"
+    },
+    "soap": {
+      "native": "Seife",
+      "roman": "Seife",
+      "pron": "ஸைஃபெ",
+      "say": "ZY-fuh"
+    },
+    "umbrella": {
+      "native": "einen Regenschirm",
+      "roman": "einen Regenschirm",
+      "pron": "ஐனன் ரேகன்ஷிர்ம்",
+      "say": "EYE-nen RAY-gen-shirm"
+    },
+    "charger": {
+      "native": "ein Ladegerät",
+      "roman": "ein Ladegerät",
+      "pron": "ஐன் லாடெகெரேட்",
+      "say": "ine LAH-duh-guh-rayt"
+    },
+    "sim": {
+      "native": "eine SIM-Karte",
+      "roman": "eine SIM-Karte",
+      "pron": "ஐனெ ஸிம்-கார்டெ",
+      "say": "EYE-nuh ZIM-kar-tuh"
+    },
+    "chair": {
+      "native": "einen Stuhl",
+      "roman": "einen Stuhl",
+      "pron": "ஐனன் ஷ்டூல்",
+      "say": "EYE-nen SHTOOL"
+    },
+    "table": {
+      "native": "einen Tisch",
+      "roman": "einen Tisch",
+      "pron": "ஐனன் டிஷ்",
+      "say": "EYE-nen TISH"
+    },
+    "door": {
+      "native": "eine Tür",
+      "roman": "eine Tür",
+      "pron": "ஐனெ ட்யூர்",
+      "say": "EYE-nuh TUER"
+    },
+    "window": {
+      "native": "ein Fenster",
+      "roman": "ein Fenster",
+      "pron": "ஐன் ஃபென்ஸ்டர்",
+      "say": "ine FEN-ster"
+    },
+    "fan": {
+      "native": "einen Ventilator",
+      "roman": "einen Ventilator",
+      "pron": "ஐனன் வென்டிலாடோர்",
+      "say": "EYE-nen ven-tee-LAH-tor"
+    },
+    "cup": {
+      "native": "eine Tasse",
+      "roman": "eine Tasse",
+      "pron": "ஐனெ டாஸெ",
+      "say": "EYE-nuh TA-suh"
+    }
+  }
+}

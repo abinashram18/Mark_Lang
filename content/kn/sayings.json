@@ -1,0 +1,46 @@
+{
+  "twisters": [
+    {
+      "native": "ತರಿಕೆರೆ ಏರಿ ಮೇಲೆ ಮೂರು ಕರಿ ಕುರಿಮರಿ ಮೇಯ್ತಿತ್ತು.",
+      "roman": "tarikere eri mele mooru kari kurimari meytittu.",
+      "pron": "தரிகெரெ ஏரி மேலெ மூரு கரி குரிமரி மேய்தித்து.",
+      "say": "TA-ri-ke-re EY-ri MEY-le MOO-ru KA-ri KU-ri-ma-ri MEYY-tit-tu.",
+      "ta": "ஏரிக்கரையில் மூன்று கருப்பு ஆட்டுக்குட்டிகள் மேய்ந்தன.",
+      "en": "Three black lambs were grazing on the Tarikere lake bank."
+    },
+    {
+      "native": "ಕಪ್ಪು ಕುಂಕುಮ, ಕೆಂಪು ಕುಂಕುಮ.",
+      "roman": "kappu kunkuma, kempu kunkuma.",
+      "pron": "கப்பு குங்கும, கெம்பு குங்கும.",
+      "say": "KAP-pu KUN-ku-ma, KEM-pu KUN-ku-ma.",
+      "ta": "கருப்புக் குங்குமம், சிவப்புக் குங்குமம்.",
+      "en": "Black kumkum, red kumkum."
+    }
+  ],
+  "proverbs": [
+    {
+      "native": "ಹನಿ ಹನಿ ಗೂಡಿದರೆ ಹಳ್ಳ.",
+      "roman": "hani hani goodidare halla.",
+      "pron": "ஹனி ஹனி கூ³டி³த³ரெ ஹள்ள.",
+      "say": "HA-ni HA-ni GOO-di-da-re HAL-la.",
+      "ta": "துளித்துளியாகச் சேர்ந்தால் ஓடை.",
+      "en": "Drop joined to drop becomes a stream."
+    },
+    {
+      "native": "ಮಾತು ಬೆಳ್ಳಿ, ಮೌನ ಬಂಗಾರ.",
+      "roman": "maatu belli, mauna bangaara.",
+      "pron": "மாது பெ³ள்ளி, மௌன ப³ங்கா³ர.",
+      "say": "MAA-tu BEL-li, MAU-na ban-GAA-ra.",
+      "ta": "பேச்சு வெள்ளி, மௌனம் தங்கம்.",
+      "en": "Speech is silver, silence is golden."
+    },
+    {
+      "native": "ಕೈ ಕೆಸರಾದರೆ ಬಾಯಿ ಮೊಸರು.",
+      "roman": "kai kesaraadare baayi mosaru.",
+      "pron": "கை கெஸராத³ரெ பா³யி மொஸரு.",
+      "say": "KAI ke-sa-RAA-da-re BAA-yi MO-sa-ru.",
+      "ta": "கை சேறானால் வாய்க்குத் தயிர்.",
+      "en": "Muddy hands bring curd to the mouth. Hard work feeds you."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "patterns": [
+    {
+      "id": "give",
+      "ta": "{x} தாருங்கள்",
+      "en": "Please give me {x}."
+    },
+    {
+      "id": "have_you",
+      "ta": "{x} இருக்கிறதா?",
+      "en": "Do you have {x}?"
+    },
+    {
+      "id": "want",
+      "ta": "எனக்கு {x} வேண்டும்",
+      "en": "I want {x}."
+    },
+    {
+      "id": "i_have",
+      "ta": "என்னிடம் {x} இருக்கிறது",
+      "en": "I have {x}."
+    }
+  ],
+  "words": [
+    {
+      "id": "water",
+      "group": "food",
+      "ta": "தண்ணீர்",
+      "en": "water"
+    },
+    {
+      "id": "tea",
+      "group": "food",
+      "ta": "டீ",
+      "en": "tea"
+    },
+    {
+      "id": "coffee",
+      "group": "food",
+      "ta": "காபி",
+      "en": "coffee"
+    },
+    {
+      "id": "milk",
+      "group": "food",
+      "ta": "பால்",
+      "en": "milk"
+    },
+    {
+      "id": "rice",
+      "group": "food",
+      "ta": "அரிசி",
+      "en": "rice"
+    },
+    {
+      "id": "bread",
+      "group": "food",
+      "ta": "ரொட்டி",
+      "en": "bread"
+    },
+    {
+      "id": "banana",
+      "group": "food",
+      "ta": "ஒரு வாழைப்பழம்",
+      "en": "a banana"
+    },
+    {
+      "id": "apple",
+      "group": "food",
+      "ta": "ஒரு ஆப்பிள்",
+      "en": "an apple"
+    },
+    {
+      "id": "egg",
+      "group": "food",
+      "ta": "ஒரு முட்டை",
+      "en": "an egg"
+    },
+    {
+      "id": "salt",
+      "group": "food",
+      "ta": "உப்பு",
+      "en": "salt"
+    },
+    {
+      "id": "sugar",
+      "group": "food",
+      "ta": "சர்க்கரை",
+      "en": "sugar"
+    },
+    {
+      "id": "medicine",
+      "group": "travel",
+      "ta": "மருந்து",
+      "en": "medicine"
+    },
+    {
+      "id": "ticket",
+      "group": "travel",
+      "ta": "ஒரு டிக்கெட்",
+      "en": "a ticket"
+    },
+    {
+      "id": "map",
+      "group": "travel",
+      "ta": "ஒரு வரைபடம்",
+      "en": "a map"
+    },
+    {
+      "id": "room",
+      "group": "travel",
+      "ta": "ஒரு அறை",
+      "en": "a room"
+    },
+    {
+      "id": "key",
+      "group": "things",
+      "ta": "ஒரு சாவி",
+      "en": "a key"
+    },
+    {
+      "id": "bag",
+      "group": "things",
+      "ta": "ஒரு பை",
+      "en": "a bag"
+    },
+    {
+      "id": "pen",
+      "group": "things",
+      "ta": "ஒரு பேனா",
+      "en": "a pen"
+    },
+    {
+      "id": "book",
+      "group": "things",
+      "ta": "ஒரு புத்தகம்",
+      "en": "a book"
+    },
+    {
+      "id": "towel",
+      "group": "things",
+      "ta": "ஒரு துண்டு",
+      "en": "a towel"
+    },
+    {
+      "id": "soap",
+      "group": "things",
+      "ta": "சோப்பு",
+      "en": "soap"
+    },
+    {
+      "id": "umbrella",
+      "group": "things",
+      "ta": "ஒரு குடை",
+      "en": "an umbrella"
+    },
+    {
+      "id": "charger",
+      "group": "things",
+      "ta": "ஒரு சார்ஜர்",
+      "en": "a charger"
+    },
+    {
+      "id": "sim",
+      "group": "travel",
+      "ta": "ஒரு சிம் கார்டு",
+      "en": "a SIM card"
+    },
+    {
+      "id": "chair",
+      "group": "home",
+      "ta": "ஒரு நாற்காலி",
+      "en": "a chair"
+    },
+    {
+      "id": "table",
+      "group": "home",
+      "ta": "ஒரு மேசை",
+      "en": "a table"
+    },
+    {
+      "id": "door",
+      "group": "home",
+      "ta": "ஒரு கதவு",
+      "en": "a door"
+    },
+    {
+      "id": "window",
+      "group": "home",
+      "ta": "ஒரு ஜன்னல்",
+      "en": "a window"
+    },
+    {
+      "id": "fan",
+      "group": "home",
+      "ta": "ஒரு மின்விசிறி",
+      "en": "a fan"
+    },
+    {
+      "id": "cup",
+      "group": "home",
+      "ta": "ஒரு கோப்பை",
+      "en": "a cup"
+    }
+  ]
+}

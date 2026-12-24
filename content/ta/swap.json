@@ -1,0 +1,176 @@
+{
+  "patterns": {
+    "give": {
+      "native": "{x} கொடுங்கள்.",
+      "roman": "{x} kodungal.",
+      "say": "{x} ko-DUN-gal."
+    },
+    "have_you": {
+      "native": "{x} இருக்கிறதா?",
+      "roman": "{x} irukkiradhaa?",
+      "say": "{x} i-RUK-ki-ra-dhaa?"
+    },
+    "want": {
+      "native": "எனக்கு {x} வேண்டும்.",
+      "roman": "enakku {x} vendum.",
+      "say": "e-NAK-ku {x} VEYN-dum."
+    },
+    "i_have": {
+      "native": "என்னிடம் {x} இருக்கிறது.",
+      "roman": "ennidam {x} irukkiradhu.",
+      "say": "EN-ni-dam {x} i-RUK-ki-ra-dhu."
+    }
+  },
+  "words": {
+    "water": {
+      "native": "தண்ணீர்",
+      "roman": "thanneer",
+      "say": "THAN-neer"
+    },
+    "tea": {
+      "native": "டீ",
+      "roman": "dee",
+      "say": "DEE"
+    },
+    "coffee": {
+      "native": "காபி",
+      "roman": "kaabi",
+      "say": "KAA-bi"
+    },
+    "milk": {
+      "native": "பால்",
+      "roman": "paal",
+      "say": "PAAL"
+    },
+    "rice": {
+      "native": "அரிசி",
+      "roman": "arisi",
+      "say": "A-ri-si"
+    },
+    "bread": {
+      "native": "ரொட்டி",
+      "roman": "rotti",
+      "say": "ROT-ti"
+    },
+    "banana": {
+      "native": "ஒரு வாழைப்பழம்",
+      "roman": "oru vaazhaippazham",
+      "say": "O-ru VAA-zhaip-pa-zham"
+    },
+    "apple": {
+      "native": "ஒரு ஆப்பிள்",
+      "roman": "oru aappil",
+      "say": "O-ru AAP-pil"
+    },
+    "egg": {
+      "native": "ஒரு முட்டை",
+      "roman": "oru muttai",
+      "say": "O-ru MUT-tai"
+    },
+    "salt": {
+      "native": "உப்பு",
+      "roman": "uppu",
+      "say": "UP-pu"
+    },
+    "sugar": {
+      "native": "சர்க்கரை",
+      "roman": "sarkkarai",
+      "say": "SARK-ka-rai"
+    },
+    "medicine": {
+      "native": "மருந்து",
+      "roman": "marundhu",
+      "say": "ma-RUN-dhu"
+    },
+    "ticket": {
+      "native": "ஒரு டிக்கெட்",
+      "roman": "oru dikked",
+      "say": "O-ru DIK-ked"
+    },
+    "map": {
+      "native": "ஒரு வரைபடம்",
+      "roman": "oru varaibadam",
+      "say": "O-ru va-RAI-ba-dam"
+    },
+    "room": {
+      "native": "ஒரு அறை",
+      "roman": "oru arai",
+      "say": "O-ru A-rai"
+    },
+    "key": {
+      "native": "ஒரு சாவி",
+      "roman": "oru saavi",
+      "say": "O-ru SAA-vi"
+    },
+    "bag": {
+      "native": "ஒரு பை",
+      "roman": "oru pai",
+      "say": "O-ru PAI"
+    },
+    "pen": {
+      "native": "ஒரு பேனா",
+      "roman": "oru penaa",
+      "say": "O-ru PEY-naa"
+    },
+    "book": {
+      "native": "ஒரு புத்தகம்",
+      "roman": "oru puthagam",
+      "say": "O-ru PUT-tha-gam"
+    },
+    "towel": {
+      "native": "ஒரு துண்டு",
+      "roman": "oru thundu",
+      "say": "O-ru THUN-du"
+    },
+    "soap": {
+      "native": "சோப்பு",
+      "roman": "soppu",
+      "say": "SOP-pu"
+    },
+    "umbrella": {
+      "native": "ஒரு குடை",
+      "roman": "oru kudai",
+      "say": "O-ru KU-dai"
+    },
+    "charger": {
+      "native": "ஒரு சார்ஜர்",
+      "roman": "oru saarjar",
+      "say": "O-ru SAAR-jar"
+    },
+    "sim": {
+      "native": "ஒரு சிம் கார்டு",
+      "roman": "oru sim kaardu",
+      "say": "O-ru SIM KAAR-du"
+    },
+    "chair": {
+      "native": "ஒரு நாற்காலி",
+      "roman": "oru naarkaali",
+      "say": "O-ru NAAR-kaa-li"
+    },
+    "table": {
+      "native": "ஒரு மேசை",
+      "roman": "oru mesai",
+      "say": "O-ru MEY-sai"
+    },
+    "door": {
+      "native": "ஒரு கதவு",
+      "roman": "oru kadhavu",
+      "say": "O-ru KA-dha-vu"
+    },
+    "window": {
+      "native": "ஒரு ஜன்னல்",
+      "roman": "oru jannal",
+      "say": "O-ru JAN-nal"
+    },
+    "fan": {
+      "native": "ஒரு மின்விசிறி",
+      "roman": "oru minvisiri",
+      "say": "O-ru MIN-vi-si-ri"
+    },
+    "cup": {
+      "native": "ஒரு கோப்பை",
+      "roman": "oru koppai",
+      "say": "O-ru KOP-pai"
+    }
+  }
+}

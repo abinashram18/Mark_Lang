@@ -1,0 +1,250 @@
+{
+  "lines": {
+    "hello": {
+      "native": "నమస్తే! ఏం కావాలి?",
+      "roman": "namaste! em kaavaali?",
+      "pron": "நமஸ்தே! ஏம் காவாலி?",
+      "say": "na-MAS-te! EYM KAA-vaa-li?"
+    },
+    "tea_please": {
+      "native": "ఒక టీ ఇవ్వండి.",
+      "roman": "oka tee ivvandi.",
+      "pron": "ஒக டீ இவ்வண்டி³.",
+      "say": "O-ka TEE IV-van-di."
+    },
+    "coffee_please": {
+      "native": "ఒక కాఫీ ఇవ్వండి.",
+      "roman": "oka kaafee ivvandi.",
+      "pron": "ஒக காஃபீ இவ்வண்டி³.",
+      "say": "O-ka KAA-fee IV-van-di."
+    },
+    "sugar_q": {
+      "native": "చక్కెర వేయాలా?",
+      "roman": "chakkera veyaalaa?",
+      "pron": "சக்கெர வேயாலா?",
+      "say": "CHAK-ke-ra VEY-yaa-laa?"
+    },
+    "little": {
+      "native": "అవును, కొంచెం.",
+      "roman": "avunu, konchem.",
+      "pron": "அவுனு, கொஞ்செம்.",
+      "say": "A-vu-nu, KON-chem."
+    },
+    "no_sugar": {
+      "native": "చక్కెర వద్దు.",
+      "roman": "chakkera vaddu.",
+      "pron": "சக்கெர வத்³து³.",
+      "say": "CHAK-ke-ra VAD-du."
+    },
+    "hot": {
+      "native": "జాగ్రత్త, చాలా వేడిగా ఉంది.",
+      "roman": "jaagratta, chaalaa vedigaa undi.",
+      "pron": "ஜாக்³ரத்த, சாலா வேடி³கா³ உந்தி³.",
+      "say": "JAA-grat-ta, CHAA-laa VEY-di-gaa UN-di."
+    },
+    "thanks": {
+      "native": "ధన్యవాదాలు.",
+      "roman": "dhanyavaadaalu.",
+      "pron": "த⁴ன்யவாதா³லு.",
+      "say": "dha-nya-VAA-daa-lu."
+    },
+    "water_please": {
+      "native": "కొంచెం నీళ్ళు ఇవ్వండి.",
+      "roman": "konchem neellu ivvandi.",
+      "pron": "கொஞ்செம் நீள்ளு இவ்வண்டி³.",
+      "say": "KON-chem NEEL-lu IV-van-di."
+    },
+    "snack_q": {
+      "native": "బిస్కెట్ కూడా కావాలా?",
+      "roman": "bisket koodaa kaavaalaa?",
+      "pron": "பி³ஸ்கெட் கூடா³ காவாலா?",
+      "say": "BIS-ket KOO-daa KAA-vaa-laa?"
+    },
+    "yes_one": {
+      "native": "అవును, ఒకటి ఇవ్వండి.",
+      "roman": "avunu, okati ivvandi.",
+      "pron": "அவுனு, ஒகடி இவ்வண்டி³.",
+      "say": "A-vu-nu, O-ka-ti IV-van-di."
+    },
+    "how_much": {
+      "native": "ఎంత అయింది?",
+      "roman": "enta ayindi?",
+      "pron": "எந்த அயிந்தி³?",
+      "say": "EN-ta a-YIN-di?"
+    },
+    "new_q": {
+      "native": "ఇక్కడికి కొత్తగా వచ్చారా?",
+      "roman": "ikkadiki kottagaa vacchaaraa?",
+      "pron": "இக்கடி³கி கொத்தகா³ வச்சாரா?",
+      "say": "IK-ka-di-ki KOT-ta-gaa vach-CHAA-raa?"
+    },
+    "yes_new": {
+      "native": "అవును, నేను ఇక్కడ కొత్త.",
+      "roman": "avunu, nenu ikkada kotta.",
+      "pron": "அவுனு, நேனு இக்கட³ கொத்த.",
+      "say": "A-vu-nu, NEY-nu IK-ka-da KOT-ta."
+    },
+    "live_near": {
+      "native": "లేదు, నేను దగ్గర్లోనే ఉంటాను.",
+      "roman": "ledu, nenu daggarlone untaanu.",
+      "pron": "லேது³, நேனு த³க்³க³ர்லோனே உண்டானு.",
+      "say": "LEY-du, NEY-nu DAG-gar-lo-ne un-TAA-nu."
+    },
+    "welcome": {
+      "native": "స్వాగతం! రోజూ రండి.",
+      "roman": "svaagatam! rojoo randi.",
+      "pron": "ஸ்வாக³தம்! ரோஜூ ரண்டி³.",
+      "say": "SVAA-ga-tam! RO-joo RAN-di."
+    },
+    "see_you": {
+      "native": "అలాగా! రేపు కలుద్దాం.",
+      "roman": "alaagaa! repu kaluddaam.",
+      "pron": "அலாகா³! ரேபு கலுத்³தா³ம்.",
+      "say": "a-LAA-gaa! REY-pu ka-LUD-daam."
+    },
+    "price": {
+      "native": "ఇరవై రూపాయలు.",
+      "roman": "iravai roopaayalu.",
+      "pron": "இரவை ரூபாயலு.",
+      "say": "I-ra-vai ROO-paa-ya-lu."
+    },
+    "here_money": {
+      "native": "ఇదిగోండి డబ్బులు.",
+      "roman": "idigondi dabbulu.",
+      "pron": "இதி³கோ³ண்டி³ ட³ப்³பு³லு.",
+      "say": "i-di-GON-di DAB-bu-lu."
+    },
+    "too_much": {
+      "native": "ఇది చాలా ఎక్కువ!",
+      "roman": "idi chaalaa ekkuva!",
+      "pron": "இதி³ சாலா எக்குவ!",
+      "say": "I-di CHAA-laa EK-ku-va!"
+    },
+    "come_again": {
+      "native": "ధన్యవాదాలు, మళ్ళీ రండి.",
+      "roman": "dhanyavaadaalu, mallee randi.",
+      "pron": "த⁴ன்யவாதா³லு, மள்ளீ ரண்டி³.",
+      "say": "dha-nya-VAA-daa-lu, MAL-lee RAN-di."
+    },
+    "discount": {
+      "native": "సరే, మీకు పదిహేను.",
+      "roman": "sare, meeku padihenu.",
+      "pron": "ஸரே, மீகு பதி³ஹேனு.",
+      "say": "SA-re, MEE-ku pa-di-HEY-nu."
+    },
+    "where": {
+      "native": "ఎక్కడికి వెళ్ళాలి?",
+      "roman": "ekkadiki vellaali?",
+      "pron": "எக்கடி³கி வெள்ளாலி?",
+      "say": "EK-ka-di-ki vel-LAA-li?"
+    },
+    "station": {
+      "native": "స్టేషన్‌కు వెళ్ళండి.",
+      "roman": "steshanku vellandi.",
+      "pron": "ஸ்டேஷன்கு வெள்ளண்டி³.",
+      "say": "STEY-shan-ku VEL-lan-di."
+    },
+    "hospital": {
+      "native": "ఆసుపత్రికి వెళ్ళండి.",
+      "roman": "aasupatriki vellandi.",
+      "pron": "ஆஸுபத்ரிகி வெள்ளண்டி³.",
+      "say": "AA-su-pa-tri-ki VEL-lan-di."
+    },
+    "fare": {
+      "native": "వంద రూపాయలు అవుతుంది.",
+      "roman": "vanda roopaayalu avutundi.",
+      "pron": "வந்த³ ரூபாயலு அவுதுந்தி³.",
+      "say": "VAN-da ROO-paa-ya-lu a-vu-TUN-di."
+    },
+    "ok_go": {
+      "native": "సరే, పదండి.",
+      "roman": "sare, padandi.",
+      "pron": "ஸரே, பத³ண்டி³.",
+      "say": "SA-re, pa-DAN-di."
+    },
+    "eighty": {
+      "native": "ఎనభై. చివరి ధర.",
+      "roman": "enabhai. chivari dhara.",
+      "pron": "எனபை⁴. சிவரி த⁴ர.",
+      "say": "E-na-bhai. CHI-va-ri DHA-ra."
+    },
+    "no_bus": {
+      "native": "వద్దు, నేను బస్సులో వెళ్తాను.",
+      "roman": "vaddu, nenu bassulo veltaanu.",
+      "pron": "வத்³து³, நேனு ப³ஸ்ஸுலோ வெள்தானு.",
+      "say": "VAD-du, NEY-nu BAS-su-lo vel-TAA-nu."
+    },
+    "sick_q": {
+      "native": "ఎవరికైనా ఒంట్లో బాలేదా? వేగంగా వెళ్ళనా?",
+      "roman": "evarikainaa ontlo baaledaa? vegangaa vellanaa?",
+      "pron": "எவரிகைனா ஒண்ட்லோ பா³லேதா³? வேக³ங்கா³ வெள்ளனா?",
+      "say": "e-va-ri-KAI-naa ONT-lo BAA-ley-daa? VEY-gan-gaa VEL-la-naa?"
+    },
+    "yes_fast": {
+      "native": "అవును, త్వరగా!",
+      "roman": "avunu, tvaragaa!",
+      "pron": "அவுனு, த்வரகா³!",
+      "say": "A-vu-nu, TVA-ra-gaa!"
+    },
+    "no_slow": {
+      "native": "లేదు, నెమ్మదిగా వెళ్ళండి.",
+      "roman": "ledu, nemmadigaa vellandi.",
+      "pron": "லேது³, நெம்மதி³கா³ வெள்ளண்டி³.",
+      "say": "LEY-du, NEM-ma-di-gaa VEL-lan-di."
+    },
+    "turn_q": {
+      "native": "ఇక్కడ ఎడమకా, నేరుగానా?",
+      "roman": "ikkada edamakaa, nerugaanaa?",
+      "pron": "இக்கட³ எட³மகா, நேருகா³னா?",
+      "say": "IK-ka-da E-da-ma-kaa, NEY-ru-gaa-naa?"
+    },
+    "go_left": {
+      "native": "ఎడమ వైపు తిరగండి.",
+      "roman": "edama vaipu tiragandi.",
+      "pron": "எட³ம வைபு திரக³ண்டி³.",
+      "say": "E-da-ma VAI-pu ti-ra-GAN-di."
+    },
+    "go_straight": {
+      "native": "నేరుగా వెళ్ళండి.",
+      "roman": "nerugaa vellandi.",
+      "pron": "நேருகா³ வெள்ளண்டி³.",
+      "say": "NEY-ru-gaa VEL-lan-di."
+    },
+    "arrived": {
+      "native": "వచ్చేశాం.",
+      "roman": "vaccheshaam.",
+      "pron": "வச்சேஶாம்.",
+      "say": "vach-CHEY-shaam."
+    },
+    "take_money": {
+      "native": "ఇదిగోండి, ధన్యవాదాలు.",
+      "roman": "idigondi, dhanyavaadaalu.",
+      "pron": "இதி³கோ³ண்டி³, த⁴ன்யவாதா³லு.",
+      "say": "i-di-GON-di, dha-nya-VAA-daa-lu."
+    },
+    "bus_there": {
+      "native": "సరే. బస్సు అక్కడ ఉంది.",
+      "roman": "sare. bassu akkada undi.",
+      "pron": "ஸரே. ப³ஸ்ஸு அக்கட³ உந்தி³.",
+      "say": "SA-re. BAS-su AK-ka-da UN-di."
+    },
+    "hold_tight": {
+      "native": "గట్టిగా పట్టుకోండి!",
+      "roman": "gattigaa pattukondi!",
+      "pron": "க³ட்டிகா³ பட்டுகோண்டி³!",
+      "say": "GAT-ti-gaa PAT-tu-kon-di!"
+    },
+    "good_day": {
+      "native": "ధన్యవాదాలు. శుభదినం!",
+      "roman": "dhanyavaadaalu. shubhadinam!",
+      "pron": "த⁴ன்யவாதா³லு. ஶுப⁴தி³னம்!",
+      "say": "dha-nya-VAA-daa-lu. SHU-bha-di-nam!"
+    },
+    "welcome_but": {
+      "native": "పర్వాలేదు… కానీ నా డబ్బులు?",
+      "roman": "parvaaledu… kaanee naa dabbulu?",
+      "pron": "பர்வாலேது³… கானீ நா ட³ப்³பு³லு?",
+      "say": "par-VAA-ley-du… KAA-nee NAA DAB-bu-lu?"
+    }
+  }
+}
