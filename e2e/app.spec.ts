@@ -316,6 +316,25 @@ for (const [lang, base] of COURSES) {
       await button(page, ui('tab_home')).click()
     }
 
+    for (const key of ['shadow', 'loop', 'stories', 'swap', 'sayings', 'photos'] as const) {
+      await button(page, ui(key)).first().click()
+      await expect(page.getByRole('heading', { name: ui(key) })).toBeVisible()
+      if (key === 'shadow' || key === 'loop') {
+        await button(page, ui(`${key}_start`)).click()
+        await exactly(page, ui('stop')).click()
+      }
+      if (key === 'stories') {
+        await page.locator('button.big').first().click()
+        await page.locator('button.choice').first().click()
+        await expect(page.getByText(ui('your_reply'))).toBeVisible()
+      }
+      if (key === 'swap') {
+        await button(page, ui('show_answer')).click()
+        await expect(page.getByTestId('answer')).toBeVisible()
+      }
+      await button(page, ui('tab_home')).click()
+    }
+
     await button(page, ui('tab_play')).click()
     await button(page, ui('bargain_title')).click()
     await expect(page.getByRole('heading', { name: ui('bargain_title') })).toBeVisible()
@@ -333,3 +352,29 @@ for (const [lang, base] of COURSES) {
     expect(errors).toEqual([])
   })
 }
+
+test('a large photo is shrunk, labelled and still there after a restart', async ({ page }) => {
+  course = { lang: 'hi', base: 'ta' }
+  await page.goto('./')
+  const big = await page.evaluate(() => {
+    const canvas = document.createElement('canvas')
+    canvas.width = 3000
+    canvas.height = 2000
+    canvas.getContext('2d')!.fillRect(500, 500, 1000, 1000)
+    return canvas.toDataURL('image/png').split(',')[1]
+  })
+  await button(page, ta('photos')).click()
+  const file = page.locator('input[type=file]')
+  await file.setInputFiles({ name: 'chair.png', mimeType: 'image/png', buffer: Buffer.from(big, 'base64') })
+  await page.getByLabel(ta('what_is_it')).selectOption('chair')
+  await button(page, ta('save_label')).click()
+  await expect(page.getByText('एक कुर्सी')).toBeVisible()
+
+  await page.reload()
+  await button(page, ta('photos')).click()
+  const kept = page.getByRole('img', { name: 'ஒரு நாற்காலி' })
+  await expect(kept).toHaveJSProperty('naturalWidth', 640)
+
+  await file.setInputFiles({ name: 'x.jpg', mimeType: 'image/jpeg', buffer: Buffer.from('not a picture') })
+  await expect(page.getByText(ta('not_a_photo'))).toBeVisible()
+})

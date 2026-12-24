@@ -112,3 +112,5 @@ button.dark-screen { position: fixed; inset: 0; z-index: 10; width: 100%; border
 button.choice { display: block; width: 100%; text-align: left; margin: 0 0 0.6rem; }
 button.choice span { display: block; margin: 0; }
 .photo img { display: block; width: 100%; max-height: 16rem; object-fit: contain; border-radius: 0.75rem; }
+label.card { display: block; }
+label.card input { display: block; max-width: 100%; margin-top: 0.5rem; }
