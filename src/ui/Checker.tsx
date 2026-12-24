@@ -15,7 +15,7 @@ async function base64(blob: Blob): Promise<string> {
 
 /** For a friend who speaks the language: mark each line, add a note, record it, send one file. */
 export function Checker() {
-  const { deps, base, settings, course, tr } = useApp()
+  const { deps, base, settings, course, tr, update } = useApp()
   const [group, setGroup] = useState(0)
   const [index, setIndex] = useState(0)
   const [consent, setConsent] = useState(false)
@@ -36,7 +36,7 @@ export function Checker() {
   const lines: Line[] = groups[group].lines
   const line = lines[index]
   const mark = marks[line.id] ?? { id: line.id, lang: settings.target, base }
-  const done = Object.values(marks).filter((c) => c.sentence || c.explanation || c.note || c.audio).length
+  const done = Object.values(marks).filter((c) => c.sentence || c.explanation || c.note || c.casual || c.audio).length
 
   function change(part: Partial<Check>) {
     const next = { ...mark, ...part }
@@ -66,10 +66,21 @@ export function Checker() {
     const items = []
     for (const c of all.sort((a, b) => a.id.localeCompare(b.id))) {
       const audio = consent && c.audio ? { type: c.audio.type, data: await base64(c.audio) } : undefined
-      const { id, sentence, explanation, note } = c
-      if (sentence || explanation || note || audio) items.push({ id, sentence, explanation, note: note || undefined, audio })
+      const { id, sentence, explanation, note, casual } = c
+      if (sentence || explanation || note || casual || audio) {
+        items.push({ id, sentence, explanation, note: note || undefined, casual: casual || undefined, audio })
+      }
     }
-    const file = { app: 'mozhi-check', version: 1, lang: settings.target, base, voiceConsent: consent, items }
+    const file = {
+      app: 'mozhi-check',
+      version: 1,
+      lang: settings.target,
+      base,
+      voiceConsent: consent,
+      from: settings.checkerName.trim() || undefined,
+      region: settings.checkerRegion.trim() || undefined,
+      items,
+    }
     const name = `mozhi-check-${settings.target}-${base}.json`
     deps.download(name, new Blob([JSON.stringify(file)], { type: 'application/json' }))
   }
@@ -78,6 +89,14 @@ export function Checker() {
     <>
       <h2>{tr('checker')}</h2>
       <p class="card">{tr('check_intro', { lang: tr(`lang_${settings.target}`) })}</p>
+      <label>
+        {tr('check_name')}
+        <input type="text" value={settings.checkerName} onInput={(e) => void update({ checkerName: e.currentTarget.value })} />
+      </label>
+      <label>
+        {tr('check_region')}
+        <input type="text" value={settings.checkerRegion} onInput={(e) => void update({ checkerRegion: e.currentTarget.value })} />
+      </label>
       <label class="checkline">
         <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.currentTarget.checked)} />
         <span>{tr('check_consent')}</span>
@@ -106,6 +125,11 @@ export function Checker() {
         {tr('check_note')}
         <input type="text" value={mark.note ?? ''} onInput={(e) => change({ note: e.currentTarget.value })} />
       </label>
+      <label>
+        {tr('check_casual')}
+        <input type="text" lang={settings.target} value={mark.casual ?? ''} onInput={(e) => change({ casual: e.currentTarget.value })} />
+      </label>
+      {consent && <p class="small">{tr('check_record_how')}</p>}
       {consent && <Record key={line.id} onTake={(take: Take) => change({ audio: take.blob })} />}
       {mark.audio && <p class="small">{tr('check_voice_saved')}</p>}
       <div class="row">

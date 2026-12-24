@@ -82,6 +82,22 @@ describe('speaker', () => {
     await said
   })
 
+  it.each(['play is refused', 'the file is broken'])('uses the phone voice when a recording cannot be played: %s', async (how) => {
+    vi.stubGlobal('Audio', class {
+      playbackRate = 1
+      onended: (() => void) | null = null
+      onerror: (() => void) | null = null
+      play() {
+        if (how === 'play is refused') return Promise.reject(new Error('no'))
+        queueMicrotask(() => this.onerror?.())
+        return Promise.resolve()
+      }
+    })
+    const synth = fakeSynth([{ lang: 'hi-IN' }])
+    await speakerOn(synth).say({ ...line, audio: 'data:audio/webm;base64,AA==' }, 'hi-IN', 1)
+    expect(synth.spoken).toMatchObject([{ text: 'नमस्ते' }])
+  })
+
   it('says nothing and finishes without a speech engine', async () => {
     const speaker = createSpeaker(undefined)
     expect(await speaker.available('hi-IN')).toBe(false)

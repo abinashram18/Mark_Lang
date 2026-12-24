@@ -24,3 +24,13 @@ export async function share(name: string, blob: Blob): Promise<boolean> {
   download(name, blob)
   return true
 }
+
+/** The text of a file the learner picked; empty when the phone cannot read it. */
+export function readText(file: File): Promise<string> {
+  return new Promise((resolve) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(String(reader.result))
+    reader.onerror = () => resolve('')
+    reader.readAsText(file)
+  })
+}

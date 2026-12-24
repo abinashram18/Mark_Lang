@@ -33,12 +33,14 @@ export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.sp
     })
   }
 
-  function playFile(url: string, rate: number): Promise<void> {
+  /** False when this phone cannot play the recording. */
+  function playFile(url: string, rate: number): Promise<boolean> {
     return new Promise((resolve) => {
       const audio = new Audio(url)
       audio.playbackRate = rate
-      audio.onended = audio.onerror = () => resolve()
-      audio.play().catch(() => resolve())
+      audio.onended = () => resolve(true)
+      audio.onerror = () => resolve(false)
+      audio.play().catch(() => resolve(false))
     })
   }
 
@@ -47,7 +49,7 @@ export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.sp
       return findVoice(await voices(), tag) !== null
     },
     async say(line, tag, rate) {
-      if (line.audio) return playFile(line.audio, rate)
+      if (line.audio && (await playFile(line.audio, rate))) return
       if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return
       const voice = findVoice(await voices(), tag)
       await new Promise<void>((resolve) => {

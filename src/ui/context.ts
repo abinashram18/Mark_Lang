@@ -2,7 +2,7 @@ import { createContext } from 'preact'
 import { useContext, useEffect, useState } from 'preact/hooks'
 import type { BaseLang, Line, LoadedCourse } from '../content/types.ts'
 import { t, type StringKey } from '../i18n/index.ts'
-import type { Settings } from '../store/store.ts'
+import type { Settings, VoicePack } from '../store/store.ts'
 import type { Deps } from './deps.ts'
 
 export interface AppState {
@@ -14,6 +14,8 @@ export interface AppState {
   update(part: Partial<Settings>): Promise<void>
   /** Reads the settings again, for example after restoring a backup. */
   reload(): Promise<void>
+  /** The friend whose voice was chosen for this language. */
+  friend: VoicePack | null
   say(line: Line): Promise<void>
 }
 

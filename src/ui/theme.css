@@ -105,3 +105,4 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 .goals p { margin: 0.4rem 0; }
 html[data-text='big'] { font-size: 125%; }
 html[data-text='big'] body { font-size: 21px; }
+.friend { margin: 0.3rem 0; }

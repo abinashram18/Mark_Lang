@@ -2,7 +2,8 @@ import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
 
 export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: boolean }) {
-  const { tr, say, settings } = useApp()
+  const { tr, say, settings, friend } = useApp()
+  const casual = friend?.casual[line.id]
   return (
     <div class="card">
       <p class="native" lang={settings.target}>
@@ -17,6 +18,11 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
       )}
       {line.roman !== line.native && <p class="roman">{line.roman}</p>}
       {!hideMeaning && <p class="meaning">{line.meaning}</p>}
+      {casual && (
+        <p class="friend">
+          <span class="small">{tr('friend_says', { name: friend.from })}</span> <strong lang={settings.target}>{casual}</strong>
+        </p>
+      )}
       <div class="row">
         <button onClick={() => void say(line)}>
           <span aria-hidden="true">🔊 </span>

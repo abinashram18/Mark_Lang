@@ -6,8 +6,10 @@ import { exportBackup, importBackup } from '../store/backup.ts'
 import type { Recording } from '../store/store.ts'
 import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
+import { readText } from './files.ts'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
+import { Voices } from './Voices.tsx'
 
 const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
 
@@ -127,6 +129,8 @@ export function Me({ go }: { go(view: View): void }) {
         <p class="small">{tr('backup_note')}</p>
       </div>
 
+      <Voices />
+
       <button class="plain" onClick={() => go({ name: 'journal' })}>
         {tr('journal')}
       </button>
@@ -151,13 +155,4 @@ export function Me({ go }: { go(view: View): void }) {
       </details>
     </>
   )
-}
-
-function readText(file: File): Promise<string> {
-  return new Promise((resolve) => {
-    const reader = new FileReader()
-    reader.onload = () => resolve(String(reader.result))
-    reader.onerror = () => resolve('')
-    reader.readAsText(file)
-  })
 }

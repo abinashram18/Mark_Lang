@@ -6,15 +6,18 @@ const item = z.strictObject({
   sentence: z.enum(['ok', 'wrong']).optional(),
   explanation: z.enum(['ok', 'wrong']).optional(),
   note: z.string().optional(),
+  casual: z.string().optional(),
   audio: z.strictObject({ type: z.string(), data: z.string().regex(/^[A-Za-z0-9+/]+=*$/) }).optional(),
 })
 
-const checkFile = z.strictObject({
+export const checkFile = z.strictObject({
   app: z.literal('mozhi-check'),
   version: z.literal(1),
   lang: z.enum(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr']),
   base: z.enum(['ta', 'en']),
   voiceConsent: z.boolean(),
+  from: z.string().optional(),
+  region: z.string().optional(),
   items: z.array(item),
 })
 
@@ -40,7 +43,8 @@ export function applyCheck(files: Record<string, unknown>, json: string): CheckR
   }
   const file = checkFile.safeParse(parsed)
   if (!file.success) throw new Error('This is not a Mozhi checker file.')
-  const { lang, base, voiceConsent, items } = file.data
+  const { lang, base, voiceConsent, items, from, region } = file.data
+  const who = `${from || 'Friend'}${region ? ` (${region})` : ''}`
 
   // Ids are looked up in the content, so an id can never name a file of its own.
   const find = (wanted: (path: string) => boolean) => {
@@ -79,6 +83,7 @@ export function applyCheck(files: Record<string, unknown>, json: string): CheckR
       if (mark === 'wrong') result.problems.push(`${entry.id}: ${name} is wrong${note}`)
     }
     if (note && entry.sentence !== 'wrong' && entry.explanation !== 'wrong') result.problems.push(`${entry.id}${note}`)
+    if (entry.casual) result.problems.push(`${entry.id}: ${who} says: ${entry.casual}`)
     const extension = EXTENSIONS[entry.audio?.type.split(';')[0] ?? '']
     if (entry.audio && voiceConsent && extension) {
       const path = `audio/${lang}/${entry.id}.${extension}`

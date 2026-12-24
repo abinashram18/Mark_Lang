@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
 import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
-import type { Settings } from '../store/store.ts'
+import type { Settings, VoicePack } from '../store/store.ts'
 import { Checker } from './Checker.tsx'
 import { Cousins } from './Cousins.tsx'
 import { Culture } from './Culture.tsx'
@@ -76,6 +76,17 @@ export function App({ deps }: { deps: Deps }) {
     }
   }, [deps, course?.course.ttsTag])
 
+  const [friend, setFriend] = useState<VoicePack | null>(null)
+  useEffect(() => {
+    if (!settings) return
+    let current = true
+    const { target, voicePick } = settings
+    void deps.store.getVoicePacks(target).then((packs) => current && setFriend(packs.find((p) => p.id === voicePick[target]) ?? null))
+    return () => {
+      current = false
+    }
+  }, [deps, settings?.target, settings?.voicePick])
+
   useEffect(() => {
     if (!settings) return
     document.documentElement.lang = settings.base
@@ -115,8 +126,14 @@ export function App({ deps }: { deps: Deps }) {
       }
       setSettings(next)
     },
-    say: (line: Line) =>
-      course ? deps.speaker.say(line, course.course.ttsTag, settings.voiceRate) : Promise.resolve(),
+    friend: friend?.lang === settings.target ? friend : null,
+    say(line: Line) {
+      if (!course) return Promise.resolve()
+      // A friend's own recording of this line comes before any other voice.
+      const clip = state.friend?.clips[line.id]
+      const heard = clip ? { ...line, audio: `data:${clip.type};base64,${clip.data}` } : line
+      return deps.speaker.say(heard, course.course.ttsTag, settings.voiceRate)
+    },
   }
 
   return (

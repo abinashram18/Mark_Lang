@@ -14,6 +14,11 @@ export interface Settings {
   /** Minutes of speaking the learner aims for each day. */
   goalMinutes: 5 | 10 | 15
   bigText: boolean
+  /** Filled in by a friend who records, so the file says who spoke. */
+  checkerName: string
+  checkerRegion: string
+  /** Language to the chosen friend voice pack; none means the phone voice. */
+  voicePick: Partial<Record<TargetLang, string>>
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -27,6 +32,9 @@ export const DEFAULT_SETTINGS: Settings = {
   lastBackupAt: null,
   goalMinutes: 10,
   bigText: false,
+  checkerName: '',
+  checkerRegion: '',
+  voicePick: {},
 }
 
 export interface Profile {
@@ -78,7 +86,21 @@ export interface Check {
   sentence?: 'ok' | 'wrong'
   explanation?: 'ok' | 'wrong'
   note?: string
+  /** How the checker would really say it. */
+  casual?: string
   audio?: Blob
+}
+
+/** A friend's recordings and wording, loaded from their checker file. */
+export interface VoicePack {
+  id: string
+  lang: TargetLang
+  from: string
+  region: string
+  /** Line id to recording, base64. */
+  clips: Record<string, { type: string; data: string }>
+  /** Line id to everyday wording. */
+  casual: Record<string, string>
 }
 
 /** A word or sentence the learner heard outside. */
@@ -128,11 +150,14 @@ export interface Store {
   getWords(lang: TargetLang): Promise<MyWord[]>
   saveWord(w: MyWord): Promise<void>
   deleteWord(id: string): Promise<void>
+  getVoicePacks(lang: TargetLang): Promise<VoicePack[]>
+  saveVoicePack(p: VoicePack): Promise<void>
+  deleteVoicePack(id: string): Promise<void>
   dump(): Promise<BackupData>
   replace(data: BackupData): Promise<void>
 }
 
-const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks', 'words'] as const
+const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks', 'words', 'voices'] as const
 type Table = (typeof TABLES)[number]
 type Row = { table: Table; key: string; value: unknown }
 
@@ -148,8 +173,8 @@ interface Backend {
 }
 
 async function idbBackend(name: string): Promise<Backend> {
-  // Version 2 added the checker's marks and 3 the learner's own words. Older data stays as it is.
-  const db = await openDB(name, 3, {
+  // Version 2 added the checker's marks, 3 the learner's own words and 4 friend voices. Older data stays as it is.
+  const db = await openDB(name, 4, {
     upgrade(database) {
       for (const table of TABLES) {
         if (!database.objectStoreNames.contains(table)) database.createObjectStore(table)
@@ -239,6 +264,9 @@ function storeOn(backend: Backend, persistent: boolean): Store {
     getWords: async (lang) => (await ofLang<MyWord>('words', lang)).sort((a, b) => a.at.getTime() - b.at.getTime()),
     saveWord: (w) => backend.put('words', w.id, w),
     deleteWord: (id) => backend.delete('words', id),
+    getVoicePacks: (lang) => ofLang<VoicePack>('voices', lang),
+    saveVoicePack: (p) => backend.put('voices', p.id, p),
+    deleteVoicePack: (id) => backend.delete('voices', id),
     async dump() {
       return {
         settings: await store.getSettings(),
@@ -260,7 +288,7 @@ function storeOn(backend: Backend, persistent: boolean): Store {
         ...data.words.map((w): Row => ({ table: 'words', key: w.id, value: w })),
         ...Object.entries(data.speaking).map(([d, s]): Row => ({ table: 'speaking', key: d, value: s })),
       ]
-      return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks'), rows)
+      return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks' && t !== 'voices'), rows)
     },
   }
   return store
