@@ -73,6 +73,28 @@ describe('friend voices', () => {
     await waitFor(async () => expect(await deps.store.getVoicePacks('hi')).toEqual([]))
   })
 
+  it('stops using a friend’s voice as soon as they are removed', async () => {
+    const { deps, say } = await setup()
+    await load(friendFile())
+    await screen.findByText(ta('voices_loaded', { name: 'Ravi', n: 1 }))
+    await press(`${ta('delete')}: Ravi`)
+    await waitFor(async () => expect(await deps.store.getVoicePacks('hi')).toEqual([]))
+    expect((await playFirstLine(say)).audio).toBeUndefined()
+    expect(screen.queryByText('arre kya haal')).toBeNull()
+  })
+
+  it('adds a friend’s next file to what they sent before', async () => {
+    const { deps } = await setup()
+    await load(friendFile())
+    await screen.findByText(ta('voices_loaded', { name: 'Ravi', n: 1 }))
+    const more = friendFile({ items: [{ id: 'hi-a0-01-02', audio: { type: 'audio/webm', data: 'dHdv' } }] })
+    fireEvent.change(screen.getByLabelText(ta('voices_load')), { target: { files: [new File([more], 'two.json')] } })
+    await waitFor(async () => expect(Object.keys((await deps.store.getVoicePacks('hi'))[0].clips)).toHaveLength(2))
+    const [pack] = await deps.store.getVoicePacks('hi')
+    expect(pack.casual).toEqual({ 'hi-a0-01-01': 'arre kya haal' })
+    expect(await screen.findByText(ta('voices_loaded', { name: 'Ravi', n: 2 }))).toBeTruthy()
+  })
+
   it.each([
     ['a file without permission to use the voice', friendFile({ voiceConsent: false })],
     ['some other file', '{"app":"mozhi"}'],

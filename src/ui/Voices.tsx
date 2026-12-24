@@ -17,11 +17,23 @@ export function Voices() {
     const pack = readVoicePack(await readText(file))
     input.value = ''
     if (!pack) return setMessage(tr('voices_bad'))
-    await deps.store.saveVoicePack(pack)
+    // A friend may send their recordings a few lessons at a time: keep the earlier ones.
+    const old = (await deps.store.getVoicePacks(pack.lang)).find((p) => p.id === pack.id)
+    const all = { ...pack, clips: { ...old?.clips, ...pack.clips }, casual: { ...old?.casual, ...pack.casual } }
+    await deps.store.saveVoicePack(all)
     // The new voice is used at once, also when the file is for another language.
     await update({ voicePick: { ...settings.voicePick, [pack.lang]: pack.id } })
     setVersion((v) => v + 1)
-    setMessage(tr('voices_loaded', { name: pack.from, n: Object.keys(pack.clips).length }))
+    setMessage(tr('voices_loaded', { name: pack.from, n: Object.keys(all.clips).length }))
+  }
+
+  async function remove(id: string) {
+    await deps.store.deleteVoicePack(id)
+    // A new voicePick also tells the app to stop using the voice that is gone.
+    const rest = { ...settings.voicePick }
+    if (rest[settings.target] === id) delete rest[settings.target]
+    await update({ voicePick: rest })
+    setVersion((v) => v + 1)
   }
 
   const name = (from: string, region: string) => (region ? `${from} (${region})` : from)
@@ -52,7 +64,7 @@ export function Voices() {
             <span>{name(p.from, p.region)}</span>
             <button
               aria-label={`${tr('delete')}: ${p.from}`}
-              onClick={() => void deps.store.deleteVoicePack(p.id).then(() => setVersion((v) => v + 1))}
+              onClick={() => void remove(p.id)}
             >
               {tr('delete')}
             </button>
