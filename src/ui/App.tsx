@@ -46,7 +46,8 @@ export function App({ deps }: { deps: Deps }) {
     if (!settings || !deps.prepare) return
     let current = true
     const lang = settings.target
-    setArrived(null)
+    // Keep a language that is already here: blanking the screen would lose what it shows.
+    setArrived((now) => (now?.lang === lang && now.ok ? now : null))
     deps.prepare(lang).then(
       () => current && setArrived({ lang, ok: true }),
       () => current && setArrived({ lang, ok: false }),
@@ -99,7 +100,15 @@ export function App({ deps }: { deps: Deps }) {
       await deps.store.saveSettings(next)
     },
     async reload() {
-      setSettings(await deps.store.getSettings())
+      const next = await deps.store.getSettings()
+      // Have its lessons ready first, so the open screen stays, with any message on it.
+      try {
+        await deps.prepare?.(next.target)
+        setArrived({ lang: next.target, ok: true })
+      } catch {
+        // The effect above tries again and offers a retry.
+      }
+      setSettings(next)
     },
     say: (line: Line) =>
       course ? deps.speaker.say(line, course.course.ttsTag, settings.voiceRate) : Promise.resolve(),

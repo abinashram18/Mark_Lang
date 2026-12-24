@@ -4,6 +4,7 @@ import { lastDays } from '../src/core/progress.ts'
 import { t } from '../src/i18n/index.ts'
 import { App } from '../src/ui/App.tsx'
 import type { Deps } from '../src/ui/deps.ts'
+import { DEFAULT_SETTINGS } from '../src/store/store.ts'
 import { fixtureCourses, makeDeps, NOW } from './helpers.ts'
 
 const ta = (key: Parameters<typeof t>[1], vars?: Record<string, string | number>) => t('ta', key, vars)
@@ -48,6 +49,26 @@ describe('loading one language at a time', () => {
     await waitFor(() => expect(prepare).toHaveBeenCalledWith('hi'))
     arrive()
     expect(await screen.findByText('ta lesson 1')).toBeTruthy()
+  })
+
+  it('keeps the restore message when the backup is for another language', async () => {
+    const prepare = vi.fn(async () => {})
+    await start({ prepare })
+    await press(ta('tab_me'))
+    const file = JSON.stringify({
+      app: 'mozhi', version: 1, exportedAt: NOW.toISOString(),
+      data: {
+        settings: { ...DEFAULT_SETTINGS, target: 'ml' },
+        profile: { streak: 1, lastStudy: null, restPass: false, points: 5, badges: [] },
+        courses: [], cards: [], mistakes: [], speaking: {},
+      },
+    })
+    const input = screen.getByLabelText(ta('restore_backup'))
+    Object.defineProperty(input, 'files', { configurable: true, value: [new File([file], 'x.json')] })
+    fireEvent.change(input)
+
+    await waitFor(() => expect(prepare).toHaveBeenCalledWith('ml'))
+    expect(await screen.findByText(ta('restored'))).toBeTruthy()
   })
 
   it('offers another try when the language does not arrive', async () => {
