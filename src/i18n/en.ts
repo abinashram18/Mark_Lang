@@ -158,6 +158,7 @@ export const en = {
   what_is_this: 'What is this? Say it aloud.',
   next_photo: 'Next photo',
   delete_photo: 'Delete',
+  photo_not_saved: 'The phone could not save it. It may be full. Delete some things and try again.',
   grammar_tip: 'Grammar tip',
   listen_title: 'Listen, then say it',
   record: 'Record yourself',

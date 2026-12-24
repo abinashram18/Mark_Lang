@@ -3,9 +3,10 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { ensureCourse, loadCourse } from '../src/content/load.ts'
 import { validateContent } from '../src/content/validate.ts'
 import { t } from '../src/i18n/index.ts'
+import { exportBackup, importBackup } from '../src/store/backup.ts'
 import { App } from '../src/ui/App.tsx'
 import type { Deps } from '../src/ui/deps.ts'
-import { makeDeps } from './helpers.ts'
+import { makeDeps, NOW } from './helpers.ts'
 
 const ta = (key: Parameters<typeof t>[1], vars?: Record<string, string | number>) => t('ta', key, vars)
 const press = async (name: string | RegExp) => fireEvent.click(await screen.findByRole('button', { name }))
@@ -92,6 +93,54 @@ describe('branching stories', () => {
   })
 })
 
+describe('a story never talks over itself', () => {
+  /** Like the phone’s voice: a new line cuts off the one being said. */
+  function phoneVoice() {
+    const heard: string[] = []
+    let cut = () => {}
+    const say = vi.fn((line: { native: string }) => {
+      cut()
+      heard.push(line.native)
+      return new Promise<void>((resolve) => (cut = resolve))
+    })
+    const finish = () => act(async () => cut())
+    return { heard, finish, speaker: { available: async () => true, say } }
+  }
+
+  async function atTeaShop() {
+    await ensureCourse('hi')
+    const voice = phoneVoice()
+    const deps = await makeDeps({ speaker: voice.speaker })
+    render(<App deps={deps} />)
+    await press(ta('stories'))
+    await press(/டீக்கடை/)
+    voice.heard.length = 0
+    return voice
+  }
+
+  it('drops the older lines when the learner taps ahead', async () => {
+    const voice = await atTeaShop()
+    await press(/एक चाय दीजिए/)
+    await press(/बिना चीनी/)
+    for (let i = 0; i < 4; i++) await voice.finish()
+    expect(voice.heard).toEqual(['एक चाय दीजिए।', 'बिना चीनी, कृपया।', 'बिस्कुट भी लेंगे?'])
+  })
+
+  it('goes quiet when the learner leaves', async () => {
+    const voice = await atTeaShop()
+    await press(/एक चाय दीजिए/)
+    await press(ta('other_stories'))
+    for (let i = 0; i < 3; i++) await voice.finish()
+    expect(voice.heard).toEqual(['एक चाय दीजिए।'])
+    await press(/டீக்கடை/)
+    await press(/एक कॉफ़ी दीजिए/)
+    voice.heard.length = 0
+    await press(ta('tab_home'))
+    for (let i = 0; i < 3; i++) await voice.finish()
+    expect(voice.heard).toEqual([])
+  })
+})
+
 describe('swap-a-word drill', () => {
   it('asks first, then shows the sentence, then changes the word', async () => {
     const deps = await open('swap')
@@ -143,5 +192,29 @@ describe('tongue twisters and proverbs', () => {
     await say3(9)
     expect(screen.getByText(ta('best_time', { n: '6.4' }))).toBeTruthy()
     expect(Object.values((await deps.store.getProfile()).bestTimes!)).toEqual([6.4])
+  })
+
+  it('does not count an accidental double tap as a best time', async () => {
+    const deps = await open('sayings')
+    fireEvent.click(screen.getAllByRole('button', { name: ta('say_three') })[0])
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: ta('done_saying') }))
+      // Long enough for a save, had there been one.
+      await new Promise((resolve) => setTimeout(resolve, 50))
+    })
+    expect(screen.queryByText(ta('best_time', { n: '0.0' }))).toBeNull()
+    expect((await deps.store.getProfile()).bestTimes).toBeUndefined()
+  })
+})
+
+describe('scores and endings', () => {
+  it('survive a backup and a restore', async () => {
+    const { store } = await makeDeps()
+    const profile = await store.getProfile()
+    await store.saveProfile({ ...profile, endings: ['tea/friend'], bestTimes: { 'कच्चा पापड़': 6.4 } })
+    const file = await exportBackup(store, NOW)
+    const other = (await makeDeps()).store
+    expect(await importBackup(other, file)).toEqual({ ok: true })
+    expect(await other.getProfile()).toMatchObject({ endings: ['tea/friend'], bestTimes: { 'कच्चा पापड़': 6.4 } })
   })
 })

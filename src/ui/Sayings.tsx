@@ -20,6 +20,8 @@ export function Sayings() {
     const { native, from } = timing!
     const seconds = Math.round((deps.now().getTime() - from) / 100) / 10
     setTiming(null)
+    // Nobody says a twister three times in two seconds: that was a double tap.
+    if (seconds < 2) return
     const now = await deps.store.getProfile()
     const had = now.bestTimes?.[native]
     if (had !== undefined && had <= seconds) return

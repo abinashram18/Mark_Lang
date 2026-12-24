@@ -44,6 +44,30 @@ describe('photo labels', () => {
     await waitFor(() => expect(vi.mocked(deps.speaker.say).mock.calls.at(-1)![0].native).toBe('एक कुर्सी'))
   })
 
+  it('saves once however fast Save is tapped', async () => {
+    let tap = 0
+    const deps = await open({ random: () => ++tap / 100 })
+    choose()
+    fireEvent.change(await screen.findByLabelText(ta('what_is_it')), { target: { value: 'chair' } })
+    const save = screen.getByRole('button', { name: ta('save_label') })
+    fireEvent.click(save)
+    fireEvent.click(save)
+    await new Promise((resolve) => setTimeout(resolve, 50))
+    expect(await deps.store.getPhotos('hi')).toHaveLength(1)
+  })
+
+  it('keeps the photo on screen and says so when the phone cannot save it', async () => {
+    const deps = await open()
+    vi.spyOn(deps.store, 'savePhoto').mockRejectedValueOnce(new Error('QuotaExceededError'))
+    choose()
+    fireEvent.change(await screen.findByLabelText(ta('what_is_it')), { target: { value: 'chair' } })
+    await press(ta('save_label'))
+    expect(await screen.findByText(ta('photo_not_saved'))).toBeTruthy()
+    await press(ta('save_label'))
+    await waitFor(async () => expect(await deps.store.getPhotos('hi')).toHaveLength(1))
+    expect(screen.queryByText(ta('photo_not_saved'))).toBeNull()
+  })
+
   it('takes the learner’s own word too', async () => {
     const deps = await open()
     choose()

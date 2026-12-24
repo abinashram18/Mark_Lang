@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks'
+import { useEffect, useRef, useState } from 'preact/hooks'
 import { spoken } from '../content/load.ts'
 import type { Story } from '../content/types.ts'
 import { useApp, useLoad } from './context.ts'
@@ -11,6 +11,9 @@ export function Stories() {
   const [found, setFound] = useState<string[]>([])
   /** The nodes passed through and the replies given, in order. */
   const [path, setPath] = useState<{ story: Story; node: string; replies: string[] } | null>(null)
+  /** Counts the learner's taps, so that older lines are not spoken over newer ones. */
+  const turn = useRef(0)
+  useEffect(() => () => void turn.current++, [])
   const guide = useGuide()
   const meaning = useMeaning()
   const pack = course?.stories
@@ -25,12 +28,14 @@ export function Stories() {
   })
 
   function start(story: Story) {
+    turn.current++
     setPath({ story, node: story.start, replies: [] })
     void hear(story.nodes[story.start].npc)
   }
 
   async function reply(line: string, next: string) {
     const story = path!.story
+    const mine = ++turn.current
     setPath({ story, node: next, replies: [...path!.replies, line] })
     if (story.nodes[next].end) {
       const ending = `${story.id}/${next}`
@@ -39,7 +44,9 @@ export function Stories() {
       if (!now.endings?.includes(ending)) await deps.store.saveProfile({ ...now, endings: [...(now.endings ?? []), ending] })
     }
     // The learner's own reply is played first, so they can copy it.
+    if (mine !== turn.current) return
     await hear(line)
+    if (mine !== turn.current) return
     await hear(story.nodes[next].npc)
   }
 
@@ -106,7 +113,14 @@ export function Stories() {
           </button>
         </div>
       )}
-      <button onClick={() => setPath(null)}>{tr('other_stories')}</button>
+      <button
+        onClick={() => {
+          turn.current++
+          setPath(null)
+        }}
+      >
+        {tr('other_stories')}
+      </button>
     </>
   )
 }

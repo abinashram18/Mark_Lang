@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks'
+import { useRef, useState } from 'preact/hooks'
 import { spoken } from '../content/load.ts'
 import type { Photo } from '../store/store.ts'
 import { useApp, useLoad } from './context.ts'
@@ -14,6 +14,8 @@ export function Photos() {
   const photos = useLoad(() => deps.store.getPhotos(lang), [lang, version])
   const [image, setImage] = useState<string | null>(null)
   const [failed, setFailed] = useState(false)
+  const [unsaved, setUnsaved] = useState(false)
+  const saving = useRef(false)
   const [wordId, setWordId] = useState(OWN)
   const [native, setNative] = useState('')
   const [meaningText, setMeaningText] = useState('')
@@ -36,6 +38,7 @@ export function Photos() {
     input.value = ''
     if (!file) return
     setFailed(false)
+    setUnsaved(false)
     try {
       setImage(await deps.shrink(file))
     } catch {
@@ -45,9 +48,12 @@ export function Photos() {
   }
 
   async function save() {
+    if (saving.current) return
+    saving.current = true
+    setUnsaved(false)
     const label = word && (word.label ?? word)
     const at = deps.now()
-    await deps.store.savePhoto({
+    const photo: Photo = {
       id: `photo-${at.getTime()}-${Math.floor(deps.random() * 1e9)}`,
       lang,
       native: label?.native ?? native.trim(),
@@ -57,7 +63,15 @@ export function Photos() {
       meaning: word ? meaning(word) : meaningText.trim(),
       image: image!,
       at,
-    })
+    }
+    try {
+      await deps.store.savePhoto(photo)
+    } catch {
+      setUnsaved(true)
+      return
+    } finally {
+      saving.current = false
+    }
     setImage(null)
     setWordId(OWN)
     setNative('')
@@ -151,6 +165,7 @@ export function Photos() {
               </label>
             </>
           )}
+          {unsaved && <p class="card bad">{tr('photo_not_saved')}</p>}
           <button class="big" disabled={!ready} onClick={() => void save()}>
             {tr('save_label')}
           </button>
