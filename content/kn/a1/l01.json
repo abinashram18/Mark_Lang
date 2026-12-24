@@ -1,0 +1,277 @@
+{
+  "id": "kn-a1-01",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "kn-a1-01-01",
+      "native": "ನಾನು ಆರು ಗಂಟೆಗೆ ಏಳುತ್ತೇನೆ",
+      "roman": "naanu aaru gantege eluttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-02",
+      "native": "ನಾನು ಒಂಬತ್ತು ಗಂಟೆಗೆ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತೇನೆ",
+      "roman": "naanu ombattu gantege kelasakke hoguttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-03",
+      "native": "ನಾನು ಒಂದು ಗಂಟೆಗೆ ಊಟ ಮಾಡುತ್ತೇನೆ",
+      "roman": "naanu ondu gantege oota maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-04",
+      "native": "ನಾನು ಸಂಜೆ ಮನೆಗೆ ಬರುತ್ತೇನೆ",
+      "roman": "naanu sanje manege baruttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-05",
+      "native": "ನಾನು ಹತ್ತು ಗಂಟೆಗೆ ಮಲಗುತ್ತೇನೆ",
+      "roman": "naanu hattu gantege malaguttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-06",
+      "native": "ನೀವು ಎಷ್ಟು ಗಂಟೆಗೆ ಏಳುತ್ತೀರಿ?",
+      "roman": "neevu eshtu gantege elutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-07",
+      "native": "ಸಂಜೆ ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?",
+      "roman": "sanje neevu enu maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-08",
+      "native": "ನಾನು ಟಿವಿ ನೋಡುತ್ತೇನೆ",
+      "roman": "naanu TV noduttene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu tivi noduttene"
+      ]
+    },
+    {
+      "id": "kn-a1-01-09",
+      "native": "ಏಳು",
+      "roman": "elu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-10",
+      "native": "ನಾನು ಏಳು ಗಂಟೆಗೆ ಏಳುತ್ತೇನೆ",
+      "roman": "naanu elu gantege eluttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-11",
+      "native": "ಐದು",
+      "roman": "aidu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-12",
+      "native": "ನಾನು ಐದು ಗಂಟೆಗೆ ಏಳುತ್ತೇನೆ",
+      "roman": "naanu aidu gantege eluttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-01-02",
+      "wrong": [
+        "kn-a1-01-01",
+        "kn-a1-01-05",
+        "kn-a1-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-01-07",
+      "wrong": [
+        "kn-a1-01-06",
+        "kn-a1-01-04",
+        "kn-a1-01-03"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-01-04",
+      "extra": [
+        "ಐದು"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-01-05",
+      "extra": [
+        "ಐದು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-01-01",
+      "swaps": [
+        {
+          "cue": "kn-a1-01-09",
+          "answer": "kn-a1-01-10"
+        },
+        {
+          "cue": "kn-a1-01-11",
+          "answer": "kn-a1-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-01-06",
+          "replies": [
+            {
+              "line": "kn-a1-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-01-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-01-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-01-07",
+          "replies": [
+            {
+              "line": "kn-a1-01-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-01-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a0-01-11",
+          "replies": [
+            {
+              "line": "kn-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

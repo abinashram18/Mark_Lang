@@ -1,0 +1,281 @@
+{
+  "id": "de-a1-07",
+  "lang": "de",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "de-a1-07-01",
+      "native": "Wie ist das Wetter heute?",
+      "roman": "Wie ist das Wetter heute?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-02",
+      "native": "Heute ist es sehr heiß",
+      "roman": "Heute ist es sehr heiß",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Heute ist es sehr heiss"
+      ]
+    },
+    {
+      "id": "de-a1-07-03",
+      "native": "Es wird bald regnen",
+      "roman": "Es wird bald regnen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-04",
+      "native": "Haben Sie einen Regenschirm?",
+      "roman": "Haben Sie einen Regenschirm?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-05",
+      "native": "Nein, ich habe ihn zu Hause vergessen",
+      "roman": "Nein, ich habe ihn zu Hause vergessen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-06",
+      "native": "Mögen Sie den Regen?",
+      "roman": "Mögen Sie den Regen?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Moegen Sie den Regen?"
+      ]
+    },
+    {
+      "id": "de-a1-07-07",
+      "native": "Ja, aber ich werde nicht gern nass",
+      "roman": "Ja, aber ich werde nicht gern nass",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-08",
+      "native": "Gehen wir hinein",
+      "roman": "Gehen wir hinein",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-09",
+      "native": "Kalt",
+      "roman": "Kalt",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-10",
+      "native": "Heute ist es sehr kalt",
+      "roman": "Heute ist es sehr kalt",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-11",
+      "native": "Windig",
+      "roman": "Windig",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-12",
+      "native": "Heute ist es sehr windig",
+      "roman": "Heute ist es sehr windig",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a1-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a1-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a1-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a1-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a1-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a1-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a1-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a1-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a1-07-04",
+      "wrong": [
+        "de-a1-07-01",
+        "de-a1-07-06",
+        "de-a1-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a1-07-07",
+      "wrong": [
+        "de-a1-07-03",
+        "de-a1-07-05",
+        "de-a1-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a1-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a1-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a1-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a1-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a1-07-05",
+      "extra": [
+        "Heute"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a1-07-07",
+      "extra": [
+        "Heute"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a1-07-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a1-07-02",
+      "swaps": [
+        {
+          "cue": "de-a1-07-09",
+          "answer": "de-a1-07-10"
+        },
+        {
+          "cue": "de-a1-07-11",
+          "answer": "de-a1-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a1-07-01",
+          "replies": [
+            {
+              "line": "de-a1-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a1-07-04",
+          "replies": [
+            {
+              "line": "de-a1-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a1-07-06",
+          "replies": [
+            {
+              "line": "de-a1-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a1-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

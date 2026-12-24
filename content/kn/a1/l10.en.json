@@ -1,0 +1,88 @@
+{
+  "id": "kn-a1-10",
+  "title": "Where I live",
+  "story": "A new friend asks about your home. It sounds like they want to be invited.",
+  "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "notes": {
+    "rp_goal": "Describe where you live.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about food, the weather and your home.",
+    "c_one": "I ordered some food",
+    "c_two": "I described the weather",
+    "c_three": "I talked about my home"
+  },
+  "lines": [
+    {
+      "id": "kn-a1-10-01",
+      "pron": "NEE-vu EL-li i-rut-TEE-ri?",
+      "meaning": "Where do you live?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-02",
+      "pron": "NAA-nu PAARK HAT-ti-ra i-rut-TEY-ne",
+      "meaning": "I live near the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-03",
+      "pron": "NAA-nu ku-TUM-ba-da JO-te i-rut-TEY-ne",
+      "meaning": "I live with my family",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-04",
+      "pron": "NIM-ma MA-ne DOD-da-daa?",
+      "meaning": "Is your house big?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-05",
+      "pron": "IL-la, CHIK-ka-du, AA-da-re chen-NAA-gi-de",
+      "meaning": "No, it is small but nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-06",
+      "pron": "NIM-ma NE-re-ya-va-ru HEY-ge?",
+      "meaning": "How are your neighbours?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-07",
+      "pron": "A-va-ru TUM-baa OL-le-ya-va-ru",
+      "meaning": "They are very kind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-08",
+      "pron": "ON-du DI-na NAM-ma MA-ne-ge BAN-ni",
+      "meaning": "Come to my house one day",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-09",
+      "pron": "STEY-shan",
+      "meaning": "The station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-10",
+      "pron": "NAA-nu STEY-shan HAT-ti-ra i-rut-TEY-ne",
+      "meaning": "I live near the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-11",
+      "pron": "SHAA-le",
+      "meaning": "The school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-10-12",
+      "pron": "NAA-nu SHAA-le-ya HAT-ti-ra i-rut-TEY-ne",
+      "meaning": "I live near the school",
+      "status": "ai_draft"
+    }
+  ]
+}

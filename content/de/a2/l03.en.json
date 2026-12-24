@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-03-01",
+      "pron": "HAH-ben zee ray-zer-VEERT?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-02",
+      "pron": "ikh HAH-beh ine TSIM-mer fuer tsvy TAH-geh ray-zer-VEERT",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-03",
+      "pron": "dee ray-zer-VEE-rung ist owf MY-nen NAH-men",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-04",
+      "pron": "BROW-khen zee nokh ET-vas?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-05",
+      "pron": "es gipt kine VAR-mes VAS-ser",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-06",
+      "pron": "van RY-zen zee ap?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-07",
+      "pron": "am MOHN-tahk-mor-gen",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-08",
+      "pron": "dayn SHLUES-sel, BIT-teh",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-09",
+      "pron": "dry TAH-geh",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-10",
+      "pron": "ikh HAH-beh ine TSIM-mer fuer dry TAH-geh ray-zer-VEERT",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-11",
+      "pron": "EYE-neh VOKH-eh",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-03-12",
+      "pron": "ikh HAH-beh ine TSIM-mer fuer EYE-neh VOKH-eh ray-zer-VEERT",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

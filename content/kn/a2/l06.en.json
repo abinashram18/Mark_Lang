@@ -1,0 +1,83 @@
+{
+  "id": "kn-a2-06",
+  "title": "Comparing things",
+  "story": "Two things on the table. Which one is better? Somebody wants your advice.",
+  "notes": {
+    "rp_goal": "Compare and choose.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a2-06-01",
+      "pron": "NI-ma-ge YAA-vu-du ISH-ta?",
+      "meaning": "Which one do you prefer?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-02",
+      "pron": "a-DAK-kin-ta I-du chen-NAA-gi-de",
+      "meaning": "This one is better than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-03",
+      "pron": "I-du AG-ga KOO-da",
+      "meaning": "It is also cheaper",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-04",
+      "pron": "IN-non-du chen-NAA-gil-la-ve?",
+      "meaning": "Is the other one not good?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-05",
+      "pron": "chen-NAA-gi-de, AA-da-re BHAA-ra-vaa-gi-de",
+      "meaning": "It is good, but it is heavier",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-06",
+      "pron": "EL-lak-kin-ta DOD-da-du YAA-vu-du?",
+      "meaning": "Which is the biggest?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-07",
+      "pron": "KEM-pu EL-lak-kin-ta DOD-da-du",
+      "meaning": "The red one is the biggest",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-08",
+      "pron": "HAA-gaa-da-re KEM-pan-nu te-ge-du-kol-lut-TEY-ne",
+      "meaning": "Then I will take the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-09",
+      "pron": "DOD-da-du",
+      "meaning": "Bigger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-10",
+      "pron": "a-DAK-kin-ta I-du DOD-da-du",
+      "meaning": "This one is bigger than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-11",
+      "pron": "CHIK-ka-du",
+      "meaning": "Smaller",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-06-12",
+      "pron": "a-DAK-kin-ta I-du CHIK-ka-du",
+      "meaning": "This one is smaller than that one",
+      "status": "ai_draft"
+    }
+  ]
+}

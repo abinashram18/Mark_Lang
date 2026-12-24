@@ -1,0 +1,277 @@
+{
+  "id": "te-a1-01",
+  "lang": "te",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "te-a1-01-01",
+      "native": "నేను ఆరు గంటలకు లేస్తాను",
+      "roman": "nenu aaru gantalaku lestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-02",
+      "native": "నేను తొమ్మిది గంటలకు పనికి వెళ్తాను",
+      "roman": "nenu tommidi gantalaku paniki veltaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-03",
+      "native": "నేను ఒంటి గంటకు భోజనం చేస్తాను",
+      "roman": "nenu onti gantaku bhojanam chestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-04",
+      "native": "నేను సాయంత్రం ఇంటికి వస్తాను",
+      "roman": "nenu saayantram intiki vastaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-05",
+      "native": "నేను పది గంటలకు పడుకుంటాను",
+      "roman": "nenu padi gantalaku padukuntaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-06",
+      "native": "మీరు ఎన్ని గంటలకు లేస్తారు?",
+      "roman": "meeru enni gantalaku lestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-07",
+      "native": "సాయంత్రం మీరు ఏం చేస్తారు?",
+      "roman": "saayantram meeru em chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-08",
+      "native": "నేను టీవీ చూస్తాను",
+      "roman": "nenu TV choostaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu teevee choostaanu"
+      ]
+    },
+    {
+      "id": "te-a1-01-09",
+      "native": "ఏడు",
+      "roman": "edu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-10",
+      "native": "నేను ఏడు గంటలకు లేస్తాను",
+      "roman": "nenu edu gantalaku lestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-11",
+      "native": "ఐదు",
+      "roman": "aidu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-01-12",
+      "native": "నేను ఐదు గంటలకు లేస్తాను",
+      "roman": "nenu aidu gantalaku lestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-01-02",
+      "wrong": [
+        "te-a1-01-01",
+        "te-a1-01-05",
+        "te-a1-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-01-07",
+      "wrong": [
+        "te-a1-01-06",
+        "te-a1-01-04",
+        "te-a1-01-03"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-01-04",
+      "extra": [
+        "ఐదు"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-01-05",
+      "extra": [
+        "ఐదు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-01-01",
+      "swaps": [
+        {
+          "cue": "te-a1-01-09",
+          "answer": "te-a1-01-10"
+        },
+        {
+          "cue": "te-a1-01-11",
+          "answer": "te-a1-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-01-06",
+          "replies": [
+            {
+              "line": "te-a1-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-01-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-01-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-01-07",
+          "replies": [
+            {
+              "line": "te-a1-01-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-01-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-01-11",
+          "replies": [
+            {
+              "line": "te-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

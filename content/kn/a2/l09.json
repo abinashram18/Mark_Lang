@@ -1,0 +1,284 @@
+{
+  "id": "kn-a2-09",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "kn-a2-09-01",
+      "native": "ಫೋನ್‌ಗಳ ಬಗ್ಗೆ ನಿಮಗೆ ಏನು ಅನಿಸುತ್ತದೆ?",
+      "roman": "phone-gala bagge nimage enu anisuttade?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "fongala bagge nimage enu anisuttade?"
+      ]
+    },
+    {
+      "id": "kn-a2-09-02",
+      "native": "ಅವು ತುಂಬಾ ಉಪಯುಕ್ತ ಎಂದು ನನಗೆ ಅನಿಸುತ್ತದೆ",
+      "roman": "avu tumbaa upayukta endu nanage anisuttade",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-03",
+      "native": "ನನ್ನ ಅಭಿಪ್ರಾಯದಲ್ಲಿ, ನಾವು ಅವನ್ನು ಹೆಚ್ಚು ಬಳಸುತ್ತೇವೆ",
+      "roman": "nanna abhipraayadalli, naavu avannu hecchu balasutteve",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-04",
+      "native": "ಮಕ್ಕಳಿಗೆ ಅವು ಬೇಕಿಲ್ಲ ಅಂತೀರಾ?",
+      "roman": "makkalige avu bekilla anteeraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-05",
+      "native": "ಒಪ್ಪುತ್ತೇನೆ, ಆದರೆ ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತ್ರ",
+      "roman": "opputtene, aadare svalpa hottu maatra",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-06",
+      "native": "ಹಾಗಾದರೆ ನಾವು ಏನು ಮಾಡಬೇಕು?",
+      "roman": "haagaadare naavu enu maadabeku?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-07",
+      "native": "ನಾವು ಒಬ್ಬರ ಜೊತೆ ಒಬ್ಬರು ಹೆಚ್ಚು ಮಾತನಾಡಬೇಕು",
+      "roman": "naavu obbara jote obbaru hecchu maatanaadabeku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-08",
+      "native": "ಒಳ್ಳೆಯ ಮಾತು",
+      "roman": "olleya maatu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-09",
+      "native": "ಪುಸ್ತಕಗಳು",
+      "roman": "pustakagalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-10",
+      "native": "ಪುಸ್ತಕಗಳು ತುಂಬಾ ಉಪಯುಕ್ತ ಎಂದು ನನಗೆ ಅನಿಸುತ್ತದೆ",
+      "roman": "pustakagalu tumbaa upayukta endu nanage anisuttade",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-09-11",
+      "native": "ಕಂಪ್ಯೂಟರ್‌ಗಳು",
+      "roman": "computer-galu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyootargalu"
+      ]
+    },
+    {
+      "id": "kn-a2-09-12",
+      "native": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ತುಂಬಾ ಉಪಯುಕ್ತ ಎಂದು ನನಗೆ ಅನಿಸುತ್ತದೆ",
+      "roman": "computer-galu tumbaa upayukta endu nanage anisuttade",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyootargalu tumbaa upayukta endu nanage anisuttade"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-09-04",
+      "wrong": [
+        "kn-a2-09-01",
+        "kn-a2-09-06",
+        "kn-a2-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-09-07",
+      "wrong": [
+        "kn-a2-09-03",
+        "kn-a2-09-05",
+        "kn-a2-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-09-02",
+      "extra": [
+        "ಕಂಪ್ಯೂಟರ್‌ಗಳು"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-09-03",
+      "extra": [
+        "ಕಂಪ್ಯೂಟರ್‌ಗಳು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-09-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-09-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-09-09",
+          "answer": "kn-a2-09-10"
+        },
+        {
+          "cue": "kn-a2-09-11",
+          "answer": "kn-a2-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-09-01",
+          "replies": [
+            {
+              "line": "kn-a2-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-09-04",
+          "replies": [
+            {
+              "line": "kn-a2-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-09-06",
+          "replies": [
+            {
+              "line": "kn-a2-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

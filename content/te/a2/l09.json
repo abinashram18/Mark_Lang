@@ -1,0 +1,284 @@
+{
+  "id": "te-a2-09",
+  "lang": "te",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "te-a2-09-01",
+      "native": "ఫోన్ల గురించి మీరు ఏమనుకుంటున్నారు?",
+      "roman": "phone-la gurinchi meeru emanukuntunnaaru?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "fonla gurinchi meeru emanukuntunnaaru?"
+      ]
+    },
+    {
+      "id": "te-a2-09-02",
+      "native": "అవి చాలా ఉపయోగపడతాయని అనుకుంటున్నాను",
+      "roman": "avi chaalaa upayogapadataayani anukuntunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-03",
+      "native": "నా అభిప్రాయంలో, మనం వాటిని ఎక్కువగా వాడుతున్నాం",
+      "roman": "naa abhipraayamlo, manam vaatini ekkuvagaa vaadutunnaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-04",
+      "native": "పిల్లలకు అవి అవసరం లేదంటారా?",
+      "roman": "pillalaku avi avasaram ledantaaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-05",
+      "native": "ఒప్పుకుంటాను, కానీ కొద్దిసేపు మాత్రమే",
+      "roman": "oppukuntaanu, kaanee koddisepu maatrame",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-06",
+      "native": "అయితే మనం ఏం చేయాలి?",
+      "roman": "ayite manam em cheyaali?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-07",
+      "native": "మనం ఒకరితో ఒకరు ఎక్కువ మాట్లాడాలి",
+      "roman": "manam okarito okaru ekkuva maatlaadaali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-08",
+      "native": "మంచి మాట",
+      "roman": "manchi maata",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-09",
+      "native": "పుస్తకాలు",
+      "roman": "pustakaalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-10",
+      "native": "పుస్తకాలు చాలా ఉపయోగపడతాయని అనుకుంటున్నాను",
+      "roman": "pustakaalu chaalaa upayogapadataayani anukuntunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-11",
+      "native": "కంప్యూటర్లు",
+      "roman": "computer-lu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyootarlu"
+      ]
+    },
+    {
+      "id": "te-a2-09-12",
+      "native": "కంప్యూటర్లు చాలా ఉపయోగపడతాయని అనుకుంటున్నాను",
+      "roman": "computer-lu chaalaa upayogapadataayani anukuntunnaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyootarlu chaalaa upayogapadataayani anukuntunnaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-09-04",
+      "wrong": [
+        "te-a2-09-01",
+        "te-a2-09-06",
+        "te-a2-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-09-07",
+      "wrong": [
+        "te-a2-09-03",
+        "te-a2-09-05",
+        "te-a2-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-09-03",
+      "extra": [
+        "కంప్యూటర్లు"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-09-07",
+      "extra": [
+        "కంప్యూటర్లు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-09-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-09-02",
+      "swaps": [
+        {
+          "cue": "te-a2-09-09",
+          "answer": "te-a2-09-10"
+        },
+        {
+          "cue": "te-a2-09-11",
+          "answer": "te-a2-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-09-01",
+          "replies": [
+            {
+              "line": "te-a2-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-09-04",
+          "replies": [
+            {
+              "line": "te-a2-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-09-06",
+          "replies": [
+            {
+              "line": "te-a2-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

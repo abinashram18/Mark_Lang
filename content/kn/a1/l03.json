@@ -1,0 +1,286 @@
+{
+  "id": "kn-a1-03",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "kn-a1-03-01",
+      "native": "ನಾನು ನಾಳೆ ನನ್ನ ಸ್ನೇಹಿತನನ್ನು ಭೇಟಿಯಾಗುತ್ತೇನೆ",
+      "roman": "naanu naale nanna snehitanannu bhetiyaaguttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-02",
+      "native": "ನಾಳೆ ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?",
+      "roman": "naale neevu enu maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-03",
+      "native": "ನಾನು ನಾಳೆ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ",
+      "roman": "naanu naale kelasa maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-04",
+      "native": "ನೀವು ನನ್ನ ಜೊತೆ ಬರುತ್ತೀರಾ?",
+      "roman": "neevu nanna jote barutteeraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-05",
+      "native": "ಹೌದು, ಬರುತ್ತೇನೆ",
+      "roman": "haudu, baruttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-06",
+      "native": "ಕ್ಷಮಿಸಿ, ನನಗೆ ಬರಲು ಆಗುವುದಿಲ್ಲ",
+      "roman": "kshamisi, nanage baralu aaguvudilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-07",
+      "native": "ಎಷ್ಟು ಗಂಟೆಗೆ ಭೇಟಿಯಾಗೋಣ?",
+      "roman": "eshtu gantege bhetiyaagona?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-08",
+      "native": "ಐದು ಗಂಟೆಗೆ ಭೇಟಿಯಾಗೋಣ",
+      "roman": "aidu gantege bhetiyaagona",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-09",
+      "native": "ನನ್ನ ಅಮ್ಮ",
+      "roman": "nanna amma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-10",
+      "native": "ನಾನು ನಾಳೆ ನನ್ನ ಅಮ್ಮನನ್ನು ಭೇಟಿಯಾಗುತ್ತೇನೆ",
+      "roman": "naanu naale nanna ammanannu bhetiyaaguttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-11",
+      "native": "ಡಾಕ್ಟರ್",
+      "roman": "doctor",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "daaktar"
+      ]
+    },
+    {
+      "id": "kn-a1-03-12",
+      "native": "ನಾನು ನಾಳೆ ಡಾಕ್ಟರನ್ನು ಭೇಟಿಯಾಗುತ್ತೇನೆ",
+      "roman": "naanu naale doctor-annu bhetiyaaguttene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu naale daaktarannu bhetiyaaguttene"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-03-04",
+      "wrong": [
+        "kn-a1-03-02",
+        "kn-a1-03-05",
+        "kn-a1-03-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-03-06",
+      "wrong": [
+        "kn-a1-03-03",
+        "kn-a1-03-07",
+        "kn-a1-03-01"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-03-03",
+      "extra": [
+        "ಡಾಕ್ಟರನ್ನು"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-03-08",
+      "extra": [
+        "ನಾನು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-03-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-03-01",
+      "swaps": [
+        {
+          "cue": "kn-a1-03-09",
+          "answer": "kn-a1-03-10"
+        },
+        {
+          "cue": "kn-a1-03-11",
+          "answer": "kn-a1-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-03-02",
+          "replies": [
+            {
+              "line": "kn-a1-03-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-03-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-03-04",
+          "replies": [
+            {
+              "line": "kn-a1-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-03-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-03-07",
+          "replies": [
+            {
+              "line": "kn-a1-03-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-03-06",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

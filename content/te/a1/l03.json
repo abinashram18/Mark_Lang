@@ -1,0 +1,286 @@
+{
+  "id": "te-a1-03",
+  "lang": "te",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "te-a1-03-01",
+      "native": "నేను రేపు నా స్నేహితుడిని కలుస్తాను",
+      "roman": "nenu repu naa snehitudini kalustaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-02",
+      "native": "రేపు మీరు ఏం చేస్తారు?",
+      "roman": "repu meeru em chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-03",
+      "native": "నేను రేపు పని చేస్తాను",
+      "roman": "nenu repu pani chestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-04",
+      "native": "మీరు నాతో వస్తారా?",
+      "roman": "meeru naato vastaaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-05",
+      "native": "అవును, వస్తాను",
+      "roman": "avunu, vastaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-06",
+      "native": "క్షమించండి, నేను రాలేను",
+      "roman": "kshaminchandi, nenu raalenu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-07",
+      "native": "ఎన్ని గంటలకు కలుద్దాం?",
+      "roman": "enni gantalaku kaluddaam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-08",
+      "native": "ఐదు గంటలకు కలుద్దాం",
+      "roman": "aidu gantalaku kaluddaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-09",
+      "native": "మా అమ్మ",
+      "roman": "maa amma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-10",
+      "native": "నేను రేపు మా అమ్మను కలుస్తాను",
+      "roman": "nenu repu maa ammanu kalustaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-11",
+      "native": "డాక్టర్",
+      "roman": "doctor",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "daaktar"
+      ]
+    },
+    {
+      "id": "te-a1-03-12",
+      "native": "నేను రేపు డాక్టర్‌ను కలుస్తాను",
+      "roman": "nenu repu doctor-nu kalustaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu repu daaktarnu kalustaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-03-04",
+      "wrong": [
+        "te-a1-03-02",
+        "te-a1-03-05",
+        "te-a1-03-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-03-06",
+      "wrong": [
+        "te-a1-03-03",
+        "te-a1-03-07",
+        "te-a1-03-01"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-03-03",
+      "extra": [
+        "డాక్టర్‌ను"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-03-08",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-03-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-03-01",
+      "swaps": [
+        {
+          "cue": "te-a1-03-09",
+          "answer": "te-a1-03-10"
+        },
+        {
+          "cue": "te-a1-03-11",
+          "answer": "te-a1-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-03-02",
+          "replies": [
+            {
+              "line": "te-a1-03-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-03-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-03-04",
+          "replies": [
+            {
+              "line": "te-a1-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-03-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a1-03-07",
+          "replies": [
+            {
+              "line": "te-a1-03-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a1-03-06",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

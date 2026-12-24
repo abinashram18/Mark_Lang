@@ -253,13 +253,13 @@ const noMicrophone = (page: Page) =>
 
 for (const [lang, base] of COURSES) {
   test(`every ${lang} lesson can be played to the end, explained in ${base}`, async ({ page }) => {
-    test.setTimeout(300_000)
+    test.setTimeout(900_000)
     await noMicrophone(page)
     await page.goto('./')
     course = { lang, base }
     const total: number = read('course.json').lessons.length
     await restore(page, 10)
-    // The ten A0 lessons from the start, then the A1 lessons that follow them.
+    // All thirty lessons in order: ten each of A0, A1 and A2.
     const play1 = async (number: number) => {
       await play(page, number, {
         async talk() {

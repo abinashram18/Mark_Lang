@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-06",
+  "title": "Comparing things",
+  "story": "Two things on the table. Which one is better? Somebody wants your advice.",
+  "notes": {
+    "rp_goal": "Compare and choose.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-06-01",
+      "pron": "MEE-ku EY-di NACH-chin-di?",
+      "meaning": "Which one do you prefer?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-02",
+      "pron": "DAA-ni-kan-te I-di BAA-gun-di",
+      "meaning": "This one is better than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-03",
+      "pron": "I-di CHA-va-ka KOO-daa",
+      "meaning": "It is also cheaper",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-04",
+      "pron": "REN-do-di BAA-gaa LEY-daa?",
+      "meaning": "Is the other one not good?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-05",
+      "pron": "BAA-gun-di, KAA-nee BA-ru-vu-gaa UN-di",
+      "meaning": "It is good, but it is heavier",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-06",
+      "pron": "AN-ni-ti-kan-te PED-da-di EY-di?",
+      "meaning": "Which is the biggest?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-07",
+      "pron": "E-rra-de AN-ni-ti-kan-te PED-da-di",
+      "meaning": "The red one is the biggest",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-08",
+      "pron": "A-yi-te E-rra-di TEE-su-kun-taa-nu",
+      "meaning": "Then I will take the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-09",
+      "pron": "PED-da-di",
+      "meaning": "Bigger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-10",
+      "pron": "DAA-ni-kan-te I-di PED-da-di",
+      "meaning": "This one is bigger than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-11",
+      "pron": "CHIN-na-di",
+      "meaning": "Smaller",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-12",
+      "pron": "DAA-ni-kan-te I-di CHIN-na-di",
+      "meaning": "This one is smaller than that one",
+      "status": "ai_draft"
+    }
+  ]
+}

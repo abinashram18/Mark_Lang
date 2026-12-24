@@ -9,16 +9,20 @@ Mozhi is a playful speaking coach. You listen, you speak, and you play.
 
 ## What works now
 
-| You learn | Explained in | Levels |
-|---|---|---|
-| Hindi | Tamil or English | A0 (10 lessons), A1 (5 lessons) |
-| English | Tamil | A0, A1 |
-| Tamil | English | A0, A1 |
-| Malayalam | Tamil or English | A0, A1 |
-| Telugu, Kannada, German, French | Tamil or English | A0 |
+| You learn | Explained in |
+|---|---|
+| Hindi, Malayalam, Telugu, Kannada, German, French | Tamil or English |
+| English | Tamil |
+| Tamil | English |
+
+Every language has **30 lessons**, about one a day for a month: 10 starter (A0),
+10 at A1 and 10 at A2. A1 and A2 cover daily life, travel, work, opinions and a
+job interview, with a minute of free speaking after every five lessons.
 
 - **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
   answer, change one word, short role-plays and a self-introduction.
+- **Compare my voice:** one tap plays the right line, then your recording.
+- **Speaking chart:** the minutes you spoke on each of the last seven days.
 - **Games:** Echo Beat, Sound Twins and Auto Bargain.
 - **Letters:** letters for Hindi, Tamil, Malayalam, Telugu and Kannada, and the
   special sounds of German and French.
@@ -29,6 +33,7 @@ Mozhi is a playful speaking coach. You listen, you speak, and you play.
 - **Speaking practice:** our own tasks in the shape of the IELTS (English) and
   Goethe A1 (German) speaking tests, with timers and recording. They are not real
   exam papers and give no score.
+- Only the language you are learning is read when the app opens.
 - Review of old lines, a mistake journal, a level test, backup and a daily reminder.
 
 The AI speaking test is visible but switched off.

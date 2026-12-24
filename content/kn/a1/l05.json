@@ -1,0 +1,302 @@
+{
+  "id": "kn-a1-05",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "kn-a1-05-01",
+      "native": "ಹಲೋ, ಯಾರು ಮಾತನಾಡುತ್ತಿರುವುದು?",
+      "roman": "halo, yaaru maatanaaduttiruvudu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-02",
+      "native": "ನಾನು ಅನು ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ",
+      "roman": "naanu anu maatanaaduttiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-03",
+      "native": "ನನ್ನ ಮಾತು ಕೇಳಿಸುತ್ತಿದೆಯಾ?",
+      "roman": "nanna maatu kelisuttideyaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-04",
+      "native": "ಸರಿಯಾಗಿ ಕೇಳಿಸುತ್ತಿಲ್ಲ",
+      "roman": "sariyaagi kelisuttilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-05",
+      "native": "ನಾನು ಈಗ ಬಿಜಿಯಾಗಿದ್ದೇನೆ",
+      "roman": "naanu eega busy-yaagiddene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu eega bijiyaagiddene"
+      ]
+    },
+    {
+      "id": "kn-a1-05-06",
+      "native": "ಆಮೇಲೆ ಫೋನ್ ಮಾಡಿ",
+      "roman": "aamele phone maadi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aamele fon maadi"
+      ]
+    },
+    {
+      "id": "kn-a1-05-07",
+      "native": "ನೀವು ಯಾವಾಗ ಬಿಡುವಾಗಿರುತ್ತೀರಿ?",
+      "roman": "neevu yaavaaga biduvaagirutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-08",
+      "native": "ಆರು ಗಂಟೆಯ ನಂತರ ಬಿಡುವಾಗಿರುತ್ತೇನೆ",
+      "roman": "aaru ganteya nantara biduvaagiruttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-09",
+      "native": "ರವಿ",
+      "roman": "ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-10",
+      "native": "ನಾನು ರವಿ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ",
+      "roman": "naanu ravi maatanaaduttiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-11",
+      "native": "ಪ್ರಿಯಾ",
+      "roman": "priyaa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-05-12",
+      "native": "ನಾನು ಪ್ರಿಯಾ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ",
+      "roman": "naanu priyaa maatanaaduttiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-05-04",
+      "wrong": [
+        "kn-a1-05-03",
+        "kn-a1-05-05",
+        "kn-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-05-06",
+      "wrong": [
+        "kn-a1-05-01",
+        "kn-a1-05-07",
+        "kn-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-05-05",
+      "extra": [
+        "ಪ್ರಿಯಾ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-05-08",
+      "extra": [
+        "ನಾನು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-05-02",
+      "swaps": [
+        {
+          "cue": "kn-a1-05-09",
+          "answer": "kn-a1-05-10"
+        },
+        {
+          "cue": "kn-a1-05-11",
+          "answer": "kn-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-05-01",
+          "replies": [
+            {
+              "line": "kn-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-05-03",
+          "replies": [
+            {
+              "line": "kn-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-05-07",
+          "replies": [
+            {
+              "line": "kn-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "kn-a1-01-01",
+        "kn-a1-02-01",
+        "kn-a1-03-01"
+      ]
+    }
+  ]
+}

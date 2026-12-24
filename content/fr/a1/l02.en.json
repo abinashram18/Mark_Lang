@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-02",
+  "title": "Yesterday",
+  "story": "Where were you yesterday? Your neighbour needs to know everything.",
+  "notes": {
+    "rp_goal": "Tell your neighbour what you did.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-02-01",
+      "pron": "zhuh swee za-LAY oh mar-SHAY YAIR",
+      "meaning": "I went to the market yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-02",
+      "pron": "kes kuh voo za-vay FAY YAIR?",
+      "meaning": "What did you do yesterday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-03",
+      "pron": "zhay ash-TAY day lay-GOOM",
+      "meaning": "I bought vegetables",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-04",
+      "pron": "zhay kwee-zee-NAY a la may-ZOHN",
+      "meaning": "I cooked at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-05",
+      "pron": "zhuh nuh swee pa za-LAY oh tra-VAI",
+      "meaning": "I did not go to work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-06",
+      "pron": "voo za-vay byan dor-MEE?",
+      "meaning": "Did you sleep well?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-07",
+      "pron": "wee, zhay tray byan dor-MEE",
+      "meaning": "Yes, I slept very well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-08",
+      "pron": "oo et voo za-LAY dee-MAHNSH?",
+      "meaning": "Where did you go on Sunday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-09",
+      "pron": "oh park",
+      "meaning": "To the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-10",
+      "pron": "zhuh swee za-LAY oh park YAIR",
+      "meaning": "I went to the park yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-11",
+      "pron": "oh bew-ROH",
+      "meaning": "To the office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-02-12",
+      "pron": "zhuh swee za-LAY oh bew-ROH YAIR",
+      "meaning": "I went to the office yesterday",
+      "status": "ai_draft"
+    }
+  ]
+}

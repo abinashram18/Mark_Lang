@@ -1,0 +1,290 @@
+{
+  "id": "kn-a2-03",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "kn-a2-03-01",
+      "native": "ನೀವು ಬುಕ್ ಮಾಡಿದ್ದೀರಾ?",
+      "roman": "neevu book maadiddeeraa?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "neevu buk maadiddeeraa?"
+      ]
+    },
+    {
+      "id": "kn-a2-03-02",
+      "native": "ನಾನು ಎರಡು ದಿನಕ್ಕೆ ಒಂದು ಕೋಣೆ ಬುಕ್ ಮಾಡಿದ್ದೇನೆ",
+      "roman": "naanu eradu dinakke ondu kone book maadiddene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu eradu dinakke ondu kone buk maadiddene"
+      ]
+    },
+    {
+      "id": "kn-a2-03-03",
+      "native": "ನನ್ನ ಹೆಸರಿನಲ್ಲಿ ಬುಕಿಂಗ್ ಇದೆ",
+      "roman": "nanna hesarinalli booking ide",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanna hesarinalli buking ide"
+      ]
+    },
+    {
+      "id": "kn-a2-03-04",
+      "native": "ಬೇರೆ ಏನಾದರೂ ಬೇಕಾ?",
+      "roman": "bere enaadaroo bekaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-05",
+      "native": "ಬಿಸಿ ನೀರು ಬರುತ್ತಿಲ್ಲ",
+      "roman": "bisi neeru baruttilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-06",
+      "native": "ಕೋಣೆ ಯಾವಾಗ ಖಾಲಿ ಮಾಡುತ್ತೀರಿ?",
+      "roman": "kone yaavaaga khaali maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-07",
+      "native": "ಸೋಮವಾರ ಬೆಳಗ್ಗೆ",
+      "roman": "somavaara belagge",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-08",
+      "native": "ಬೀಗದ ಕೈ ಕೊಡಿ",
+      "roman": "beegada kai kodi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-09",
+      "native": "ಮೂರು ದಿನ",
+      "roman": "mooru dina",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-10",
+      "native": "ನಾನು ಮೂರು ದಿನಕ್ಕೆ ಒಂದು ಕೋಣೆ ಬುಕ್ ಮಾಡಿದ್ದೇನೆ",
+      "roman": "naanu mooru dinakke ondu kone book maadiddene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu mooru dinakke ondu kone buk maadiddene"
+      ]
+    },
+    {
+      "id": "kn-a2-03-11",
+      "native": "ಒಂದು ವಾರ",
+      "roman": "ondu vaara",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-03-12",
+      "native": "ನಾನು ಒಂದು ವಾರಕ್ಕೆ ಒಂದು ಕೋಣೆ ಬುಕ್ ಮಾಡಿದ್ದೇನೆ",
+      "roman": "naanu ondu vaarakke ondu kone book maadiddene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu ondu vaarakke ondu kone buk maadiddene"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-03-04",
+      "wrong": [
+        "kn-a2-03-01",
+        "kn-a2-03-06",
+        "kn-a2-03-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-03-07",
+      "wrong": [
+        "kn-a2-03-03",
+        "kn-a2-03-05",
+        "kn-a2-03-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-03-02",
+      "extra": [
+        "ವಾರಕ್ಕೆ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-03-03",
+      "extra": [
+        "ನಾನು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-03-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-03-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-03-09",
+          "answer": "kn-a2-03-10"
+        },
+        {
+          "cue": "kn-a2-03-11",
+          "answer": "kn-a2-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-03-01",
+          "replies": [
+            {
+              "line": "kn-a2-03-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-03-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-03-04",
+          "replies": [
+            {
+              "line": "kn-a2-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-03-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-03-06",
+          "replies": [
+            {
+              "line": "kn-a2-03-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

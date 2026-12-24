@@ -1,0 +1,284 @@
+{
+  "id": "kn-a1-06",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "kn-a1-06-01",
+      "native": "ನೀವು ಏನು ತಿನ್ನುತ್ತೀರಿ?",
+      "roman": "neevu enu tinnutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-02",
+      "native": "ನನಗೆ ಅನ್ನ ಬೇಕು",
+      "roman": "nanage anna beku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-03",
+      "native": "ಮೆನು ತೋರಿಸಿ",
+      "roman": "menu torisi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-04",
+      "native": "ಕುಡಿಯಲು ಏನಾದರೂ ಬೇಕಾ?",
+      "roman": "kudiyalu enaadaroo bekaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-05",
+      "native": "ನೀರು ಸಾಕು",
+      "roman": "neeru saaku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-06",
+      "native": "ಊಟ ಹೇಗಿದೆ?",
+      "roman": "oota hegide?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-07",
+      "native": "ಊಟ ತುಂಬಾ ರುಚಿಯಾಗಿದೆ",
+      "roman": "oota tumbaa ruchiyaagide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-08",
+      "native": "ಬಿಲ್ ತನ್ನಿ",
+      "roman": "bill tanni",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bil tanni"
+      ]
+    },
+    {
+      "id": "kn-a1-06-09",
+      "native": "ಸೂಪ್",
+      "roman": "soup",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "soop"
+      ]
+    },
+    {
+      "id": "kn-a1-06-10",
+      "native": "ನನಗೆ ಸೂಪ್ ಬೇಕು",
+      "roman": "nanage soup beku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanage soop beku"
+      ]
+    },
+    {
+      "id": "kn-a1-06-11",
+      "native": "ರೊಟ್ಟಿ",
+      "roman": "rotti",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-12",
+      "native": "ನನಗೆ ರೊಟ್ಟಿ ಬೇಕು",
+      "roman": "nanage rotti beku",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-06-04",
+      "wrong": [
+        "kn-a1-06-01",
+        "kn-a1-06-06",
+        "kn-a1-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-06-07",
+      "wrong": [
+        "kn-a1-06-03",
+        "kn-a1-06-05",
+        "kn-a1-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-06-02",
+      "extra": [
+        "ರೊಟ್ಟಿ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-06-07",
+      "extra": [
+        "ನನಗೆ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-06-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-06-02",
+      "swaps": [
+        {
+          "cue": "kn-a1-06-09",
+          "answer": "kn-a1-06-10"
+        },
+        {
+          "cue": "kn-a1-06-11",
+          "answer": "kn-a1-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-06-01",
+          "replies": [
+            {
+              "line": "kn-a1-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-06-04",
+          "replies": [
+            {
+              "line": "kn-a1-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-06-06",
+          "replies": [
+            {
+              "line": "kn-a1-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

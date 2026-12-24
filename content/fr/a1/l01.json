@@ -1,0 +1,274 @@
+{
+  "id": "fr-a1-01",
+  "lang": "fr",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "fr-a1-01-01",
+      "native": "Je me lève à six heures",
+      "roman": "Je me lève à six heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-02",
+      "native": "Je vais au travail à neuf heures",
+      "roman": "Je vais au travail à neuf heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-03",
+      "native": "Je déjeune à une heure",
+      "roman": "Je déjeune à une heure",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-04",
+      "native": "Je rentre à la maison le soir",
+      "roman": "Je rentre à la maison le soir",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-05",
+      "native": "Je me couche à dix heures",
+      "roman": "Je me couche à dix heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-06",
+      "native": "À quelle heure vous levez-vous ?",
+      "roman": "À quelle heure vous levez-vous ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-07",
+      "native": "Que faites-vous le soir ?",
+      "roman": "Que faites-vous le soir ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-08",
+      "native": "Je regarde la télé",
+      "roman": "Je regarde la télé",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-09",
+      "native": "Sept",
+      "roman": "Sept",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-10",
+      "native": "Je me lève à sept heures",
+      "roman": "Je me lève à sept heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-11",
+      "native": "Cinq",
+      "roman": "Cinq",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-12",
+      "native": "Je me lève à cinq heures",
+      "roman": "Je me lève à cinq heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a1-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a1-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a1-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a1-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a1-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a1-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a1-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a1-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a1-01-02",
+      "wrong": [
+        "fr-a1-01-01",
+        "fr-a1-01-05",
+        "fr-a1-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a1-01-07",
+      "wrong": [
+        "fr-a1-01-06",
+        "fr-a1-01-04",
+        "fr-a1-01-03"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a1-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a1-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a1-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a1-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a1-01-04",
+      "extra": [
+        "me"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a1-01-05",
+      "extra": [
+        "lève"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a1-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a1-01-01",
+      "swaps": [
+        {
+          "cue": "fr-a1-01-09",
+          "answer": "fr-a1-01-10"
+        },
+        {
+          "cue": "fr-a1-01-11",
+          "answer": "fr-a1-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a1-01-06",
+          "replies": [
+            {
+              "line": "fr-a1-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-01-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-01-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a1-01-07",
+          "replies": [
+            {
+              "line": "fr-a1-01-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-01-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a0-01-11",
+          "replies": [
+            {
+              "line": "fr-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

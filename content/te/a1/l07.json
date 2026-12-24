@@ -1,0 +1,275 @@
+{
+  "id": "te-a1-07",
+  "lang": "te",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "te-a1-07-01",
+      "native": "ఈరోజు వాతావరణం ఎలా ఉంది?",
+      "roman": "eeroju vaataavaranam elaa undi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-02",
+      "native": "ఈరోజు చాలా వేడిగా ఉంది",
+      "roman": "eeroju chaalaa vedigaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-03",
+      "native": "వర్షం పడబోతోంది",
+      "roman": "varsham padabotondi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-04",
+      "native": "మీ దగ్గర గొడుగు ఉందా?",
+      "roman": "mee daggara godugu undaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-05",
+      "native": "లేదు, ఇంట్లో మర్చిపోయాను",
+      "roman": "ledu, intlo marchipoyaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-06",
+      "native": "మీకు వర్షం ఇష్టమా?",
+      "roman": "meeku varsham ishtamaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-07",
+      "native": "ఇష్టమే, కానీ తడవడం ఇష్టం లేదు",
+      "roman": "ishtame, kaanee tadavadam ishtam ledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-08",
+      "native": "లోపలికి వెళ్దాం",
+      "roman": "lopaliki veldaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-09",
+      "native": "చలి",
+      "roman": "chali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-10",
+      "native": "ఈరోజు చాలా చలిగా ఉంది",
+      "roman": "eeroju chaalaa chaligaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-11",
+      "native": "గాలి",
+      "roman": "gaali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-12",
+      "native": "ఈరోజు చాలా గాలిగా ఉంది",
+      "roman": "eeroju chaalaa gaaligaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-07-04",
+      "wrong": [
+        "te-a1-07-01",
+        "te-a1-07-06",
+        "te-a1-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-07-07",
+      "wrong": [
+        "te-a1-07-03",
+        "te-a1-07-05",
+        "te-a1-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-07-02",
+      "extra": [
+        "గాలిగా"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-07-07",
+      "extra": [
+        "ఈరోజు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-07-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-07-02",
+      "swaps": [
+        {
+          "cue": "te-a1-07-09",
+          "answer": "te-a1-07-10"
+        },
+        {
+          "cue": "te-a1-07-11",
+          "answer": "te-a1-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-07-01",
+          "replies": [
+            {
+              "line": "te-a1-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-07-04",
+          "replies": [
+            {
+              "line": "te-a1-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a1-07-06",
+          "replies": [
+            {
+              "line": "te-a1-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a1-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

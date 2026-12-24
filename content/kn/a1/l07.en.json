@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-07-01",
+      "pron": "i-VAT-tu ha-VAA-maa-na HEY-gi-de?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-02",
+      "pron": "i-VAT-tu TUM-baa SE-khe I-de",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-03",
+      "pron": "MA-le BA-ru-va HAA-gi-de",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-04",
+      "pron": "NIM-ma HAT-ti-ra KO-de I-de-yaa?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-05",
+      "pron": "IL-la, ma-ne-YAL-li MA-re-te",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-06",
+      "pron": "NI-ma-ge MA-le ISH-ta-ve?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-07",
+      "pron": "ISH-ta, AA-da-re NE-ne-yu-vu-du ISH-ta IL-la",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-08",
+      "pron": "O-la-ge HO-go-na",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-09",
+      "pron": "CHA-li",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-10",
+      "pron": "i-VAT-tu TUM-baa CHA-li I-de",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-11",
+      "pron": "GAA-li",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-12",
+      "pron": "i-VAT-tu TUM-baa GAA-li I-de",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

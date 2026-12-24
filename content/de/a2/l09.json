@@ -1,0 +1,290 @@
+{
+  "id": "de-a2-09",
+  "lang": "de",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "de-a2-09-01",
+      "native": "Was denken Sie über Handys?",
+      "roman": "Was denken Sie über Handys?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Was denken Sie ueber Handys?"
+      ]
+    },
+    {
+      "id": "de-a2-09-02",
+      "native": "Ich finde, sie sind sehr nützlich",
+      "roman": "Ich finde, sie sind sehr nützlich",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich finde, sie sind sehr nuetzlich"
+      ]
+    },
+    {
+      "id": "de-a2-09-03",
+      "native": "Meiner Meinung nach benutzen wir sie zu viel",
+      "roman": "Meiner Meinung nach benutzen wir sie zu viel",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-04",
+      "native": "Meinen Sie nicht, dass Kinder sie brauchen?",
+      "roman": "Meinen Sie nicht, dass Kinder sie brauchen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-05",
+      "native": "Einverstanden, aber nur kurz",
+      "roman": "Einverstanden, aber nur kurz",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-06",
+      "native": "Was sollten wir also tun?",
+      "roman": "Was sollten wir also tun?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-07",
+      "native": "Wir sollten mehr miteinander reden",
+      "roman": "Wir sollten mehr miteinander reden",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-08",
+      "native": "Das ist ein gutes Argument",
+      "roman": "Das ist ein gutes Argument",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-09",
+      "native": "Bücher",
+      "roman": "Bücher",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Buecher"
+      ]
+    },
+    {
+      "id": "de-a2-09-10",
+      "native": "Ich finde, Bücher sind sehr nützlich",
+      "roman": "Ich finde, Bücher sind sehr nützlich",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich finde, Buecher sind sehr nuetzlich"
+      ]
+    },
+    {
+      "id": "de-a2-09-11",
+      "native": "Computer",
+      "roman": "Computer",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-09-12",
+      "native": "Ich finde, Computer sind sehr nützlich",
+      "roman": "Ich finde, Computer sind sehr nützlich",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich finde, Computer sind sehr nuetzlich"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a2-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a2-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a2-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a2-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a2-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a2-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a2-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a2-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a2-09-04",
+      "wrong": [
+        "de-a2-09-01",
+        "de-a2-09-06",
+        "de-a2-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a2-09-07",
+      "wrong": [
+        "de-a2-09-03",
+        "de-a2-09-05",
+        "de-a2-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a2-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a2-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a2-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a2-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a2-09-02",
+      "extra": [
+        "Computer"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a2-09-07",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a2-09-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a2-09-02",
+      "swaps": [
+        {
+          "cue": "de-a2-09-09",
+          "answer": "de-a2-09-10"
+        },
+        {
+          "cue": "de-a2-09-11",
+          "answer": "de-a2-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a2-09-01",
+          "replies": [
+            {
+              "line": "de-a2-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a2-09-04",
+          "replies": [
+            {
+              "line": "de-a2-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a2-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a2-09-06",
+          "replies": [
+            {
+              "line": "de-a2-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a2-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "fr-a1-04",
+  "lang": "fr",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "fr-a1-04-01",
+      "native": "J'aime le riz",
+      "roman": "J'aime le riz",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-02",
+      "native": "Vous aimez cette ville ?",
+      "roman": "Vous aimez cette ville ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-03",
+      "native": "Oui, beaucoup",
+      "roman": "Oui, beaucoup",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-04",
+      "native": "J'aime parce que les gens sont gentils",
+      "roman": "J'aime parce que les gens sont gentils",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-05",
+      "native": "Je n'aime pas la circulation",
+      "roman": "Je n'aime pas la circulation",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-06",
+      "native": "Je trouve que c'est très bien",
+      "roman": "Je trouve que c'est très bien",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-07",
+      "native": "Qu'est-ce que vous aimez manger ?",
+      "roman": "Qu'est-ce que vous aimez manger ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-08",
+      "native": "Pourquoi ?",
+      "roman": "Pourquoi ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-09",
+      "native": "Le thé",
+      "roman": "Le thé",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-10",
+      "native": "J'aime le thé",
+      "roman": "J'aime le thé",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-11",
+      "native": "La musique",
+      "roman": "La musique",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-12",
+      "native": "J'aime la musique",
+      "roman": "J'aime la musique",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a1-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a1-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a1-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a1-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a1-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a1-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a1-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a1-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a1-04-05",
+      "wrong": [
+        "fr-a1-04-01",
+        "fr-a1-04-03",
+        "fr-a1-04-06"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a1-04-07",
+      "wrong": [
+        "fr-a1-04-02",
+        "fr-a1-04-04",
+        "fr-a1-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a1-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a1-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a1-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a1-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a1-04-03",
+      "extra": [
+        "J'aime"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a1-04-04",
+      "extra": [
+        "la"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a1-04-01",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a1-04-01",
+      "swaps": [
+        {
+          "cue": "fr-a1-04-09",
+          "answer": "fr-a1-04-10"
+        },
+        {
+          "cue": "fr-a1-04-11",
+          "answer": "fr-a1-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a1-04-02",
+          "replies": [
+            {
+              "line": "fr-a1-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-05",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-10",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a1-04-08",
+          "replies": [
+            {
+              "line": "fr-a1-04-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a1-04-07",
+          "replies": [
+            {
+              "line": "fr-a1-04-01",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-10",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a1-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

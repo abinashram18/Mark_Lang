@@ -1,0 +1,88 @@
+{
+  "id": "de-a1-05",
+  "title": "On the phone",
+  "story": "The phone rings. The line is bad, and you have no idea who it is.",
+  "ending": "You can talk about yesterday, today and tomorrow! Riya is already planning something else...",
+  "notes": {
+    "rp_goal": "Answer the call and fix a time to talk.",
+    "not_asked": "That does not answer the question.",
+    "talk_day": "Speak for one minute about your day, yesterday and tomorrow.",
+    "c_day": "I talked about my day",
+    "c_past": "I said what happened yesterday",
+    "c_future": "I said my plan for tomorrow"
+  },
+  "lines": [
+    {
+      "id": "de-a1-05-01",
+      "pron": "HA-lo, vair shprikht da?",
+      "meaning": "Hello, who is speaking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-02",
+      "pron": "heer shprikht A-nu",
+      "meaning": "This is Anu speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-03",
+      "pron": "KUEN-nen zee mikh HUE-ren?",
+      "meaning": "Can you hear me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-04",
+      "pron": "ikh HUE-reh zee nikht goot",
+      "meaning": "I cannot hear you clearly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-05",
+      "pron": "ikh bin yetst beh-SHEF-tikht",
+      "meaning": "I am busy now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-06",
+      "pron": "BIT-teh ROO-fen zee SHPAY-ter an",
+      "meaning": "Please call me later",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-07",
+      "pron": "van HAH-ben zee tsyte?",
+      "meaning": "When are you free?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-08",
+      "pron": "nahkh zex oor HAH-beh ikh tsyte",
+      "meaning": "I am free after six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-09",
+      "pron": "RA-vi",
+      "meaning": "Ravi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-10",
+      "pron": "heer shprikht RA-vi",
+      "meaning": "This is Ravi speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-11",
+      "pron": "PRI-ya",
+      "meaning": "Priya",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-05-12",
+      "pron": "heer shprikht PRI-ya",
+      "meaning": "This is Priya speaking",
+      "status": "ai_draft"
+    }
+  ]
+}

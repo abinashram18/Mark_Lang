@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-02",
+  "title": "Booking a ticket",
+  "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "notes": {
+    "rp_goal": "Buy a train ticket.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-02-01",
+      "pron": "vee kan ikh EE-nen HEL-fen?",
+      "meaning": "How can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-02",
+      "pron": "ikh MUEKH-teh EYE-neh FAR-kar-teh fuer MOR-gen",
+      "meaning": "I want a ticket for tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-03",
+      "pron": "ikh MUEKH-teh mit daym tsook FAH-ren",
+      "meaning": "I want to go by train",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-04",
+      "pron": "am MOR-gen OH-der am AH-bent?",
+      "meaning": "Morning or night?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-05",
+      "pron": "dayn tsook am MOR-gen, BIT-teh",
+      "meaning": "The morning train, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-06",
+      "pron": "VEL-khen plats MUEKH-ten zee?",
+      "meaning": "Which seat would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-07",
+      "pron": "EYE-nen FENS-ter-plats, BIT-teh",
+      "meaning": "A window seat, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-08",
+      "pron": "van fairt dair tsook ap?",
+      "meaning": "What time does the train leave?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-09",
+      "pron": "HOY-teh",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-10",
+      "pron": "ikh MUEKH-teh EYE-neh FAR-kar-teh fuer HOY-teh",
+      "meaning": "I want a ticket for today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-11",
+      "pron": "ZON-tahk",
+      "meaning": "Sunday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-02-12",
+      "pron": "ikh MUEKH-teh EYE-neh FAR-kar-teh fuer ZON-tahk",
+      "meaning": "I want a ticket for Sunday",
+      "status": "ai_draft"
+    }
+  ]
+}

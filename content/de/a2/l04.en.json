@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-04",
+  "title": "Asking for help",
+  "story": "You step off and then you see it: your bag has left with the bus.",
+  "notes": {
+    "rp_goal": "Say what happened and ask for help.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-04-01",
+      "pron": "vas ist pas-SEERT?",
+      "meaning": "What happened?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-02",
+      "pron": "ikh HAH-beh MY-neh TA-sheh fer-LOH-ren",
+      "meaning": "I have lost my bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-03",
+      "pron": "BIT-teh HEL-fen zee meer",
+      "meaning": "Please help me",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-04",
+      "pron": "vo HAH-ben zee zee tsoo-LETST geh-ZAY-en?",
+      "meaning": "Where did you see it last?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-05",
+      "pron": "ikh HAH-beh zee im boos fer-GES-sen",
+      "meaning": "I left it on the bus",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-06",
+      "pron": "vas var da-RIN?",
+      "meaning": "What was in it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-07",
+      "pron": "mine gelt unt mine HEN-di VAH-ren da-RIN",
+      "meaning": "My money and my phone were in it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-08",
+      "pron": "DANG-keh fuer EE-reh HIL-feh",
+      "meaning": "Thank you for your help",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-09",
+      "pron": "mine HEN-di",
+      "meaning": "My phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-10",
+      "pron": "ikh HAH-beh mine HEN-di fer-LOH-ren",
+      "meaning": "I have lost my phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-11",
+      "pron": "mine SHLUES-sel",
+      "meaning": "My key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-12",
+      "pron": "ikh HAH-beh MY-nen SHLUES-sel fer-LOH-ren",
+      "meaning": "I have lost my key",
+      "status": "ai_draft"
+    }
+  ]
+}

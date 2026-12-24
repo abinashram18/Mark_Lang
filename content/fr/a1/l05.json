@@ -1,0 +1,296 @@
+{
+  "id": "fr-a1-05",
+  "lang": "fr",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "fr-a1-05-01",
+      "native": "Allô, qui est à l'appareil ?",
+      "roman": "Allô, qui est à l'appareil ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-02",
+      "native": "C'est Anu à l'appareil",
+      "roman": "C'est Anu à l'appareil",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-03",
+      "native": "Vous m'entendez ?",
+      "roman": "Vous m'entendez ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-04",
+      "native": "Je ne vous entends pas bien",
+      "roman": "Je ne vous entends pas bien",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-05",
+      "native": "Je suis occupé maintenant",
+      "roman": "Je suis occupé maintenant",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-06",
+      "native": "Rappelez plus tard, s'il vous plaît",
+      "roman": "Rappelez plus tard, s'il vous plaît",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-07",
+      "native": "Quand êtes-vous libre ?",
+      "roman": "Quand êtes-vous libre ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-08",
+      "native": "Je suis libre après six heures",
+      "roman": "Je suis libre après six heures",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-09",
+      "native": "Ravi",
+      "roman": "Ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-10",
+      "native": "C'est Ravi à l'appareil",
+      "roman": "C'est Ravi à l'appareil",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-11",
+      "native": "Priya",
+      "roman": "Priya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-12",
+      "native": "C'est Priya à l'appareil",
+      "roman": "C'est Priya à l'appareil",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a1-05-04",
+      "wrong": [
+        "fr-a1-05-03",
+        "fr-a1-05-05",
+        "fr-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a1-05-06",
+      "wrong": [
+        "fr-a1-05-01",
+        "fr-a1-05-07",
+        "fr-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a1-05-05",
+      "extra": [
+        "C'est"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a1-05-08",
+      "extra": [
+        "C'est"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a1-05-02",
+      "swaps": [
+        {
+          "cue": "fr-a1-05-09",
+          "answer": "fr-a1-05-10"
+        },
+        {
+          "cue": "fr-a1-05-11",
+          "answer": "fr-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a1-05-01",
+          "replies": [
+            {
+              "line": "fr-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a1-05-03",
+          "replies": [
+            {
+              "line": "fr-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a1-05-07",
+          "replies": [
+            {
+              "line": "fr-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "fr-a1-01-01",
+        "fr-a1-02-01",
+        "fr-a1-03-01"
+      ]
+    }
+  ]
+}

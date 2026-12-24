@@ -1,0 +1,275 @@
+{
+  "id": "kn-a1-07",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "kn-a1-07-01",
+      "native": "ಇವತ್ತು ಹವಾಮಾನ ಹೇಗಿದೆ?",
+      "roman": "ivattu havaamaana hegide?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-02",
+      "native": "ಇವತ್ತು ತುಂಬಾ ಸೆಖೆ ಇದೆ",
+      "roman": "ivattu tumbaa sekhe ide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-03",
+      "native": "ಮಳೆ ಬರುವ ಹಾಗಿದೆ",
+      "roman": "male baruva haagide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-04",
+      "native": "ನಿಮ್ಮ ಹತ್ತಿರ ಕೊಡೆ ಇದೆಯಾ?",
+      "roman": "nimma hattira kode ideyaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-05",
+      "native": "ಇಲ್ಲ, ಮನೆಯಲ್ಲಿ ಮರೆತೆ",
+      "roman": "illa, maneyalli marete",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-06",
+      "native": "ನಿಮಗೆ ಮಳೆ ಇಷ್ಟವೇ?",
+      "roman": "nimage male ishtave?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-07",
+      "native": "ಇಷ್ಟ, ಆದರೆ ನೆನೆಯುವುದು ಇಷ್ಟ ಇಲ್ಲ",
+      "roman": "ishta, aadare neneyuvudu ishta illa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-08",
+      "native": "ಒಳಗೆ ಹೋಗೋಣ",
+      "roman": "olage hogona",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-09",
+      "native": "ಚಳಿ",
+      "roman": "chali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-10",
+      "native": "ಇವತ್ತು ತುಂಬಾ ಚಳಿ ಇದೆ",
+      "roman": "ivattu tumbaa chali ide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-11",
+      "native": "ಗಾಳಿ",
+      "roman": "gaali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-07-12",
+      "native": "ಇವತ್ತು ತುಂಬಾ ಗಾಳಿ ಇದೆ",
+      "roman": "ivattu tumbaa gaali ide",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-07-04",
+      "wrong": [
+        "kn-a1-07-01",
+        "kn-a1-07-06",
+        "kn-a1-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-07-07",
+      "wrong": [
+        "kn-a1-07-03",
+        "kn-a1-07-05",
+        "kn-a1-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-07-02",
+      "extra": [
+        "ಗಾಳಿ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-07-07",
+      "extra": [
+        "ಇವತ್ತು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-07-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-07-02",
+      "swaps": [
+        {
+          "cue": "kn-a1-07-09",
+          "answer": "kn-a1-07-10"
+        },
+        {
+          "cue": "kn-a1-07-11",
+          "answer": "kn-a1-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-07-01",
+          "replies": [
+            {
+              "line": "kn-a1-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-07-04",
+          "replies": [
+            {
+              "line": "kn-a1-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-07-06",
+          "replies": [
+            {
+              "line": "kn-a1-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

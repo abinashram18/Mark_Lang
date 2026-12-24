@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-08-01",
+      "pron": "vas MUEKH-ten zee NAYKH-stes yahr MAKH-en?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-02",
+      "pron": "ikh MUEKH-teh OW-toh FAH-ren LAIR-nen",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-03",
+      "pron": "ikh MUEKH-teh owkh gelt SHPAH-ren",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-04",
+      "pron": "va-ROOM ist EE-nen das VIKH-tikh?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-05",
+      "pron": "vile es meer by dair AR-byte hilft",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-06",
+      "pron": "vas MAKH-en zee, ven zee tsyte HAH-ben?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-07",
+      "pron": "ven ikh tsyte HAH-beh, RY-zeh ikh",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-08",
+      "pron": "ikh HOF-feh, eer trowm virt vahr",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-09",
+      "pron": "KOKH-en",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-10",
+      "pron": "ikh MUEKH-teh KOKH-en LAIR-nen",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-11",
+      "pron": "SHVIM-men",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-08-12",
+      "pron": "ikh MUEKH-teh SHVIM-men LAIR-nen",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

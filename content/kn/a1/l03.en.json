@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-03-01",
+      "pron": "NAA-nu NAA-le NAN-na SNEY-hi-ta-nan-nu BHEY-ti-yaa-gut-tey-ne",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-02",
+      "pron": "NAA-le NEE-vu EY-nu MAA-dut-tee-ri?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-03",
+      "pron": "NAA-nu NAA-le KE-la-sa MAA-dut-tey-ne",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-04",
+      "pron": "NEE-vu NAN-na JO-te ba-rut-TEE-raa?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-05",
+      "pron": "HAU-du, ba-rut-TEY-ne",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-06",
+      "pron": "KSHA-mi-si, NA-na-ge BA-ra-lu AA-gu-vu-dil-la",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-07",
+      "pron": "ESH-tu GAN-te-ge BHEY-ti-yaa-go-na?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-08",
+      "pron": "AI-du GAN-te-ge BHEY-ti-yaa-go-na",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-09",
+      "pron": "NAN-na AM-ma",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-10",
+      "pron": "NAA-nu NAA-le NAN-na AM-ma-nan-nu BHEY-ti-yaa-gut-tey-ne",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-11",
+      "pron": "DAAK-tar",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-03-12",
+      "pron": "NAA-nu NAA-le DAAK-ta-ran-nu BHEY-ti-yaa-gut-tey-ne",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-07-01",
+      "pron": "MEE-ru EK-ka-da pe-ri-GAA-ru?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-02",
+      "pron": "CHIN-nap-pu-du NEY-nu O-ka PAL-le-lo un-DEY-vaa-di-ni",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-03",
+      "pron": "NEY-nu SKOO-lu-ku NA-di-chi vel-LEY-vaa-di-ni",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-04",
+      "pron": "MEE-ru EYM AA-dey-vaa-ru?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-05",
+      "pron": "MEY-mu RO-joo SAA-yan-tram BA-ya-ta AA-du-ku-ney-vaal-lam",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-06",
+      "pron": "IP-pu-du KOO-daa AK-ka-di-ki vel-TAA-raa?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-07",
+      "pron": "A-vu-nu, EY-daa-di-ki o-ka-SAA-ri",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-08",
+      "pron": "AA RO-ju-lu gur-tos-TAA-yi",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-09",
+      "pron": "O-ka CHIN-na OO-ru",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-10",
+      "pron": "CHIN-nap-pu-du NEY-nu O-ka CHIN-na OO-ri-lo un-DEY-vaa-di-ni",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-11",
+      "pron": "O-ka PED-da NA-ga-ram",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-12",
+      "pron": "CHIN-nap-pu-du NEY-nu O-ka PED-da na-ga-RAM-lo un-DEY-vaa-di-ni",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-03-01",
+      "pron": "ikh TREF-feh MOR-gen MY-nen froynt",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-02",
+      "pron": "vas MAKH-en zee MOR-gen?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-03",
+      "pron": "ikh AR-by-teh MOR-gen",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-04",
+      "pron": "KOM-men zee mit meer?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-05",
+      "pron": "yaa, ikh KOM-meh mit",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-06",
+      "pron": "ent-SHUL-di-gung, ikh kan nikht KOM-men",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-07",
+      "pron": "van VOL-len veer uns TREF-fen?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-08",
+      "pron": "TREF-fen veer uns um fuenf",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-09",
+      "pron": "MY-neh MUT-ter",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-10",
+      "pron": "ikh TREF-feh MOR-gen MY-neh MUT-ter",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-11",
+      "pron": "dayn artst",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-03-12",
+      "pron": "ikh TREF-feh MOR-gen dayn artst",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

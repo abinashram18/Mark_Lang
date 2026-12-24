@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-06-01",
+      "pron": "vas MUEKH-ten zee ES-sen?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-02",
+      "pron": "ikh MUEKH-teh rice, BIT-teh",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-03",
+      "pron": "dee SHPY-zeh-kar-teh, BIT-teh",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-04",
+      "pron": "ET-vas tsoo TRING-ken?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-05",
+      "pron": "noor VAS-ser, BIT-teh",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-06",
+      "pron": "vee shmekt das ES-sen?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-07",
+      "pron": "das ES-sen ist zair LEK-ker",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-08",
+      "pron": "dee REKH-nung, BIT-teh",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-09",
+      "pron": "ZOOP-peh",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-10",
+      "pron": "ikh MUEKH-teh ZOOP-peh, BIT-teh",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-11",
+      "pron": "broht",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-06-12",
+      "pron": "ikh MUEKH-teh broht, BIT-teh",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

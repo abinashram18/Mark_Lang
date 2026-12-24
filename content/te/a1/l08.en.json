@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-08",
+  "title": "At the doctor",
+  "story": "You feel hot all over. The doctor has many questions ready.",
+  "notes": {
+    "rp_goal": "Explain what is wrong.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-08-01",
+      "pron": "EY-mi-ti SA-ma-sya?",
+      "meaning": "What is the problem?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-02",
+      "pron": "NAA-ku jva-RAN-gaa UN-di",
+      "meaning": "I have a fever",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-03",
+      "pron": "NAA-ku ONT-lo BAA-gaa-ley-du",
+      "meaning": "I do not feel well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-04",
+      "pron": "EP-pa-ti-nun-di?",
+      "meaning": "Since when?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-05",
+      "pron": "NIN-na-ti-nun-di",
+      "meaning": "Since yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-06",
+      "pron": "EY-mai-naa MAN-du-lu VAA-du-tun-naa-raa?",
+      "meaning": "Are you taking any medicine?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-07",
+      "pron": "LEY-du, EY-mee TEE-su-ko-ley-du",
+      "meaning": "No, I have not taken anything",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-08",
+      "pron": "vi-SHRAAN-ti TEE-su-kon-di, NEEL-lu TAA-gan-di",
+      "meaning": "Please rest and drink water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-09",
+      "pron": "ta-la-NOP-pi",
+      "meaning": "A headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-10",
+      "pron": "NAA-ku ta-la-NOP-pi-gaa UN-di",
+      "meaning": "I have a headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-11",
+      "pron": "DAG-gu",
+      "meaning": "A cough",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-12",
+      "pron": "NAA-ku DAG-gu-gaa UN-di",
+      "meaning": "I have a cough",
+      "status": "ai_draft"
+    }
+  ]
+}

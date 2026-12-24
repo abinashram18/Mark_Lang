@@ -1,0 +1,302 @@
+{
+  "id": "te-a1-05",
+  "lang": "te",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "te-a1-05-01",
+      "native": "హలో, ఎవరు మాట్లాడుతున్నారు?",
+      "roman": "halo, evaru maatlaadutunnaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-02",
+      "native": "నేను అనుని మాట్లాడుతున్నాను",
+      "roman": "nenu anuni maatlaadutunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-03",
+      "native": "నా మాట వినిపిస్తోందా?",
+      "roman": "naa maata vinipistondaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-04",
+      "native": "సరిగ్గా వినిపించడం లేదు",
+      "roman": "sariggaa vinipinchadam ledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-05",
+      "native": "నేను ఇప్పుడు బిజీగా ఉన్నాను",
+      "roman": "nenu ippudu busy-gaa unnaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu ippudu bijeegaa unnaanu"
+      ]
+    },
+    {
+      "id": "te-a1-05-06",
+      "native": "తర్వాత ఫోన్ చేయండి",
+      "roman": "tarvaata phone cheyandi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "tarvaata fon cheyandi"
+      ]
+    },
+    {
+      "id": "te-a1-05-07",
+      "native": "మీరు ఎప్పుడు ఖాళీగా ఉంటారు?",
+      "roman": "meeru eppudu khaaleegaa untaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-08",
+      "native": "ఆరు గంటల తర్వాత ఖాళీగా ఉంటాను",
+      "roman": "aaru gantala tarvaata khaaleegaa untaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-09",
+      "native": "రవి",
+      "roman": "ravi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-10",
+      "native": "నేను రవిని మాట్లాడుతున్నాను",
+      "roman": "nenu ravini maatlaadutunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-11",
+      "native": "ప్రియ",
+      "roman": "priya",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-12",
+      "native": "నేను ప్రియని మాట్లాడుతున్నాను",
+      "roman": "nenu priyani maatlaadutunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-05-04",
+      "wrong": [
+        "te-a1-05-03",
+        "te-a1-05-05",
+        "te-a1-05-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-05-06",
+      "wrong": [
+        "te-a1-05-01",
+        "te-a1-05-07",
+        "te-a1-05-02"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-05-05",
+      "extra": [
+        "ప్రియని"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-05-08",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-05-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-05-02",
+      "swaps": [
+        {
+          "cue": "te-a1-05-09",
+          "answer": "te-a1-05-10"
+        },
+        {
+          "cue": "te-a1-05-11",
+          "answer": "te-a1-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-05-01",
+          "replies": [
+            {
+              "line": "te-a1-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-05-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-05-03",
+          "replies": [
+            {
+              "line": "te-a1-05-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a0-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-05-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a1-05-07",
+          "replies": [
+            {
+              "line": "te-a1-05-08",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a1-05-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_day",
+      "seconds": 60,
+      "checklist": [
+        "c_day",
+        "c_past",
+        "c_future"
+      ],
+      "models": [
+        "te-a1-01-01",
+        "te-a1-02-01",
+        "te-a1-03-01"
+      ]
+    }
+  ]
+}

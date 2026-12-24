@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-02",
+  "title": "Yesterday",
+  "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "notes": {
+    "rp_goal": "Tell the aunty what you did.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-02-01",
+      "pron": "NAA-nu NIN-ne MAA-ru-kat-te-ge ho-GID-de",
+      "meaning": "I went to the market yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-02",
+      "pron": "NIN-ne NEE-vu EY-nu MAA-di-di-ri?",
+      "meaning": "What did you do yesterday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-03",
+      "pron": "NAA-nu ta-ra-KAA-ri KON-de",
+      "meaning": "I bought vegetables",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-04",
+      "pron": "NAA-nu ma-ne-YAL-li A-du-ge MAA-di-de",
+      "meaning": "I cooked at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-05",
+      "pron": "NAA-nu ke-la-SAK-ke ho-ga-LIL-la",
+      "meaning": "I did not go to work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-06",
+      "pron": "NEE-vu chen-NAA-gi NID-de MAA-di-di-raa?",
+      "meaning": "Did you sleep well?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-07",
+      "pron": "HAU-du, TUM-baa chen-NAA-gi NID-de MAA-di-de",
+      "meaning": "Yes, I slept very well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-08",
+      "pron": "BHAA-nu-vaa-ra NEE-vu EL-li-ge ho-GID-di-ri?",
+      "meaning": "Where did you go on Sunday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-09",
+      "pron": "PAARK-ge",
+      "meaning": "To the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-10",
+      "pron": "NAA-nu NIN-ne PAARK-ge ho-GID-de",
+      "meaning": "I went to the park yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-11",
+      "pron": "AA-fee-si-ge",
+      "meaning": "To the office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-02-12",
+      "pron": "NAA-nu NIN-ne AA-fee-si-ge ho-GID-de",
+      "meaning": "I went to the office yesterday",
+      "status": "ai_draft"
+    }
+  ]
+}

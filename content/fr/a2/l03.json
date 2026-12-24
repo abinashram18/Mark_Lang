@@ -1,0 +1,275 @@
+{
+  "id": "fr-a2-03",
+  "lang": "fr",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "fr-a2-03-01",
+      "native": "Vous avez une réservation ?",
+      "roman": "Vous avez une réservation ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-02",
+      "native": "J'ai réservé une chambre pour deux jours",
+      "roman": "J'ai réservé une chambre pour deux jours",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-03",
+      "native": "La réservation est à mon nom",
+      "roman": "La réservation est à mon nom",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-04",
+      "native": "Il vous faut autre chose ?",
+      "roman": "Il vous faut autre chose ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-05",
+      "native": "Il n'y a pas d'eau chaude",
+      "roman": "Il n'y a pas d'eau chaude",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-06",
+      "native": "Quand partez-vous ?",
+      "roman": "Quand partez-vous ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-07",
+      "native": "Lundi matin",
+      "roman": "Lundi matin",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-08",
+      "native": "La clé, s'il vous plaît",
+      "roman": "La clé, s'il vous plaît",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-09",
+      "native": "Trois jours",
+      "roman": "Trois jours",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-10",
+      "native": "J'ai réservé une chambre pour trois jours",
+      "roman": "J'ai réservé une chambre pour trois jours",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-11",
+      "native": "Une semaine",
+      "roman": "Une semaine",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-12",
+      "native": "J'ai réservé une chambre pour une semaine",
+      "roman": "J'ai réservé une chambre pour une semaine",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a2-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a2-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a2-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a2-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a2-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a2-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a2-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a2-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a2-03-04",
+      "wrong": [
+        "fr-a2-03-01",
+        "fr-a2-03-06",
+        "fr-a2-03-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a2-03-07",
+      "wrong": [
+        "fr-a2-03-03",
+        "fr-a2-03-05",
+        "fr-a2-03-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a2-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a2-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a2-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a2-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a2-03-02",
+      "extra": [
+        "semaine"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a2-03-03",
+      "extra": [
+        "J'ai"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a2-03-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a2-03-02",
+      "swaps": [
+        {
+          "cue": "fr-a2-03-09",
+          "answer": "fr-a2-03-10"
+        },
+        {
+          "cue": "fr-a2-03-11",
+          "answer": "fr-a2-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a2-03-01",
+          "replies": [
+            {
+              "line": "fr-a2-03-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-03-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a2-03-04",
+          "replies": [
+            {
+              "line": "fr-a2-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-03-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a2-03-06",
+          "replies": [
+            {
+              "line": "fr-a2-03-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a2-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-04-01",
+      "pron": "zhem luh REE",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-02",
+      "pron": "voo zay-may set VEEL?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-03",
+      "pron": "wee, boh-KOO",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-04",
+      "pron": "zhem pars kuh lay zhahn sohn zhahn-TEE",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-05",
+      "pron": "zhuh nem pa la seer-koo-la-SYOHN",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-06",
+      "pron": "zhuh troov kuh say tray BYAN",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-07",
+      "pron": "kes kuh voo zay-may mahn-ZHAY?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-08",
+      "pron": "poor-KWA?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-09",
+      "pron": "luh TAY",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-10",
+      "pron": "zhem luh TAY",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-11",
+      "pron": "la mew-ZEEK",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-04-12",
+      "pron": "zhem la mew-ZEEK",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

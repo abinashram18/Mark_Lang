@@ -1,0 +1,275 @@
+{
+  "id": "de-a1-08",
+  "lang": "de",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "de-a1-08-01",
+      "native": "Was fehlt Ihnen?",
+      "roman": "Was fehlt Ihnen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-02",
+      "native": "Ich habe Fieber",
+      "roman": "Ich habe Fieber",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-03",
+      "native": "Mir ist nicht gut",
+      "roman": "Mir ist nicht gut",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-04",
+      "native": "Seit wann?",
+      "roman": "Seit wann?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-05",
+      "native": "Seit gestern",
+      "roman": "Seit gestern",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-06",
+      "native": "Nehmen Sie Medikamente?",
+      "roman": "Nehmen Sie Medikamente?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-07",
+      "native": "Nein, ich habe nichts genommen",
+      "roman": "Nein, ich habe nichts genommen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-08",
+      "native": "Ruhen Sie sich aus und trinken Sie Wasser",
+      "roman": "Ruhen Sie sich aus und trinken Sie Wasser",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-09",
+      "native": "Kopfschmerzen",
+      "roman": "Kopfschmerzen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-10",
+      "native": "Ich habe Kopfschmerzen",
+      "roman": "Ich habe Kopfschmerzen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-11",
+      "native": "Husten",
+      "roman": "Husten",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-08-12",
+      "native": "Ich habe Husten",
+      "roman": "Ich habe Husten",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a1-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a1-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a1-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a1-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a1-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a1-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a1-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a1-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a1-08-04",
+      "wrong": [
+        "de-a1-08-01",
+        "de-a1-08-06",
+        "de-a1-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a1-08-07",
+      "wrong": [
+        "de-a1-08-03",
+        "de-a1-08-05",
+        "de-a1-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a1-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a1-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a1-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a1-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a1-08-03",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a1-08-07",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a1-08-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a1-08-02",
+      "swaps": [
+        {
+          "cue": "de-a1-08-09",
+          "answer": "de-a1-08-10"
+        },
+        {
+          "cue": "de-a1-08-11",
+          "answer": "de-a1-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a1-08-01",
+          "replies": [
+            {
+              "line": "de-a1-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a1-08-04",
+          "replies": [
+            {
+              "line": "de-a1-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a1-08-06",
+          "replies": [
+            {
+              "line": "de-a1-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a1-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

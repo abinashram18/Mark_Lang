@@ -1,0 +1,283 @@
+{
+  "id": "de-a1-02",
+  "lang": "de",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "de-a1-02-01",
+      "native": "Ich bin gestern auf den Markt gegangen",
+      "roman": "Ich bin gestern auf den Markt gegangen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-02",
+      "native": "Was haben Sie gestern gemacht?",
+      "roman": "Was haben Sie gestern gemacht?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-03",
+      "native": "Ich habe Gemüse gekauft",
+      "roman": "Ich habe Gemüse gekauft",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich habe Gemuese gekauft"
+      ]
+    },
+    {
+      "id": "de-a1-02-04",
+      "native": "Ich habe zu Hause gekocht",
+      "roman": "Ich habe zu Hause gekocht",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-05",
+      "native": "Ich bin nicht zur Arbeit gegangen",
+      "roman": "Ich bin nicht zur Arbeit gegangen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-06",
+      "native": "Haben Sie gut geschlafen?",
+      "roman": "Haben Sie gut geschlafen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-07",
+      "native": "Ja, ich habe sehr gut geschlafen",
+      "roman": "Ja, ich habe sehr gut geschlafen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-08",
+      "native": "Wohin sind Sie am Sonntag gegangen?",
+      "roman": "Wohin sind Sie am Sonntag gegangen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-09",
+      "native": "In den Park",
+      "roman": "In den Park",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-10",
+      "native": "Ich bin gestern in den Park gegangen",
+      "roman": "Ich bin gestern in den Park gegangen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-11",
+      "native": "Ins Büro",
+      "roman": "Ins Büro",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ins Buero"
+      ]
+    },
+    {
+      "id": "de-a1-02-12",
+      "native": "Ich bin gestern ins Büro gegangen",
+      "roman": "Ich bin gestern ins Büro gegangen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich bin gestern ins Buero gegangen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a1-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a1-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a1-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a1-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a1-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a1-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a1-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a1-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a1-02-03",
+      "wrong": [
+        "de-a1-02-01",
+        "de-a1-02-04",
+        "de-a1-02-05"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a1-02-08",
+      "wrong": [
+        "de-a1-02-02",
+        "de-a1-02-06",
+        "de-a1-02-07"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a1-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a1-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a1-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a1-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a1-02-04",
+      "extra": [
+        "bin"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a1-02-07",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a1-02-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a1-02-01",
+      "swaps": [
+        {
+          "cue": "de-a1-02-09",
+          "answer": "de-a1-02-10"
+        },
+        {
+          "cue": "de-a1-02-11",
+          "answer": "de-a1-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a1-02-02",
+          "replies": [
+            {
+              "line": "de-a1-02-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-02-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a1-02-08",
+          "replies": [
+            {
+              "line": "de-a1-02-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-02-12",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-02-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-01-11",
+          "replies": [
+            {
+              "line": "de-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

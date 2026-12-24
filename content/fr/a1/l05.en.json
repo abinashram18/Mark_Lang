@@ -1,0 +1,88 @@
+{
+  "id": "fr-a1-05",
+  "title": "On the phone",
+  "story": "The phone rings. The line is bad, and you have no idea who it is.",
+  "ending": "You can talk about yesterday, today and tomorrow! Riya is already planning something else...",
+  "notes": {
+    "rp_goal": "Answer the call and fix a time to talk.",
+    "not_asked": "That does not answer the question.",
+    "talk_day": "Speak for one minute about your day, yesterday and tomorrow.",
+    "c_day": "I talked about my day",
+    "c_past": "I said what happened yesterday",
+    "c_future": "I said my plan for tomorrow"
+  },
+  "lines": [
+    {
+      "id": "fr-a1-05-01",
+      "pron": "a-LOH, kee ay a la-pa-RAY?",
+      "meaning": "Hello, who is speaking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-02",
+      "pron": "say a-NOO a la-pa-RAY",
+      "meaning": "This is Anu speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-03",
+      "pron": "voo mahn-tahn-DAY?",
+      "meaning": "Can you hear me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-04",
+      "pron": "zhuh nuh voo zahn-TAHN pa BYAN",
+      "meaning": "I cannot hear you clearly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-05",
+      "pron": "zhuh swee zo-koo-PAY mant-NAHN",
+      "meaning": "I am busy now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-06",
+      "pron": "ra-PLAY ploo TAR, seel voo PLAY",
+      "meaning": "Please call me later",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-07",
+      "pron": "kahn et voo LEE-bruh?",
+      "meaning": "When are you free?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-08",
+      "pron": "zhuh swee LEE-bruh a-PRAY see-ZUR",
+      "meaning": "I am free after six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-09",
+      "pron": "ra-VEE",
+      "meaning": "Ravi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-10",
+      "pron": "say ra-VEE a la-pa-RAY",
+      "meaning": "This is Ravi speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-11",
+      "pron": "pree-YA",
+      "meaning": "Priya",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-05-12",
+      "pron": "say pree-YA a la-pa-RAY",
+      "meaning": "This is Priya speaking",
+      "status": "ai_draft"
+    }
+  ]
+}

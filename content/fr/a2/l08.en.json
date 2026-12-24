@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-08-01",
+      "pron": "kuh voo-lay VOO FAIR la-NAY pro-SHEN?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-02",
+      "pron": "zhuh vuh za-PRAHN-druh a kohn-DWEER",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-03",
+      "pron": "zhuh vuh oh-SEE ay-ko-no-mee-ZAY",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-04",
+      "pron": "poor-KWA say tam-por-TAHN poor VOO?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-05",
+      "pron": "pars kuh sa may-duh-RA oh tra-VAI",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-06",
+      "pron": "kuh fuh-ray VOO see voo za-vay luh TAHN?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-07",
+      "pron": "see zhay luh TAHN, zhuh vwa-ya-zhuh-RAY",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-08",
+      "pron": "zhes-PAIR kuh votr REV suh ray-a-lee-zuh-RA",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-09",
+      "pron": "la kwee-ZEEN",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-10",
+      "pron": "zhuh vuh za-PRAHN-druh a kwee-zee-NAY",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-11",
+      "pron": "la na-ta-SYOHN",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-08-12",
+      "pron": "zhuh vuh za-PRAHN-druh a na-ZHAY",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

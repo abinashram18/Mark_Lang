@@ -1,0 +1,88 @@
+{
+  "id": "fr-a2-10",
+  "title": "A job interview",
+  "story": "You knock and walk in. Three faces look up. Breathe.",
+  "ending": "A month of lessons, done! Riya is clapping. Now keep speaking every day.",
+  "notes": {
+    "rp_goal": "Introduce yourself clearly and calmly.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute: who you are, one opinion and your plan.",
+    "c_one": "I introduced myself",
+    "c_two": "I gave an opinion with a reason",
+    "c_three": "I talked about my plan"
+  },
+  "lines": [
+    {
+      "id": "fr-a2-10-01",
+      "pron": "par-lay MWA duh VOO, seel voo PLAY",
+      "meaning": "Please tell me about yourself",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-02",
+      "pron": "zhay tra-vai-YAY trwa ZAHN dahn la VAHNT",
+      "meaning": "I have worked in sales for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-03",
+      "pron": "zhem rahn-kohn-TRAY day ZHAHN",
+      "meaning": "I enjoy meeting new people",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-04",
+      "pron": "kel ay votr pwan FOR?",
+      "meaning": "What is your strength?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-05",
+      "pron": "zhuh tra-VAI DOOR ay zha-PRAHN VEET",
+      "meaning": "I work hard and I learn quickly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-06",
+      "pron": "poor-KWA voo shwa-ZEER?",
+      "meaning": "Why should we choose you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-07",
+      "pron": "pars kuh zhuh puh byan FAIR suh tra-VAI",
+      "meaning": "Because I can do this work well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-08",
+      "pron": "mair-SEE poor votr TAHN",
+      "meaning": "Thank you for your time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-09",
+      "pron": "dahn lahn-sen-yuh-MAHN",
+      "meaning": "Teaching",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-10",
+      "pron": "zhay tra-vai-YAY trwa ZAHN dahn lahn-sen-yuh-MAHN",
+      "meaning": "I have worked in teaching for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-11",
+      "pron": "dahn zoon BAHNK",
+      "meaning": "Banking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-12",
+      "pron": "zhay tra-vai-YAY trwa ZAHN dahn zoon BAHNK",
+      "meaning": "I have worked in banking for three years",
+      "status": "ai_draft"
+    }
+  ]
+}

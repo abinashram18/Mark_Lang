@@ -1,0 +1,291 @@
+{
+  "id": "fr-a2-10",
+  "lang": "fr",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "fr-a2-10-01",
+      "native": "Parlez-moi de vous, s'il vous plaît",
+      "roman": "Parlez-moi de vous, s'il vous plaît",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-02",
+      "native": "J'ai travaillé trois ans dans la vente",
+      "roman": "J'ai travaillé trois ans dans la vente",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-03",
+      "native": "J'aime rencontrer des gens",
+      "roman": "J'aime rencontrer des gens",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-04",
+      "native": "Quel est votre point fort ?",
+      "roman": "Quel est votre point fort ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-05",
+      "native": "Je travaille dur et j'apprends vite",
+      "roman": "Je travaille dur et j'apprends vite",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-06",
+      "native": "Pourquoi vous choisir ?",
+      "roman": "Pourquoi vous choisir ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-07",
+      "native": "Parce que je peux bien faire ce travail",
+      "roman": "Parce que je peux bien faire ce travail",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-08",
+      "native": "Merci pour votre temps",
+      "roman": "Merci pour votre temps",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-09",
+      "native": "Dans l'enseignement",
+      "roman": "Dans l'enseignement",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-10",
+      "native": "J'ai travaillé trois ans dans l'enseignement",
+      "roman": "J'ai travaillé trois ans dans l'enseignement",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-11",
+      "native": "Dans une banque",
+      "roman": "Dans une banque",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-10-12",
+      "native": "J'ai travaillé trois ans dans une banque",
+      "roman": "J'ai travaillé trois ans dans une banque",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a2-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a2-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a2-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a2-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a2-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a2-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a2-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a2-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a2-10-04",
+      "wrong": [
+        "fr-a2-10-01",
+        "fr-a2-10-06",
+        "fr-a2-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a2-10-07",
+      "wrong": [
+        "fr-a2-10-03",
+        "fr-a2-10-05",
+        "fr-a2-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a2-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a2-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a2-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a2-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a2-10-02",
+      "extra": [
+        "une"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a2-10-05",
+      "extra": [
+        "J'ai"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a2-10-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a2-10-02",
+      "swaps": [
+        {
+          "cue": "fr-a2-10-09",
+          "answer": "fr-a2-10-10"
+        },
+        {
+          "cue": "fr-a2-10-11",
+          "answer": "fr-a2-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a2-10-01",
+          "replies": [
+            {
+              "line": "fr-a2-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a2-10-04",
+          "replies": [
+            {
+              "line": "fr-a2-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a2-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a2-10-06",
+          "replies": [
+            {
+              "line": "fr-a2-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a2-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "fr-a2-06-02",
+        "fr-a2-08-02",
+        "fr-a2-10-02"
+      ]
+    }
+  ]
+}

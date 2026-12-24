@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-06-01",
+      "pron": "kuh voo-lay VOO mahn-ZHAY?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-02",
+      "pron": "zhuh voo-DRAY dew REE, seel voo PLAY",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-03",
+      "pron": "la KART, seel voo PLAY",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-04",
+      "pron": "kel-kuh SHOHZ a BWAR?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-05",
+      "pron": "duh LOH sul-MAHN, seel voo PLAY",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-06",
+      "pron": "ko-MAHN troo-vay VOO luh ruh-PA?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-07",
+      "pron": "say vray-MAHN day-lee-SYUH",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-08",
+      "pron": "la-dee-SYOHN, seel voo PLAY",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-09",
+      "pron": "duh la SOOP",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-10",
+      "pron": "zhuh voo-DRAY duh la SOOP, seel voo PLAY",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-11",
+      "pron": "dew PAN",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-06-12",
+      "pron": "zhuh voo-DRAY dew PAN, seel voo PLAY",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

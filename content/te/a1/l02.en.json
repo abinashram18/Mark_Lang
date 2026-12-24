@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-02",
+  "title": "Yesterday",
+  "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "notes": {
+    "rp_goal": "Tell the aunty what you did.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-02-01",
+      "pron": "NEY-nu NIN-na MAAR-ket-ku vel-LAA-nu",
+      "meaning": "I went to the market yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-02",
+      "pron": "NIN-na MEE-ru EYM CHEY-shaa-ru?",
+      "meaning": "What did you do yesterday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-03",
+      "pron": "NEY-nu KOO-ra-gaa-ya-lu kon-NAA-nu",
+      "meaning": "I bought vegetables",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-04",
+      "pron": "NEY-nu INT-lo VAN-ta CHEY-shaa-nu",
+      "meaning": "I cooked at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-05",
+      "pron": "NEY-nu PA-ni-ki vel-la-LEY-du",
+      "meaning": "I did not go to work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-06",
+      "pron": "MEE-ru BAA-gaa ni-dra-po-YAA-raa?",
+      "meaning": "Did you sleep well?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-07",
+      "pron": "A-vu-nu, CHAA-laa BAA-gaa ni-dra-po-YAA-nu",
+      "meaning": "Yes, I slept very well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-08",
+      "pron": "AA-di-vaa-ram MEE-ru EK-ka-di-ki vel-LAA-ru?",
+      "meaning": "Where did you go on Sunday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-09",
+      "pron": "PAARK-ku",
+      "meaning": "To the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-10",
+      "pron": "NEY-nu NIN-na PAARK-ku vel-LAA-nu",
+      "meaning": "I went to the park yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-11",
+      "pron": "AA-fee-su-ku",
+      "meaning": "To the office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-12",
+      "pron": "NEY-nu NIN-na AA-fee-su-ku vel-LAA-nu",
+      "meaning": "I went to the office yesterday",
+      "status": "ai_draft"
+    }
+  ]
+}

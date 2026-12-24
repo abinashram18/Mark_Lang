@@ -1,0 +1,83 @@
+{
+  "id": "kn-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a2-08-01",
+      "pron": "MUN-di-na VAR-sha NEE-vu EY-nu MAA-da-bey-ken-did-dee-ri?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-02",
+      "pron": "NAA-nu KAA-ru O-di-sa-lu ka-li-ya-BEY-ku",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-03",
+      "pron": "ha-na-VAN-noo u-li-sa-BEY-ku",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-04",
+      "pron": "A-du NI-ma-ge YAA-ke MU-khya?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-05",
+      "pron": "YAA-ken-da-re A-du NAN-na ke-la-SAK-ke sa-HAA-ya-vaa-gut-ta-de",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-06",
+      "pron": "SA-ma-ya SIK-ka-re NEE-vu EY-nu MAA-dut-tee-ri?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-07",
+      "pron": "SA-ma-ya SIK-ka-re pra-VAA-sa MAA-dut-tey-ne",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-08",
+      "pron": "NIM-ma KA-na-su na-na-SAA-ga-li",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-09",
+      "pron": "A-du-ge",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-10",
+      "pron": "NAA-nu A-du-ge ka-li-ya-BEY-ku",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-11",
+      "pron": "EE-ju",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-12",
+      "pron": "NAA-nu EE-ju ka-li-ya-BEY-ku",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

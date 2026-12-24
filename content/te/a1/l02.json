@@ -1,0 +1,289 @@
+{
+  "id": "te-a1-02",
+  "lang": "te",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "te-a1-02-01",
+      "native": "నేను నిన్న మార్కెట్‌కు వెళ్ళాను",
+      "roman": "nenu ninna market-ku vellaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu ninna maarketku vellaanu"
+      ]
+    },
+    {
+      "id": "te-a1-02-02",
+      "native": "నిన్న మీరు ఏం చేశారు?",
+      "roman": "ninna meeru em cheshaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-03",
+      "native": "నేను కూరగాయలు కొన్నాను",
+      "roman": "nenu kooragaayalu konnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-04",
+      "native": "నేను ఇంట్లో వంట చేశాను",
+      "roman": "nenu intlo vanta cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-05",
+      "native": "నేను పనికి వెళ్ళలేదు",
+      "roman": "nenu paniki vellaledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-06",
+      "native": "మీరు బాగా నిద్రపోయారా?",
+      "roman": "meeru baagaa nidrapoyaaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-07",
+      "native": "అవును, చాలా బాగా నిద్రపోయాను",
+      "roman": "avunu, chaalaa baagaa nidrapoyaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-08",
+      "native": "ఆదివారం మీరు ఎక్కడికి వెళ్ళారు?",
+      "roman": "aadivaaram meeru ekkadiki vellaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-02-09",
+      "native": "పార్క్‌కు",
+      "roman": "park-ku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "paarkku"
+      ]
+    },
+    {
+      "id": "te-a1-02-10",
+      "native": "నేను నిన్న పార్క్‌కు వెళ్ళాను",
+      "roman": "nenu ninna park-ku vellaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu ninna paarkku vellaanu"
+      ]
+    },
+    {
+      "id": "te-a1-02-11",
+      "native": "ఆఫీసుకు",
+      "roman": "office-ku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aafeesuku"
+      ]
+    },
+    {
+      "id": "te-a1-02-12",
+      "native": "నేను నిన్న ఆఫీసుకు వెళ్ళాను",
+      "roman": "nenu ninna office-ku vellaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu ninna aafeesuku vellaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-02-03",
+      "wrong": [
+        "te-a1-02-01",
+        "te-a1-02-04",
+        "te-a1-02-05"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-02-08",
+      "wrong": [
+        "te-a1-02-02",
+        "te-a1-02-06",
+        "te-a1-02-07"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-02-04",
+      "extra": [
+        "నిన్న"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-02-07",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-02-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-02-01",
+      "swaps": [
+        {
+          "cue": "te-a1-02-09",
+          "answer": "te-a1-02-10"
+        },
+        {
+          "cue": "te-a1-02-11",
+          "answer": "te-a1-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-02-02",
+          "replies": [
+            {
+              "line": "te-a1-02-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-02-04",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-02-08",
+          "replies": [
+            {
+              "line": "te-a1-02-10",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-02-12",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-02-03",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a0-01-11",
+          "replies": [
+            {
+              "line": "te-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

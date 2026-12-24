@@ -1,0 +1,284 @@
+{
+  "id": "te-a2-02",
+  "lang": "te",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "te-a2-02-01",
+      "native": "మీకు ఏం సహాయం కావాలి?",
+      "roman": "meeku em sahaayam kaavaali?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-02",
+      "native": "నాకు రేపటికి ఒక టికెట్ కావాలి",
+      "roman": "naaku repatiki oka ticket kaavaali",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naaku repatiki oka tiket kaavaali"
+      ]
+    },
+    {
+      "id": "te-a2-02-03",
+      "native": "నేను రైలులో వెళ్ళాలనుకుంటున్నాను",
+      "roman": "nenu railulo vellaalanukuntunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-04",
+      "native": "ఉదయమా, రాత్రా?",
+      "roman": "udayamaa, raatraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-05",
+      "native": "ఉదయం రైలు ఇవ్వండి",
+      "roman": "udayam railu ivvandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-06",
+      "native": "మీకు ఏ సీటు కావాలి?",
+      "roman": "meeku e seetu kaavaali?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-07",
+      "native": "కిటికీ పక్క సీటు ఇవ్వండి",
+      "roman": "kitikee pakka seetu ivvandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-08",
+      "native": "రైలు ఎన్ని గంటలకు బయలుదేరుతుంది?",
+      "roman": "railu enni gantalaku bayaluderutundi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-09",
+      "native": "ఈరోజు",
+      "roman": "eeroju",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-10",
+      "native": "నాకు ఈరోజుకు ఒక టికెట్ కావాలి",
+      "roman": "naaku eerojuku oka ticket kaavaali",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naaku eerojuku oka tiket kaavaali"
+      ]
+    },
+    {
+      "id": "te-a2-02-11",
+      "native": "ఆదివారం",
+      "roman": "aadivaaram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-02-12",
+      "native": "నాకు ఆదివారానికి ఒక టికెట్ కావాలి",
+      "roman": "naaku aadivaaraaniki oka ticket kaavaali",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naaku aadivaaraaniki oka tiket kaavaali"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-02-04",
+      "wrong": [
+        "te-a2-02-01",
+        "te-a2-02-06",
+        "te-a2-02-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-02-07",
+      "wrong": [
+        "te-a2-02-03",
+        "te-a2-02-05",
+        "te-a2-02-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-02-02",
+      "extra": [
+        "ఆదివారానికి"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-02-07",
+      "extra": [
+        "నాకు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-02-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-02-02",
+      "swaps": [
+        {
+          "cue": "te-a2-02-09",
+          "answer": "te-a2-02-10"
+        },
+        {
+          "cue": "te-a2-02-11",
+          "answer": "te-a2-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-02-01",
+          "replies": [
+            {
+              "line": "te-a2-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-02-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-02-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-02-04",
+          "replies": [
+            {
+              "line": "te-a2-02-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-02-06",
+          "replies": [
+            {
+              "line": "te-a2-02-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-02-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

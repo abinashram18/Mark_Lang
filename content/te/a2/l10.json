@@ -1,0 +1,300 @@
+{
+  "id": "te-a2-10",
+  "lang": "te",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "te-a2-10-01",
+      "native": "మీ గురించి చెప్పండి",
+      "roman": "mee gurinchi cheppandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-02",
+      "native": "నేను మూడేళ్ళు సేల్స్‌లో పని చేశాను",
+      "roman": "nenu moodellu sales-lo pani cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu moodellu selslo pani cheshaanu"
+      ]
+    },
+    {
+      "id": "te-a2-10-03",
+      "native": "కొత్తవాళ్ళను కలవడం నాకు ఇష్టం",
+      "roman": "kottavaallanu kalavadam naaku ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-04",
+      "native": "మీ బలం ఏమిటి?",
+      "roman": "mee balam emiti?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-05",
+      "native": "నేను కష్టపడి పని చేస్తాను, త్వరగా నేర్చుకుంటాను",
+      "roman": "nenu kashtapadi pani chestaanu, tvaragaa nerchukuntaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-06",
+      "native": "మిమ్మల్ని ఎందుకు ఎంచుకోవాలి?",
+      "roman": "mimmalni enduku enchukovaali?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-07",
+      "native": "ఎందుకంటే ఈ పని నేను బాగా చేయగలను",
+      "roman": "endukante ee pani nenu baagaa cheyagalanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-08",
+      "native": "మీ సమయానికి ధన్యవాదాలు",
+      "roman": "mee samayaaniki dhanyavaadaalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-09",
+      "native": "బోధన",
+      "roman": "bodhana",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-10",
+      "native": "నేను మూడేళ్ళు బోధనలో పని చేశాను",
+      "roman": "nenu moodellu bodhanalo pani cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-10-11",
+      "native": "బ్యాంకు",
+      "roman": "bank",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "byaanku"
+      ]
+    },
+    {
+      "id": "te-a2-10-12",
+      "native": "నేను మూడేళ్ళు బ్యాంకులో పని చేశాను",
+      "roman": "nenu moodellu bank-lo pani cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu moodellu byaankulo pani cheshaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-10-04",
+      "wrong": [
+        "te-a2-10-01",
+        "te-a2-10-06",
+        "te-a2-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-10-07",
+      "wrong": [
+        "te-a2-10-03",
+        "te-a2-10-05",
+        "te-a2-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-10-05",
+      "extra": [
+        "మూడేళ్ళు"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-10-07",
+      "extra": [
+        "మూడేళ్ళు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-10-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-10-02",
+      "swaps": [
+        {
+          "cue": "te-a2-10-09",
+          "answer": "te-a2-10-10"
+        },
+        {
+          "cue": "te-a2-10-11",
+          "answer": "te-a2-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-10-01",
+          "replies": [
+            {
+              "line": "te-a2-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-10-04",
+          "replies": [
+            {
+              "line": "te-a2-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-10-06",
+          "replies": [
+            {
+              "line": "te-a2-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "te-a2-06-02",
+        "te-a2-08-02",
+        "te-a2-10-02"
+      ]
+    }
+  ]
+}

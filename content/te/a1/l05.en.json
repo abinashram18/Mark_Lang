@@ -1,0 +1,88 @@
+{
+  "id": "te-a1-05",
+  "title": "On the phone",
+  "story": "The phone rings. The line is bad, and you have no idea who it is.",
+  "ending": "You can talk about yesterday, today and tomorrow! Riya is already planning something else...",
+  "notes": {
+    "rp_goal": "Answer the call and fix a time to talk.",
+    "not_asked": "That does not answer the question.",
+    "talk_day": "Speak for one minute about your day, yesterday and tomorrow.",
+    "c_day": "I talked about my day",
+    "c_past": "I said what happened yesterday",
+    "c_future": "I said my plan for tomorrow"
+  },
+  "lines": [
+    {
+      "id": "te-a1-05-01",
+      "pron": "HA-lo, E-va-ru MAAT-laa-du-tun-naa-ru?",
+      "meaning": "Hello, who is speaking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-02",
+      "pron": "NEY-nu A-nu-ni MAAT-laa-du-tun-naa-nu",
+      "meaning": "This is Anu speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-03",
+      "pron": "NAA MAA-ta vi-ni-PIS-ton-daa?",
+      "meaning": "Can you hear me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-04",
+      "pron": "sa-RIG-gaa vi-ni-PIN-cha-dam LEY-du",
+      "meaning": "I cannot hear you clearly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-05",
+      "pron": "NEY-nu IP-pu-du bi-JEE-gaa un-NAA-nu",
+      "meaning": "I am busy now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-06",
+      "pron": "tar-VAA-ta FON CHEY-yan-di",
+      "meaning": "Please call me later",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-07",
+      "pron": "MEE-ru EP-pu-du KHAA-lee-gaa un-TAA-ru?",
+      "meaning": "When are you free?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-08",
+      "pron": "AA-ru GAN-ta-la tar-VAA-ta KHAA-lee-gaa un-TAA-nu",
+      "meaning": "I am free after six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-09",
+      "pron": "RA-vi",
+      "meaning": "Ravi",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-10",
+      "pron": "NEY-nu RA-vi-ni MAAT-laa-du-tun-naa-nu",
+      "meaning": "This is Ravi speaking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-11",
+      "pron": "PRI-ya",
+      "meaning": "Priya",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-05-12",
+      "pron": "NEY-nu PRI-ya-ni MAAT-laa-du-tun-naa-nu",
+      "meaning": "This is Priya speaking",
+      "status": "ai_draft"
+    }
+  ]
+}

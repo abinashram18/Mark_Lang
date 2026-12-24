@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-03-01",
+      "pron": "zhuh vay vwar mohn a-MEE duh-MAN",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-02",
+      "pron": "kes kuh voo fuh-RAY duh-MAN?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-03",
+      "pron": "zhuh vay tra-vai-YAY duh-MAN",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-04",
+      "pron": "voo vuh-NAY a-vek MWA?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-05",
+      "pron": "wee, zhuh vyan",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-06",
+      "pron": "day-zo-LAY, zhuh nuh puh pa vuh-NEER",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-07",
+      "pron": "ohn suh vwa a kel UR?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-08",
+      "pron": "ohn suh vwa a san-KUR",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-09",
+      "pron": "ma MAIR",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-10",
+      "pron": "zhuh vay vwar ma MAIR duh-MAN",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-11",
+      "pron": "luh mayd-SAN",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-03-12",
+      "pron": "zhuh vay vwar luh mayd-SAN duh-MAN",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

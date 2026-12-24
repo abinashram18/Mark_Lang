@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-09",
+  "title": "Buying clothes",
+  "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "notes": {
+    "rp_goal": "Choose a colour and a size, then buy.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-09-01",
+      "pron": "zhuh puh voo zay-DAY?",
+      "meaning": "Can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-02",
+      "pron": "zhuh voo-DRAY oon shuh-MEEZ",
+      "meaning": "I want a shirt",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-03",
+      "pron": "zhuh ruh-GARD sul-MAHN",
+      "meaning": "I am only looking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-04",
+      "pron": "kel koo-LUR voo-lay VOO?",
+      "meaning": "What colour do you want?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-05",
+      "pron": "voo la-vay ahn BLUH?",
+      "meaning": "Do you have it in blue?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-06",
+      "pron": "set TAI voo VA?",
+      "meaning": "Is this size all right?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-07",
+      "pron": "nohn, say troh GRAHN",
+      "meaning": "No, this is too big",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-08",
+      "pron": "zhuh prahn sel SEE",
+      "meaning": "I will take this one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-09",
+      "pron": "un SAK",
+      "meaning": "A bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-10",
+      "pron": "zhuh voo-DRAY un SAK",
+      "meaning": "I want a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-11",
+      "pron": "un bo-NAY",
+      "meaning": "A cap",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-09-12",
+      "pron": "zhuh voo-DRAY un bo-NAY",
+      "meaning": "I want a cap",
+      "status": "ai_draft"
+    }
+  ]
+}

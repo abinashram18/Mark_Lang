@@ -1,0 +1,88 @@
+{
+  "id": "kn-a2-05",
+  "title": "Free time",
+  "story": "Friday evening. Somebody is making weekend plans, and you are in them.",
+  "ending": "Ready to travel! Next: opinions, dreams and an interview...",
+  "notes": {
+    "rp_goal": "Share a hobby and make a plan.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about your work, a trip and your free time.",
+    "c_one": "I talked about my work",
+    "c_two": "I described a trip",
+    "c_three": "I talked about my free time"
+  },
+  "lines": [
+    {
+      "id": "kn-a2-05-01",
+      "pron": "BI-du-vi-na sa-ma-ya-DAL-li NEE-vu EY-nu MAA-dut-tee-ri?",
+      "meaning": "What do you do in your free time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-02",
+      "pron": "NA-na-ge O-du-vu-du ISH-ta",
+      "meaning": "I like to read",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-03",
+      "pron": "ke-la-VOM-me A-du-ge MAA-dut-tey-ne",
+      "meaning": "Sometimes I cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-04",
+      "pron": "NEE-vu YAA-vu-daa-da-roo AA-ta AA-dut-tee-raa?",
+      "meaning": "Do you play any sport?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-05",
+      "pron": "BHAA-nu-vaa-ra KRI-ket AA-dut-tey-ne",
+      "meaning": "I play cricket on Sundays",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-06",
+      "pron": "EE VAA-ra-da ko-ne-YAL-li SI-ni-maa NO-do-na-vaa?",
+      "meaning": "Shall we watch a film this weekend?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-07",
+      "pron": "OL-le-ya YO-cha-ne, NAA-nu TI-ket ta-rut-TEY-ne",
+      "meaning": "Good idea, I will get the tickets",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-08",
+      "pron": "sha-ni-VAA-ra SI-go-na",
+      "meaning": "See you on Saturday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-09",
+      "pron": "EE-ju",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-10",
+      "pron": "NA-na-ge EE-ju-vu-du ISH-ta",
+      "meaning": "I like to swim",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-11",
+      "pron": "pra-VAA-sa",
+      "meaning": "Travelling",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-12",
+      "pron": "NA-na-ge pra-VAA-sa MAA-du-vu-du ISH-ta",
+      "meaning": "I like to travel",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "kn-a2-10",
+  "title": "A job interview",
+  "story": "You knock and walk in. Three faces look up. Breathe.",
+  "ending": "A month of lessons, done! Riya is clapping. Now keep speaking every day.",
+  "notes": {
+    "rp_goal": "Introduce yourself clearly and calmly.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute: who you are, one opinion and your plan.",
+    "c_one": "I introduced myself",
+    "c_two": "I gave an opinion with a reason",
+    "c_three": "I talked about my plan"
+  },
+  "lines": [
+    {
+      "id": "kn-a2-10-01",
+      "pron": "NIM-ma BAG-ge HEY-li",
+      "meaning": "Please tell me about yourself",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-02",
+      "pron": "NAA-nu MOO-ru VAR-sha SEYLS-nal-li KE-la-sa MAA-did-dey-ne",
+      "meaning": "I have worked in sales for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-03",
+      "pron": "ho-sa-ba-RAN-nu BHEY-ti-yaa-gu-vu-du NA-na-ge ISH-ta",
+      "meaning": "I enjoy meeting new people",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-04",
+      "pron": "NIM-ma SHAK-ti EY-nu?",
+      "meaning": "What is your strength?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-05",
+      "pron": "NAA-nu KASH-ta-pat-tu KE-la-sa MAA-dut-tey-ne, BEY-ga ka-li-yut-TEY-ne",
+      "meaning": "I work hard and I learn quickly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-06",
+      "pron": "NIM-man-nu YAA-ke AAY-ke MAA-da-bey-ku?",
+      "meaning": "Why should we choose you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-07",
+      "pron": "YAA-ken-da-re EE ke-la-sa-VAN-nu NAA-nu chen-NAA-gi MAA-da-bal-le",
+      "meaning": "Because I can do this work well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-08",
+      "pron": "NIM-ma sa-ma-YAK-ke dha-nya-VAA-da-ga-lu",
+      "meaning": "Thank you for your time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-09",
+      "pron": "BO-dha-ne",
+      "meaning": "Teaching",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-10",
+      "pron": "NAA-nu MOO-ru VAR-sha bo-dha-ne-YAL-li KE-la-sa MAA-did-dey-ne",
+      "meaning": "I have worked in teaching for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-11",
+      "pron": "BYAANK",
+      "meaning": "Banking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-10-12",
+      "pron": "NAA-nu MOO-ru VAR-sha BYAAN-ki-nal-li KE-la-sa MAA-did-dey-ne",
+      "meaning": "I have worked in banking for three years",
+      "status": "ai_draft"
+    }
+  ]
+}

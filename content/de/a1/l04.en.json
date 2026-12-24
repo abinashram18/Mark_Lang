@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-04-01",
+      "pron": "ikh mahk rice",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-02",
+      "pron": "MUE-gen zee DEE-zeh shtat?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-03",
+      "pron": "yaa, zair gairn",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-04",
+      "pron": "ikh mahk zee, vile dee LOY-teh net zint",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-05",
+      "pron": "ikh mahk dayn fer-KAIR nikht",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-06",
+      "pron": "ikh FIN-deh das zair goot",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-07",
+      "pron": "VEL-khes ES-sen MUE-gen zee?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-08",
+      "pron": "va-ROOM?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-09",
+      "pron": "tay",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-10",
+      "pron": "ikh mahk tay",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-11",
+      "pron": "moo-ZEEK",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-04-12",
+      "pron": "ikh mahk moo-ZEEK",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

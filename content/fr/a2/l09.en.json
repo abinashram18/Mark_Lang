@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-09",
+  "title": "My opinion",
+  "story": "A debate starts at the dinner table: are phones good or bad?",
+  "notes": {
+    "rp_goal": "Give your opinion and reply to theirs.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-09-01",
+      "pron": "kuh pahn-say VOO day por-TABL?",
+      "meaning": "What do you think about phones?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-02",
+      "pron": "zhuh PAHNS keel sohn tray zoo-TEEL",
+      "meaning": "I think they are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-03",
+      "pron": "a mohn a-VEE, ohn lay zoo-tee-LEEZ TROH",
+      "meaning": "In my opinion, we use them too much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-04",
+      "pron": "lay zahn-FAHN nahn ohn pa buh-ZWAN?",
+      "meaning": "Do you not think children need them?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-05",
+      "pron": "da-KOR, may pa lohn-TAHN",
+      "meaning": "I agree, but only for a short time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-06",
+      "pron": "a-LOR, kuh foh-TEEL FAIR?",
+      "meaning": "So what should we do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-07",
+      "pron": "eel foh suh par-LAY da-vahn-TAZH",
+      "meaning": "We should talk to each other more",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-08",
+      "pron": "say tun bon ar-goo-MAHN",
+      "meaning": "That is a good point",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-09",
+      "pron": "lay LEE-vruh",
+      "meaning": "Books",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-10",
+      "pron": "zhuh PAHNS kuh lay LEE-vruh sohn tray zoo-TEEL",
+      "meaning": "I think books are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-11",
+      "pron": "lay zor-dee-na-TUR",
+      "meaning": "Computers",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-09-12",
+      "pron": "zhuh PAHNS kuh lay zor-dee-na-TUR sohn tray zoo-TEEL",
+      "meaning": "I think computers are very useful",
+      "status": "ai_draft"
+    }
+  ]
+}

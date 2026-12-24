@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-03-01",
+      "pron": "MEE-ru BUK CHEY-shaa-raa?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-02",
+      "pron": "NEY-nu REN-du RO-ju-la-ku O-ka GA-di BUK CHEY-shaa-nu",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-03",
+      "pron": "NAA PEY-ru MEE-da BU-king UN-di",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-04",
+      "pron": "IN-kaa EY-mai-naa KAA-vaa-laa?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-05",
+      "pron": "VEY-di NEEL-lu RAA-va-dam LEY-du",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-06",
+      "pron": "GA-di EP-pu-du KHAA-lee CHEYS-taa-ru?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-07",
+      "pron": "so-ma-VAA-ram U-da-yam",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-08",
+      "pron": "TAA-lam CHE-vi IV-van-di",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-09",
+      "pron": "MOO-du RO-ju-lu",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-10",
+      "pron": "NEY-nu MOO-du RO-ju-la-ku O-ka GA-di BUK CHEY-shaa-nu",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-11",
+      "pron": "O-ka VAA-ram",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-12",
+      "pron": "NEY-nu O-ka VAA-raa-ni-ki O-ka GA-di BUK CHEY-shaa-nu",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

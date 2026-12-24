@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-09",
+  "title": "Buying clothes",
+  "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "notes": {
+    "rp_goal": "Choose a colour and a size, then buy.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-09-01",
+      "pron": "NI-ma-ge EY-nu BEY-ku?",
+      "meaning": "Can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-02",
+      "pron": "NA-na-ge ON-du AN-gi BEY-ku",
+      "meaning": "I want a shirt",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-03",
+      "pron": "SUM-ma-ne no-dut-tid-DEY-ne",
+      "meaning": "I am only looking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-04",
+      "pron": "YAA-va BAN-na BEY-ku?",
+      "meaning": "What colour do you want?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-05",
+      "pron": "NEE-li BAN-na-dal-li I-de-yaa?",
+      "meaning": "Do you have it in blue?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-06",
+      "pron": "EE SAIJ sa-ri-YAA-gut-taa?",
+      "meaning": "Is this size all right?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-07",
+      "pron": "IL-la, I-du TUM-baa DOD-da-du",
+      "meaning": "No, this is too big",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-08",
+      "pron": "i-DAN-nu te-ge-du-kol-lut-TEY-ne",
+      "meaning": "I will take this one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-09",
+      "pron": "ON-du BYAAG",
+      "meaning": "A bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-10",
+      "pron": "NA-na-ge ON-du BYAAG BEY-ku",
+      "meaning": "I want a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-11",
+      "pron": "ON-du TO-pi",
+      "meaning": "A cap",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-12",
+      "pron": "NA-na-ge ON-du TO-pi BEY-ku",
+      "meaning": "I want a cap",
+      "status": "ai_draft"
+    }
+  ]
+}

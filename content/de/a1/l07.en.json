@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-07-01",
+      "pron": "vee ist das VET-ter HOY-teh?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-02",
+      "pron": "HOY-teh ist es zair hice",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-03",
+      "pron": "es virt balt RAYG-nen",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-04",
+      "pron": "HAH-ben zee EYE-nen RAY-gen-shirm?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-05",
+      "pron": "nine, ikh HAH-beh een tsoo HOW-zeh fer-GES-sen",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-06",
+      "pron": "MUE-gen zee dayn RAY-gen?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-07",
+      "pron": "yaa, AH-ber ikh VAIR-deh nikht gairn nas",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-08",
+      "pron": "GAY-en veer hi-NINE",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-09",
+      "pron": "kalt",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-10",
+      "pron": "HOY-teh ist es zair kalt",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-11",
+      "pron": "VIN-dikh",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-07-12",
+      "pron": "HOY-teh ist es zair VIN-dikh",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

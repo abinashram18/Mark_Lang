@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-01",
+  "title": "My day",
+  "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "notes": {
+    "rp_goal": "Tell Riya about your day.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-01-01",
+      "pron": "NAA-nu AA-ru GAN-te-ge EY-lut-tey-ne",
+      "meaning": "I wake up at six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-02",
+      "pron": "NAA-nu OM-bat-tu GAN-te-ge ke-la-SAK-ke ho-gut-TEY-ne",
+      "meaning": "I go to work at nine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-03",
+      "pron": "NAA-nu ON-du GAN-te-ge OO-ta MAA-dut-tey-ne",
+      "meaning": "I eat lunch at one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-04",
+      "pron": "NAA-nu SAN-je MA-ne-ge ba-rut-TEY-ne",
+      "meaning": "I come home in the evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-05",
+      "pron": "NAA-nu HAT-tu GAN-te-ge ma-la-gut-TEY-ne",
+      "meaning": "I go to sleep at ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-06",
+      "pron": "NEE-vu ESH-tu GAN-te-ge EY-lut-tee-ri?",
+      "meaning": "What time do you wake up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-07",
+      "pron": "SAN-je NEE-vu EY-nu MAA-dut-tee-ri?",
+      "meaning": "What do you do in the evening?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-08",
+      "pron": "NAA-nu TI-vi no-dut-TEY-ne",
+      "meaning": "I watch TV",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-09",
+      "pron": "EY-lu",
+      "meaning": "Seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-10",
+      "pron": "NAA-nu EY-lu GAN-te-ge EY-lut-tey-ne",
+      "meaning": "I wake up at seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-11",
+      "pron": "AI-du",
+      "meaning": "Five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-01-12",
+      "pron": "NAA-nu AI-du GAN-te-ge EY-lut-tey-ne",
+      "meaning": "I wake up at five",
+      "status": "ai_draft"
+    }
+  ]
+}

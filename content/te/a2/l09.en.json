@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-09",
+  "title": "My opinion",
+  "story": "A debate starts at the dinner table: are phones good or bad?",
+  "notes": {
+    "rp_goal": "Give your opinion and reply to theirs.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-09-01",
+      "pron": "FON-la gu-RIN-chi MEE-ru EY-ma-nu-kun-tun-naa-ru?",
+      "meaning": "What do you think about phones?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-02",
+      "pron": "A-vi CHAA-laa u-pa-yo-ga-pa-da-TAA-ya-ni a-nu-kun-tun-NAA-nu",
+      "meaning": "I think they are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-03",
+      "pron": "NAA a-bhi-PRAA-yam-lo, MA-nam VAA-ti-ni EK-ku-va-gaa VAA-du-tun-naam",
+      "meaning": "In my opinion, we use them too much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-04",
+      "pron": "PIL-la-la-ku A-vi A-va-sa-ram LEY-dan-taa-raa?",
+      "meaning": "Do you not think children need them?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-05",
+      "pron": "op-pu-kun-TAA-nu, KAA-nee kod-di-SEY-pu MAA-tra-me",
+      "meaning": "I agree, but only for a short time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-06",
+      "pron": "A-yi-te MA-nam EYM CHEY-yaa-li?",
+      "meaning": "So what should we do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-07",
+      "pron": "MA-nam O-ka-ri-to O-ka-ru EK-ku-va MAAT-laa-daa-li",
+      "meaning": "We should talk to each other more",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-08",
+      "pron": "MAN-chi MAA-ta",
+      "meaning": "That is a good point",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-09",
+      "pron": "pus-ta-KAA-lu",
+      "meaning": "Books",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-10",
+      "pron": "pus-ta-KAA-lu CHAA-laa u-pa-yo-ga-pa-da-TAA-ya-ni a-nu-kun-tun-NAA-nu",
+      "meaning": "I think books are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-11",
+      "pron": "kam-PYOO-tar-lu",
+      "meaning": "Computers",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-09-12",
+      "pron": "kam-PYOO-tar-lu CHAA-laa u-pa-yo-ga-pa-da-TAA-ya-ni a-nu-kun-tun-NAA-nu",
+      "meaning": "I think computers are very useful",
+      "status": "ai_draft"
+    }
+  ]
+}

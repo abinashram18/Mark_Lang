@@ -1,0 +1,284 @@
+{
+  "id": "de-a2-04",
+  "lang": "de",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "de-a2-04-01",
+      "native": "Was ist passiert?",
+      "roman": "Was ist passiert?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-02",
+      "native": "Ich habe meine Tasche verloren",
+      "roman": "Ich habe meine Tasche verloren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-03",
+      "native": "Bitte helfen Sie mir",
+      "roman": "Bitte helfen Sie mir",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-04",
+      "native": "Wo haben Sie sie zuletzt gesehen?",
+      "roman": "Wo haben Sie sie zuletzt gesehen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-05",
+      "native": "Ich habe sie im Bus vergessen",
+      "roman": "Ich habe sie im Bus vergessen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-06",
+      "native": "Was war darin?",
+      "roman": "Was war darin?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-07",
+      "native": "Mein Geld und mein Handy waren darin",
+      "roman": "Mein Geld und mein Handy waren darin",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-08",
+      "native": "Danke für Ihre Hilfe",
+      "roman": "Danke für Ihre Hilfe",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Danke fuer Ihre Hilfe"
+      ]
+    },
+    {
+      "id": "de-a2-04-09",
+      "native": "Mein Handy",
+      "roman": "Mein Handy",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-10",
+      "native": "Ich habe mein Handy verloren",
+      "roman": "Ich habe mein Handy verloren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-04-11",
+      "native": "Mein Schlüssel",
+      "roman": "Mein Schlüssel",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Mein Schluessel"
+      ]
+    },
+    {
+      "id": "de-a2-04-12",
+      "native": "Ich habe meinen Schlüssel verloren",
+      "roman": "Ich habe meinen Schlüssel verloren",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich habe meinen Schluessel verloren"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a2-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a2-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a2-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a2-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a2-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a2-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a2-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a2-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a2-04-04",
+      "wrong": [
+        "de-a2-04-01",
+        "de-a2-04-06",
+        "de-a2-04-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a2-04-07",
+      "wrong": [
+        "de-a2-04-03",
+        "de-a2-04-05",
+        "de-a2-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a2-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a2-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a2-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a2-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a2-04-05",
+      "extra": [
+        "meinen"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a2-04-07",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a2-04-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a2-04-02",
+      "swaps": [
+        {
+          "cue": "de-a2-04-09",
+          "answer": "de-a2-04-10"
+        },
+        {
+          "cue": "de-a2-04-11",
+          "answer": "de-a2-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a2-04-01",
+          "replies": [
+            {
+              "line": "de-a2-04-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a2-04-04",
+          "replies": [
+            {
+              "line": "de-a2-04-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a2-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a2-04-06",
+          "replies": [
+            {
+              "line": "de-a2-04-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a2-04-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

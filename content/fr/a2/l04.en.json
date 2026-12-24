@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-04",
+  "title": "Asking for help",
+  "story": "You step off and then you see it: your bag has left with the bus.",
+  "notes": {
+    "rp_goal": "Say what happened and ask for help.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-04-01",
+      "pron": "kes kee say pa-SAY?",
+      "meaning": "What happened?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-02",
+      "pron": "zhay pair-DOO mohn SAK",
+      "meaning": "I have lost my bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-03",
+      "pron": "ay-day MWA, seel voo PLAY",
+      "meaning": "Please help me",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-04",
+      "pron": "oo la-vay voo VOO poor la dair-NYAIR FWA?",
+      "meaning": "Where did you see it last?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-05",
+      "pron": "zhuh lay oo-blee-YAY dahn luh BOOS",
+      "meaning": "I left it on the bus",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-06",
+      "pron": "kes keel ya-VAY duh-DAHN?",
+      "meaning": "What was in it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-07",
+      "pron": "eel ya-vay mohn ar-ZHAHN ay mohn por-TABL",
+      "meaning": "My money and my phone were in it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-08",
+      "pron": "mair-SEE poor votr ED",
+      "meaning": "Thank you for your help",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-09",
+      "pron": "mohn por-TABL",
+      "meaning": "My phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-10",
+      "pron": "zhay pair-DOO mohn por-TABL",
+      "meaning": "I have lost my phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-11",
+      "pron": "ma KLAY",
+      "meaning": "My key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-04-12",
+      "pron": "zhay pair-DOO ma KLAY",
+      "meaning": "I have lost my key",
+      "status": "ai_draft"
+    }
+  ]
+}

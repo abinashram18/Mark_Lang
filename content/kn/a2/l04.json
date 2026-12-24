@@ -1,0 +1,287 @@
+{
+  "id": "kn-a2-04",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "kn-a2-04-01",
+      "native": "ಏನಾಯಿತು?",
+      "roman": "enaayitu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-02",
+      "native": "ನನ್ನ ಬ್ಯಾಗ್ ಕಳೆದುಹೋಗಿದೆ",
+      "roman": "nanna bag kaledu hogide",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanna byaag kaleduhogide"
+      ]
+    },
+    {
+      "id": "kn-a2-04-03",
+      "native": "ದಯವಿಟ್ಟು ಸಹಾಯ ಮಾಡಿ",
+      "roman": "dayavittu sahaaya maadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-04",
+      "native": "ಕೊನೆಯ ಸಲ ಎಲ್ಲಿ ನೋಡಿದಿರಿ?",
+      "roman": "koneya sala elli nodidiri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-05",
+      "native": "ಬಸ್ಸಿನಲ್ಲಿ ಬಿಟ್ಟುಬಿಟ್ಟೆ",
+      "roman": "bassinalli bittubitte",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-06",
+      "native": "ಅದರಲ್ಲಿ ಏನಿತ್ತು?",
+      "roman": "adaralli enittu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-07",
+      "native": "ಅದರಲ್ಲಿ ನನ್ನ ಹಣ ಮತ್ತು ಫೋನ್ ಇತ್ತು",
+      "roman": "adaralli nanna hana mattu phone ittu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "adaralli nanna hana mattu fon ittu"
+      ]
+    },
+    {
+      "id": "kn-a2-04-08",
+      "native": "ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು",
+      "roman": "sahaayakke dhanyavaadagalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-09",
+      "native": "ನನ್ನ ಫೋನ್",
+      "roman": "nanna phone",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanna fon"
+      ]
+    },
+    {
+      "id": "kn-a2-04-10",
+      "native": "ನನ್ನ ಫೋನ್ ಕಳೆದುಹೋಗಿದೆ",
+      "roman": "nanna phone kaledu hogide",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanna fon kaleduhogide"
+      ]
+    },
+    {
+      "id": "kn-a2-04-11",
+      "native": "ನನ್ನ ಬೀಗದ ಕೈ",
+      "roman": "nanna beegada kai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-04-12",
+      "native": "ನನ್ನ ಬೀಗದ ಕೈ ಕಳೆದುಹೋಗಿದೆ",
+      "roman": "nanna beegada kai kaleduhogide",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-04-04",
+      "wrong": [
+        "kn-a2-04-01",
+        "kn-a2-04-06",
+        "kn-a2-04-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-04-07",
+      "wrong": [
+        "kn-a2-04-03",
+        "kn-a2-04-05",
+        "kn-a2-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-04-02",
+      "extra": [
+        "ಬೀಗದ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-04-07",
+      "extra": [
+        "ಬೀಗದ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-04-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-04-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-04-09",
+          "answer": "kn-a2-04-10"
+        },
+        {
+          "cue": "kn-a2-04-11",
+          "answer": "kn-a2-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-04-01",
+          "replies": [
+            {
+              "line": "kn-a2-04-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-04-04",
+          "replies": [
+            {
+              "line": "kn-a2-04-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-04-06",
+          "replies": [
+            {
+              "line": "kn-a2-04-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-04-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

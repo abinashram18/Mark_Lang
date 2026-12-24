@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-07-01",
+      "pron": "oo a-vay voo grahn-DEE?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-02",
+      "pron": "kahn zhay-TAY puh-TEE, zha-bee-TAY dahn zun vee-LAZH",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-03",
+      "pron": "zha-LAY a lay-KOL a PYAY",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-04",
+      "pron": "a KWA zhoo-yay VOO?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-05",
+      "pron": "ohn zhoo-AY duh-OR too lay SWAR",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-06",
+      "pron": "voo zee a-LAY ahn-KOR?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-07",
+      "pron": "wee, oon FWA par AHN",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-08",
+      "pron": "set ay-POK muh MAHNK",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-09",
+      "pron": "oon puh-TEET VEEL",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-10",
+      "pron": "kahn zhay-TAY puh-TEE, zha-bee-TAY dahn zoon puh-TEET VEEL",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-11",
+      "pron": "oon GRAHND VEEL",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-07-12",
+      "pron": "kahn zhay-TAY puh-TEE, zha-bee-TAY dahn zoon GRAHND VEEL",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

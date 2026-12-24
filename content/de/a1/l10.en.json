@@ -1,0 +1,88 @@
+{
+  "id": "de-a1-10",
+  "title": "Where I live",
+  "story": "A new friend asks about your home. It sounds like they want to be invited.",
+  "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "notes": {
+    "rp_goal": "Describe where you live.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about food, the weather and your home.",
+    "c_one": "I ordered some food",
+    "c_two": "I described the weather",
+    "c_three": "I talked about my home"
+  },
+  "lines": [
+    {
+      "id": "de-a1-10-01",
+      "pron": "vo VOH-nen zee?",
+      "meaning": "Where do you live?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-02",
+      "pron": "ikh VOH-neh in dair NAY-eh fom park",
+      "meaning": "I live near the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-03",
+      "pron": "ikh VOH-neh mit MY-ner fa-MEE-lee-eh",
+      "meaning": "I live with my family",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-04",
+      "pron": "ist eer hows grohs?",
+      "meaning": "Is your house big?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-05",
+      "pron": "nine, es ist kline, AH-ber shuen",
+      "meaning": "No, it is small but nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-06",
+      "pron": "vee zint EE-reh NAKH-barn?",
+      "meaning": "How are your neighbours?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-07",
+      "pron": "zee zint zair net",
+      "meaning": "They are very kind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-08",
+      "pron": "KOM-men zee mahl tsoo meer",
+      "meaning": "Come to my house one day",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-09",
+      "pron": "dair BAHN-hohf",
+      "meaning": "The station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-10",
+      "pron": "ikh VOH-neh in dair NAY-eh fom BAHN-hohf",
+      "meaning": "I live near the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-11",
+      "pron": "dee SHOO-leh",
+      "meaning": "The school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-10-12",
+      "pron": "ikh VOH-neh in dair NAY-eh dair SHOO-leh",
+      "meaning": "I live near the school",
+      "status": "ai_draft"
+    }
+  ]
+}

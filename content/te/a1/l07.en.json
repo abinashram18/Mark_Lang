@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-07-01",
+      "pron": "EE-ro-ju VAA-taa-va-ra-nam E-laa UN-di?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-02",
+      "pron": "EE-ro-ju CHAA-laa VEY-di-gaa UN-di",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-03",
+      "pron": "VAR-sham pa-da-bo-TON-di",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-04",
+      "pron": "MEE DAG-ga-ra GO-du-gu UN-daa?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-05",
+      "pron": "LEY-du, INT-lo mar-chi-po-YAA-nu",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-06",
+      "pron": "MEE-ku VAR-sham ISH-ta-maa?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-07",
+      "pron": "ISH-ta-me, KAA-nee TA-da-va-dam ISH-tam LEY-du",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-08",
+      "pron": "LO-pa-li-ki VEL-daam",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-09",
+      "pron": "CHA-li",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-10",
+      "pron": "EE-ro-ju CHAA-laa CHA-li-gaa UN-di",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-11",
+      "pron": "GAA-li",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-07-12",
+      "pron": "EE-ro-ju CHAA-laa GAA-li-gaa UN-di",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

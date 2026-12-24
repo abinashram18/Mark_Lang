@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-07-01",
+      "pron": "kel TAHN fay-TEEL oh-zhoor-DWEE?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-02",
+      "pron": "eel fay tray SHOH oh-zhoor-DWEE",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-03",
+      "pron": "eel va pluh-VWAR",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-04",
+      "pron": "voo za-vay un pa-ra-PLWEE?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-05",
+      "pron": "nohn, zhuh lay oo-blee-YAY a la may-ZOHN",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-06",
+      "pron": "voo zay-may la PLWEE?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-07",
+      "pron": "wee, may zhuh nem pa zetr moo-YAY",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-08",
+      "pron": "a-LOHN a lan-tay-RYUR",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-09",
+      "pron": "FRWA",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-10",
+      "pron": "eel fay tray FRWA oh-zhoor-DWEE",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-11",
+      "pron": "dew VAHN",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-12",
+      "pron": "eel ya boh-KOO duh VAHN oh-zhoor-DWEE",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

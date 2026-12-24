@@ -1,0 +1,275 @@
+{
+  "id": "te-a2-06",
+  "lang": "te",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "te-a2-06-01",
+      "native": "మీకు ఏది నచ్చింది?",
+      "roman": "meeku edi nacchindi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-02",
+      "native": "దానికంటే ఇది బాగుంది",
+      "roman": "daanikante idi baagundi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-03",
+      "native": "ఇది చవక కూడా",
+      "roman": "idi chavaka koodaa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-04",
+      "native": "రెండోది బాగా లేదా?",
+      "roman": "rendodi baagaa ledaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-05",
+      "native": "బాగుంది, కానీ బరువుగా ఉంది",
+      "roman": "baagundi, kaanee baruvugaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-06",
+      "native": "అన్నిటికంటే పెద్దది ఏది?",
+      "roman": "annitikante peddadi edi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-07",
+      "native": "ఎర్రదే అన్నిటికంటే పెద్దది",
+      "roman": "errade annitikante peddadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-08",
+      "native": "అయితే ఎర్రది తీసుకుంటాను",
+      "roman": "ayite erradi teesukuntaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-09",
+      "native": "పెద్దది",
+      "roman": "peddadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-10",
+      "native": "దానికంటే ఇది పెద్దది",
+      "roman": "daanikante idi peddadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-11",
+      "native": "చిన్నది",
+      "roman": "chinnadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-06-12",
+      "native": "దానికంటే ఇది చిన్నది",
+      "roman": "daanikante idi chinnadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-06-04",
+      "wrong": [
+        "te-a2-06-01",
+        "te-a2-06-06",
+        "te-a2-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-06-07",
+      "wrong": [
+        "te-a2-06-03",
+        "te-a2-06-05",
+        "te-a2-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-06-02",
+      "extra": [
+        "చిన్నది"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-06-05",
+      "extra": [
+        "దానికంటే"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-06-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-06-02",
+      "swaps": [
+        {
+          "cue": "te-a2-06-09",
+          "answer": "te-a2-06-10"
+        },
+        {
+          "cue": "te-a2-06-11",
+          "answer": "te-a2-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-06-01",
+          "replies": [
+            {
+              "line": "te-a2-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-06-04",
+          "replies": [
+            {
+              "line": "te-a2-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-06-06",
+          "replies": [
+            {
+              "line": "te-a2-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

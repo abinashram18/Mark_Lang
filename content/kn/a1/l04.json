@@ -1,0 +1,294 @@
+{
+  "id": "kn-a1-04",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "kn-a1-04-01",
+      "native": "ನನಗೆ ಅನ್ನ ಇಷ್ಟ",
+      "roman": "nanage anna ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-02",
+      "native": "ನಿಮಗೆ ಈ ಊರು ಇಷ್ಟವೇ?",
+      "roman": "nimage ee ooru ishtave?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-03",
+      "native": "ಹೌದು, ತುಂಬಾ ಇಷ್ಟ",
+      "roman": "haudu, tumbaa ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-04",
+      "native": "ಇಲ್ಲಿಯ ಜನ ಒಳ್ಳೆಯವರು, ಅದಕ್ಕೆ ಇಷ್ಟ",
+      "roman": "illiya jana olleyavaru, adakke ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-05",
+      "native": "ನನಗೆ ಟ್ರಾಫಿಕ್ ಇಷ್ಟ ಇಲ್ಲ",
+      "roman": "nanage traffic ishta illa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanage traafik ishta illa"
+      ]
+    },
+    {
+      "id": "kn-a1-04-06",
+      "native": "ಅದು ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ ಎಂದು ಅನಿಸುತ್ತದೆ",
+      "roman": "adu tumbaa chennaagide endu anisuttade",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-07",
+      "native": "ನಿಮಗೆ ಯಾವ ಊಟ ಇಷ್ಟ?",
+      "roman": "nimage yaava oota ishta?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-08",
+      "native": "ಯಾಕೆ?",
+      "roman": "yaake?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-09",
+      "native": "ಟೀ",
+      "roman": "tea",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "tee"
+      ]
+    },
+    {
+      "id": "kn-a1-04-10",
+      "native": "ನನಗೆ ಟೀ ಇಷ್ಟ",
+      "roman": "nanage tea ishta",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanage tee ishta"
+      ]
+    },
+    {
+      "id": "kn-a1-04-11",
+      "native": "ಹಾಡುಗಳು",
+      "roman": "haadugalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-12",
+      "native": "ನನಗೆ ಹಾಡುಗಳು ಇಷ್ಟ",
+      "roman": "nanage haadugalu ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-04-05",
+      "wrong": [
+        "kn-a1-04-01",
+        "kn-a1-04-03",
+        "kn-a1-04-06"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-04-07",
+      "wrong": [
+        "kn-a1-04-02",
+        "kn-a1-04-04",
+        "kn-a1-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-04-03",
+      "extra": [
+        "ನನಗೆ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-04-04",
+      "extra": [
+        "ನನಗೆ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-04-01",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-04-01",
+      "swaps": [
+        {
+          "cue": "kn-a1-04-09",
+          "answer": "kn-a1-04-10"
+        },
+        {
+          "cue": "kn-a1-04-11",
+          "answer": "kn-a1-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-04-02",
+          "replies": [
+            {
+              "line": "kn-a1-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-05",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-10",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-04-08",
+          "replies": [
+            {
+              "line": "kn-a1-04-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-06",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-04-07",
+          "replies": [
+            {
+              "line": "kn-a1-04-01",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-10",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

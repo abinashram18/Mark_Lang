@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-08-01",
+      "pron": "VACH-che EY-daa-di MEE-ru EYM CHEY-yaa-la-nu-kun-tun-naa-ru?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-02",
+      "pron": "NEY-nu KAA-ru NA-da-pa-dam NEYR-chu-ko-vaa-la-nu-kun-tun-naa-nu",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-03",
+      "pron": "DAB-bu KOO-daa PO-du-pu CHEY-yaa-la-nu-kun-tun-naa-nu",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-04",
+      "pron": "A-di MEE-ku EN-du-ku MU-khyam?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-05",
+      "pron": "EN-du-kan-te A-di NAA PA-ni-ki sa-HAA-ya-pa-du-tun-di",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-06",
+      "pron": "SA-ma-yam DO-ri-ki-te MEE-ru EYM CHEYS-taa-ru?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-07",
+      "pron": "SA-ma-yam DO-ri-ki-te pra-YAA-nam CHEYS-taa-nu",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-08",
+      "pron": "MEE KA-la NI-jam KAA-vaa-li",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-09",
+      "pron": "VAN-ta",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-10",
+      "pron": "NEY-nu VAN-ta NEYR-chu-ko-vaa-la-nu-kun-tun-naa-nu",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-11",
+      "pron": "EE-ta",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-08-12",
+      "pron": "NEY-nu EE-ta NEYR-chu-ko-vaa-la-nu-kun-tun-naa-nu",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

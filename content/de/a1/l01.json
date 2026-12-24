@@ -1,0 +1,280 @@
+{
+  "id": "de-a1-01",
+  "lang": "de",
+  "level": "A1",
+  "unit": 3,
+  "lines": [
+    {
+      "id": "de-a1-01-01",
+      "native": "Ich stehe um sechs Uhr auf",
+      "roman": "Ich stehe um sechs Uhr auf",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-02",
+      "native": "Ich gehe um neun Uhr zur Arbeit",
+      "roman": "Ich gehe um neun Uhr zur Arbeit",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-03",
+      "native": "Ich esse um eins zu Mittag",
+      "roman": "Ich esse um eins zu Mittag",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-04",
+      "native": "Ich komme am Abend nach Hause",
+      "roman": "Ich komme am Abend nach Hause",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-05",
+      "native": "Ich gehe um zehn Uhr schlafen",
+      "roman": "Ich gehe um zehn Uhr schlafen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-06",
+      "native": "Wann stehen Sie auf?",
+      "roman": "Wann stehen Sie auf?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-07",
+      "native": "Was machen Sie am Abend?",
+      "roman": "Was machen Sie am Abend?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-08",
+      "native": "Ich sehe fern",
+      "roman": "Ich sehe fern",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-09",
+      "native": "Sieben",
+      "roman": "Sieben",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-10",
+      "native": "Ich stehe um sieben Uhr auf",
+      "roman": "Ich stehe um sieben Uhr auf",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-11",
+      "native": "Fünf",
+      "roman": "Fünf",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Fuenf"
+      ]
+    },
+    {
+      "id": "de-a1-01-12",
+      "native": "Ich stehe um fünf Uhr auf",
+      "roman": "Ich stehe um fünf Uhr auf",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich stehe um fuenf Uhr auf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a1-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a1-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a1-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a1-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a1-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a1-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a1-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a1-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a1-01-02",
+      "wrong": [
+        "de-a1-01-01",
+        "de-a1-01-05",
+        "de-a1-01-08"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a1-01-07",
+      "wrong": [
+        "de-a1-01-06",
+        "de-a1-01-04",
+        "de-a1-01-03"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a1-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a1-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a1-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a1-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a1-01-04",
+      "extra": [
+        "stehe"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a1-01-05",
+      "extra": [
+        "stehe"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a1-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a1-01-01",
+      "swaps": [
+        {
+          "cue": "de-a1-01-09",
+          "answer": "de-a1-01-10"
+        },
+        {
+          "cue": "de-a1-01-11",
+          "answer": "de-a1-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a1-01-06",
+          "replies": [
+            {
+              "line": "de-a1-01-01",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-01-10",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-01-08",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a1-01-07",
+          "replies": [
+            {
+              "line": "de-a1-01-08",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-01-04",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a0-01-11",
+          "replies": [
+            {
+              "line": "de-a0-01-10",
+              "next": null,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

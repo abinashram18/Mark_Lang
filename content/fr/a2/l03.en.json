@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-03-01",
+      "pron": "voo za-vay oon ray-zair-va-SYOHN?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-02",
+      "pron": "zhay ray-zair-VAY oon SHAHM-bruh poor duh ZHOOR",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-03",
+      "pron": "la ray-zair-va-SYOHN ay a mohn NOHM",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-04",
+      "pron": "eel voo FOH oh-truh SHOHZ?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-05",
+      "pron": "eel nee ya pa DOH SHOHD",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-06",
+      "pron": "kahn par-tay VOO?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-07",
+      "pron": "lun-DEE ma-TAN",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-08",
+      "pron": "la KLAY, seel voo PLAY",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-09",
+      "pron": "trwa ZHOOR",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-10",
+      "pron": "zhay ray-zair-VAY oon SHAHM-bruh poor trwa ZHOOR",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-11",
+      "pron": "oon suh-MEN",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-03-12",
+      "pron": "zhay ray-zair-VAY oon SHAHM-bruh poor oon suh-MEN",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

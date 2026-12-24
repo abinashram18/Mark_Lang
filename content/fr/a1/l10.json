@@ -1,0 +1,291 @@
+{
+  "id": "fr-a1-10",
+  "lang": "fr",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "fr-a1-10-01",
+      "native": "Où habitez-vous ?",
+      "roman": "Où habitez-vous ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-02",
+      "native": "J'habite près du parc",
+      "roman": "J'habite près du parc",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-03",
+      "native": "J'habite avec ma famille",
+      "roman": "J'habite avec ma famille",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-04",
+      "native": "Votre maison est grande ?",
+      "roman": "Votre maison est grande ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-05",
+      "native": "Non, elle est petite mais jolie",
+      "roman": "Non, elle est petite mais jolie",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-06",
+      "native": "Comment sont vos voisins ?",
+      "roman": "Comment sont vos voisins ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-07",
+      "native": "Ils sont très gentils",
+      "roman": "Ils sont très gentils",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-08",
+      "native": "Venez chez moi un jour",
+      "roman": "Venez chez moi un jour",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-09",
+      "native": "La gare",
+      "roman": "La gare",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-10",
+      "native": "J'habite près de la gare",
+      "roman": "J'habite près de la gare",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-11",
+      "native": "L'école",
+      "roman": "L'école",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-12",
+      "native": "J'habite près de l'école",
+      "roman": "J'habite près de l'école",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a1-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a1-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a1-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a1-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a1-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a1-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a1-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a1-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a1-10-04",
+      "wrong": [
+        "fr-a1-10-01",
+        "fr-a1-10-06",
+        "fr-a1-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a1-10-07",
+      "wrong": [
+        "fr-a1-10-03",
+        "fr-a1-10-05",
+        "fr-a1-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a1-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a1-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a1-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a1-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a1-10-05",
+      "extra": [
+        "J'habite"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a1-10-08",
+      "extra": [
+        "J'habite"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a1-10-02",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a1-10-02",
+      "swaps": [
+        {
+          "cue": "fr-a1-10-09",
+          "answer": "fr-a1-10-10"
+        },
+        {
+          "cue": "fr-a1-10-11",
+          "answer": "fr-a1-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a1-10-01",
+          "replies": [
+            {
+              "line": "fr-a1-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a1-10-04",
+          "replies": [
+            {
+              "line": "fr-a1-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a1-10-06",
+          "replies": [
+            {
+              "line": "fr-a1-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a1-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "fr-a1-06-02",
+        "fr-a1-08-02",
+        "fr-a1-10-02"
+      ]
+    }
+  ]
+}

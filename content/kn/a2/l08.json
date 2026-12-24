@@ -1,0 +1,275 @@
+{
+  "id": "kn-a2-08",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "kn-a2-08-01",
+      "native": "ಮುಂದಿನ ವರ್ಷ ನೀವು ಏನು ಮಾಡಬೇಕೆಂದಿದ್ದೀರಿ?",
+      "roman": "mundina varsha neevu enu maadabekendiddeeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-02",
+      "native": "ನಾನು ಕಾರು ಓಡಿಸಲು ಕಲಿಯಬೇಕು",
+      "roman": "naanu kaaru odisalu kaliyabeku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-03",
+      "native": "ಹಣವನ್ನೂ ಉಳಿಸಬೇಕು",
+      "roman": "hanavannoo ulisabeku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-04",
+      "native": "ಅದು ನಿಮಗೆ ಯಾಕೆ ಮುಖ್ಯ?",
+      "roman": "adu nimage yaake mukhya?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-05",
+      "native": "ಯಾಕೆಂದರೆ ಅದು ನನ್ನ ಕೆಲಸಕ್ಕೆ ಸಹಾಯವಾಗುತ್ತದೆ",
+      "roman": "yaakendare adu nanna kelasakke sahaayavaaguttade",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-06",
+      "native": "ಸಮಯ ಸಿಕ್ಕರೆ ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?",
+      "roman": "samaya sikkare neevu enu maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-07",
+      "native": "ಸಮಯ ಸಿಕ್ಕರೆ ಪ್ರವಾಸ ಮಾಡುತ್ತೇನೆ",
+      "roman": "samaya sikkare pravaasa maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-08",
+      "native": "ನಿಮ್ಮ ಕನಸು ನನಸಾಗಲಿ",
+      "roman": "nimma kanasu nanasaagali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-09",
+      "native": "ಅಡುಗೆ",
+      "roman": "aduge",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-10",
+      "native": "ನಾನು ಅಡುಗೆ ಕಲಿಯಬೇಕು",
+      "roman": "naanu aduge kaliyabeku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-11",
+      "native": "ಈಜು",
+      "roman": "eeju",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-08-12",
+      "native": "ನಾನು ಈಜು ಕಲಿಯಬೇಕು",
+      "roman": "naanu eeju kaliyabeku",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-08-04",
+      "wrong": [
+        "kn-a2-08-01",
+        "kn-a2-08-06",
+        "kn-a2-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-08-07",
+      "wrong": [
+        "kn-a2-08-03",
+        "kn-a2-08-05",
+        "kn-a2-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-08-02",
+      "extra": [
+        "ಈಜು"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-08-05",
+      "extra": [
+        "ನಾನು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-08-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-08-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-08-09",
+          "answer": "kn-a2-08-10"
+        },
+        {
+          "cue": "kn-a2-08-11",
+          "answer": "kn-a2-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-08-01",
+          "replies": [
+            {
+              "line": "kn-a2-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-08-04",
+          "replies": [
+            {
+              "line": "kn-a2-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-08-06",
+          "replies": [
+            {
+              "line": "kn-a2-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

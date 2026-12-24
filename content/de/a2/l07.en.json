@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-07-01",
+      "pron": "vo zint zee OWF-geh-vak-sen?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-02",
+      "pron": "als kint HAH-beh ikh in EYE-nem dorf geh-VOHNT",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-03",
+      "pron": "ikh bin tsoo foos tsoor SHOO-leh geh-GANG-en",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-04",
+      "pron": "vas HAH-ben zee geh-SHPEELT?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-05",
+      "pron": "veer HAH-ben YAY-den AH-bent DROW-sen geh-SHPEELT",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-06",
+      "pron": "GAY-en zee nokh MANKH-mahl DORT-hin?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-07",
+      "pron": "yaa, INE-mahl im yahr",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-08",
+      "pron": "ikh fer-MIS-seh DEE-zeh tsyte",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-09",
+      "pron": "EYE-neh KLY-neh shtat",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-10",
+      "pron": "als kint HAH-beh ikh in EYE-ner KLY-nen shtat geh-VOHNT",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-11",
+      "pron": "EYE-neh GROH-seh shtat",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-07-12",
+      "pron": "als kint HAH-beh ikh in EYE-ner GROH-sen shtat geh-VOHNT",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

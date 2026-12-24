@@ -1,0 +1,88 @@
+{
+  "id": "fr-a1-10",
+  "title": "Where I live",
+  "story": "A new friend asks about your home. It sounds like they want to be invited.",
+  "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "notes": {
+    "rp_goal": "Describe where you live.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about food, the weather and your home.",
+    "c_one": "I ordered some food",
+    "c_two": "I described the weather",
+    "c_three": "I talked about my home"
+  },
+  "lines": [
+    {
+      "id": "fr-a1-10-01",
+      "pron": "oo a-bee-tay VOO?",
+      "meaning": "Where do you live?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-02",
+      "pron": "zha-BEET pray dew PARK",
+      "meaning": "I live near the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-03",
+      "pron": "zha-BEET a-vek ma fa-MEE",
+      "meaning": "I live with my family",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-04",
+      "pron": "votr may-ZOHN ay GRAHND?",
+      "meaning": "Is your house big?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-05",
+      "pron": "nohn, el ay puh-TEET may zho-LEE",
+      "meaning": "No, it is small but nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-06",
+      "pron": "ko-MAHN sohn voh vwa-ZAN?",
+      "meaning": "How are your neighbours?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-07",
+      "pron": "eel sohn tray zhahn-TEE",
+      "meaning": "They are very kind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-08",
+      "pron": "vuh-NAY shay mwa un ZHOOR",
+      "meaning": "Come to my house one day",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-09",
+      "pron": "la GAR",
+      "meaning": "The station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-10",
+      "pron": "zha-BEET pray duh la GAR",
+      "meaning": "I live near the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-11",
+      "pron": "lay-KOL",
+      "meaning": "The school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-10-12",
+      "pron": "zha-BEET pray duh lay-KOL",
+      "meaning": "I live near the school",
+      "status": "ai_draft"
+    }
+  ]
+}

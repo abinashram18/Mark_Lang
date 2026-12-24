@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-01",
+  "title": "My day",
+  "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "notes": {
+    "rp_goal": "Tell Riya about your day.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-01-01",
+      "pron": "ikh SHTAY-eh um zex oor owf",
+      "meaning": "I wake up at six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-02",
+      "pron": "ikh GAY-eh um noyn oor tsoor AR-byte",
+      "meaning": "I go to work at nine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-03",
+      "pron": "ikh ES-seh um eyns tsoo MIT-tahk",
+      "meaning": "I eat lunch at one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-04",
+      "pron": "ikh KOM-meh am AH-bent nahkh HOW-zeh",
+      "meaning": "I come home in the evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-05",
+      "pron": "ikh GAY-eh um tsayn oor SHLAH-fen",
+      "meaning": "I go to sleep at ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-06",
+      "pron": "van SHTAY-en zee owf?",
+      "meaning": "What time do you wake up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-07",
+      "pron": "vas MAKH-en zee am AH-bent?",
+      "meaning": "What do you do in the evening?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-08",
+      "pron": "ikh ZAY-eh fairn",
+      "meaning": "I watch TV",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-09",
+      "pron": "ZEE-ben",
+      "meaning": "Seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-10",
+      "pron": "ikh SHTAY-eh um ZEE-ben oor owf",
+      "meaning": "I wake up at seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-11",
+      "pron": "fuenf",
+      "meaning": "Five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-01-12",
+      "pron": "ikh SHTAY-eh um fuenf oor owf",
+      "meaning": "I wake up at five",
+      "status": "ai_draft"
+    }
+  ]
+}

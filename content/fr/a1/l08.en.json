@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-08",
+  "title": "At the doctor",
+  "story": "You feel hot all over. The doctor has many questions ready.",
+  "notes": {
+    "rp_goal": "Explain what is wrong.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-08-01",
+      "pron": "kes kee nuh va PA?",
+      "meaning": "What is the problem?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-02",
+      "pron": "zhay duh la FYEV-ruh",
+      "meaning": "I have a fever",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-03",
+      "pron": "zhuh nuh muh SAHN pa BYAN",
+      "meaning": "I do not feel well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-04",
+      "pron": "duh-PWEE KAHN?",
+      "meaning": "Since when?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-05",
+      "pron": "duh-PWEE YAIR",
+      "meaning": "Since yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-06",
+      "pron": "voo pruh-NAY day may-dee-ka-MAHN?",
+      "meaning": "Are you taking any medicine?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-07",
+      "pron": "nohn, zhuh nay ryan PREE",
+      "meaning": "No, I have not taken anything",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-08",
+      "pron": "ruh-poh-zay VOO ay bew-VAY duh LOH",
+      "meaning": "Please rest and drink water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-09",
+      "pron": "mal a la TET",
+      "meaning": "A headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-10",
+      "pron": "zhay mal a la TET",
+      "meaning": "I have a headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-11",
+      "pron": "la TOO",
+      "meaning": "A cough",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-08-12",
+      "pron": "zhuh TOOS",
+      "meaning": "I have a cough",
+      "status": "ai_draft"
+    }
+  ]
+}

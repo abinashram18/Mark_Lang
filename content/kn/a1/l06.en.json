@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-06-01",
+      "pron": "NEE-vu EY-nu tin-nut-TEE-ri?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-02",
+      "pron": "NA-na-ge AN-na BEY-ku",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-03",
+      "pron": "ME-nu TO-ri-si",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-04",
+      "pron": "KU-di-ya-lu EY-naa-da-roo BEY-kaa?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-05",
+      "pron": "NEE-ru SAA-ku",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-06",
+      "pron": "OO-ta HEY-gi-de?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-07",
+      "pron": "OO-ta TUM-baa ru-chi-YAA-gi-de",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-08",
+      "pron": "BIL TAN-ni",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-09",
+      "pron": "SOOP",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-10",
+      "pron": "NA-na-ge SOOP BEY-ku",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-11",
+      "pron": "ROT-ti",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-06-12",
+      "pron": "NA-na-ge ROT-ti BEY-ku",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-03",
+  "title": "Tomorrow",
+  "story": "Riya has a plan. You are in it, though nobody asked you.",
+  "notes": {
+    "rp_goal": "Agree on a time with Riya.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-03-01",
+      "pron": "NEY-nu REY-pu NAA SNEY-hi-tu-di-ni ka-lus-TAA-nu",
+      "meaning": "I will meet my friend tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-02",
+      "pron": "REY-pu MEE-ru EYM CHEYS-taa-ru?",
+      "meaning": "What will you do tomorrow?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-03",
+      "pron": "NEY-nu REY-pu PA-ni CHEYS-taa-nu",
+      "meaning": "I will work tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-04",
+      "pron": "MEE-ru NAA-to vas-TAA-raa?",
+      "meaning": "Will you come with me?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-05",
+      "pron": "A-vu-nu, vas-TAA-nu",
+      "meaning": "Yes, I will come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-06",
+      "pron": "ksha-MIN-chan-di, NEY-nu RAA-ley-nu",
+      "meaning": "Sorry, I cannot come",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-07",
+      "pron": "EN-ni GAN-ta-la-ku ka-LUD-daam?",
+      "meaning": "What time shall we meet?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-08",
+      "pron": "AI-du GAN-ta-la-ku ka-LUD-daam",
+      "meaning": "Let us meet at five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-09",
+      "pron": "MAA AM-ma",
+      "meaning": "My mother",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-10",
+      "pron": "NEY-nu REY-pu MAA AM-ma-nu ka-lus-TAA-nu",
+      "meaning": "I will meet my mother tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-11",
+      "pron": "DAAK-tar",
+      "meaning": "The doctor",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-03-12",
+      "pron": "NEY-nu REY-pu DAAK-tar-nu ka-lus-TAA-nu",
+      "meaning": "I will meet the doctor tomorrow",
+      "status": "ai_draft"
+    }
+  ]
+}

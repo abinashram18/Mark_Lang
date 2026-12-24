@@ -1,0 +1,297 @@
+{
+  "id": "te-a2-05",
+  "lang": "te",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "te-a2-05-01",
+      "native": "ఖాళీ సమయంలో మీరు ఏం చేస్తారు?",
+      "roman": "khaalee samayamlo meeru em chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-02",
+      "native": "నాకు చదవడం ఇష్టం",
+      "roman": "naaku chadavadam ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-03",
+      "native": "అప్పుడప్పుడు వంట చేస్తాను",
+      "roman": "appudappudu vanta chestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-04",
+      "native": "మీరు ఏమైనా ఆటలు ఆడతారా?",
+      "roman": "meeru emainaa aatalu aadataaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-05",
+      "native": "ఆదివారాల్లో క్రికెట్ ఆడతాను",
+      "roman": "aadivaaraallo cricket aadataanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "aadivaaraallo kriket aadataanu"
+      ]
+    },
+    {
+      "id": "te-a2-05-06",
+      "native": "ఈ వారాంతంలో సినిమా చూద్దామా?",
+      "roman": "ee vaaraantamlo sinimaa chooddaamaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-07",
+      "native": "మంచి ఆలోచన, నేను టికెట్లు తీస్తాను",
+      "roman": "manchi aalochana, nenu ticket-lu teestaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "manchi aalochana, nenu tiketlu teestaanu"
+      ]
+    },
+    {
+      "id": "te-a2-05-08",
+      "native": "శనివారం కలుద్దాం",
+      "roman": "shanivaaram kaluddaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-09",
+      "native": "ఈత",
+      "roman": "eeta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-10",
+      "native": "నాకు ఈత కొట్టడం ఇష్టం",
+      "roman": "naaku eeta kottadam ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-11",
+      "native": "ప్రయాణం",
+      "roman": "prayaanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-05-12",
+      "native": "నాకు ప్రయాణం చేయడం ఇష్టం",
+      "roman": "naaku prayaanam cheyadam ishtam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-05-04",
+      "wrong": [
+        "te-a2-05-01",
+        "te-a2-05-06",
+        "te-a2-05-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-05-07",
+      "wrong": [
+        "te-a2-05-03",
+        "te-a2-05-05",
+        "te-a2-05-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-05-02",
+      "extra": [
+        "ప్రయాణం"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-05-07",
+      "extra": [
+        "నాకు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-05-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-05-02",
+      "swaps": [
+        {
+          "cue": "te-a2-05-09",
+          "answer": "te-a2-05-10"
+        },
+        {
+          "cue": "te-a2-05-11",
+          "answer": "te-a2-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-05-01",
+          "replies": [
+            {
+              "line": "te-a2-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-05-04",
+          "replies": [
+            {
+              "line": "te-a2-05-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-05-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-05-06",
+          "replies": [
+            {
+              "line": "te-a2-05-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-05-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "te-a2-01-02",
+        "te-a2-03-02",
+        "te-a2-05-02"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "fr-a1-01",
+  "title": "My day",
+  "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "notes": {
+    "rp_goal": "Tell Riya about your day.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a1-01-01",
+      "pron": "zhuh muh LEV a see-ZUR",
+      "meaning": "I wake up at six",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-02",
+      "pron": "zhuh vay oh tra-VAI a nuh-VUR",
+      "meaning": "I go to work at nine",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-03",
+      "pron": "zhuh day-ZHUN a oon UR",
+      "meaning": "I eat lunch at one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-04",
+      "pron": "zhuh RAHN-truh a la may-ZOHN luh SWAR",
+      "meaning": "I come home in the evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-05",
+      "pron": "zhuh muh KOOSH a dee-ZUR",
+      "meaning": "I go to sleep at ten",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-06",
+      "pron": "a kel UR voo luh-vay VOO?",
+      "meaning": "What time do you wake up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-07",
+      "pron": "kuh fet VOO luh SWAR?",
+      "meaning": "What do you do in the evening?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-08",
+      "pron": "zhuh ruh-GARD la tay-LAY",
+      "meaning": "I watch TV",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-09",
+      "pron": "set",
+      "meaning": "Seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-10",
+      "pron": "zhuh muh LEV a se-TUR",
+      "meaning": "I wake up at seven",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-11",
+      "pron": "sank",
+      "meaning": "Five",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-01-12",
+      "pron": "zhuh muh LEV a san-KUR",
+      "meaning": "I wake up at five",
+      "status": "ai_draft"
+    }
+  ]
+}

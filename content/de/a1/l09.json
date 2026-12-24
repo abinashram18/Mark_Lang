@@ -1,0 +1,296 @@
+{
+  "id": "de-a1-09",
+  "lang": "de",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "de-a1-09-01",
+      "native": "Kann ich Ihnen helfen?",
+      "roman": "Kann ich Ihnen helfen?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-09-02",
+      "native": "Ich möchte ein Hemd",
+      "roman": "Ich möchte ein Hemd",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich moechte ein Hemd"
+      ]
+    },
+    {
+      "id": "de-a1-09-03",
+      "native": "Ich schaue nur",
+      "roman": "Ich schaue nur",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-09-04",
+      "native": "Welche Farbe möchten Sie?",
+      "roman": "Welche Farbe möchten Sie?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Welche Farbe moechten Sie?"
+      ]
+    },
+    {
+      "id": "de-a1-09-05",
+      "native": "Haben Sie das in Blau?",
+      "roman": "Haben Sie das in Blau?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-09-06",
+      "native": "Passt diese Größe?",
+      "roman": "Passt diese Größe?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Passt diese Groesse?"
+      ]
+    },
+    {
+      "id": "de-a1-09-07",
+      "native": "Nein, das ist zu groß",
+      "roman": "Nein, das ist zu groß",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Nein, das ist zu gross"
+      ]
+    },
+    {
+      "id": "de-a1-09-08",
+      "native": "Ich nehme das hier",
+      "roman": "Ich nehme das hier",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-09-09",
+      "native": "Eine Tasche",
+      "roman": "Eine Tasche",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-09-10",
+      "native": "Ich möchte eine Tasche",
+      "roman": "Ich möchte eine Tasche",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich moechte eine Tasche"
+      ]
+    },
+    {
+      "id": "de-a1-09-11",
+      "native": "Eine Mütze",
+      "roman": "Eine Mütze",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Eine Muetze"
+      ]
+    },
+    {
+      "id": "de-a1-09-12",
+      "native": "Ich möchte eine Mütze",
+      "roman": "Ich möchte eine Mütze",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Ich moechte eine Muetze"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a1-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a1-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a1-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a1-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a1-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a1-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a1-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a1-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a1-09-04",
+      "wrong": [
+        "de-a1-09-01",
+        "de-a1-09-06",
+        "de-a1-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a1-09-07",
+      "wrong": [
+        "de-a1-09-03",
+        "de-a1-09-05",
+        "de-a1-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a1-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a1-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a1-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a1-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a1-09-05",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a1-09-07",
+      "extra": [
+        "Ich"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a1-09-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a1-09-02",
+      "swaps": [
+        {
+          "cue": "de-a1-09-09",
+          "answer": "de-a1-09-10"
+        },
+        {
+          "cue": "de-a1-09-11",
+          "answer": "de-a1-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a1-09-01",
+          "replies": [
+            {
+              "line": "de-a1-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a1-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a1-09-04",
+          "replies": [
+            {
+              "line": "de-a1-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a1-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a1-09-06",
+          "replies": [
+            {
+              "line": "de-a1-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a1-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "te-a2-04",
+  "title": "Asking for help",
+  "story": "You step off and then you see it: your bag has left with the bus.",
+  "notes": {
+    "rp_goal": "Say what happened and ask for help.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a2-04-01",
+      "pron": "EY-main-di?",
+      "meaning": "What happened?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-02",
+      "pron": "NAA BYAAG po-YIN-di",
+      "meaning": "I have lost my bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-03",
+      "pron": "da-ya-CHEY-si sa-HAA-yam CHEY-yan-di",
+      "meaning": "Please help me",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-04",
+      "pron": "chi-va-ri-SAA-ri EK-ka-da CHOO-shaa-ru?",
+      "meaning": "Where did you see it last?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-05",
+      "pron": "BAS-su-lo va-di-LEY-shaa-nu",
+      "meaning": "I left it on the bus",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-06",
+      "pron": "AN-du-lo EY-mun-di?",
+      "meaning": "What was in it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-07",
+      "pron": "AN-du-lo NAA DAB-bu, FO-nu un-NAA-yi",
+      "meaning": "My money and my phone were in it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-08",
+      "pron": "sa-HAA-yaa-ni-ki dha-nya-VAA-daa-lu",
+      "meaning": "Thank you for your help",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-09",
+      "pron": "NAA FO-nu",
+      "meaning": "My phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-10",
+      "pron": "NAA FO-nu po-YIN-di",
+      "meaning": "I have lost my phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-11",
+      "pron": "NAA TAA-lam CHE-vi",
+      "meaning": "My key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-12",
+      "pron": "NAA TAA-lam CHE-vi po-YIN-di",
+      "meaning": "I have lost my key",
+      "status": "ai_draft"
+    }
+  ]
+}

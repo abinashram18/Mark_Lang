@@ -1,0 +1,83 @@
+{
+  "id": "de-a2-01",
+  "title": "My job",
+  "story": "It is always the first question: so, what do you do?",
+  "notes": {
+    "rp_goal": "Talk about your work.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a2-01-01",
+      "pron": "vas MAKH-en zee beh-ROOF-likh?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-02",
+      "pron": "ikh AR-by-teh in EYE-nem bue-ROH",
+      "meaning": "I work in an office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-03",
+      "pron": "ikh AR-by-teh dort zyte tsvy YAH-ren",
+      "meaning": "I have been working there for two years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-04",
+      "pron": "geh-FELT EE-nen EE-reh AR-byte?",
+      "meaning": "Do you like your work?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-05",
+      "pron": "yaa, MY-neh ko-LAY-gen zint net",
+      "meaning": "Yes, my colleagues are nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-06",
+      "pron": "va-ROOM zint zee HOY-teh tsoo shpayt?",
+      "meaning": "Why are you late today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-07",
+      "pron": "es gahp feel fer-KAIR",
+      "meaning": "There was a lot of traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-08",
+      "pron": "ikh HAH-beh yetst EYE-neh beh-SHPREKH-ung",
+      "meaning": "I have a meeting now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-09",
+      "pron": "ine KRANG-ken-hows",
+      "meaning": "A hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-10",
+      "pron": "ikh AR-by-teh in EYE-nem KRANG-ken-hows",
+      "meaning": "I work in a hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-11",
+      "pron": "ine geh-SHEFT",
+      "meaning": "A shop",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-01-12",
+      "pron": "ikh AR-by-teh in EYE-nem geh-SHEFT",
+      "meaning": "I work in a shop",
+      "status": "ai_draft"
+    }
+  ]
+}

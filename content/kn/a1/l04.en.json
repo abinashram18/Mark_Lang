@@ -1,0 +1,83 @@
+{
+  "id": "kn-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "kn-a1-04-01",
+      "pron": "NA-na-ge AN-na ISH-ta",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-02",
+      "pron": "NI-ma-ge EE OO-ru ISH-ta-ve?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-03",
+      "pron": "HAU-du, TUM-baa ISH-ta",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-04",
+      "pron": "IL-li-ya JA-na OL-le-ya-va-ru, a-DAK-ke ISH-ta",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-05",
+      "pron": "NA-na-ge TRAA-fik ISH-ta IL-la",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-06",
+      "pron": "A-du TUM-baa chen-NAA-gi-de EN-du a-ni-SUT-ta-de",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-07",
+      "pron": "NI-ma-ge YAA-va OO-ta ISH-ta?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-08",
+      "pron": "YAA-ke?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-09",
+      "pron": "TEE",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-10",
+      "pron": "NA-na-ge TEE ISH-ta",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-11",
+      "pron": "HAA-du-ga-lu",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-04-12",
+      "pron": "NA-na-ge HAA-du-ga-lu ISH-ta",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

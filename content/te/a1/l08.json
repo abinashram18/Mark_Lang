@@ -1,0 +1,275 @@
+{
+  "id": "te-a1-08",
+  "lang": "te",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "te-a1-08-01",
+      "native": "ఏమిటి సమస్య?",
+      "roman": "emiti samasya?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-02",
+      "native": "నాకు జ్వరంగా ఉంది",
+      "roman": "naaku jvarangaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-03",
+      "native": "నాకు ఒంట్లో బాగాలేదు",
+      "roman": "naaku ontlo baagaaledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-04",
+      "native": "ఎప్పటినుండి?",
+      "roman": "eppatinundi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-05",
+      "native": "నిన్నటినుండి",
+      "roman": "ninnatinundi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-06",
+      "native": "ఏమైనా మందులు వాడుతున్నారా?",
+      "roman": "emainaa mandulu vaadutunnaaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-07",
+      "native": "లేదు, ఏమీ తీసుకోలేదు",
+      "roman": "ledu, emee teesukoledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-08",
+      "native": "విశ్రాంతి తీసుకోండి, నీళ్ళు తాగండి",
+      "roman": "vishraanti teesukondi, neellu taagandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-09",
+      "native": "తలనొప్పి",
+      "roman": "talanoppi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-10",
+      "native": "నాకు తలనొప్పిగా ఉంది",
+      "roman": "naaku talanoppigaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-11",
+      "native": "దగ్గు",
+      "roman": "daggu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-08-12",
+      "native": "నాకు దగ్గుగా ఉంది",
+      "roman": "naaku daggugaa undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-08-04",
+      "wrong": [
+        "te-a1-08-01",
+        "te-a1-08-06",
+        "te-a1-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-08-07",
+      "wrong": [
+        "te-a1-08-03",
+        "te-a1-08-05",
+        "te-a1-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-08-02",
+      "extra": [
+        "దగ్గుగా"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-08-08",
+      "extra": [
+        "నాకు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-08-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-08-02",
+      "swaps": [
+        {
+          "cue": "te-a1-08-09",
+          "answer": "te-a1-08-10"
+        },
+        {
+          "cue": "te-a1-08-11",
+          "answer": "te-a1-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-08-01",
+          "replies": [
+            {
+              "line": "te-a1-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-08-04",
+          "replies": [
+            {
+              "line": "te-a1-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a1-08-06",
+          "replies": [
+            {
+              "line": "te-a1-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a1-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

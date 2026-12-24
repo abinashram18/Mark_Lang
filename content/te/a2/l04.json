@@ -1,0 +1,287 @@
+{
+  "id": "te-a2-04",
+  "lang": "te",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "te-a2-04-01",
+      "native": "ఏమైంది?",
+      "roman": "emaindi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-02",
+      "native": "నా బ్యాగ్ పోయింది",
+      "roman": "naa bag poyindi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naa byaag poyindi"
+      ]
+    },
+    {
+      "id": "te-a2-04-03",
+      "native": "దయచేసి సహాయం చేయండి",
+      "roman": "dayachesi sahaayam cheyandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-04",
+      "native": "చివరిసారి ఎక్కడ చూశారు?",
+      "roman": "chivarisaari ekkada chooshaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-05",
+      "native": "బస్సులో వదిలేశాను",
+      "roman": "bassulo vadileshaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-06",
+      "native": "అందులో ఏముంది?",
+      "roman": "andulo emundi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-07",
+      "native": "అందులో నా డబ్బు, ఫోను ఉన్నాయి",
+      "roman": "andulo naa dabbu, phone-u unnaayi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "andulo naa dabbu, fonu unnaayi"
+      ]
+    },
+    {
+      "id": "te-a2-04-08",
+      "native": "సహాయానికి ధన్యవాదాలు",
+      "roman": "sahaayaaniki dhanyavaadaalu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-09",
+      "native": "నా ఫోను",
+      "roman": "naa phone",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naa fonu"
+      ]
+    },
+    {
+      "id": "te-a2-04-10",
+      "native": "నా ఫోను పోయింది",
+      "roman": "naa phone poyindi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naa fonu poyindi"
+      ]
+    },
+    {
+      "id": "te-a2-04-11",
+      "native": "నా తాళం చెవి",
+      "roman": "naa taalam chevi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-04-12",
+      "native": "నా తాళం చెవి పోయింది",
+      "roman": "naa taalam chevi poyindi",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-04-04",
+      "wrong": [
+        "te-a2-04-01",
+        "te-a2-04-06",
+        "te-a2-04-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-04-07",
+      "wrong": [
+        "te-a2-04-03",
+        "te-a2-04-05",
+        "te-a2-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-04-02",
+      "extra": [
+        "తాళం"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-04-07",
+      "extra": [
+        "తాళం"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-04-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-04-02",
+      "swaps": [
+        {
+          "cue": "te-a2-04-09",
+          "answer": "te-a2-04-10"
+        },
+        {
+          "cue": "te-a2-04-11",
+          "answer": "te-a2-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-04-01",
+          "replies": [
+            {
+              "line": "te-a2-04-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-04-04",
+          "replies": [
+            {
+              "line": "te-a2-04-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-04-06",
+          "replies": [
+            {
+              "line": "te-a2-04-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-04-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

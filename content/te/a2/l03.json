@@ -1,0 +1,290 @@
+{
+  "id": "te-a2-03",
+  "lang": "te",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "te-a2-03-01",
+      "native": "మీరు బుక్ చేశారా?",
+      "roman": "meeru book cheshaaraa?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "meeru buk cheshaaraa?"
+      ]
+    },
+    {
+      "id": "te-a2-03-02",
+      "native": "నేను రెండు రోజులకు ఒక గది బుక్ చేశాను",
+      "roman": "nenu rendu rojulaku oka gadi book cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu rendu rojulaku oka gadi buk cheshaanu"
+      ]
+    },
+    {
+      "id": "te-a2-03-03",
+      "native": "నా పేరు మీద బుకింగ్ ఉంది",
+      "roman": "naa peru meeda booking undi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naa peru meeda buking undi"
+      ]
+    },
+    {
+      "id": "te-a2-03-04",
+      "native": "ఇంకా ఏమైనా కావాలా?",
+      "roman": "inkaa emainaa kaavaalaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-05",
+      "native": "వేడి నీళ్ళు రావడం లేదు",
+      "roman": "vedi neellu raavadam ledu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-06",
+      "native": "గది ఎప్పుడు ఖాళీ చేస్తారు?",
+      "roman": "gadi eppudu khaalee chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-07",
+      "native": "సోమవారం ఉదయం",
+      "roman": "somavaaram udayam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-08",
+      "native": "తాళం చెవి ఇవ్వండి",
+      "roman": "taalam chevi ivvandi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-09",
+      "native": "మూడు రోజులు",
+      "roman": "moodu rojulu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-10",
+      "native": "నేను మూడు రోజులకు ఒక గది బుక్ చేశాను",
+      "roman": "nenu moodu rojulaku oka gadi book cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu moodu rojulaku oka gadi buk cheshaanu"
+      ]
+    },
+    {
+      "id": "te-a2-03-11",
+      "native": "ఒక వారం",
+      "roman": "oka vaaram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-03-12",
+      "native": "నేను ఒక వారానికి ఒక గది బుక్ చేశాను",
+      "roman": "nenu oka vaaraaniki oka gadi book cheshaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu oka vaaraaniki oka gadi buk cheshaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-03-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-03-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-03-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-03-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-03-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-03-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-03-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-03-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-03-04",
+      "wrong": [
+        "te-a2-03-01",
+        "te-a2-03-06",
+        "te-a2-03-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-03-07",
+      "wrong": [
+        "te-a2-03-03",
+        "te-a2-03-05",
+        "te-a2-03-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-03-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-03-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-03-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-03-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-03-02",
+      "extra": [
+        "వారానికి"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-03-03",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-03-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-03-02",
+      "swaps": [
+        {
+          "cue": "te-a2-03-09",
+          "answer": "te-a2-03-10"
+        },
+        {
+          "cue": "te-a2-03-11",
+          "answer": "te-a2-03-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-03-01",
+          "replies": [
+            {
+              "line": "te-a2-03-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-03-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-03-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-03-04",
+          "replies": [
+            {
+              "line": "te-a2-03-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-03-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-03-06",
+          "replies": [
+            {
+              "line": "te-a2-03-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-03-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-04",
+  "title": "What I like",
+  "story": "A new friend asks if you like the city. Then comes the hard part: why?",
+  "notes": {
+    "rp_goal": "Say what you like, and why.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-04-01",
+      "pron": "NAA-ku AN-nam ISH-tam",
+      "meaning": "I like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-02",
+      "pron": "MEE-ku EE OO-ru ISH-ta-maa?",
+      "meaning": "Do you like this city?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-03",
+      "pron": "A-vu-nu, CHAA-laa ISH-tam",
+      "meaning": "Yes, I like it very much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-04",
+      "pron": "IK-ka-di PRA-ja-lu man-chi-VAA-ru KAA-bat-ti ISH-tam",
+      "meaning": "I like it because the people are good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-05",
+      "pron": "NAA-ku TRAA-fik ISH-tam LEY-du",
+      "meaning": "I do not like the traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-06",
+      "pron": "A-di CHAA-laa BAA-gun-da-ni a-nu-kun-tun-NAA-nu",
+      "meaning": "I think it is very good",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-07",
+      "pron": "MEE-ku EY BHO-ja-nam ISH-tam?",
+      "meaning": "What food do you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-08",
+      "pron": "EN-du-ku?",
+      "meaning": "Why?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-09",
+      "pron": "TEE",
+      "meaning": "Tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-10",
+      "pron": "NAA-ku TEE ISH-tam",
+      "meaning": "I like tea",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-11",
+      "pron": "PAA-ta-lu",
+      "meaning": "Music",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-04-12",
+      "pron": "NAA-ku PAA-ta-lu ISH-tam",
+      "meaning": "I like music",
+      "status": "ai_draft"
+    }
+  ]
+}

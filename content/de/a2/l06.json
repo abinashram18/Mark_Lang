@@ -1,0 +1,290 @@
+{
+  "id": "de-a2-06",
+  "lang": "de",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "de-a2-06-01",
+      "native": "Welches gefällt Ihnen besser?",
+      "roman": "Welches gefällt Ihnen besser?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Welches gefaellt Ihnen besser?"
+      ]
+    },
+    {
+      "id": "de-a2-06-02",
+      "native": "Dieses ist besser als das da",
+      "roman": "Dieses ist besser als das da",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-03",
+      "native": "Es ist auch billiger",
+      "roman": "Es ist auch billiger",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-04",
+      "native": "Ist das andere nicht gut?",
+      "roman": "Ist das andere nicht gut?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-05",
+      "native": "Es ist gut, aber schwerer",
+      "roman": "Es ist gut, aber schwerer",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-06",
+      "native": "Welches ist am größten?",
+      "roman": "Welches ist am größten?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Welches ist am groessten?"
+      ]
+    },
+    {
+      "id": "de-a2-06-07",
+      "native": "Das rote ist am größten",
+      "roman": "Das rote ist am größten",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Das rote ist am groessten"
+      ]
+    },
+    {
+      "id": "de-a2-06-08",
+      "native": "Dann nehme ich das rote",
+      "roman": "Dann nehme ich das rote",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-09",
+      "native": "Größer",
+      "roman": "Größer",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Groesser"
+      ]
+    },
+    {
+      "id": "de-a2-06-10",
+      "native": "Dieses ist größer als das da",
+      "roman": "Dieses ist größer als das da",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "Dieses ist groesser als das da"
+      ]
+    },
+    {
+      "id": "de-a2-06-11",
+      "native": "Kleiner",
+      "roman": "Kleiner",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a2-06-12",
+      "native": "Dieses ist kleiner als das da",
+      "roman": "Dieses ist kleiner als das da",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "de-a2-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "de-a2-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "de-a2-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "de-a2-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "de-a2-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "de-a2-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "de-a2-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "de-a2-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "de-a2-06-04",
+      "wrong": [
+        "de-a2-06-01",
+        "de-a2-06-06",
+        "de-a2-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "de-a2-06-07",
+      "wrong": [
+        "de-a2-06-03",
+        "de-a2-06-05",
+        "de-a2-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "de-a2-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "de-a2-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "de-a2-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "de-a2-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "de-a2-06-02",
+      "extra": [
+        "kleiner"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "de-a2-06-05",
+      "extra": [
+        "Dieses"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "de-a2-06-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "de-a2-06-02",
+      "swaps": [
+        {
+          "cue": "de-a2-06-09",
+          "answer": "de-a2-06-10"
+        },
+        {
+          "cue": "de-a2-06-11",
+          "answer": "de-a2-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "de-a2-06-01",
+          "replies": [
+            {
+              "line": "de-a2-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "de-a2-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "de-a2-06-04",
+          "replies": [
+            {
+              "line": "de-a2-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "de-a2-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "de-a2-06-06",
+          "replies": [
+            {
+              "line": "de-a2-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "de-a2-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

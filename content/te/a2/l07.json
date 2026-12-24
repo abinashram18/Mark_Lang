@@ -1,0 +1,288 @@
+{
+  "id": "te-a2-07",
+  "lang": "te",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "te-a2-07-01",
+      "native": "మీరు ఎక్కడ పెరిగారు?",
+      "roman": "meeru ekkada perigaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-02",
+      "native": "చిన్నప్పుడు నేను ఒక పల్లెలో ఉండేవాడిని",
+      "roman": "chinnappudu nenu oka pallelo undevaadini",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "చిన్నప్పుడు నేను ఒక పల్లెలో ఉండేదాన్ని"
+      ]
+    },
+    {
+      "id": "te-a2-07-03",
+      "native": "నేను స్కూలుకు నడిచి వెళ్ళేవాడిని",
+      "roman": "nenu school-ku nadichi vellevaadini",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "నేను స్కూలుకు నడిచి వెళ్ళేదాన్ని",
+        "nenu skooluku nadichi vellevaadini"
+      ]
+    },
+    {
+      "id": "te-a2-07-04",
+      "native": "మీరు ఏం ఆడేవారు?",
+      "roman": "meeru em aadevaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-05",
+      "native": "మేము రోజూ సాయంత్రం బయట ఆడుకునేవాళ్ళం",
+      "roman": "memu rojoo saayantram bayata aadukunevaallam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-06",
+      "native": "ఇప్పుడు కూడా అక్కడికి వెళ్తారా?",
+      "roman": "ippudu koodaa akkadiki veltaaraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-07",
+      "native": "అవును, ఏడాదికి ఒకసారి",
+      "roman": "avunu, edaadiki okasaari",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-08",
+      "native": "ఆ రోజులు గుర్తొస్తాయి",
+      "roman": "aa rojulu gurtostaayi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-09",
+      "native": "ఒక చిన్న ఊరు",
+      "roman": "oka chinna ooru",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-10",
+      "native": "చిన్నప్పుడు నేను ఒక చిన్న ఊరిలో ఉండేవాడిని",
+      "roman": "chinnappudu nenu oka chinna oorilo undevaadini",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "చిన్నప్పుడు నేను ఒక చిన్న ఊరిలో ఉండేదాన్ని"
+      ]
+    },
+    {
+      "id": "te-a2-07-11",
+      "native": "ఒక పెద్ద నగరం",
+      "roman": "oka pedda nagaram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-07-12",
+      "native": "చిన్నప్పుడు నేను ఒక పెద్ద నగరంలో ఉండేవాడిని",
+      "roman": "chinnappudu nenu oka pedda nagaramlo undevaadini",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "చిన్నప్పుడు నేను ఒక పెద్ద నగరంలో ఉండేదాన్ని"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-07-04",
+      "wrong": [
+        "te-a2-07-01",
+        "te-a2-07-06",
+        "te-a2-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-07-07",
+      "wrong": [
+        "te-a2-07-03",
+        "te-a2-07-05",
+        "te-a2-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-07-02",
+      "extra": [
+        "పెద్ద"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-07-05",
+      "extra": [
+        "చిన్నప్పుడు"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-07-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-07-02",
+      "swaps": [
+        {
+          "cue": "te-a2-07-09",
+          "answer": "te-a2-07-10"
+        },
+        {
+          "cue": "te-a2-07-11",
+          "answer": "te-a2-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-07-01",
+          "replies": [
+            {
+              "line": "te-a2-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-07-04",
+          "replies": [
+            {
+              "line": "te-a2-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-07-06",
+          "replies": [
+            {
+              "line": "te-a2-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "te-a1-10",
+  "lang": "te",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "te-a1-10-01",
+      "native": "మీరు ఎక్కడ ఉంటారు?",
+      "roman": "meeru ekkada untaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-02",
+      "native": "నేను పార్క్ దగ్గర ఉంటాను",
+      "roman": "nenu park daggara untaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu paark daggara untaanu"
+      ]
+    },
+    {
+      "id": "te-a1-10-03",
+      "native": "నేను మా కుటుంబంతో ఉంటాను",
+      "roman": "nenu maa kutumbanto untaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-04",
+      "native": "మీ ఇల్లు పెద్దదా?",
+      "roman": "mee illu peddadaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-05",
+      "native": "కాదు, చిన్నది, కానీ బాగుంటుంది",
+      "roman": "kaadu, chinnadi, kaanee baaguntundi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-06",
+      "native": "మీ పక్కింటివాళ్ళు ఎలాంటివారు?",
+      "roman": "mee pakkintivaallu elaantivaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-07",
+      "native": "వాళ్ళు చాలా మంచివారు",
+      "roman": "vaallu chaalaa manchivaaru",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-08",
+      "native": "ఒక రోజు మా ఇంటికి రండి",
+      "roman": "oka roju maa intiki randi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-10-09",
+      "native": "స్టేషన్",
+      "roman": "station",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "steshan"
+      ]
+    },
+    {
+      "id": "te-a1-10-10",
+      "native": "నేను స్టేషన్ దగ్గర ఉంటాను",
+      "roman": "nenu station daggara untaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu steshan daggara untaanu"
+      ]
+    },
+    {
+      "id": "te-a1-10-11",
+      "native": "స్కూలు",
+      "roman": "school",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "skoolu"
+      ]
+    },
+    {
+      "id": "te-a1-10-12",
+      "native": "నేను స్కూలు దగ్గర ఉంటాను",
+      "roman": "nenu school daggara untaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu skoolu daggara untaanu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a1-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a1-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a1-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a1-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a1-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a1-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a1-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a1-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a1-10-04",
+      "wrong": [
+        "te-a1-10-01",
+        "te-a1-10-06",
+        "te-a1-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a1-10-07",
+      "wrong": [
+        "te-a1-10-03",
+        "te-a1-10-05",
+        "te-a1-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a1-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a1-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a1-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a1-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a1-10-02",
+      "extra": [
+        "స్కూలు"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a1-10-08",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a1-10-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a1-10-02",
+      "swaps": [
+        {
+          "cue": "te-a1-10-09",
+          "answer": "te-a1-10-10"
+        },
+        {
+          "cue": "te-a1-10-11",
+          "answer": "te-a1-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a1-10-01",
+          "replies": [
+            {
+              "line": "te-a1-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a1-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a1-10-04",
+          "replies": [
+            {
+              "line": "te-a1-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a1-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a1-10-06",
+          "replies": [
+            {
+              "line": "te-a1-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a1-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "te-a1-06-02",
+        "te-a1-08-02",
+        "te-a1-10-02"
+      ]
+    }
+  ]
+}

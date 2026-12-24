@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-01",
+  "title": "My job",
+  "story": "It is always the first question: so, what do you do?",
+  "notes": {
+    "rp_goal": "Talk about your work.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-01-01",
+      "pron": "kes kuh voo FET kom tra-VAI?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-02",
+      "pron": "zhuh tra-VAI dahn zun bew-ROH",
+      "meaning": "I work in an office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-03",
+      "pron": "zhee tra-VAI duh-PWEE duh ZAHN",
+      "meaning": "I have been working there for two years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-04",
+      "pron": "votr tra-VAI voo PLAY?",
+      "meaning": "Do you like your work?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-05",
+      "pron": "wee, may ko-LEG sohn sam-PA",
+      "meaning": "Yes, my colleagues are nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-06",
+      "pron": "poor-KWA et voo zahn ruh-TAR oh-zhoor-DWEE?",
+      "meaning": "Why are you late today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-07",
+      "pron": "eel ya-vay boh-KOO duh seer-koo-la-SYOHN",
+      "meaning": "There was a lot of traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-08",
+      "pron": "zhay oon ray-oo-NYOHN mant-NAHN",
+      "meaning": "I have a meeting now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-09",
+      "pron": "un oh-pee-TAL",
+      "meaning": "A hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-10",
+      "pron": "zhuh tra-VAI dahn zun oh-pee-TAL",
+      "meaning": "I work in a hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-11",
+      "pron": "un ma-ga-ZAN",
+      "meaning": "A shop",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-01-12",
+      "pron": "zhuh tra-VAI dahn zun ma-ga-ZAN",
+      "meaning": "I work in a shop",
+      "status": "ai_draft"
+    }
+  ]
+}

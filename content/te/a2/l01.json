@@ -1,0 +1,281 @@
+{
+  "id": "te-a2-01",
+  "lang": "te",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "te-a2-01-01",
+      "native": "మీరు ఏం పని చేస్తారు?",
+      "roman": "meeru em pani chestaaru?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-02",
+      "native": "నేను ఒక ఆఫీసులో పని చేస్తాను",
+      "roman": "nenu oka office-lo pani chestaanu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nenu oka aafeesulo pani chestaanu"
+      ]
+    },
+    {
+      "id": "te-a2-01-03",
+      "native": "రెండేళ్ళుగా అక్కడ పని చేస్తున్నాను",
+      "roman": "rendellugaa akkada pani chestunnaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-04",
+      "native": "మీకు మీ పని ఇష్టమా?",
+      "roman": "meeku mee pani ishtamaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-05",
+      "native": "అవును, నా సహోద్యోగులు మంచివారు",
+      "roman": "avunu, naa sahodyogulu manchivaaru",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-06",
+      "native": "ఈరోజు ఎందుకు ఆలస్యమైంది?",
+      "roman": "eeroju enduku aalasyamaindi?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-07",
+      "native": "చాలా ట్రాఫిక్ ఉంది",
+      "roman": "chaalaa traffic undi",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "chaalaa traafik undi"
+      ]
+    },
+    {
+      "id": "te-a2-01-08",
+      "native": "నాకు ఇప్పుడు ఒక మీటింగ్ ఉంది",
+      "roman": "naaku ippudu oka meeting undi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-09",
+      "native": "ఒక ఆసుపత్రి",
+      "roman": "oka aasupatri",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-10",
+      "native": "నేను ఒక ఆసుపత్రిలో పని చేస్తాను",
+      "roman": "nenu oka aasupatrilo pani chestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-11",
+      "native": "ఒక దుకాణం",
+      "roman": "oka dukaanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a2-01-12",
+      "native": "నేను ఒక దుకాణంలో పని చేస్తాను",
+      "roman": "nenu oka dukaanamlo pani chestaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "te-a2-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "te-a2-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "te-a2-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "te-a2-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "te-a2-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "te-a2-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "te-a2-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "te-a2-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "te-a2-01-04",
+      "wrong": [
+        "te-a2-01-01",
+        "te-a2-01-06",
+        "te-a2-01-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "te-a2-01-07",
+      "wrong": [
+        "te-a2-01-03",
+        "te-a2-01-05",
+        "te-a2-01-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "te-a2-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "te-a2-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "te-a2-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "te-a2-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "te-a2-01-02",
+      "extra": [
+        "దుకాణంలో"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "te-a2-01-08",
+      "extra": [
+        "నేను"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "te-a2-01-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "te-a2-01-02",
+      "swaps": [
+        {
+          "cue": "te-a2-01-09",
+          "answer": "te-a2-01-10"
+        },
+        {
+          "cue": "te-a2-01-11",
+          "answer": "te-a2-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "te-a2-01-01",
+          "replies": [
+            {
+              "line": "te-a2-01-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "te-a2-01-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "te-a2-01-04",
+          "replies": [
+            {
+              "line": "te-a2-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "te-a2-01-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "te-a2-01-06",
+          "replies": [
+            {
+              "line": "te-a2-01-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "te-a2-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

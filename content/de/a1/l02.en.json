@@ -1,0 +1,83 @@
+{
+  "id": "de-a1-02",
+  "title": "Yesterday",
+  "story": "Where were you yesterday? Your neighbour needs to know everything.",
+  "notes": {
+    "rp_goal": "Tell your neighbour what you did.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "de-a1-02-01",
+      "pron": "ikh bin GES-tern owf dayn markt geh-GANG-en",
+      "meaning": "I went to the market yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-02",
+      "pron": "vas HAH-ben zee GES-tern geh-MAKHT?",
+      "meaning": "What did you do yesterday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-03",
+      "pron": "ikh HAH-beh geh-MUE-zeh geh-KOWFT",
+      "meaning": "I bought vegetables",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-04",
+      "pron": "ikh HAH-beh tsoo HOW-zeh geh-KOKHT",
+      "meaning": "I cooked at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-05",
+      "pron": "ikh bin nikht tsoor AR-byte geh-GANG-en",
+      "meaning": "I did not go to work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-06",
+      "pron": "HAH-ben zee goot geh-SHLAH-fen?",
+      "meaning": "Did you sleep well?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-07",
+      "pron": "yaa, ikh HAH-beh zair goot geh-SHLAH-fen",
+      "meaning": "Yes, I slept very well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-08",
+      "pron": "vo-HIN zint zee am ZON-tahk geh-GANG-en?",
+      "meaning": "Where did you go on Sunday?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-09",
+      "pron": "in dayn park",
+      "meaning": "To the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-10",
+      "pron": "ikh bin GES-tern in dayn park geh-GANG-en",
+      "meaning": "I went to the park yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-11",
+      "pron": "ins bue-ROH",
+      "meaning": "To the office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "de-a1-02-12",
+      "pron": "ikh bin GES-tern ins bue-ROH geh-GANG-en",
+      "meaning": "I went to the office yesterday",
+      "status": "ai_draft"
+    }
+  ]
+}

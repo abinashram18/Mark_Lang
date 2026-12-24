@@ -1,0 +1,275 @@
+{
+  "id": "fr-a1-07",
+  "lang": "fr",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "fr-a1-07-01",
+      "native": "Quel temps fait-il aujourd'hui ?",
+      "roman": "Quel temps fait-il aujourd'hui ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-02",
+      "native": "Il fait très chaud aujourd'hui",
+      "roman": "Il fait très chaud aujourd'hui",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-03",
+      "native": "Il va pleuvoir",
+      "roman": "Il va pleuvoir",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-04",
+      "native": "Vous avez un parapluie ?",
+      "roman": "Vous avez un parapluie ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-05",
+      "native": "Non, je l'ai oublié à la maison",
+      "roman": "Non, je l'ai oublié à la maison",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-06",
+      "native": "Vous aimez la pluie ?",
+      "roman": "Vous aimez la pluie ?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-07",
+      "native": "Oui, mais je n'aime pas être mouillé",
+      "roman": "Oui, mais je n'aime pas être mouillé",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-08",
+      "native": "Allons à l'intérieur",
+      "roman": "Allons à l'intérieur",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-09",
+      "native": "Froid",
+      "roman": "Froid",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-10",
+      "native": "Il fait très froid aujourd'hui",
+      "roman": "Il fait très froid aujourd'hui",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-11",
+      "native": "Du vent",
+      "roman": "Du vent",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a1-07-12",
+      "native": "Il y a beaucoup de vent aujourd'hui",
+      "roman": "Il y a beaucoup de vent aujourd'hui",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "fr-a1-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "fr-a1-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "fr-a1-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "fr-a1-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "fr-a1-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "fr-a1-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "fr-a1-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "fr-a1-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "fr-a1-07-04",
+      "wrong": [
+        "fr-a1-07-01",
+        "fr-a1-07-06",
+        "fr-a1-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "fr-a1-07-07",
+      "wrong": [
+        "fr-a1-07-03",
+        "fr-a1-07-05",
+        "fr-a1-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "fr-a1-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "fr-a1-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "fr-a1-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "fr-a1-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "fr-a1-07-05",
+      "extra": [
+        "Il"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "fr-a1-07-07",
+      "extra": [
+        "Il"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "fr-a1-07-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "fr-a1-07-02",
+      "swaps": [
+        {
+          "cue": "fr-a1-07-09",
+          "answer": "fr-a1-07-10"
+        },
+        {
+          "cue": "fr-a1-07-11",
+          "answer": "fr-a1-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "fr-a1-07-01",
+          "replies": [
+            {
+              "line": "fr-a1-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "fr-a1-07-04",
+          "replies": [
+            {
+              "line": "fr-a1-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "fr-a1-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "fr-a1-07-06",
+          "replies": [
+            {
+              "line": "fr-a1-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "fr-a1-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

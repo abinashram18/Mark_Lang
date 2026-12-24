@@ -1,0 +1,281 @@
+{
+  "id": "kn-a2-01",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "kn-a2-01-01",
+      "native": "ನೀವು ಏನು ಕೆಲಸ ಮಾಡುತ್ತೀರಿ?",
+      "roman": "neevu enu kelasa maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-02",
+      "native": "ನಾನು ಒಂದು ಆಫೀಸಿನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ",
+      "roman": "naanu ondu office-inalli kelasa maaduttene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naanu ondu aafeesinalli kelasa maaduttene"
+      ]
+    },
+    {
+      "id": "kn-a2-01-03",
+      "native": "ಎರಡು ವರ್ಷಗಳಿಂದ ಅಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "roman": "eradu varshagalinda alli kelasa maaduttiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-04",
+      "native": "ನಿಮ್ಮ ಕೆಲಸ ನಿಮಗೆ ಇಷ್ಟವೇ?",
+      "roman": "nimma kelasa nimage ishtave?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-05",
+      "native": "ಹೌದು, ನನ್ನ ಸಹೋದ್ಯೋಗಿಗಳು ಒಳ್ಳೆಯವರು",
+      "roman": "haudu, nanna sahodyogigalu olleyavaru",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-06",
+      "native": "ಇವತ್ತು ಯಾಕೆ ತಡವಾಯಿತು?",
+      "roman": "ivattu yaake tadavaayitu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-07",
+      "native": "ತುಂಬಾ ಟ್ರಾಫಿಕ್ ಇತ್ತು",
+      "roman": "tumbaa traffic ittu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "tumbaa traafik ittu"
+      ]
+    },
+    {
+      "id": "kn-a2-01-08",
+      "native": "ನನಗೆ ಈಗ ಒಂದು ಮೀಟಿಂಗ್ ಇದೆ",
+      "roman": "nanage eega ondu meeting ide",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-09",
+      "native": "ಒಂದು ಆಸ್ಪತ್ರೆ",
+      "roman": "ondu aaspatre",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-10",
+      "native": "ನಾನು ಒಂದು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ",
+      "roman": "naanu ondu aaspatreyalli kelasa maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-11",
+      "native": "ಒಂದು ಅಂಗಡಿ",
+      "roman": "ondu angadi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-01-12",
+      "native": "ನಾನು ಒಂದು ಅಂಗಡಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ",
+      "roman": "naanu ondu angadiyalli kelasa maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-01-04",
+      "wrong": [
+        "kn-a2-01-01",
+        "kn-a2-01-06",
+        "kn-a2-01-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-01-07",
+      "wrong": [
+        "kn-a2-01-03",
+        "kn-a2-01-05",
+        "kn-a2-01-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-01-02",
+      "extra": [
+        "ಅಂಗಡಿಯಲ್ಲಿ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-01-03",
+      "extra": [
+        "ನಾನು"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-01-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-01-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-01-09",
+          "answer": "kn-a2-01-10"
+        },
+        {
+          "cue": "kn-a2-01-11",
+          "answer": "kn-a2-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-01-01",
+          "replies": [
+            {
+              "line": "kn-a2-01-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-01-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-01-04",
+          "replies": [
+            {
+              "line": "kn-a2-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-01-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-01-06",
+          "replies": [
+            {
+              "line": "kn-a2-01-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

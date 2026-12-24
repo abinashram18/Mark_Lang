@@ -1,0 +1,83 @@
+{
+  "id": "te-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "te-a1-06-01",
+      "pron": "MEE-ru EYM tin-TAA-ru?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-02",
+      "pron": "NAA-ku AN-nam KAA-vaa-li",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-03",
+      "pron": "ME-noo CHOO-pin-chan-di",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-04",
+      "pron": "TAA-ga-daa-ni-ki EY-mai-naa KAA-vaa-laa?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-05",
+      "pron": "NEEL-lu CHAA-lu",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-06",
+      "pron": "BHO-ja-nam E-laa UN-di?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-07",
+      "pron": "BHO-ja-nam CHAA-laa RU-chi-gaa UN-di",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-08",
+      "pron": "BIL-lu TEE-su-ku-ran-di",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-09",
+      "pron": "SOOP",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-10",
+      "pron": "NAA-ku SOOP KAA-vaa-li",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-11",
+      "pron": "ROT-te",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "te-a1-06-12",
+      "pron": "NAA-ku ROT-te KAA-vaa-li",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

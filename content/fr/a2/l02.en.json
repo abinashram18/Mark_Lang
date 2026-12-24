@@ -1,0 +1,83 @@
+{
+  "id": "fr-a2-02",
+  "title": "Booking a ticket",
+  "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "notes": {
+    "rp_goal": "Buy a train ticket.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "fr-a2-02-01",
+      "pron": "ko-MAHN pweezh voo zay-DAY?",
+      "meaning": "How can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-02",
+      "pron": "zhuh voo-DRAY un bee-YAY poor duh-MAN",
+      "meaning": "I want a ticket for tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-03",
+      "pron": "zhuh vuh PRAHN-druh luh TRAN",
+      "meaning": "I want to go by train",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-04",
+      "pron": "luh ma-TAN oo luh SWAR?",
+      "meaning": "Morning or night?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-05",
+      "pron": "luh TRAN dew ma-TAN, seel voo PLAY",
+      "meaning": "The morning train, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-06",
+      "pron": "kel PLAS voo-lay VOO?",
+      "meaning": "Which seat would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-07",
+      "pron": "koh-TAY fuh-NETR, seel voo PLAY",
+      "meaning": "A window seat, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-08",
+      "pron": "a kel UR par luh TRAN?",
+      "meaning": "What time does the train leave?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-09",
+      "pron": "oh-zhoor-DWEE",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-10",
+      "pron": "zhuh voo-DRAY un bee-YAY poor oh-zhoor-DWEE",
+      "meaning": "I want a ticket for today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-11",
+      "pron": "dee-MAHNSH",
+      "meaning": "Sunday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "fr-a2-02-12",
+      "pron": "zhuh voo-DRAY un bee-YAY poor dee-MAHNSH",
+      "meaning": "I want a ticket for Sunday",
+      "status": "ai_draft"
+    }
+  ]
+}

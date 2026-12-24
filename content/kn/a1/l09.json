@@ -1,0 +1,284 @@
+{
+  "id": "kn-a1-09",
+  "lang": "kn",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "kn-a1-09-01",
+      "native": "ನಿಮಗೆ ಏನು ಬೇಕು?",
+      "roman": "nimage enu beku?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-02",
+      "native": "ನನಗೆ ಒಂದು ಅಂಗಿ ಬೇಕು",
+      "roman": "nanage ondu angi beku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-03",
+      "native": "ಸುಮ್ಮನೆ ನೋಡುತ್ತಿದ್ದೇನೆ",
+      "roman": "summane noduttiddene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-04",
+      "native": "ಯಾವ ಬಣ್ಣ ಬೇಕು?",
+      "roman": "yaava banna beku?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-05",
+      "native": "ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ ಇದೆಯಾ?",
+      "roman": "neeli bannadalli ideyaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-06",
+      "native": "ಈ ಸೈಜ್ ಸರಿಯಾಗುತ್ತಾ?",
+      "roman": "ee size sariyaaguttaa?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ee saij sariyaaguttaa?"
+      ]
+    },
+    {
+      "id": "kn-a1-09-07",
+      "native": "ಇಲ್ಲ, ಇದು ತುಂಬಾ ದೊಡ್ಡದು",
+      "roman": "illa, idu tumbaa doddadu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-08",
+      "native": "ಇದನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "roman": "idannu tegedukolluttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-09",
+      "native": "ಒಂದು ಬ್ಯಾಗ್",
+      "roman": "ondu bag",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ondu byaag"
+      ]
+    },
+    {
+      "id": "kn-a1-09-10",
+      "native": "ನನಗೆ ಒಂದು ಬ್ಯಾಗ್ ಬೇಕು",
+      "roman": "nanage ondu bag beku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nanage ondu byaag beku"
+      ]
+    },
+    {
+      "id": "kn-a1-09-11",
+      "native": "ಒಂದು ಟೋಪಿ",
+      "roman": "ondu topi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a1-09-12",
+      "native": "ನನಗೆ ಒಂದು ಟೋಪಿ ಬೇಕು",
+      "roman": "nanage ondu topi beku",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a1-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a1-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a1-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a1-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a1-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a1-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a1-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a1-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a1-09-04",
+      "wrong": [
+        "kn-a1-09-01",
+        "kn-a1-09-06",
+        "kn-a1-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a1-09-07",
+      "wrong": [
+        "kn-a1-09-03",
+        "kn-a1-09-05",
+        "kn-a1-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a1-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a1-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a1-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a1-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a1-09-02",
+      "extra": [
+        "ಟೋಪಿ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a1-09-07",
+      "extra": [
+        "ನನಗೆ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a1-09-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a1-09-02",
+      "swaps": [
+        {
+          "cue": "kn-a1-09-09",
+          "answer": "kn-a1-09-10"
+        },
+        {
+          "cue": "kn-a1-09-11",
+          "answer": "kn-a1-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a1-09-01",
+          "replies": [
+            {
+              "line": "kn-a1-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a1-09-04",
+          "replies": [
+            {
+              "line": "kn-a1-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a1-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a1-09-06",
+          "replies": [
+            {
+              "line": "kn-a1-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a1-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

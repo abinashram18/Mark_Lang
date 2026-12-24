@@ -1,0 +1,297 @@
+{
+  "id": "kn-a2-05",
+  "lang": "kn",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "kn-a2-05-01",
+      "native": "ಬಿಡುವಿನ ಸಮಯದಲ್ಲಿ ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?",
+      "roman": "biduvina samayadalli neevu enu maadutteeri?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-02",
+      "native": "ನನಗೆ ಓದುವುದು ಇಷ್ಟ",
+      "roman": "nanage oduvudu ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-03",
+      "native": "ಕೆಲವೊಮ್ಮೆ ಅಡುಗೆ ಮಾಡುತ್ತೇನೆ",
+      "roman": "kelavomme aduge maaduttene",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-04",
+      "native": "ನೀವು ಯಾವುದಾದರೂ ಆಟ ಆಡುತ್ತೀರಾ?",
+      "roman": "neevu yaavudaadaroo aata aadutteeraa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-05",
+      "native": "ಭಾನುವಾರ ಕ್ರಿಕೆಟ್ ಆಡುತ್ತೇನೆ",
+      "roman": "bhaanuvaara cricket aaduttene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bhaanuvaara kriket aaduttene"
+      ]
+    },
+    {
+      "id": "kn-a2-05-06",
+      "native": "ಈ ವಾರದ ಕೊನೆಯಲ್ಲಿ ಸಿನಿಮಾ ನೋಡೋಣವಾ?",
+      "roman": "ee vaarada koneyalli sinimaa nodonavaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-07",
+      "native": "ಒಳ್ಳೆಯ ಯೋಚನೆ, ನಾನು ಟಿಕೆಟ್ ತರುತ್ತೇನೆ",
+      "roman": "olleya yochane, naanu ticket taruttene",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "olleya yochane, naanu tiket taruttene"
+      ]
+    },
+    {
+      "id": "kn-a2-05-08",
+      "native": "ಶನಿವಾರ ಸಿಗೋಣ",
+      "roman": "shanivaara sigona",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-09",
+      "native": "ಈಜು",
+      "roman": "eeju",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-10",
+      "native": "ನನಗೆ ಈಜುವುದು ಇಷ್ಟ",
+      "roman": "nanage eejuvudu ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-11",
+      "native": "ಪ್ರವಾಸ",
+      "roman": "pravaasa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "kn-a2-05-12",
+      "native": "ನನಗೆ ಪ್ರವಾಸ ಮಾಡುವುದು ಇಷ್ಟ",
+      "roman": "nanage pravaasa maaduvudu ishta",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "kn-a2-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "kn-a2-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "kn-a2-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "kn-a2-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "kn-a2-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "kn-a2-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "kn-a2-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "kn-a2-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "kn-a2-05-04",
+      "wrong": [
+        "kn-a2-05-01",
+        "kn-a2-05-06",
+        "kn-a2-05-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "kn-a2-05-07",
+      "wrong": [
+        "kn-a2-05-03",
+        "kn-a2-05-05",
+        "kn-a2-05-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "kn-a2-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "kn-a2-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "kn-a2-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "kn-a2-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "kn-a2-05-02",
+      "extra": [
+        "ಪ್ರವಾಸ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "kn-a2-05-07",
+      "extra": [
+        "ನನಗೆ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "kn-a2-05-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "kn-a2-05-02",
+      "swaps": [
+        {
+          "cue": "kn-a2-05-09",
+          "answer": "kn-a2-05-10"
+        },
+        {
+          "cue": "kn-a2-05-11",
+          "answer": "kn-a2-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "kn-a2-05-01",
+          "replies": [
+            {
+              "line": "kn-a2-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "kn-a2-05-04",
+          "replies": [
+            {
+              "line": "kn-a2-05-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "kn-a2-05-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "kn-a2-05-06",
+          "replies": [
+            {
+              "line": "kn-a2-05-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "kn-a2-05-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "kn-a2-01-02",
+        "kn-a2-03-02",
+        "kn-a2-05-02"
+      ]
+    }
+  ]
+}
