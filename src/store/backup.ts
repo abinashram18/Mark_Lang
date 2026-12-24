@@ -33,6 +33,7 @@ const data = z.object({
     restPass: z.boolean(),
     points: z.number().int().nonnegative(),
     badges: z.array(z.string()),
+    missionDay: z.string().optional(),
   }),
   courses: z.array(
     z.object({

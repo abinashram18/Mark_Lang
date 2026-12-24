@@ -28,7 +28,7 @@ export function recordStudy(p: Profile, today: string): Profile {
   return { ...p, streak, restPass, lastStudy: today }
 }
 
-const POINTS = { correct: 10, attempt: 2, lesson: 50 }
+const POINTS = { correct: 10, attempt: 2, lesson: 50, mission: 20 }
 
 export function awardPoints(p: Profile, kind: keyof typeof POINTS): Profile {
   return { ...p, points: p.points + POINTS[kind] }
@@ -94,6 +94,9 @@ export function lastDays(log: Record<string, number>, today: string, count = 7):
     return { date, seconds: log[date] ?? 0 }
   })
 }
+
+/** One of the lines, a different one each day. */
+export const ofTheDay = <T>(items: T[], today: string): T => items[dayNumber(today) % items.length]
 
 export function dailyPlan(a: { due: StoredCard[]; order: string[]; completed: string[]; today: string }): {
   review: string[]

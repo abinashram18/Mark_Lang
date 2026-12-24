@@ -1,5 +1,7 @@
 import {
   bargainSchema,
+  cousinsSchema,
+  lifeSchema,
   courseSchema,
   cultureSchema,
   examSchema,
@@ -10,7 +12,7 @@ import {
   phraseTextSchema,
   scriptSchema,
 } from './schema.ts'
-import type { BaseLang, BaseLine, Course, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step } from './types.ts'
+import type { BaseLang, BaseLine, Course, LifePack, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -152,7 +154,13 @@ export function validateContent(files: Record<string, unknown>): string[] {
         if (!lines.has(lineId)) errors.push(`${bargainPath}: unknown line ${lineId}`)
       }
     }
-    for (const [name, schema] of [['exam', examSchema], ['culture', cultureSchema]] as const) {
+    const lifePath = `${course.lang}/life.json`
+    if (lifePath in files) {
+      const life = parse<LifePack>(lifePath, lifeSchema)
+      if (life) checkLife(lifePath, life, course.basesReady, errors)
+    }
+
+    for (const [name, schema] of [['exam', examSchema], ['culture', cultureSchema], ['cousins', cousinsSchema]] as const) {
       const path = `${course.lang}/${name}.json`
       if (path in files) parse(path, schema)
     }
@@ -171,6 +179,16 @@ function checkExplanation(path: string, base: BaseLang, lineId: string, explaine
     errors.push(`${path}: pronunciation has no Tamil letters: ${lineId}`)
   } else if (base === 'en' && [...explained.pron.matchAll(/\p{L}/gu)].some(([c]) => !/\p{Script=Latin}/u.test(c))) {
     errors.push(`${path}: pronunciation must use Latin letters: ${lineId}`)
+  }
+}
+
+function checkLife(path: string, life: LifePack, bases: BaseLang[], errors: string[]) {
+  for (const sentence of [life.name, life.town]) {
+    if (!sentence.native.includes('{x}')) errors.push(`${path}: needs {x} for the learner's words: ${sentence.native}`)
+  }
+  if (!bases.includes('ta')) return
+  for (const sentence of [life.name, life.town, ...life.jobs, ...life.likes]) {
+    if (!/\p{Script=Tamil}/u.test(sentence.pron ?? '')) errors.push(`${path}: needs pronunciation in Tamil letters: ${sentence.native}`)
   }
 }
 

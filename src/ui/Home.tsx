@@ -3,6 +3,7 @@ import { addBadges, lessonState, localDate, minutes, speakingTotals, weekDays } 
 import type { View } from './App.tsx'
 import { Compare } from './Compare.tsx'
 import { Goals } from './Goals.tsx'
+import { Mission } from './Mission.tsx'
 import { useApp, useLoad } from './context.ts'
 import { Kili, type Mood } from './kili/Kili.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
@@ -106,9 +107,32 @@ export function Home({ go }: { go(view: View): void }) {
           </button>
 
           <Compare />
+          {data && <Mission profile={data.profile} completed={completed} />}
 
           <h2>{tr('more_practice')}</h2>
           <div class="tiles">
+            <button onClick={() => go({ name: 'travel' })}>
+              <span aria-hidden="true">🎧 </span>
+              {tr('travel')}
+            </button>
+            {course.cousins.length > 0 && (
+              <button onClick={() => go({ name: 'cousins' })}>
+                <span aria-hidden="true">👪 </span>
+                {tr('cousins')}
+              </button>
+            )}
+            {course.life && (
+              <button onClick={() => go({ name: 'life' })}>
+                <span aria-hidden="true">🪪 </span>
+                {tr('my_life')}
+              </button>
+            )}
+            {course.lessons.some((l) => l.steps.some((s) => s.type === 'roleplay')) && (
+              <button onClick={() => go({ name: 'pass' })}>
+                <span aria-hidden="true">🤝 </span>
+                {tr('pass_phone')}
+              </button>
+            )}
             {course.script && (
               <button onClick={() => go({ name: 'letters' })}>
                 <span aria-hidden="true">🔤 </span>

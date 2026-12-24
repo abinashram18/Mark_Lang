@@ -1,0 +1,131 @@
+{
+  "name": {
+    "native": "Ich heiße {x}",
+    "roman": "Ich heiße {x}",
+    "pron": "இஷ் ஹைஸெ {x}",
+    "ta": "என் பேர் {x}",
+    "en": "My name is {x}"
+  },
+  "town": {
+    "native": "Ich komme aus {x}",
+    "roman": "Ich komme aus {x}",
+    "pron": "இஷ் கொம்மெ அவுஸ் {x}",
+    "ta": "என் ஊர் {x}",
+    "en": "My town is {x}"
+  },
+  "jobs": [
+    {
+      "native": "Ich bin Student",
+      "roman": "Ich bin Student",
+      "pron": "இஷ் பின் ஷ்டுடென்ட்",
+      "ta": "நான் மாணவர்",
+      "en": "I am a student",
+      "note": {
+        "ta": "பெண் என்றால் Studentin என்று சொல்லுங்கள்",
+        "en": "A woman says Studentin"
+      }
+    },
+    {
+      "native": "Ich bin Lehrer",
+      "roman": "Ich bin Lehrer",
+      "pron": "இஷ் பின் லேரர்",
+      "ta": "நான் ஆசிரியர்",
+      "en": "I am a teacher",
+      "note": {
+        "ta": "பெண் என்றால் Lehrerin என்று சொல்லுங்கள்",
+        "en": "A woman says Lehrerin"
+      }
+    },
+    {
+      "native": "Ich bin Ingenieur",
+      "roman": "Ich bin Ingenieur",
+      "pron": "இஷ் பின் இன்ஜெனியோர்",
+      "ta": "நான் இன்ஜினியர்",
+      "en": "I am an engineer",
+      "note": {
+        "ta": "பெண் என்றால் Ingenieurin என்று சொல்லுங்கள்",
+        "en": "A woman says Ingenieurin"
+      }
+    },
+    {
+      "native": "Ich bin Fahrer",
+      "roman": "Ich bin Fahrer",
+      "pron": "இஷ் பின் ஃபாரர்",
+      "ta": "நான் டிரைவர்",
+      "en": "I am a driver",
+      "note": {
+        "ta": "பெண் என்றால் Fahrerin என்று சொல்லுங்கள்",
+        "en": "A woman says Fahrerin"
+      }
+    },
+    {
+      "native": "Ich bin Bauer",
+      "roman": "Ich bin Bauer",
+      "pron": "இஷ் பின் பவுவர்",
+      "ta": "நான் விவசாயி",
+      "en": "I am a farmer",
+      "note": {
+        "ta": "பெண் என்றால் Bäuerin என்று சொல்லுங்கள்",
+        "en": "A woman says Bäuerin"
+      }
+    },
+    {
+      "native": "Ich arbeite im Büro",
+      "roman": "Ich arbeite im Büro",
+      "pron": "இஷ் ஆர்பைடெ இம் ப்யூரோ",
+      "ta": "நான் ஆபீஸில் வேலை செய்கிறேன்",
+      "en": "I work in an office"
+    },
+    {
+      "native": "Ich habe einen Laden",
+      "roman": "Ich habe einen Laden",
+      "pron": "இஷ் ஹாபெ ஐனென் லாடென்",
+      "ta": "எனக்கு ஒரு கடை இருக்கிறது",
+      "en": "I have a shop"
+    }
+  ],
+  "likes": [
+    {
+      "native": "Ich mag Musik",
+      "roman": "Ich mag Musik",
+      "pron": "இஷ் மாக் முஸீக்",
+      "ta": "எனக்கு இசை பிடிக்கும்",
+      "en": "I like music"
+    },
+    {
+      "native": "Ich mag Cricket",
+      "roman": "Ich mag Cricket",
+      "pron": "இஷ் மாக் கிரிக்கெட்",
+      "ta": "எனக்கு கிரிக்கெட் பிடிக்கும்",
+      "en": "I like cricket"
+    },
+    {
+      "native": "Ich sehe gern Filme",
+      "roman": "Ich sehe gern Filme",
+      "pron": "இஷ் ஸேஎ கெர்ன் ஃபில்மெ",
+      "ta": "எனக்கு படம் பார்க்கப் பிடிக்கும்",
+      "en": "I like watching films"
+    },
+    {
+      "native": "Ich koche gern",
+      "roman": "Ich koche gern",
+      "pron": "இஷ் கொகெ கெர்ன்",
+      "ta": "எனக்கு சமைக்கப் பிடிக்கும்",
+      "en": "I like cooking"
+    },
+    {
+      "native": "Ich lese gern",
+      "roman": "Ich lese gern",
+      "pron": "இஷ் லேஸெ கெர்ன்",
+      "ta": "எனக்கு படிக்கப் பிடிக்கும்",
+      "en": "I like reading"
+    },
+    {
+      "native": "Ich reise gern",
+      "roman": "Ich reise gern",
+      "pron": "இஷ் ரைஸெ கெர்ன்",
+      "ta": "எனக்கு ஊர் சுற்றப் பிடிக்கும்",
+      "en": "I like travelling"
+    }
+  ]
+}

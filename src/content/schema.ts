@@ -124,6 +124,26 @@ export const examSchema = z.strictObject({
 
 export const cultureSchema = z.strictObject({ notes: z.array(z.strictObject({ title: words, body: words })) })
 
+export const cousinsSchema = z.strictObject({
+  words: z.array(z.strictObject({ native: text, roman: text, pron: text, tamil: text, tamilRoman: text, en: text })).min(1),
+})
+
+const lifeSentence = z.strictObject({
+  native: text,
+  roman: text,
+  pron: text.optional(),
+  ta: text,
+  en: text,
+  note: words.optional(),
+})
+
+export const lifeSchema = z.strictObject({
+  name: lifeSentence,
+  town: lifeSentence,
+  jobs: z.array(lifeSentence).min(1),
+  likes: z.array(lifeSentence).min(1),
+})
+
 export const courseSchema = z.strictObject({
   lang,
   ttsTag: text,

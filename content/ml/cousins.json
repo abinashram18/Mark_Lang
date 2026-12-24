@@ -1,0 +1,276 @@
+{
+  "words": [
+    {
+      "native": "വീട്",
+      "roman": "vīṭu",
+      "pron": "வீடு",
+      "tamil": "வீடு",
+      "tamilRoman": "vīḍu",
+      "en": "house"
+    },
+    {
+      "native": "കണ്ണ്",
+      "roman": "kaṇṇu",
+      "pron": "கண்ணு",
+      "tamil": "கண்",
+      "tamilRoman": "kaṇ",
+      "en": "eye"
+    },
+    {
+      "native": "പാൽ",
+      "roman": "pāl",
+      "pron": "பால்",
+      "tamil": "பால்",
+      "tamilRoman": "pāl",
+      "en": "milk"
+    },
+    {
+      "native": "കൈ",
+      "roman": "kai",
+      "pron": "கை",
+      "tamil": "கை",
+      "tamilRoman": "kai",
+      "en": "hand"
+    },
+    {
+      "native": "കാൽ",
+      "roman": "kāl",
+      "pron": "கால்",
+      "tamil": "கால்",
+      "tamilRoman": "kāl",
+      "en": "leg"
+    },
+    {
+      "native": "തല",
+      "roman": "tala",
+      "pron": "தல",
+      "tamil": "தலை",
+      "tamilRoman": "talai",
+      "en": "head"
+    },
+    {
+      "native": "പല്ല്",
+      "roman": "pallu",
+      "pron": "பல்லு",
+      "tamil": "பல்",
+      "tamilRoman": "pal",
+      "en": "tooth"
+    },
+    {
+      "native": "മൂക്ക്",
+      "roman": "mūkku",
+      "pron": "மூக்கு",
+      "tamil": "மூக்கு",
+      "tamilRoman": "mūkku",
+      "en": "nose"
+    },
+    {
+      "native": "വായ",
+      "roman": "vāya",
+      "pron": "வாய",
+      "tamil": "வாய்",
+      "tamilRoman": "vāy",
+      "en": "mouth"
+    },
+    {
+      "native": "മീൻ",
+      "roman": "mīn",
+      "pron": "மீன்",
+      "tamil": "மீன்",
+      "tamilRoman": "mīn",
+      "en": "fish"
+    },
+    {
+      "native": "മരം",
+      "roman": "maram",
+      "pron": "மரம்",
+      "tamil": "மரம்",
+      "tamilRoman": "maram",
+      "en": "tree"
+    },
+    {
+      "native": "പൂവ്",
+      "roman": "pūvu",
+      "pron": "பூவு",
+      "tamil": "பூ",
+      "tamilRoman": "pū",
+      "en": "flower"
+    },
+    {
+      "native": "മഴ",
+      "roman": "mazha",
+      "pron": "மழ",
+      "tamil": "மழை",
+      "tamilRoman": "mazhai",
+      "en": "rain"
+    },
+    {
+      "native": "മല",
+      "roman": "mala",
+      "pron": "மல",
+      "tamil": "மலை",
+      "tamilRoman": "malai",
+      "en": "hill"
+    },
+    {
+      "native": "കടൽ",
+      "roman": "kaṭal",
+      "pron": "கடல்",
+      "tamil": "கடல்",
+      "tamilRoman": "kaḍal",
+      "en": "sea"
+    },
+    {
+      "native": "ഊര്",
+      "roman": "ūru",
+      "pron": "ஊரு",
+      "tamil": "ஊர்",
+      "tamilRoman": "ūr",
+      "en": "village, home town"
+    },
+    {
+      "native": "പേര്",
+      "roman": "pēru",
+      "pron": "பேரு",
+      "tamil": "பேர்",
+      "tamilRoman": "pēr",
+      "en": "name"
+    },
+    {
+      "native": "അമ്മ",
+      "roman": "amma",
+      "pron": "அம்ம",
+      "tamil": "அம்மா",
+      "tamilRoman": "ammā",
+      "en": "mother"
+    },
+    {
+      "native": "മകൻ",
+      "roman": "makan",
+      "pron": "மகன்",
+      "tamil": "மகன்",
+      "tamilRoman": "magan",
+      "en": "son"
+    },
+    {
+      "native": "മകൾ",
+      "roman": "makaḷ",
+      "pron": "மகள்",
+      "tamil": "மகள்",
+      "tamilRoman": "magaḷ",
+      "en": "daughter"
+    },
+    {
+      "native": "ചോറ്",
+      "roman": "chōṟu",
+      "pron": "சோறு",
+      "tamil": "சோறு",
+      "tamilRoman": "sōṟu",
+      "en": "cooked rice"
+    },
+    {
+      "native": "ഉപ്പ്",
+      "roman": "uppu",
+      "pron": "உப்பு",
+      "tamil": "உப்பு",
+      "tamilRoman": "uppu",
+      "en": "salt"
+    },
+    {
+      "native": "നായ",
+      "roman": "nāya",
+      "pron": "நாய",
+      "tamil": "நாய்",
+      "tamilRoman": "nāy",
+      "en": "dog"
+    },
+    {
+      "native": "പൂച്ച",
+      "roman": "pūcca",
+      "pron": "பூச்ச",
+      "tamil": "பூனை",
+      "tamilRoman": "pūnai",
+      "en": "cat"
+    },
+    {
+      "native": "ആന",
+      "roman": "āna",
+      "pron": "ஆன",
+      "tamil": "யானை",
+      "tamilRoman": "yānai",
+      "en": "elephant"
+    },
+    {
+      "native": "കാറ്റ്",
+      "roman": "kāṟṟu",
+      "pron": "காற்று",
+      "tamil": "காற்று",
+      "tamilRoman": "kāṟṟu",
+      "en": "wind"
+    },
+    {
+      "native": "വെയിൽ",
+      "roman": "veyil",
+      "pron": "வெயில்",
+      "tamil": "வெயில்",
+      "tamilRoman": "veyil",
+      "en": "sunshine"
+    },
+    {
+      "native": "ഒന്ന്",
+      "roman": "onnu",
+      "pron": "ஒன்னு",
+      "tamil": "ஒன்று",
+      "tamilRoman": "onṟu",
+      "en": "one"
+    },
+    {
+      "native": "രണ്ട്",
+      "roman": "raṇṭu",
+      "pron": "ரண்டு",
+      "tamil": "இரண்டு",
+      "tamilRoman": "iraṇḍu",
+      "en": "two"
+    },
+    {
+      "native": "മൂന്ന്",
+      "roman": "mūnnu",
+      "pron": "மூன்னு",
+      "tamil": "மூன்று",
+      "tamilRoman": "mūnṟu",
+      "en": "three"
+    },
+    {
+      "native": "അഞ്ച്",
+      "roman": "añcu",
+      "pron": "அஞ்சு",
+      "tamil": "ஐந்து",
+      "tamilRoman": "aindu",
+      "en": "five"
+    },
+    {
+      "native": "പത്ത്",
+      "roman": "pattu",
+      "pron": "பத்து",
+      "tamil": "பத்து",
+      "tamilRoman": "pattu",
+      "en": "ten"
+    },
+    {
+      "native": "ഇന്ന്",
+      "roman": "innu",
+      "pron": "இன்னு",
+      "tamil": "இன்று",
+      "tamilRoman": "inṟu",
+      "en": "today"
+    },
+    {
+      "native": "നാളെ",
+      "roman": "nāḷe",
+      "pron": "நாளெ",
+      "tamil": "நாளை",
+      "tamilRoman": "nāḷai",
+      "en": "tomorrow"
+    }
+  ]
+}

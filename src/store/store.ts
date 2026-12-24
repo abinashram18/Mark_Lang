@@ -35,6 +35,8 @@ export interface Profile {
   restPass: boolean
   points: number
   badges: string[]
+  /** The day the learner last did the mission. */
+  missionDay?: string
 }
 
 export const DEFAULT_PROFILE: Profile = { streak: 0, lastStudy: null, restPass: false, points: 0, badges: [] }

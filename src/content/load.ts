@@ -2,6 +2,8 @@ import type {
   BaseLang,
   BaseLine,
   Course,
+  CousinWord,
+  LifePack,
   CultureNote,
   ExamPack,
   SharedBargain,
@@ -62,6 +64,11 @@ export function mergeLine(target: TargetLine, base: BaseLine): Line {
   }
 }
 
+/** A sentence that is not a course line, so it can still be spoken and shown. */
+export function spoken(native: string, roman = native, audio?: string): Line {
+  return { id: `say-${native}`, native, roman, register: 'neutral', pron: '', meaning: '', verified: false, accept: [], audio }
+}
+
 /** Builds a course from content files. The files must already pass validateContent. */
 export function buildCourse(source: Record<string, unknown>, lang: TargetLang, base: BaseLang): LoadedCourse | null {
   const course = source[`${lang}/course.json`] as Course | undefined
@@ -112,7 +119,10 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
   const exam = source[`${lang}/exam.json`] as ExamPack | undefined
   const culture = (source[`${lang}/culture.json`] as { notes: CultureNote[] } | undefined)?.notes ?? []
 
-  return { course, lessons, line, bargain, exam, culture, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
+  const cousins = (source[`${lang}/cousins.json`] as { words: CousinWord[] } | undefined)?.words ?? []
+  const life = source[`${lang}/life.json`] as LifePack | undefined
+
+  return { course, lessons, line, bargain, exam, culture, cousins, life, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the language is not loaded or has no lessons for this base language yet. */

@@ -141,6 +141,33 @@ export interface CultureNote {
   body: Words
 }
 
+/** A target word that sounds like a Tamil word the learner knows. */
+export interface CousinWord {
+  native: string
+  roman: string
+  pron: string
+  tamil: string
+  tamilRoman: string
+  en: string
+}
+
+/** One sentence about the learner. `{x}` is where their own word goes. */
+export interface LifeSentence {
+  native: string
+  roman: string
+  pron?: string
+  ta: string
+  en: string
+  note?: Words
+}
+
+export interface LifePack {
+  name: LifeSentence
+  town: LifeSentence
+  jobs: LifeSentence[]
+  likes: LifeSentence[]
+}
+
 /** A target line joined with its explanation in the base language. */
 export interface Line {
   id: string
@@ -181,4 +208,6 @@ export interface LoadedCourse {
   bargain?: Bargain
   exam?: ExamPack
   culture: CultureNote[]
+  cousins: CousinWord[]
+  life?: LifePack
 }

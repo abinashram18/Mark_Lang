@@ -3,6 +3,7 @@ import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings } from '../store/store.ts'
 import { Checker } from './Checker.tsx'
+import { Cousins } from './Cousins.tsx'
 import { Culture } from './Culture.tsx'
 import { AppContext, useApp, type AppState } from './context.ts'
 import type { Deps } from './deps.ts'
@@ -13,15 +14,18 @@ import { Letters } from './Letters.tsx'
 import { Listening } from './Listening.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { Me } from './Me.tsx'
+import { MyLife } from './MyLife.tsx'
+import { PassPhone } from './PassPhone.tsx'
 import { Phrases } from './Phrases.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
+import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'cousins' | 'life' | 'pass' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -157,6 +161,14 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <ReviewTab onJournal={() => go({ name: 'journal' })} />
         ) : view.name === 'me' ? (
           <Me go={go} />
+        ) : view.name === 'travel' ? (
+          <Travel />
+        ) : view.name === 'cousins' ? (
+          <Cousins />
+        ) : view.name === 'life' ? (
+          <MyLife />
+        ) : view.name === 'pass' ? (
+          <PassPhone />
         ) : view.name === 'culture' ? (
           <Culture />
         ) : view.name === 'phrases' ? (

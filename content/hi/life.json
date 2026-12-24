@@ -1,0 +1,111 @@
+{
+  "name": {
+    "native": "मेरा नाम {x} है",
+    "roman": "mera naam {x} hai",
+    "pron": "மேரா நாம் {x} ஹை",
+    "ta": "என் பேர் {x}",
+    "en": "My name is {x}"
+  },
+  "town": {
+    "native": "मेरा शहर {x} है",
+    "roman": "mera shahar {x} hai",
+    "pron": "மேரா ஷஹர் {x} ஹை",
+    "ta": "என் ஊர் {x}",
+    "en": "My town is {x}"
+  },
+  "jobs": [
+    {
+      "native": "मैं विद्यार्थी हूँ",
+      "roman": "main vidyarthi hoon",
+      "pron": "மை வித்யார்தீ ஹூ",
+      "ta": "நான் மாணவர்",
+      "en": "I am a student"
+    },
+    {
+      "native": "मैं टीचर हूँ",
+      "roman": "main teacher hoon",
+      "pron": "மை டீச்சர் ஹூ",
+      "ta": "நான் ஆசிரியர்",
+      "en": "I am a teacher"
+    },
+    {
+      "native": "मैं इंजीनियर हूँ",
+      "roman": "main engineer hoon",
+      "pron": "மை இன்ஜினியர் ஹூ",
+      "ta": "நான் இன்ஜினியர்",
+      "en": "I am an engineer"
+    },
+    {
+      "native": "मैं ड्राइवर हूँ",
+      "roman": "main driver hoon",
+      "pron": "மை டிரைவர் ஹூ",
+      "ta": "நான் டிரைவர்",
+      "en": "I am a driver"
+    },
+    {
+      "native": "मैं किसान हूँ",
+      "roman": "main kisaan hoon",
+      "pron": "மை கிஸான் ஹூ",
+      "ta": "நான் விவசாயி",
+      "en": "I am a farmer"
+    },
+    {
+      "native": "मेरी नौकरी ऑफ़िस में है",
+      "roman": "meri naukri office mein hai",
+      "pron": "மேரீ நௌகரீ ஆஃபீஸ் மே ஹை",
+      "ta": "நான் ஆபீஸில் வேலை செய்கிறேன்",
+      "en": "I work in an office"
+    },
+    {
+      "native": "मेरी दुकान है",
+      "roman": "meri dukaan hai",
+      "pron": "மேரீ துகான் ஹை",
+      "ta": "எனக்கு ஒரு கடை இருக்கிறது",
+      "en": "I have a shop"
+    }
+  ],
+  "likes": [
+    {
+      "native": "मुझे संगीत पसंद है",
+      "roman": "mujhe sangeet pasand hai",
+      "pron": "முஜே சங்கீத் பஸந்த் ஹை",
+      "ta": "எனக்கு இசை பிடிக்கும்",
+      "en": "I like music"
+    },
+    {
+      "native": "मुझे क्रिकेट पसंद है",
+      "roman": "mujhe cricket pasand hai",
+      "pron": "முஜே கிரிக்கெட் பஸந்த் ஹை",
+      "ta": "எனக்கு கிரிக்கெட் பிடிக்கும்",
+      "en": "I like cricket"
+    },
+    {
+      "native": "मुझे फ़िल्म देखना पसंद है",
+      "roman": "mujhe film dekhna pasand hai",
+      "pron": "முஜே ஃபில்ம் தேக்னா பஸந்த் ஹை",
+      "ta": "எனக்கு படம் பார்க்கப் பிடிக்கும்",
+      "en": "I like watching films"
+    },
+    {
+      "native": "मुझे खाना बनाना पसंद है",
+      "roman": "mujhe khaana banaana pasand hai",
+      "pron": "முஜே கானா பனானா பஸந்த் ஹை",
+      "ta": "எனக்கு சமைக்கப் பிடிக்கும்",
+      "en": "I like cooking"
+    },
+    {
+      "native": "मुझे पढ़ना पसंद है",
+      "roman": "mujhe padhna pasand hai",
+      "pron": "முஜே படனா பஸந்த் ஹை",
+      "ta": "எனக்கு படிக்கப் பிடிக்கும்",
+      "en": "I like reading"
+    },
+    {
+      "native": "मुझे घूमना पसंद है",
+      "roman": "mujhe ghoomna pasand hai",
+      "pron": "முஜே கூம்னா பஸந்த் ஹை",
+      "ta": "எனக்கு ஊர் சுற்றப் பிடிக்கும்",
+      "en": "I like travelling"
+    }
+  ]
+}
