@@ -36,6 +36,9 @@ export function Home({ go }: { go(view: View): void }) {
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null)
   useEffect(() => deps.updates.subscribe((apply) => setApplyUpdate(() => apply)), [deps])
 
+  const [install, setInstall] = useState<(() => void) | null>(null)
+  useEffect(() => deps.install?.subscribe((run) => setInstall(() => run)), [deps])
+
   const mood = moodFor(data?.profile.lastStudy ?? null, today)
   const line = useMemo(() => kiliLine(mood, base, deps.random), [mood, base])
 
@@ -90,6 +93,12 @@ export function Home({ go }: { go(view: View): void }) {
             </div>
           )}
 
+          {install && (
+            <button class="plain" onClick={install}>
+              <span aria-hidden="true">📲 </span>
+              {tr('install_app')}
+            </button>
+          )}
           {data && !next && <p class="card">{tr('all_done')}</p>}
           <button class="big" onClick={() => go({ name: 'today' })}>
             <span aria-hidden="true">▶ </span>

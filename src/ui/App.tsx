@@ -76,7 +76,8 @@ export function App({ deps }: { deps: Deps }) {
     if (!settings) return
     document.documentElement.lang = settings.base
     document.documentElement.dataset.motion = settings.motion ? 'on' : 'off'
-  }, [settings?.base, settings?.motion])
+    document.documentElement.dataset.text = settings.bigText ? 'big' : 'normal'
+  }, [settings?.base, settings?.motion, settings?.bigText])
 
   if (!settings || (deps.prepare && arrived?.lang !== settings.target)) {
     return (

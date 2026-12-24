@@ -10,11 +10,17 @@ export function download(name: string, blob: Blob): void {
 }
 
 /** Opens the share sheet so the learner can send a file, or saves it instead. */
-export function share(name: string, blob: Blob): void {
+export async function share(name: string, blob: Blob): Promise<boolean> {
   const files = [new File([blob], name, { type: blob.type })]
-  if (!navigator.canShare?.({ files })) return download(name, blob)
-  navigator.share({ files }).catch((error: unknown) => {
-    // Closing the share sheet is not a failure.
-    if ((error as Error).name !== 'AbortError') download(name, blob)
-  })
+  try {
+    if (navigator.canShare?.({ files })) {
+      await navigator.share({ files })
+      return true
+    }
+  } catch (error) {
+    // The learner closed the share sheet. Anything else falls back to a download.
+    if ((error as Error).name === 'AbortError') return false
+  }
+  download(name, blob)
+  return true
 }

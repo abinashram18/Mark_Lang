@@ -30,6 +30,16 @@ export function Me({ go }: { go(view: View): void }) {
     deps.download(`mozhi-backup-${localDate(now)}.json`, new Blob([json], { type: 'application/json' }))
   }
 
+  async function sendBackup() {
+    const before = settings.lastBackupAt
+    const now = deps.now()
+    await update({ lastBackupAt: now.toISOString() })
+    // Phones refuse to share a .json file, so it goes as text.
+    const json = await exportBackup(deps.store, now)
+    const sent = await deps.share(`mozhi-backup-${localDate(now)}.txt`, new Blob([json], { type: 'text/plain' }))
+    if (sent === false) await update({ lastBackupAt: before })
+  }
+
   async function restore(input: HTMLInputElement) {
     const file = input.files?.[0]
     if (!file) return
@@ -56,6 +66,10 @@ export function Me({ go }: { go(view: View): void }) {
         <label class="checkline">
           <input type="checkbox" checked={settings.motion} onChange={(e) => update({ motion: e.currentTarget.checked })} />
           <span>{tr('motion')}</span>
+        </label>
+        <label class="checkline">
+          <input type="checkbox" checked={settings.bigText} onChange={(e) => update({ bigText: e.currentTarget.checked })} />
+          <span>{tr('big_text')}</span>
         </label>
         <label>
           {tr('daily_goal')}
@@ -101,9 +115,13 @@ export function Me({ go }: { go(view: View): void }) {
         <button class="big" onClick={() => void saveBackup()}>
           {tr('save_backup')}
         </button>
+        <button class="plain" onClick={() => void sendBackup()}>
+          <span aria-hidden="true">📤 </span>
+          {tr('send_backup')}
+        </button>
         <label>
           {tr('restore_backup')}
-          <input type="file" accept=".json,application/json" onChange={(e) => void restore(e.currentTarget)} />
+          <input type="file" accept=".json,.txt,application/json,text/plain" onChange={(e) => void restore(e.currentTarget)} />
         </label>
         {message && <p role="status">{tr(message)}</p>}
         <p class="small">{tr('backup_note')}</p>

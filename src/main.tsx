@@ -7,11 +7,13 @@ import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
 import { progressCard } from './ui/card.ts'
 import { download, share } from './ui/files.ts'
+import { watchForInstall } from './install.ts'
 import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
 
 const root = document.getElementById('app')!
 const updates = watchForUpdates()
+const install = watchForInstall()
 
 Promise.all([openStore(), createSrs()]).then(
   ([store, srs]) =>
@@ -27,6 +29,7 @@ Promise.all([openStore(), createSrs()]).then(
           courses: loadCourse,
           prepare: ensureCourse,
           updates,
+          install,
           download,
           share,
           picture: progressCard,

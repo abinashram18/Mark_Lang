@@ -13,6 +13,7 @@ export interface Settings {
   lastBackupAt: string | null
   /** Minutes of speaking the learner aims for each day. */
   goalMinutes: 5 | 10 | 15
+  bigText: boolean
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -25,6 +26,7 @@ export const DEFAULT_SETTINGS: Settings = {
   diaryConsent: 'unasked',
   lastBackupAt: null,
   goalMinutes: 10,
+  bigText: false,
 }
 
 export interface Profile {

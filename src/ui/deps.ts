@@ -20,9 +20,14 @@ export interface Deps {
   /** Saves a file to the phone's downloads. */
   download(name: string, blob: Blob): void
   /** Opens the phone's share sheet, or saves the file when there is none. */
-  share(name: string, blob: Blob): void
+  /** Gives false when the learner closed the sheet without sending. */
+  share(name: string, blob: Blob): void | Promise<boolean>
   /** Draws the progress picture the learner can send to a friend. */
   picture(facts: CardFacts): Promise<Blob>
+  /** The phone's offer to install the app; absent or silent when it cannot. */
+  install?: {
+    subscribe(show: (install: (() => void) | null) => void): () => void
+  }
   updates: {
     /** Calls `show` when a new version waits. Returns a function that stops listening. */
     subscribe(show: (apply: () => void) => void): () => void

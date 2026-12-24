@@ -103,3 +103,5 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 .tip p { margin: 0.5rem 0 0; }
 .goals progress { width: 100%; height: 0.8rem; accent-color: var(--green); }
 .goals p { margin: 0.4rem 0; }
+html[data-text='big'] { font-size: 125%; }
+html[data-text='big'] body { font-size: 21px; }
