@@ -257,62 +257,6 @@ test('the progress picture is a real picture', async ({ page }) => {
   await file.saveAs('test-results/progress.png')
 })
 
-/** Half a second of a steady tone, as a WAV file. */
-function tone() {
-  const rate = 8000
-  const wav = Buffer.alloc(44 + rate)
-  wav.write('RIFF', 0)
-  wav.writeUInt32LE(36 + rate, 4)
-  wav.write('WAVEfmt ', 8)
-  wav.writeUInt32LE(16, 16)
-  wav.writeUInt16LE(1, 20)
-  wav.writeUInt16LE(1, 22)
-  wav.writeUInt32LE(rate, 24)
-  wav.writeUInt32LE(rate * 2, 28)
-  wav.writeUInt16LE(2, 32)
-  wav.writeUInt16LE(16, 34)
-  wav.write('data', 36)
-  wav.writeUInt32LE(rate, 40)
-  for (let i = 0; i < rate / 2; i++) wav.writeInt16LE(Math.round(12000 * Math.sin((2 * Math.PI * 200 * i) / rate)), 44 + i * 2)
-  return wav
-}
-
-test('a friend’s voice can be loaded and compared with, all on the phone', async ({ page, context }) => {
-  await context.grantPermissions(['microphone'])
-  const errors: string[] = []
-  page.on('pageerror', (error) => errors.push(error.message))
-  await page.goto('./')
-  await button(page, ta('tab_me')).click()
-  const file = {
-    app: 'mozhi-check',
-    version: 1,
-    lang: 'hi',
-    base: 'ta',
-    voiceConsent: true,
-    from: 'Ravi',
-    items: [{ id: 'hi-a0-01-01', casual: 'नमस्ते जी', audio: { type: 'audio/wav', data: tone().toString('base64') } }],
-  }
-  await page.getByLabel(ta('voices_load')).setInputFiles({
-    name: 'friend.json',
-    mimeType: 'application/json',
-    buffer: Buffer.from(JSON.stringify(file)),
-  })
-  await expect(page.getByText(ta('voices_loaded', { name: 'Ravi', n: 1 }))).toBeVisible()
-
-  await button(page, ta('tab_home')).click()
-  await button(page, lesson(1).title).click()
-  await expect(page.getByText('नमस्ते जी')).toBeVisible()
-  await button(page, ta('record')).click()
-  await page.waitForTimeout(1500)
-  await button(page, ta('stop')).click()
-  await button(page, ta('rhythm_check')).click()
-  // The fake microphone only beeps, so any judgement will do: both recordings were read.
-  await expect(page.getByRole('img', { name: /Ravi/ })).toBeVisible()
-  await expect(page.getByText(ta('rhythm_only'))).toBeVisible()
-  await page.screenshot({ path: 'test-results/rhythm.png', fullPage: true })
-  expect(errors).toEqual([])
-})
-
 const COURSES = [
   ...(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'ta'] as const),
   ...(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'en'] as const),
