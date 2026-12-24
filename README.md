@@ -21,6 +21,9 @@ job interview, with a minute of free speaking after every five lessons.
 
 - **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
   answer, change one word, short role-plays and a self-introduction.
+- **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
+  or a little dragon. A new one every day, or keep your favourite. All are
+  original drawings. Kili the parrot is still there if you want it.
 - **Grammar tip:** one short tip in every lesson.
 - **Compare my voice:** one tap plays the right line, then your recording.
 - **Check my rhythm:** compares your loudness and tune with a friend's recording
@@ -33,7 +36,7 @@ job interview, with a minute of free speaking after every five lessons.
 - **My life:** build your own introduction from your name, town, job and likes.
 - **Today's mission:** one line to say to a real person.
 - **Pass the phone:** practise a role-play with a friend.
-- **Goals:** a daily speaking goal, a weekly challenge, new outfits for Kili and
+- **Goals:** a daily speaking goal, a weekly challenge, new outfits for your buddy and
   a progress picture to share.
 - **Easier to use:** bigger text, an install button and sending a backup to yourself.
 - **Speaking chart:** the minutes you spoke on each of the last seven days.

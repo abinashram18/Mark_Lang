@@ -2,7 +2,7 @@ import { useRef, useState } from 'preact/hooks'
 import { localDate, minutes, speakingTotals, WEEK_GOAL, weekDays } from '../core/progress.ts'
 import type { Profile } from '../store/store.ts'
 import { useApp } from './context.ts'
-import { Kili } from './kili/Kili.tsx'
+import { Mascot } from './mascot/Mascot.tsx'
 
 /** Today's speaking goal, the weekly challenge and the picture to share. */
 export function Goals({ log, profile, done, total }: { log: Record<string, number>; profile: Profile; done: number; total: number }) {
@@ -18,7 +18,7 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
     setFailed(false)
     try {
       const blob = await deps.picture({
-        kili: new XMLSerializer().serializeToString(bird.current!.querySelector('svg')!),
+        buddy: new XMLSerializer().serializeToString(bird.current!.querySelector('svg')!),
         title: tr('card_title', { lang: tr(`lang_${settings.target}`) }),
         lines: [
           tr('streak', { n: profile.streak }),
@@ -52,7 +52,7 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
       </button>
       {failed && <p role="status">{tr('share_failed')}</p>}
       <div ref={bird} hidden>
-        <Kili mood="cheer" badges={profile.badges} />
+        <Mascot mood="cheer" badges={profile.badges} />
       </div>
     </div>
   )

@@ -2,7 +2,7 @@ import type { ComponentChildren } from 'preact'
 import { useEffect } from 'preact/hooks'
 import { playSfx } from '../../audio/sfx.ts'
 import { useApp } from '../context.ts'
-import { Kili } from '../kili/Kili.tsx'
+import { Mascot } from '../mascot/Mascot.tsx'
 
 export function Feedback({ ok, children, onNext }: { ok: boolean; children?: ComponentChildren; onNext(): void }) {
   const { tr, settings } = useApp()
@@ -10,7 +10,7 @@ export function Feedback({ ok, children, onNext }: { ok: boolean; children?: Com
   return (
     <div class={`card ${ok ? 'good' : 'bad'}`} role="status">
       <div class="hero">
-        <Kili mood={ok ? 'cheer' : 'think'} badges={[]} />
+        <Mascot mood={ok ? 'cheer' : 'think'} badges={[]} />
         <strong>{tr(ok ? 'correct' : 'not_quite')}</strong>
       </div>
       {children}

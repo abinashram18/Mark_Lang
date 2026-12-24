@@ -5,7 +5,7 @@ import { t } from '../src/i18n/index.ts'
 import { exportBackup, importBackup } from '../src/store/backup.ts'
 import { DEFAULT_PROFILE, DEFAULT_SETTINGS, openStore } from '../src/store/store.ts'
 import { App } from '../src/ui/App.tsx'
-import { Kili } from '../src/ui/kili/Kili.tsx'
+import { MascotArt } from '../src/ui/mascot/Mascot.tsx'
 import { fixtureCourses, makeDeps, NOW } from './helpers.ts'
 
 // NOW is Saturday 10 January 2026. Its week runs from Monday the 5th to Sunday the 11th.
@@ -74,7 +74,7 @@ describe('daily goal', () => {
   })
 })
 
-describe('rewards for Kili', () => {
+describe('rewards for the buddy', () => {
   const profile = { ...DEFAULT_PROFILE }
 
   it('earns a new outfit for points, a long streak, a full week and every lesson', () => {
@@ -86,7 +86,7 @@ describe('rewards for Kili', () => {
 
   it('shows the new outfits', () => {
     const worn = (badges: string[]) => {
-      const { container, unmount } = render(<Kili mood="happy" badges={badges} />)
+      const { container, unmount } = render(<MascotArt id="parrot" mood="happy" badges={badges} label="Kili" />)
       const outfits = [...container.querySelectorAll('[data-outfit]')].map((e) => e.getAttribute('data-outfit'))
       unmount()
       return outfits.sort()
@@ -110,8 +110,8 @@ describe('progress picture', () => {
     const deps = await open((d) => d.store.addSpeaking('2026-01-10', 120), { picture })
     fireEvent.click(await screen.findByText(t('ta', 'share_progress')))
     await waitFor(() => expect(deps.share).toHaveBeenCalledWith('mozhi-progress-2026-01-10.png', expect.any(Blob)))
-    const [facts] = picture.mock.calls[0] as unknown as [{ kili: string; title: string; lines: string[] }]
-    expect(facts.kili).toContain('http://www.w3.org/2000/svg')
+    const [facts] = picture.mock.calls[0] as unknown as [{ buddy: string; title: string; lines: string[] }]
+    expect(facts.buddy).toContain('http://www.w3.org/2000/svg')
     expect(facts.title).toBe(t('ta', 'card_title', { lang: t('ta', 'lang_hi') }))
     expect(facts.lines).toContain(t('ta', 'card_week', { n: '2' }))
     expect(facts.lines).toContain(t('ta', 'card_lessons', { n: 0, total: 3 }))

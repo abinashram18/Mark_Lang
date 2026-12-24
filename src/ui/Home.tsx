@@ -5,9 +5,9 @@ import { Compare } from './Compare.tsx'
 import { Goals } from './Goals.tsx'
 import { Mission } from './Mission.tsx'
 import { useApp, useLoad } from './context.ts'
-import { Kili, type Mood } from './kili/Kili.tsx'
+import { Mascot, chosenMascot, type Mood } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
-import { kiliLine } from './kili/lines.ts'
+import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
 
 const STOPS = ['☕', '🛺', '🚆', '🏢', '🛒', '🍛', '🏥', '📱', '🎬', '🏏']
@@ -41,7 +41,8 @@ export function Home({ go }: { go(view: View): void }) {
   useEffect(() => deps.install?.subscribe((run) => setInstall(() => run)), [deps])
 
   const mood = moodFor(data?.profile.lastStudy ?? null, today)
-  const line = useMemo(() => kiliLine(mood, base, deps.random), [mood, base])
+  const buddy = chosenMascot(settings.mascot, today)
+  const line = useMemo(() => mascotLine(buddy, mood, base, deps.random), [buddy, mood, base])
 
   const order = course?.lessons.map((l) => l.id) ?? []
   const completed = data?.progress.completed ?? []
@@ -64,7 +65,7 @@ export function Home({ go }: { go(view: View): void }) {
       {!deps.store.persistent && <p class="card warn">{tr('not_saved')}</p>}
 
       <section class="hero">
-        <Kili mood={mood} badges={data?.profile.badges ?? []} />
+        <Mascot mood={mood} badges={data?.profile.badges ?? []} />
         <p class="bubble">{line}</p>
       </section>
 
@@ -199,7 +200,7 @@ export function Home({ go }: { go(view: View): void }) {
 const backupIsOld = (last: string | null, now: Date) =>
   last === null || now.getTime() - Date.parse(last) > 7 * 86_400_000
 
-/** Kili cheers after study today and sulks a little after a skipped day. */
+/** The buddy cheers after study today and sulks a little after a skipped day. */
 function moodFor(lastStudy: string | null, today: string): Mood {
   if (lastStudy === null) return 'happy'
   if (lastStudy === today) return 'cheer'

@@ -7,6 +7,7 @@ import type { Recording } from '../store/store.ts'
 import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
 import { readText } from './files.ts'
+import { Mascot, MASCOTS } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 import { Voices } from './Voices.tsx'
@@ -127,6 +128,21 @@ export function Me({ go }: { go(view: View): void }) {
         </label>
         {message && <p role="status">{tr(message)}</p>}
         <p class="small">{tr('backup_note')}</p>
+      </div>
+
+      <div class="hero">
+        <Mascot mood="happy" badges={[]} />
+        <label>
+          {tr('buddy')}
+          <select value={settings.mascot} onChange={(e) => void update({ mascot: e.currentTarget.value })}>
+            <option value="daily">{tr('buddy_daily')}</option>
+            {MASCOTS.map((id) => (
+              <option key={id} value={id}>
+                {tr(`mascot_${id}`)}
+              </option>
+            ))}
+          </select>
+        </label>
       </div>
 
       <Voices />

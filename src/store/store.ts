@@ -14,6 +14,8 @@ export interface Settings {
   /** Minutes of speaking the learner aims for each day. */
   goalMinutes: 5 | 10 | 15
   bigText: boolean
+  /** A mascot's name, or 'daily' for a different one each day. */
+  mascot: string
   /** Filled in by a friend who records, so the file says who spoke. */
   checkerName: string
   checkerRegion: string
@@ -32,6 +34,7 @@ export const DEFAULT_SETTINGS: Settings = {
   lastBackupAt: null,
   goalMinutes: 10,
   bigText: false,
+  mascot: 'daily',
   checkerName: '',
   checkerRegion: '',
   voicePick: {},

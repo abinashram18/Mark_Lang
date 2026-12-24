@@ -1,14 +1,42 @@
+import { localDate } from '../../core/progress.ts'
+import { useApp } from '../context.ts'
+import { BODIES } from './bodies.tsx'
+
 export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
+
+/** The learner's friends. All of them are original drawings. */
+export const MASCOTS = ['ghost', 'genie', 'bat', 'flyer', 'ant', 'robot', 'dragon', 'parrot'] as const
+export type MascotId = (typeof MASCOTS)[number]
+
+/** The parrot only comes when the learner asks for it. */
+const ROTATION = MASCOTS.filter((id) => id !== 'parrot')
+
+/** A different friend every day, the same one all day. `date` is YYYY-MM-DD. */
+export function mascotOfDay(date: string): MascotId {
+  return ROTATION[Math.floor(Date.parse(date) / 86_400_000) % ROTATION.length]
+}
+
+/** The learner's choice, or today's friend. */
+export function chosenMascot(choice: string, date: string): MascotId {
+  return MASCOTS.find((id) => id === choice) ?? mascotOfDay(date)
+}
 
 const INK = '#1c1c28'
 
 function Eyes({ mood }: { mood: Mood }) {
   if (mood === 'cheer' || mood === 'sleep') {
     const bend = mood === 'cheer' ? -7 : 5
+    const line = (d: string) => (
+      // A pale edge keeps closed eyes visible on a dark face.
+      <>
+        <path d={d} stroke="#fff" stroke-width="6" />
+        <path d={d} stroke={INK} stroke-width="3" />
+      </>
+    )
     return (
-      <g fill="none" stroke={INK} stroke-width="3" stroke-linecap="round">
-        <path d={`M40 46 q7 ${bend} 14 0`} />
-        <path d={`M66 46 q7 ${bend} 14 0`} />
+      <g fill="none" stroke-linecap="round">
+        {line(`M40 46 q7 ${bend} 14 0`)}
+        {line(`M66 46 q7 ${bend} 14 0`)}
       </g>
     )
   }
@@ -32,26 +60,12 @@ function Eyes({ mood }: { mood: Mood }) {
   )
 }
 
-/** An original green parrot. Its outfit shows the badges the learner earned. */
-export function Kili({ mood, badges }: { mood: Mood; badges: string[] }) {
+/** Rewards, placed the same way on every friend: each head is centred at (60, 50). */
+function Outfits({ badges }: { badges: string[] }) {
   const crowned = badges.includes('all-lessons')
   const graduated = badges.includes('a0-passed')
   return (
-    <svg class={`kili kili-${mood}`} viewBox="0 0 120 130" role="img" aria-label="Kili">
-      <path d="M52 108 q-6 16 -18 18 q14 2 26 -10 z" fill="#0f6e8a" />
-      <ellipse cx="60" cy="92" rx="30" ry="30" fill="#0f8a5f" />
-      <ellipse cx="62" cy="96" rx="18" ry="20" fill="#f7d774" />
-      <path class="wing" d="M32 80 q-16 20 2 34 q10 -14 8 -32 z" fill="#0b6e4c" />
-      <circle cx="60" cy="50" r="38" fill="#18b07a" />
-      <path d="M52 14 q4 -16 12 -12 q-4 6 -2 12 z" fill="#18b07a" />
-      <path d="M64 13 q12 -12 18 -4 q-9 2 -12 9 z" fill="#f2a900" />
-      <Eyes mood={mood} />
-      <path d="M50 58 q10 -8 20 0 q-2 14 -10 18 q-8 -4 -10 -18 z" fill="#f25c3b" />
-      <path d={mood === 'cheer' ? 'M54 74 q6 12 12 0 q-6 4 -12 0z' : 'M55 69 q5 4 10 0'} fill="#c63b22" stroke="#c63b22" stroke-width="2" />
-      <g stroke="#e07a00" stroke-width="4" stroke-linecap="round">
-        <path d="M50 120 v6" />
-        <path d="M70 120 v6" />
-      </g>
+    <>
       {badges.includes('streak-7') && (
         <g data-outfit="sunglasses" fill={INK}>
           <rect x="35" y="39" width="22" height="14" rx="6" />
@@ -98,8 +112,28 @@ export function Kili({ mood, badges }: { mood: Mood; badges: string[] }) {
           <circle cx="60" cy="104" r="8" fill="#f2a900" stroke="#c98800" stroke-width="2" />
         </g>
       )}
+    </>
+  )
+}
+
+/** One friend, drawn with a mood and the outfits of the earned badges. */
+export function MascotArt({ id, mood, badges, label }: { id: MascotId; mood: Mood; badges: string[]; label: string }) {
+  const { body, mouth } = BODIES[id]
+  return (
+    <svg class={`mascot mascot-${mood}`} data-mascot={id} viewBox="0 0 120 130" role="img" aria-label={label}>
+      {body}
+      <Eyes mood={mood} />
+      {mouth(mood === 'cheer')}
+      <Outfits badges={badges} />
       {mood === 'think' && <text x="98" y="30" font-size="26" fill={INK}>?</text>}
       {mood === 'sleep' && <text x="94" y="28" font-size="18" fill={INK}>Zz</text>}
     </svg>
   )
+}
+
+/** Today's friend, or the one the learner chose. */
+export function Mascot({ mood, badges }: { mood: Mood; badges: string[] }) {
+  const { deps, settings, tr } = useApp()
+  const id = chosenMascot(settings.mascot, localDate(deps.now()))
+  return <MascotArt id={id} mood={mood} badges={badges} label={tr(`mascot_${id}`)} />
 }

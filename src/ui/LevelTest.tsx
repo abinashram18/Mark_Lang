@@ -3,7 +3,7 @@ import { buildLevelTest, passed } from '../core/levelTest.ts'
 import { addBadges, localDate, recordStudy } from '../core/progress.ts'
 import { useApp } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
-import { Kili } from './kili/Kili.tsx'
+import { Mascot } from './mascot/Mascot.tsx'
 
 /** No hints until the end, like a real test. */
 export function LevelTest({ onDone }: { onDone(): void }) {
@@ -38,7 +38,7 @@ export function LevelTest({ onDone }: { onDone(): void }) {
     const ok = passed(right, questions.length)
     return (
       <div class={`card ${ok ? 'good' : 'warn'}`}>
-        <Kili mood={ok ? 'cheer' : 'think'} badges={ok ? ['a0-passed'] : []} />
+        <Mascot mood={ok ? 'cheer' : 'think'} badges={ok ? ['a0-passed'] : []} />
         <h2>{tr(ok ? 'test_passed' : 'test_failed')}</h2>
         <p>{tr('test_score', { n: right, total: questions.length })}</p>
         <button class="big" onClick={onDone}>

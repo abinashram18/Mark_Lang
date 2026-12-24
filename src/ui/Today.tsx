@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks'
 import { dailyPlan, localDate, speakingTotals } from '../core/progress.ts'
 import { dueCards } from '../core/srs.ts'
 import { useApp, useLoad } from './context.ts'
-import { Kili } from './kili/Kili.tsx'
+import { Mascot } from './mascot/Mascot.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { findLine } from './lines.ts'
 import { Play } from './Play.tsx'
@@ -69,7 +69,7 @@ function Recap({ startPoints, onExit }: { startPoints: number; onExit(): void })
   const seconds = speakingTotals(data.speaking, localDate(deps.now())).today
   return (
     <div class="card good">
-      <Kili mood="sleep" badges={data.profile.badges} />
+      <Mascot mood="sleep" badges={data.profile.badges} />
       <h2>{tr('recap_title')}</h2>
       <p>{tr('points_earned', { n: data.profile.points - startPoints })}</p>
       <p>{tr('speaking_today', { n: String(Math.round(seconds / 6) / 10) })}</p>

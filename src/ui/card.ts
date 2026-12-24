@@ -1,6 +1,6 @@
 export interface CardFacts {
-  /** Kili as SVG markup, wearing what the learner earned. */
-  kili: string
+  /** The learner's buddy as SVG markup, wearing what was earned. */
+  buddy: string
   title: string
   lines: string[]
 }
@@ -8,7 +8,7 @@ export interface CardFacts {
 const SIZE = 1080
 
 /** A square picture of the learner's progress, as a PNG. */
-export async function progressCard({ kili, title, lines }: CardFacts): Promise<Blob> {
+export async function progressCard({ buddy, title, lines }: CardFacts): Promise<Blob> {
   const canvas = document.createElement('canvas')
   canvas.width = canvas.height = SIZE
   const paint = canvas.getContext('2d')
@@ -19,7 +19,7 @@ export async function progressCard({ kili, title, lines }: CardFacts): Promise<B
   paint.fillRect(60, 60, SIZE - 120, SIZE - 120)
 
   const bird = new Image()
-  bird.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(kili)}`
+  bird.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(buddy)}`
   await bird.decode()
   paint.drawImage(bird, (SIZE - 420) / 2, 100, 420, 455)
 

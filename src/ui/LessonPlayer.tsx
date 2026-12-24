@@ -11,7 +11,7 @@ import { Talk } from './exercises/Talk.tsx'
 import { Tiles } from './exercises/Tiles.tsx'
 import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
-import { Kili } from './kili/Kili.tsx'
+import { Mascot } from './mascot/Mascot.tsx'
 
 export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
   const { deps, settings, course, voice, tr } = useApp()
@@ -95,7 +95,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   if (finished) {
     return (
       <div class="card good">
-        <Kili mood="cheer" badges={badges} />
+        <Mascot mood="cheer" badges={badges} />
         <h2>{tr('lesson_done')}</h2>
         <p>{tr('points_earned', { n: earned })}</p>
         {lesson.ending && <p class="card warn">{lesson.ending}</p>}
