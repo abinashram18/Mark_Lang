@@ -2,6 +2,7 @@
   "id": "fr-a1-09",
   "title": "Buying clothes",
   "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "tip": "trop means \"too\": trop grand. \"In blue\" is en bleu.",
   "notes": {
     "rp_goal": "Choose a colour and a size, then buy.",
     "not_asked": "That does not answer the question."

@@ -2,6 +2,7 @@
   "id": "hi-a0-02",
   "title": "What is your name?",
   "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "tip": "The verb comes last: मेरा नाम अनु है. \"From\" is से and comes after the place: चेन्नई से.",
   "notes": {
     "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
     "hai": "With \"my name\" the sentence ends in \"hai\". \"hoon\" goes only with \"I\".",

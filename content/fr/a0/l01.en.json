@@ -2,6 +2,7 @@
   "id": "fr-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Paris today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "vous is the polite \"you\" and its verb ends in -ez: Comment allez-vous?",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

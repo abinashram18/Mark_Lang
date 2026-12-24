@@ -2,6 +2,7 @@
   "id": "hi-a2-02",
   "title": "Booking a ticket",
   "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "tip": "\"Want to\" is verb-ना + चाहता / चाहती हूँ. वाली picks one out: सुबह वाली ट्रेन is the morning train.",
   "notes": {
     "rp_goal": "Buy a train ticket.",
     "not_asked": "That does not answer the question."

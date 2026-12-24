@@ -86,6 +86,7 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
       title: text.title,
       story: text.story,
       ending: text.ending,
+      tip: text.tip,
       steps: lesson.steps,
       notes: text.notes,
       lineIds: lesson.lines.map((l) => l.id),

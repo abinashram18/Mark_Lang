@@ -2,6 +2,7 @@
   "id": "fr-a0-03",
   "title": "How much? Too much!",
   "story": "It is the Sunday flea market. Madame Dupont sells fruit there and believes every new neighbour pays fifty euros. Prove otherwise.",
+  "tip": "Ask a price with Combien ça coûte? The plural -s is written but usually not heard.",
   "notes": {
     "rp_goal": "Ask Madame Dupont the price and bring it down.",
     "want_price": "That asks what it is. You want to know the price.",

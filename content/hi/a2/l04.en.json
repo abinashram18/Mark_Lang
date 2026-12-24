@@ -2,6 +2,7 @@
   "id": "hi-a2-04",
   "title": "Asking for help",
   "story": "You step off and then you see it: your bag has left with the bus.",
+  "tip": "\"Has got lost\" is खो गया है, or खो गई है for a female word such as चाबी (key).",
   "notes": {
     "rp_goal": "Say what happened and ask for help.",
     "not_asked": "That does not answer the question."

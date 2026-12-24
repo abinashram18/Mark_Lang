@@ -2,6 +2,7 @@
   "id": "de-a0-04",
   "title": "One tea, please",
   "story": "The café of Herr Schmidt. Riya says nobody leaves here without a second cup.",
+  "tip": "When you order a masculine noun, \"a\" becomes einen: einen Kaffee, bitte.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Herr Schmidt.",
     "order_first": "You have not had anything yet! Order first."

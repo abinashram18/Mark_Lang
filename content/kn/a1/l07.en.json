@@ -2,6 +2,7 @@
   "id": "kn-a1-07",
   "title": "The weather",
   "story": "The sky turns dark. Your umbrella is resting at home.",
+  "tip": "\"Looks like it will rain\" is ಮಳೆ ಬರುವ ಹಾಗಿದೆ (ಹಾಗೆ = \"like\").",
   "notes": {
     "rp_goal": "Talk about the weather.",
     "not_asked": "That does not answer the question."

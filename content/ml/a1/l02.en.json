@@ -2,6 +2,7 @@
   "id": "ml-a1-02",
   "title": "Yesterday",
   "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "tip": "Past: പോയി (went), വാങ്ങി (bought). \"Did not\" adds -ഇല്ല: പോയില്ല.",
   "notes": {
     "rp_goal": "Tell the aunty what you did.",
     "not_asked": "That does not answer the question."

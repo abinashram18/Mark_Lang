@@ -2,6 +2,7 @@
   "id": "hi-a1-02",
   "title": "Yesterday",
   "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "tip": "Past of \"go\" is गया / गई. With actions on an object, use मैंने and the verb agrees with the object: मैंने सब्ज़ी खरीदी.",
   "notes": {
     "rp_goal": "Tell the aunty what you did.",
     "not_asked": "That does not answer the question."

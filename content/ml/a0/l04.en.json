@@ -2,6 +2,7 @@
   "id": "ml-a0-04",
   "title": "One tea, please",
   "story": "Thomas chettan's tea stall. Riya says nobody leaves here without a second cup.",
+  "tip": "തരൂ means \"please give\". The number goes first: ഒരു ചായ തരൂ.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Thomas chettan.",
     "order_first": "You have not had anything yet! Order first.",

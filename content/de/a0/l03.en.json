@@ -2,6 +2,7 @@
   "id": "de-a0-03",
   "title": "How much? Too much!",
   "story": "It is the Sunday flea market. Frau Weber sells fruit there and believes every new neighbour pays fifty euros. Prove otherwise.",
+  "tip": "Ask a price with Was kostet das? Euro takes no plural ending: zehn Euro.",
   "notes": {
     "rp_goal": "Ask Frau Weber the price and bring it down.",
     "want_price": "That asks what it is. You want to know the price.",

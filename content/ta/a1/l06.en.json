@@ -2,6 +2,7 @@
   "id": "ta-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "Order with எனக்கு … வேணும். \"Only water is enough\" is தண்ணி மட்டும் போதும்.",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

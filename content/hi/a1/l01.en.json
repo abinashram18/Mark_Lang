@@ -2,6 +2,7 @@
   "id": "hi-a1-01",
   "title": "My day",
   "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "tip": "For habits, use verb + ता हूँ if you are a man, ती हूँ if a woman: मैं उठता हूँ / उठती हूँ.",
   "notes": {
     "rp_goal": "Tell Riya about your day.",
     "not_asked": "That does not answer the question."

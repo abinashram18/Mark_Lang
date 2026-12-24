@@ -2,6 +2,7 @@
   "id": "de-a1-01",
   "title": "My day",
   "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "tip": "aufstehen splits: Ich stehe … auf. \"At six o'clock\" is um sechs Uhr.",
   "notes": {
     "rp_goal": "Tell Riya about your day.",
     "not_asked": "That does not answer the question."

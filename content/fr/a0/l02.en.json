@@ -2,6 +2,7 @@
   "id": "fr-a0-02",
   "title": "What is your name?",
   "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "tip": "Je m'appelle … is \"my name is\". \"From\" is de, or d' before a vowel: D'où venez-vous?",
   "notes": {
     "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
     "asked_name": "Kabir asked your name, not your city.",

@@ -2,6 +2,7 @@
   "id": "ml-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "വേണം means \"want\"; മതി means \"is enough\": വെള്ളം മാത്രം മതി.",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

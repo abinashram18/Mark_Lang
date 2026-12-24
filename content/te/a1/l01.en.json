@@ -2,6 +2,7 @@
   "id": "te-a1-01",
   "title": "My day",
   "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "tip": "Habits: \"I\" verbs end in -తాను (లేస్తాను), \"you\" verbs in -తారు.",
   "notes": {
     "rp_goal": "Tell Riya about your day.",
     "not_asked": "That does not answer the question."

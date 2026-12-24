@@ -2,6 +2,7 @@
   "id": "kn-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "ಬೇಕು means \"want\"; ಸಾಕು means \"is enough\": ನೀರು ಸಾಕು.",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

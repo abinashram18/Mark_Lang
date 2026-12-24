@@ -2,6 +2,7 @@
   "id": "fr-a0-09",
   "title": "Last price?",
   "story": "It is Riya's birthday. You need a jacket from the flea market. Monsieur Leroy offers a special price, only for you. Everyone hears that.",
+  "tip": "\"Not\" wraps the verb: ne … pas. In casual speech people often drop ne.",
   "notes": {
     "rp_goal": "Bargain with Monsieur Leroy and buy a jacket.",
     "too_soon": "You have not even asked the price! First say what you want.",

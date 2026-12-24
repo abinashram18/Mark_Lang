@@ -2,6 +2,7 @@
   "id": "kn-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "tip": "ಗಂಟೆ is \"o'clock\". -ಓಣ means \"let's\": ಸಿಗೋಣ (let's meet).",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

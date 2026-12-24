@@ -2,6 +2,7 @@
   "id": "hi-a0-03",
   "title": "How much? Too much!",
   "story": "Meera aunty sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "tip": "Ask a price with कितने का है? More than one रुपया becomes रुपये: बीस रुपये.",
   "notes": {
     "rp_goal": "Ask Meera aunty the price of a mango and bring it down.",
     "kitne": "To ask a price, say \"kitne kaa hai\".",

@@ -2,6 +2,7 @@
   "id": "ml-a1-08",
   "title": "At the doctor",
   "story": "You feel hot all over. The doctor has many questions ready.",
+  "tip": "Illness is \"to me\": എനിക്ക് പനിയുണ്ട്. \"Since yesterday\" is ഇന്നലെ മുതൽ.",
   "notes": {
     "rp_goal": "Explain what is wrong.",
     "not_asked": "That does not answer the question."

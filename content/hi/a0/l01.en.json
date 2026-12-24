@@ -2,6 +2,7 @@
   "id": "hi-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Delhi today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "आप is the polite \"you\" and takes हैं (आप कैसे हैं?). \"I\" takes हूँ: मैं ठीक हूँ.",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bolo": "\"bolo\" is for friends. With people you do not know, say \"boliye\".",

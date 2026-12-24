@@ -2,6 +2,7 @@
   "id": "hi-a1-09",
   "title": "Buying clothes",
   "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "tip": "Put क्या at the start to make a yes-or-no question: क्या यह साइज़ ठीक है?",
   "notes": {
     "rp_goal": "Choose a colour and a size, then buy.",
     "not_asked": "That does not answer the question."

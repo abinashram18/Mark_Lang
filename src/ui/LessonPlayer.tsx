@@ -114,6 +114,15 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
       <progress value={index} max={total} />
       {index === 0 && <p class="card">{lesson.story}</p>}
       {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
+      {lesson.tip && (
+        <details key={lessonId} class="card tip" open={index === 0}>
+          <summary>
+            <span aria-hidden="true">💡 </span>
+            {tr('grammar_tip')}
+          </summary>
+          <p>{lesson.tip}</p>
+        </details>
+      )}
       <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
     </>
   )

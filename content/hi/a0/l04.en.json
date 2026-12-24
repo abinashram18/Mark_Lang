@@ -2,6 +2,7 @@
   "id": "hi-a0-04",
   "title": "One tea, please",
   "story": "Sharma ji's tea stall. Riya says nobody leaves here without a second cup.",
+  "tip": "दीजिए is a polite \"please give\": एक चाय दीजिए. The number goes before the thing.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Sharma ji.",
     "do_casual": "\"do\" (give) is for friends. At a stall, \"deejiye\" is polite.",

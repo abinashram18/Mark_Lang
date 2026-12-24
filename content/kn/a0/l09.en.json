@@ -2,6 +2,7 @@
   "id": "kn-a0-09",
   "title": "Last price?",
   "story": "It is Riya's birthday. You need a sari from the market. Gowda uncle offers a special price, only for you. He says that to everyone.",
+  "tip": "\"I want\" is ನನಗೆ … ಬೇಕು. -ಉವುದಿಲ್ಲ means \"will not\".",
   "notes": {
     "rp_goal": "Bargain with Gowda uncle and buy a sari.",
     "too_soon": "You have not even asked the price! First say what you want.",

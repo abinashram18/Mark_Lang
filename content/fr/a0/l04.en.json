@@ -2,6 +2,7 @@
   "id": "fr-a0-04",
   "title": "One tea, please",
   "story": "The café of Monsieur Martin. Riya says nobody leaves here without a second cup.",
+  "tip": "un is masculine, une feminine. \"Some\" water is de l'eau.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Monsieur Martin.",
     "order_first": "You have not had anything yet! Order first."

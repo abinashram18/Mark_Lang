@@ -3,6 +3,7 @@
   "title": "A taxi ride",
   "story": "A message from Riya: \"Come to the market, NOW.\" The only taxi outside belongs to Herr Fischer, who likes to drive very slowly.",
   "ending": "At the market, Riya stands beside a very big suitcase and six relatives. All of them are looking at you… to be continued.",
+  "tip": "\"To the\" is zum for masculine and neuter places: zum Bahnhof.",
   "notes": {
     "rp_goal": "Take the taxi of Herr Fischer to the market or the station.",
     "not_moving": "The taxi has not even started! Say where you want to go.",

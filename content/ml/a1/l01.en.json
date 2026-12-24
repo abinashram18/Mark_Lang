@@ -2,6 +2,7 @@
   "id": "ml-a1-01",
   "title": "My day",
   "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "tip": "Habits and the future both end in -ഉം: പോകും, കഴിക്കും. \"At six\" is ആറു മണിക്ക്.",
   "notes": {
     "rp_goal": "Tell Riya about your day.",
     "not_asked": "That does not answer the question."

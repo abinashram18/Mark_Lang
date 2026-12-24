@@ -2,6 +2,7 @@
   "id": "te-a1-09",
   "title": "Buying clothes",
   "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "tip": "Add -ఆ to ask yes or no: ఉందా? (\"is there?\"). ఊరికే means \"just\".",
   "notes": {
     "rp_goal": "Choose a colour and a size, then buy.",
     "not_asked": "That does not answer the question."

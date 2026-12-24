@@ -3,6 +3,7 @@
   "title": "On the phone",
   "story": "The phone rings. The line is bad, and you have no idea who it is.",
   "ending": "You can talk about yesterday, today and tomorrow! Riya is already planning something else...",
+  "tip": "anrufen (\"to phone\") splits: Rufen Sie später an. mich means \"me\".",
   "notes": {
     "rp_goal": "Answer the call and fix a time to talk.",
     "not_asked": "That does not answer the question.",

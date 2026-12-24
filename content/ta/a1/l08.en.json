@@ -2,6 +2,7 @@
   "id": "ta-a1-08",
   "title": "At the doctor",
   "story": "You feel hot all over. The doctor has many questions ready.",
+  "tip": "Illness is \"to me\": எனக்குக் காய்ச்சல் இருக்கு. \"Since yesterday\" is நேத்துலேர்ந்து.",
   "notes": {
     "rp_goal": "Explain what is wrong.",
     "not_asked": "That does not answer the question."

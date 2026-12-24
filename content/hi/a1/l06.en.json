@@ -2,6 +2,7 @@
   "id": "hi-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "Order with मुझे … चाहिए. A waiter asks आप क्या खाएँगे? (\"What will you eat?\").",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

@@ -2,6 +2,7 @@
   "id": "te-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "tip": "Time uses గంటలు. -ద్దాం means \"let's\": కలుద్దాం (let's meet).",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

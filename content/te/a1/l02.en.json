@@ -2,6 +2,7 @@
   "id": "te-a1-02",
   "title": "Yesterday",
   "story": "Where were you yesterday? The aunty next door needs to know everything.",
+  "tip": "Past \"I\" verbs end in -ఆను: వెళ్ళాను. \"Did not\" is verb + లేదు.",
   "notes": {
     "rp_goal": "Tell the aunty what you did.",
     "not_asked": "That does not answer the question."

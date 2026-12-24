@@ -57,6 +57,7 @@ export function fixtureFiles(count: number, steps?: (lessonId: string) => unknow
         id,
         title: `${base} lesson ${l}`,
         story: `${base} story ${l}`,
+        tip: `${base} tip ${l}`,
         notes: { goal: `${base} goal`, hint: `${base} hint`, talk: `${base} talk prompt`, check: `${base} check` },
         lines: lineIds.map((lineId, j) => ({
           id: lineId, pron: base === 'ta' ? `வார்த்தை ${l}-${j + 1}` : `vaard ${l}-${j + 1}`,

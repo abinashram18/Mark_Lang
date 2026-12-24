@@ -41,6 +41,7 @@ export const ta: typeof en = {
   play: 'கேள்',
   not_verified: 'சரிபார்க்கப்படவில்லை',
   step_count: '{n} / {total}',
+  grammar_tip: 'இலக்கணக் குறிப்பு',
   listen_title: 'கேட்டு, பிறகு சொல்லுங்கள்',
   record: 'உங்கள் குரலைப் பதிவு செய்',
   stop: 'நிறுத்து',

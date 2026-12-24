@@ -2,6 +2,7 @@
   "id": "ml-a0-02",
   "title": "What is your name?",
   "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "tip": "ആണ് means \"is\". \"From\" is നിന്ന് after the place ending -ഇൽ: ചെന്നൈയിൽ നിന്ന്.",
   "notes": {
     "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
     "asked_name": "Kabir asked your name, not your city.",

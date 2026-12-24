@@ -2,6 +2,7 @@
   "id": "te-a1-08",
   "title": "At the doctor",
   "story": "You feel hot all over. The doctor has many questions ready.",
+  "tip": "Illness is \"to me\": నాకు జ్వరంగా ఉంది. \"Since yesterday\" is నిన్నటినుండి.",
   "notes": {
     "rp_goal": "Explain what is wrong.",
     "not_asked": "That does not answer the question."

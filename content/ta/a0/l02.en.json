@@ -2,6 +2,7 @@
   "id": "ta-a0-02",
   "title": "What is your name?",
   "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "tip": "There is no word for \"is\": என் பேர் அனு (\"my name Anu\"). \"From\" comes after the place: பெங்களூர்ல இருந்து.",
   "notes": {
     "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
     "asked_name": "Kabir asked your name, not your city.",

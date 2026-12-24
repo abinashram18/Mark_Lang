@@ -2,6 +2,7 @@
   "id": "de-a0-02",
   "title": "What is your name?",
   "story": "Riya takes you round the building to meet everyone. Rule one here: everybody asks your name. Twice.",
+  "tip": "With ich the verb ends in -e: ich komme. In questions the verb follows the question word: Woher kommen Sie?",
   "notes": {
     "rp_goal": "Riya's friend Kabir meets you. Tell him about yourself.",
     "asked_name": "Kabir asked your name, not your city.",

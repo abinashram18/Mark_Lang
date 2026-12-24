@@ -2,6 +2,7 @@
   "id": "de-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Berlin today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "Sie (always a capital S) is the polite \"you\". Ihnen is its \"to you\" form: Wie geht es Ihnen?",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

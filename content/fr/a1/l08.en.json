@@ -2,6 +2,7 @@
   "id": "fr-a1-08",
   "title": "At the doctor",
   "story": "You feel hot all over. The doctor has many questions ready.",
+  "tip": "\"I have a fever\" is J'ai de la fièvre. \"Since\" is depuis: depuis hier.",
   "notes": {
     "rp_goal": "Explain what is wrong.",
     "not_asked": "That does not answer the question."

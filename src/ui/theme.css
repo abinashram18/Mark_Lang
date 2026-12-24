@@ -99,3 +99,5 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 .week .bar { width: 1.1rem; border-radius: 4px 4px 0 0; background: var(--green); }
 .week .day { font-size: 0.7rem; }
 .week-chart p { min-height: 1.3rem; margin: 0.3rem 0 0; text-align: center; }
+.tip summary { font-weight: 700; cursor: pointer; }
+.tip p { margin: 0.5rem 0 0; }

@@ -2,6 +2,7 @@
   "id": "hi-a1-08",
   "title": "At the doctor",
   "story": "You feel hot all over. The doctor has many questions ready.",
+  "tip": "You do not \"have\" a fever; a fever is \"to me\": मुझे बुखार है. Since yesterday: कल से.",
   "notes": {
     "rp_goal": "Explain what is wrong.",
     "not_asked": "That does not answer the question."

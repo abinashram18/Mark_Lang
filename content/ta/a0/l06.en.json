@@ -2,6 +2,7 @@
   "id": "ta-a0-06",
   "title": "Where is the station?",
   "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "tip": "எங்க means \"where\" and comes right before இருக்கு (\"is\"). Polite commands end in -ங்க: திரும்புங்க.",
   "notes": {
     "rp_goal": "Ask someone on the road where the station or the market is.",
     "ask_first": "First ask where you want to go.",

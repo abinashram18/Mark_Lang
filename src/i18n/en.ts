@@ -39,6 +39,7 @@ export const en = {
   play: 'Listen',
   not_verified: 'Not verified',
   step_count: '{n} of {total}',
+  grammar_tip: 'Grammar tip',
   listen_title: 'Listen, then say it',
   record: 'Record yourself',
   stop: 'Stop',

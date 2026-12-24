@@ -2,6 +2,7 @@
   "id": "fr-a1-02",
   "title": "Yesterday",
   "story": "Where were you yesterday? Your neighbour needs to know everything.",
+  "tip": "The spoken past is avoir or être plus a participle: J'ai acheté, Je suis allé.",
   "notes": {
     "rp_goal": "Tell your neighbour what you did.",
     "not_asked": "That does not answer the question."

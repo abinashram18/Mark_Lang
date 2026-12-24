@@ -2,6 +2,7 @@
   "id": "fr-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "Je voudrais is the polite \"I would like\". du and de la mean \"some\".",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

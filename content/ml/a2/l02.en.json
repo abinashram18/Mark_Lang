@@ -2,6 +2,7 @@
   "id": "ml-a2-02",
   "title": "Booking a ticket",
   "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "tip": "-ഇൽ means \"in\" or \"by\": ട്രെയിനിൽ. -ത്തേക്ക് means \"for\" a day: നാളത്തേക്ക്.",
   "notes": {
     "rp_goal": "Buy a train ticket.",
     "not_asked": "That does not answer the question."

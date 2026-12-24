@@ -2,6 +2,7 @@
   "id": "fr-a1-01",
   "title": "My day",
   "story": "Riya asks how your day goes. She says she wakes up at four. Nobody believes her.",
+  "tip": "Some verbs take me for \"myself\": Je me lève. \"At six\" is à six heures.",
   "notes": {
     "rp_goal": "Tell Riya about your day.",
     "not_asked": "That does not answer the question."

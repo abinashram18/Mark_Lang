@@ -2,6 +2,7 @@
   "id": "kn-a0-04",
   "title": "One tea, please",
   "story": "Rao uncle's tea stall. Riya says nobody leaves here without a second cup.",
+  "tip": "ಕೊಡಿ means \"please give\". The number goes first: ಒಂದು ಟೀ ಕೊಡಿ.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Rao uncle.",
     "order_first": "You have not had anything yet! Order first."

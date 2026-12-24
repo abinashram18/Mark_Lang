@@ -2,6 +2,7 @@
   "id": "kn-a0-06",
   "title": "Where is the station?",
   "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "tip": "ಎಲ್ಲಿದೆ? means \"where is it?\". ಎಡಕ್ಕೆ is \"to the left\". ಹೋಗಿ is a polite \"go\".",
   "notes": {
     "rp_goal": "Ask someone on the road where the station or the market is.",
     "ask_first": "First ask where you want to go.",

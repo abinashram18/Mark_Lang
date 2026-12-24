@@ -3,6 +3,7 @@
   "title": "Where I live",
   "story": "A new friend asks about your home. It sounds like they want to be invited.",
   "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "tip": "ಹತ್ತಿರ (\"near\") and ಜೊತೆ (\"with\") follow the noun.",
   "notes": {
     "rp_goal": "Describe where you live.",
     "not_asked": "That does not answer the question.",

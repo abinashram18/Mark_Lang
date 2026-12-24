@@ -2,6 +2,7 @@
   "id": "ta-a0-04",
   "title": "One tea, please",
   "story": "Selvam anna's tea stall. Riya says nobody leaves here without a second cup.",
+  "tip": "கொடுங்க means \"please give\"; the ending -ங்க makes a request polite. The thing comes first, then the verb.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Selvam anna.",
     "order_first": "You have not had anything yet! Order first.",

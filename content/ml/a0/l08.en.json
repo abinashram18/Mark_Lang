@@ -2,6 +2,7 @@
   "id": "ml-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "tip": "\"It is five o'clock\" is അഞ്ച് മണിയായി (\"five has become\").",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

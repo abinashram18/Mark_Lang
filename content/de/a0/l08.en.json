@@ -2,6 +2,7 @@
   "id": "de-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. In Germany, being late is a big thing. Riya is not smiling.",
+  "tip": "Time: Es ist fünf Uhr. morgen means \"tomorrow\"; der Morgen means \"the morning\".",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

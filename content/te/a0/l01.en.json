@@ -2,6 +2,7 @@
   "id": "te-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Hyderabad today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "మీరు is the polite \"you\" and its verb ends in -ఆరు. With నేను (\"I\") it ends in -ఆను: బాగున్నాను.",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

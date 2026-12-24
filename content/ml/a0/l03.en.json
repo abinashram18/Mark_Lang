@@ -2,6 +2,7 @@
   "id": "ml-a0-03",
   "title": "How much? Too much!",
   "story": "Meera chechi sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "tip": "Ask a price with ഇതിന് എത്രയാണ്? രൂപ does not change in the plural.",
   "notes": {
     "rp_goal": "Ask Meera chechi the price of a mango and bring it down.",
     "want_price": "That asks what it is. You want to know the price.",

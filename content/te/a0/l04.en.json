@@ -2,6 +2,7 @@
   "id": "te-a0-04",
   "title": "One tea, please",
   "story": "Rao uncle's tea stall. Riya says nobody leaves here without a second cup.",
+  "tip": "ఇవ్వండి means \"please give\"; -అండి makes it polite. The number goes first.",
   "notes": {
     "rp_goal": "Buy a tea or a coffee from Rao uncle.",
     "order_first": "You have not had anything yet! Order first."

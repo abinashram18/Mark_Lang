@@ -2,6 +2,7 @@
   "id": "de-a1-02",
   "title": "Yesterday",
   "story": "Where were you yesterday? Your neighbour needs to know everything.",
+  "tip": "The spoken past is haben or sein plus a ge- form at the end. Movement takes sein: Ich bin gegangen.",
   "notes": {
     "rp_goal": "Tell your neighbour what you did.",
     "not_asked": "That does not answer the question."

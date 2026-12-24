@@ -2,6 +2,7 @@
   "id": "de-a1-06",
   "title": "At a restaurant",
   "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "tip": "Ich möchte (\"I would like\") is more polite than Ich will.",
   "notes": {
     "rp_goal": "Order your food and ask for the bill.",
     "not_asked": "That does not answer the question."

@@ -2,6 +2,7 @@
   "id": "ta-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Chennai today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "நீங்க is the polite \"you\"; its verb ends in -ீங்க (எப்படி இருக்கீங்க?). With நான் (\"I\") the verb ends in -ேன்: நான் நல்லா இருக்கேன்.",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

@@ -2,6 +2,7 @@
   "id": "fr-a2-03",
   "title": "At a hotel",
   "story": "A long journey is over. All you want is a hot bath. But...",
+  "tip": "J'ai réservé is \"I have booked\". pour means \"for\": pour deux jours.",
   "notes": {
     "rp_goal": "Check in and report a problem.",
     "not_asked": "That does not answer the question."

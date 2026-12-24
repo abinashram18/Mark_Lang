@@ -2,6 +2,7 @@
   "id": "hi-a0-06",
   "title": "Where is the station?",
   "story": "Riya's six relatives need to get home. Not one of them knows the way to the station. All of them look at you, the newcomer.",
+  "tip": "कहाँ means \"where\". Polite commands end in -इए: जाइए, मुड़िए.",
   "notes": {
     "rp_goal": "Ask someone on the road where the station or the market is.",
     "he_hai": "\"hee\" (ही) adds stress, like \"very\". \"hai\" (है) means \"is\".",

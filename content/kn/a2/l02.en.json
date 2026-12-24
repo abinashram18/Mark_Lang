@@ -2,6 +2,7 @@
   "id": "kn-a2-02",
   "title": "Booking a ticket",
   "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "tip": "-ಅಲ್ಲಿ means \"in\" or \"by\": ರೈಲಿನಲ್ಲಿ. ನಾಳೆಗೆ is \"for tomorrow\".",
   "notes": {
     "rp_goal": "Buy a train ticket.",
     "not_asked": "That does not answer the question."

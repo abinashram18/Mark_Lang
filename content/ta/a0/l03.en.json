@@ -2,6 +2,7 @@
   "id": "ta-a0-03",
   "title": "How much? Too much!",
   "story": "Meera paati sells mangoes downstairs. She believes every new neighbour pays fifty rupees. Prove her wrong.",
+  "tip": "Ask a price with இது எவ்வளவு? The number goes before the thing: பத்து ரூபா.",
   "notes": {
     "rp_goal": "Ask Meera paati the price of a mango and bring it down.",
     "want_price": "That asks what it is. You want to know the price.",

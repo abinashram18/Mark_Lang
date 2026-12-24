@@ -2,6 +2,7 @@
   "id": "ml-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Kochi today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "Malayalam verbs do not change for I, you or they. Add -ഓ to ask yes or no: സുഖമാണോ?",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

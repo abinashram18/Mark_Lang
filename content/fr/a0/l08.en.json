@@ -2,6 +2,7 @@
   "id": "fr-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. In France, being late is a big thing. Riya is not smiling.",
+  "tip": "Time: Il est cinq heures. À demain means \"see you tomorrow\".",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

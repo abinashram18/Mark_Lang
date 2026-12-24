@@ -2,6 +2,7 @@
   "id": "ml-a1-09",
   "title": "Buying clothes",
   "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "tip": "-ഉകയാണ് shows what is happening now: നോക്കുകയാണ് (\"am looking\").",
   "notes": {
     "rp_goal": "Choose a colour and a size, then buy.",
     "not_asked": "That does not answer the question."

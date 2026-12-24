@@ -2,6 +2,7 @@
   "id": "kn-a0-01",
   "title": "Hello, and please say it again",
   "story": "You arrived in Bengaluru today. Your new neighbour Riya knocks on the door. She talks very, very fast!",
+  "tip": "ನೀವು is the polite \"you\" and its verb ends in -ಈರಿ. With ನಾನು (\"I\") it ends in -ಏನೆ.",
   "notes": {
     "rp_goal": "Riya, your new neighbour, is at the door. Answer her politely.",
     "bye_early": "That means goodbye. You have only just met!",

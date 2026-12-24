@@ -2,6 +2,7 @@
   "id": "ta-a0-08",
   "title": "What time is it?",
   "story": "Riya said \"come at three\". It is five. You think that is early for India. Riya does not.",
+  "tip": "Tamil needs no \"it is\": அஞ்சு மணி is \"five o'clock\". Days often end in -க்கிழமை.",
   "notes": {
     "rp_goal": "Say sorry for being late and fix the next meeting.",
     "not_time": "She asked how you are, not the time."

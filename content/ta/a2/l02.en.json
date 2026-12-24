@@ -2,6 +2,7 @@
   "id": "ta-a2-02",
   "title": "Booking a ticket",
   "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "tip": "\"I need to go by train\" is ட்ரெயின்ல போகணும்; -ல means \"by\" or \"in\". குடுங்க asks politely.",
   "notes": {
     "rp_goal": "Buy a train ticket.",
     "not_asked": "That does not answer the question."
