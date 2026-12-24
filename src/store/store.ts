@@ -119,6 +119,20 @@ export interface MyWord {
   at: Date
 }
 
+/** A photo of one of the learner's things, named in the language they are learning. */
+export interface Photo {
+  id: string
+  lang: TargetLang
+  native: string
+  roman: string
+  pron?: string
+  say?: string
+  meaning: string
+  /** A small picture, as a data URL. */
+  image: string
+  at: Date
+}
+
 export interface StoredCard {
   id: string
   lang: TargetLang
@@ -160,11 +174,14 @@ export interface Store {
   getVoicePacks(lang: TargetLang): Promise<VoicePack[]>
   saveVoicePack(p: VoicePack): Promise<void>
   deleteVoicePack(id: string): Promise<void>
+  getPhotos(lang: TargetLang): Promise<Photo[]>
+  savePhoto(p: Photo): Promise<void>
+  deletePhoto(id: string): Promise<void>
   dump(): Promise<BackupData>
   replace(data: BackupData): Promise<void>
 }
 
-const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks', 'words', 'voices'] as const
+const TABLES = ['settings', 'profile', 'courses', 'cards', 'mistakes', 'speaking', 'recordings', 'checks', 'words', 'voices', 'photos'] as const
 type Table = (typeof TABLES)[number]
 type Row = { table: Table; key: string; value: unknown }
 
@@ -180,8 +197,8 @@ interface Backend {
 }
 
 async function idbBackend(name: string): Promise<Backend> {
-  // Version 2 added the checker's marks, 3 the learner's own words and 4 friend voices. Older data stays as it is.
-  const db = await openDB(name, 4, {
+  // Version 2 added the checker's marks, 3 the learner's own words, 4 friend voices and 5 photo labels. Older data stays as it is.
+  const db = await openDB(name, 5, {
     upgrade(database) {
       for (const table of TABLES) {
         if (!database.objectStoreNames.contains(table)) database.createObjectStore(table)
@@ -274,6 +291,9 @@ function storeOn(backend: Backend, persistent: boolean): Store {
     getVoicePacks: (lang) => ofLang<VoicePack>('voices', lang),
     saveVoicePack: (p) => backend.put('voices', p.id, p),
     deleteVoicePack: (id) => backend.delete('voices', id),
+    getPhotos: async (lang) => (await ofLang<Photo>('photos', lang)).sort((a, b) => a.at.getTime() - b.at.getTime()),
+    savePhoto: (p) => backend.put('photos', p.id, p),
+    deletePhoto: (id) => backend.delete('photos', id),
     async dump() {
       return {
         settings: await store.getSettings(),
@@ -295,7 +315,7 @@ function storeOn(backend: Backend, persistent: boolean): Store {
         ...data.words.map((w): Row => ({ table: 'words', key: w.id, value: w })),
         ...Object.entries(data.speaking).map(([d, s]): Row => ({ table: 'speaking', key: d, value: s })),
       ]
-      return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks' && t !== 'voices'), rows)
+      return backend.replace(TABLES.filter((t) => t !== 'recordings' && t !== 'checks' && t !== 'voices' && t !== 'photos'), rows)
     },
   }
   return store

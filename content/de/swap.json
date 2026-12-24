@@ -36,13 +36,25 @@
       "native": "einen Tee",
       "roman": "einen Tee",
       "pron": "ஐனன் டே",
-      "say": "EYE-nen TAY"
+      "say": "EYE-nen TAY",
+      "label": {
+        "native": "ein Tee",
+        "roman": "ein Tee",
+        "pron": "ஐன் டே",
+        "say": "ine TAY"
+      }
     },
     "coffee": {
       "native": "einen Kaffee",
       "roman": "einen Kaffee",
       "pron": "ஐனன் காஃபே",
-      "say": "EYE-nen KAH-fay"
+      "say": "EYE-nen KAH-fay",
+      "label": {
+        "native": "ein Kaffee",
+        "roman": "ein Kaffee",
+        "pron": "ஐன் காஃபே",
+        "say": "ine KAH-fay"
+      }
     },
     "milk": {
       "native": "Milch",
@@ -72,7 +84,13 @@
       "native": "einen Apfel",
       "roman": "einen Apfel",
       "pron": "ஐனன் ஆப்ஃபெல்",
-      "say": "EYE-nen AP-fel"
+      "say": "EYE-nen AP-fel",
+      "label": {
+        "native": "ein Apfel",
+        "roman": "ein Apfel",
+        "pron": "ஐன் ஆப்ஃபெல்",
+        "say": "ine AP-fel"
+      }
     },
     "egg": {
       "native": "ein Ei",
@@ -108,7 +126,13 @@
       "native": "einen Stadtplan",
       "roman": "einen Stadtplan",
       "pron": "ஐனன் ஷ்டாட்ப்ளான்",
-      "say": "EYE-nen SHTAT-plahn"
+      "say": "EYE-nen SHTAT-plahn",
+      "label": {
+        "native": "ein Stadtplan",
+        "roman": "ein Stadtplan",
+        "pron": "ஐன் ஷ்டாட்ப்ளான்",
+        "say": "ine SHTAT-plahn"
+      }
     },
     "room": {
       "native": "ein Zimmer",
@@ -120,7 +144,13 @@
       "native": "einen Schlüssel",
       "roman": "einen Schlüssel",
       "pron": "ஐனன் ஷ்லூஸல்",
-      "say": "EYE-nen SHLUE-sel"
+      "say": "EYE-nen SHLUE-sel",
+      "label": {
+        "native": "ein Schlüssel",
+        "roman": "ein Schlüssel",
+        "pron": "ஐன் ஷ்லூஸல்",
+        "say": "ine SHLUE-sel"
+      }
     },
     "bag": {
       "native": "eine Tasche",
@@ -132,7 +162,13 @@
       "native": "einen Kuli",
       "roman": "einen Kuli",
       "pron": "ஐனன் கூலீ",
-      "say": "EYE-nen KOO-lee"
+      "say": "EYE-nen KOO-lee",
+      "label": {
+        "native": "ein Kuli",
+        "roman": "ein Kuli",
+        "pron": "ஐன் கூலீ",
+        "say": "ine KOO-lee"
+      }
     },
     "book": {
       "native": "ein Buch",
@@ -156,7 +192,13 @@
       "native": "einen Regenschirm",
       "roman": "einen Regenschirm",
       "pron": "ஐனன் ரேகன்ஷிர்ம்",
-      "say": "EYE-nen RAY-gen-shirm"
+      "say": "EYE-nen RAY-gen-shirm",
+      "label": {
+        "native": "ein Regenschirm",
+        "roman": "ein Regenschirm",
+        "pron": "ஐன் ரேகன்ஷிர்ம்",
+        "say": "ine RAY-gen-shirm"
+      }
     },
     "charger": {
       "native": "ein Ladegerät",
@@ -174,13 +216,25 @@
       "native": "einen Stuhl",
       "roman": "einen Stuhl",
       "pron": "ஐனன் ஷ்டூல்",
-      "say": "EYE-nen SHTOOL"
+      "say": "EYE-nen SHTOOL",
+      "label": {
+        "native": "ein Stuhl",
+        "roman": "ein Stuhl",
+        "pron": "ஐன் ஷ்டூல்",
+        "say": "ine SHTOOL"
+      }
     },
     "table": {
       "native": "einen Tisch",
       "roman": "einen Tisch",
       "pron": "ஐனன் டிஷ்",
-      "say": "EYE-nen TISH"
+      "say": "EYE-nen TISH",
+      "label": {
+        "native": "ein Tisch",
+        "roman": "ein Tisch",
+        "pron": "ஐன் டிஷ்",
+        "say": "ine TISH"
+      }
     },
     "door": {
       "native": "eine Tür",
@@ -198,7 +252,13 @@
       "native": "einen Ventilator",
       "roman": "einen Ventilator",
       "pron": "ஐனன் வென்டிலாடோர்",
-      "say": "EYE-nen ven-tee-LAH-tor"
+      "say": "EYE-nen ven-tee-LAH-tor",
+      "label": {
+        "native": "ein Ventilator",
+        "roman": "ein Ventilator",
+        "pron": "ஐன் வென்டிலாடோர்",
+        "say": "ine ven-tee-LAH-tor"
+      }
     },
     "cup": {
       "native": "eine Tasse",

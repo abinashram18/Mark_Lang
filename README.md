@@ -28,6 +28,8 @@ job interview, with a minute of free speaking after every five lessons.
   changes how the story ends.
 - **Swap a word:** one sentence shape, thirty words. Say it, then check.
 - **Twisters and proverbs:** say a twister three times against the clock.
+- **Photo labels:** photograph things at home, name them, and quiz yourself.
+  Photos stay on the phone and are not part of the backup.
 - **Shadowing:** a line, then a silent gap just as long. Say it in the gap.
 - **Repeat loop:** your weakest lines again and again, for the bus or bedtime.
 - **Grammar tip:** one short tip in every lesson.

@@ -7,7 +7,7 @@ import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
 import { progressCard } from './ui/card.ts'
-import { download, share } from './ui/files.ts'
+import { download, share, shrink } from './ui/files.ts'
 import { watchForInstall } from './install.ts'
 import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
@@ -32,6 +32,7 @@ Promise.all([openStore(), createSrs()]).then(
           updates,
           install,
           download,
+          shrink,
           share,
           picture: progressCard,
           decode: typeof AudioContext === 'function' ? decodeSound : undefined,

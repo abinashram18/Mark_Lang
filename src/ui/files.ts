@@ -34,3 +34,15 @@ export function readText(file: File): Promise<string> {
     reader.readAsText(file)
   })
 }
+
+/** A small JPEG of a picture, so that many fit on the phone. */
+export async function shrink(file: Blob, longest = 640): Promise<string> {
+  const picture = await createImageBitmap(file)
+  const scale = Math.min(1, longest / Math.max(picture.width, picture.height))
+  const canvas = document.createElement('canvas')
+  canvas.width = Math.max(1, Math.round(picture.width * scale))
+  canvas.height = Math.max(1, Math.round(picture.height * scale))
+  canvas.getContext('2d')!.drawImage(picture, 0, 0, canvas.width, canvas.height)
+  picture.close()
+  return canvas.toDataURL('image/jpeg', 0.8)
+}

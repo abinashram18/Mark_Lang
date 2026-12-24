@@ -154,7 +154,7 @@ export const swapSharedSchema = z.strictObject({
 
 export const swapTextSchema = z.strictObject({
   patterns: z.record(text, z.strictObject(guided)),
-  words: z.record(text, z.strictObject(guided)),
+  words: z.record(text, z.strictObject({ ...guided, label: z.strictObject(guided).optional() })),
 })
 
 export const storySharedSchema = z.strictObject({

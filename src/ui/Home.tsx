@@ -128,6 +128,10 @@ export function Home({ go }: { go(view: View): void }) {
               <span aria-hidden="true">👅 </span>
               {tr('sayings')}
             </button>
+            <button onClick={() => go({ name: 'photos' })}>
+              <span aria-hidden="true">📷 </span>
+              {tr('photos')}
+            </button>
             <button onClick={() => go({ name: 'shadow' })}>
               <span aria-hidden="true">🗣️ </span>
               {tr('shadow')}

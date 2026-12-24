@@ -20,6 +20,8 @@ export interface Deps {
   courses: typeof loadCourse
   /** Fetches a language before `courses` can give it. Tests leave it out. */
   prepare?(lang: TargetLang): Promise<void>
+  /** A small copy of a photo, as a data URL. Rejects a file that is not a picture. */
+  shrink(file: Blob): Promise<string>
   /** Saves a file to the phone's downloads. */
   download(name: string, blob: Blob): void
   /** Opens the phone's share sheet, or saves the file when there is none. */

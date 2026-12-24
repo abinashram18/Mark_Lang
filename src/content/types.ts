@@ -185,15 +185,18 @@ export interface SwapShared {
   words: ({ id: string; group: string } & Meaning)[]
 }
 
+/** `label` is the word standing alone, where the patterns need a different form. */
+export type SwapWord = Guided & { label?: Guided }
+
 export interface SwapText {
   patterns: Record<string, Guided>
-  words: Record<string, Guided>
+  words: Record<string, SwapWord>
 }
 
 /** Sentence patterns, and the words that drop into their `{x}`. */
 export interface SwapPack {
   patterns: ({ id: string } & Meaning & Guided)[]
-  words: ({ id: string; group: string } & Meaning & Guided)[]
+  words: ({ id: string; group: string } & Meaning & SwapWord)[]
 }
 
 export interface StoryNode {
