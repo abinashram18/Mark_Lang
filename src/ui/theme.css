@@ -90,3 +90,12 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 .big-glyph { display: block; text-align: center; font-size: 5rem; }
 .trace { display: block; width: 100%; max-width: 300px; margin: 0 auto; touch-action: none; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.week-chart { margin: 0.6rem 0; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin-top: 0.4rem; }
+.week button { display: flex; flex-direction: column; align-items: center; padding: 0; border: 0; border-radius: 6px; background: none; box-shadow: none; }
+.week button[aria-pressed='true'] { background: var(--bg); color: inherit; }
+.week .value { height: 1.2rem; font-size: 0.75rem; }
+.week .plot { display: flex; align-items: flex-end; justify-content: center; width: 100%; height: 4.5rem; border-bottom: 1px solid #d8d3c4; }
+.week .bar { width: 1.1rem; border-radius: 4px 4px 0 0; background: var(--green); }
+.week .day { font-size: 0.7rem; }
+.week-chart p { min-height: 1.3rem; margin: 0.3rem 0 0; text-align: center; }

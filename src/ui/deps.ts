@@ -3,6 +3,7 @@ import type { Speaker } from '../audio/speaker.ts'
 import type { loadCourse } from '../content/load.ts'
 import type { Srs } from '../core/srs.ts'
 import type { Store } from '../store/store.ts'
+import type { TargetLang } from '../content/types.ts'
 
 /** Everything the screens need from outside. Tests pass fakes. */
 export interface Deps {
@@ -13,6 +14,8 @@ export interface Deps {
   now(): Date
   random(): number
   courses: typeof loadCourse
+  /** Fetches a language before `courses` can give it. Tests leave it out. */
+  prepare?(lang: TargetLang): Promise<void>
   /** Saves a file to the phone's downloads. */
   download(name: string, blob: Blob): void
   /** Opens the phone's share sheet, or saves the file when there is none. */

@@ -188,6 +188,13 @@ test('works with the network off after the first visit', async ({ page, context 
   await expect(page.getByTestId('pick-base')).toBeVisible()
   await button(page, lesson(1).title).click()
   await expect(page.locator('.native')).toHaveText(lesson(1).line('hi-a0-01-01').native)
+
+  // A language that was never opened must work offline too.
+  await button(page, ta('tab_home')).click()
+  await page.getByTestId('pick-target').selectOption('fr')
+  course = { lang: 'fr', base: 'ta' }
+  await button(page, lesson(1).title).click()
+  await expect(page.locator('.native')).toHaveText(lesson(1).line('fr-a0-01-01').native)
 })
 
 test('a recorded self-introduction is kept and can be played', async ({ page, context }) => {

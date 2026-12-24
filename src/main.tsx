@@ -1,7 +1,7 @@
 import { render } from 'preact'
 import { createRecorder } from './audio/recorder.ts'
 import { createSpeaker } from './audio/speaker.ts'
-import { loadCourse } from './content/load.ts'
+import { ensureCourse, loadCourse } from './content/load.ts'
 import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
@@ -24,6 +24,7 @@ Promise.all([openStore(), createSrs()]).then(
           now: () => new Date(),
           random: Math.random,
           courses: loadCourse,
+          prepare: ensureCourse,
           updates,
           download,
           share,

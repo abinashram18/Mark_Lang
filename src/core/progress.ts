@@ -64,6 +64,18 @@ export function speakingTotals(log: Record<string, number>, today: string): { to
   return { today: log[today] ?? 0, week }
 }
 
+/** Seconds spoken as minutes with at most one decimal. */
+export const minutes = (seconds: number) => String(Math.round(seconds / 6) / 10)
+
+/** The last `count` days ending today, oldest first, with zero for a day with no speaking. */
+export function lastDays(log: Record<string, number>, today: string, count = 7): { date: string; seconds: number }[] {
+  const end = dayNumber(today)
+  return Array.from({ length: count }, (_, i) => {
+    const date = new Date((end - count + 1 + i) * DAY).toISOString().slice(0, 10)
+    return { date, seconds: log[date] ?? 0 }
+  })
+}
+
 export function dailyPlan(a: { due: StoredCard[]; order: string[]; completed: string[]; today: string }): {
   review: string[]
   lesson: string | null

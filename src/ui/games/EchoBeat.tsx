@@ -41,6 +41,7 @@ export function EchoBeat({ lines, onDone }: { lines: Line[]; onDone(): void }) {
       <LineCard key={round} line={line} />
       <Record
         key={`r${round}`}
+        line={line}
         max={echoSeconds(line.native)}
         onFail={() => setNoMic(true)}
         onTake={async (take) => {

@@ -1,12 +1,16 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
 import type { Take } from '../../audio/recorder.ts'
+import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
 
 type State = 'idle' | 'starting' | 'recording' | 'done' | 'denied' | 'unsupported'
 
-/** Record, stop and replay. `max` stops the recording by itself after that many seconds. */
-export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFail?(): void; max?: number }) {
-  const { deps, tr } = useApp()
+/**
+ * Record, stop and replay. `max` stops the recording by itself after that many seconds.
+ * With a `line`, one tap plays the right way of saying it and then the learner's own.
+ */
+export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void; onFail?(): void; max?: number; line?: Line }) {
+  const { deps, tr, say } = useApp()
   const [state, setState] = useState<State>('idle')
   const [url, setUrl] = useState<string | null>(null)
   const [left, setLeft] = useState(max ?? 0)
@@ -64,6 +68,13 @@ export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFa
     }
   }
 
+  const playMine = () => void new Audio(url!).play()?.catch(() => {})
+
+  async function compare() {
+    await say(line!)
+    if (alive.current) playMine()
+  }
+
   if (state === 'denied' || state === 'unsupported') {
     return <p class="card warn">{tr(state === 'denied' ? 'mic_denied' : 'mic_unsupported')}</p>
   }
@@ -82,9 +93,15 @@ export function Record({ onTake, onFail, max }: { onTake(take: Take): void; onFa
       )}
       {max && state === 'recording' && <span class="badge">{tr('seconds_left', { n: left })}</span>}
       {url && state === 'done' && (
-        <button onClick={() => void new Audio(url).play()?.catch(() => {})}>
+        <button onClick={playMine}>
           <span aria-hidden="true">▶ </span>
           {tr('play_mine')}
+        </button>
+      )}
+      {url && line && state === 'done' && (
+        <button onClick={() => void compare()}>
+          <span aria-hidden="true">🔁 </span>
+          {tr('compare_voice')}
         </button>
       )}
     </div>

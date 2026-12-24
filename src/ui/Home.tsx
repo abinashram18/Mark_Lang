@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
-import { lessonState, localDate, speakingTotals } from '../core/progress.ts'
+import { lessonState, localDate, minutes, speakingTotals } from '../core/progress.ts'
 import type { View } from './App.tsx'
 import { Compare } from './Compare.tsx'
 import { useApp, useLoad } from './context.ts'
 import { Kili, type Mood } from './kili/Kili.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { kiliLine } from './kili/lines.ts'
+import { WeekChart } from './WeekChart.tsx'
 
 const STOPS = ['☕', '🛺', '🚆', '🏢', '🛒', '🍛', '🏥', '📱', '🎬', '🏏']
-const minutes = (seconds: number) => String(Math.round(seconds / 6) / 10)
 
 export function Home({ go }: { go(view: View): void }) {
   const app = useApp()
@@ -64,6 +64,7 @@ export function Home({ go }: { go(view: View): void }) {
             <span>⭐ {tr('points', { n: data?.profile.points ?? 0 })}</span>
           </div>
           <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
+          {data && <WeekChart log={data.speaking} today={today} />}
 
           {app.voice === false && (
             <div class="card warn">

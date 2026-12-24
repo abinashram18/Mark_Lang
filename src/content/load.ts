@@ -18,10 +18,32 @@ import type {
 } from './types.ts'
 import { lessonPath } from './validate.ts'
 
-const modules = import.meta.glob('/content/**/*.json', { eager: true, import: 'default' })
-const files: Record<string, unknown> = Object.fromEntries(
-  Object.entries(modules).map(([path, data]) => [path.replace('/content/', ''), data]),
-)
+/** Content files by their path inside content/. The list of courses and the shared files are always here. */
+const files: Record<string, unknown> = {}
+const keep = (modules: Record<string, unknown>) => {
+  for (const [path, data] of Object.entries(modules)) files[path.replace('/content/', '')] = data
+}
+keep(import.meta.glob(['/content/*/course.json', '/content/shared/*.json'], { eager: true, import: 'default' }))
+
+/** One download per language, so the phone only reads the language being learned. */
+const PACKS: Record<TargetLang, () => Promise<{ default: Record<string, unknown> }>> = {
+  hi: () => import('./packs/hi.ts'),
+  en: () => import('./packs/en.ts'),
+  ta: () => import('./packs/ta.ts'),
+  ml: () => import('./packs/ml.ts'),
+  te: () => import('./packs/te.ts'),
+  kn: () => import('./packs/kn.ts'),
+  de: () => import('./packs/de.ts'),
+  fr: () => import('./packs/fr.ts'),
+}
+const ready = new Set<TargetLang>()
+
+/** Must finish before loadCourse can give that language. */
+export async function ensureCourse(lang: TargetLang): Promise<void> {
+  if (ready.has(lang)) return
+  keep((await PACKS[lang]()).default)
+  ready.add(lang)
+}
 
 const TARGETS: TargetLang[] = ['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr']
 
@@ -92,8 +114,9 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
   return { course, lessons, line, bargain, exam, culture, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
-/** Returns null when the course has no lessons for this base language yet. */
+/** Returns null when the language is not loaded or has no lessons for this base language yet. */
 export function loadCourse(lang: TargetLang, base: BaseLang): LoadedCourse | null {
+  if (!ready.has(lang)) return null
   return buildCourse(files, lang, base)
 }
 

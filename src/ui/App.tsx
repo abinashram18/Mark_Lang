@@ -18,6 +18,7 @@ import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Today } from './Today.tsx'
 import { Words } from './Words.tsx'
+import { LanguagePickers } from './parts.tsx'
 
 export type View =
   | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' }
@@ -39,9 +40,26 @@ export function App({ deps }: { deps: Deps }) {
     void deps.store.getSettings().then(setSettings)
   }, [deps])
 
+  const [arrived, setArrived] = useState<{ lang: string; ok: boolean } | null>(null)
+  const [attempt, setAttempt] = useState(0)
+  useEffect(() => {
+    if (!settings || !deps.prepare) return
+    let current = true
+    const lang = settings.target
+    setArrived(null)
+    deps.prepare(lang).then(
+      () => current && setArrived({ lang, ok: true }),
+      () => current && setArrived({ lang, ok: false }),
+    )
+    return () => {
+      current = false
+    }
+  }, [deps, settings?.target, attempt])
+  const here = !deps.prepare || (arrived?.lang === settings?.target && arrived?.ok === true)
+
   const course = useMemo(
-    () => (settings ? deps.courses(settings.target, settings.base) : null),
-    [deps, settings?.target, settings?.base],
+    () => (settings && here ? deps.courses(settings.target, settings.base) : null),
+    [deps, settings?.target, settings?.base, here],
   )
 
   useEffect(() => {
@@ -59,11 +77,11 @@ export function App({ deps }: { deps: Deps }) {
     document.documentElement.dataset.motion = settings.motion ? 'on' : 'off'
   }, [settings?.base, settings?.motion])
 
-  if (!settings) {
+  if (!settings || (deps.prepare && arrived?.lang !== settings.target)) {
     return (
       <main>
         <h1>Mozhi</h1>
-        <p>{t('en', 'loading')}</p>
+        <p>{t(settings?.base ?? 'en', 'loading')}</p>
       </main>
     )
   }
@@ -89,8 +107,22 @@ export function App({ deps }: { deps: Deps }) {
 
   return (
     <AppContext.Provider value={state}>
-      <Screen view={view} go={setView} />
+      {here ? <Screen view={view} go={setView} /> : <LoadFailed onRetry={() => setAttempt(attempt + 1)} />}
     </AppContext.Provider>
+  )
+}
+
+function LoadFailed({ onRetry }: { onRetry(): void }) {
+  const { tr } = useApp()
+  return (
+    <main>
+      <h1>Mozhi</h1>
+      <LanguagePickers />
+      <p class="card warn">{tr('load_failed')}</p>
+      <button class="big" onClick={onRetry}>
+        {tr('retry')}
+      </button>
+    </main>
   )
 }
 

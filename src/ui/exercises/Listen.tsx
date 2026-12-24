@@ -20,7 +20,7 @@ export function Listen({ step, lesson, onDone }: ExerciseProps<'listen'>) {
     <>
       <h2>{tr('listen_title')}</h2>
       <LineCard line={line} />
-      <Record onTake={(take) => setSeconds((s) => s + countableSeconds(take.seconds))} onFail={() => setNoMic(true)} />
+      <Record line={line} onTake={(take) => setSeconds((s) => s + countableSeconds(take.seconds))} onFail={() => setNoMic(true)} />
       {noMic ? (
         <button class="big" onClick={() => rate(true)}>
           {tr('said_it')}
