@@ -61,6 +61,12 @@ describe('comparing rhythm and tune', () => {
     expect(compareRhythm(voice([[1, 0, 0]]), friend).result).toBe('no_reference')
   })
 
+  it('only looks at the first half minute of a recording left running', () => {
+    const found = compareRhythm(friend, voice([[60, 200, 200]], 8000))
+    expect(found.mine.seconds).toBeLessThanOrEqual(30)
+    expect(found.result).toBe('very')
+  })
+
   it('gives back both loudness curves and how long each took, without the silence', () => {
     const { friend: a, mine: b } = compareRhythm(friend, voice([[0.5, 0, 0], [0.5, 200, 200], [0.5, 0, 0]]))
     expect(a.seconds).toBeCloseTo(1.09, 1)

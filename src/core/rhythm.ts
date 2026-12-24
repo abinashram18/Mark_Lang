@@ -30,6 +30,8 @@ const LOWEST = 75
 const HIGHEST = 400
 /** Quieter than this is a silent room. */
 const QUIET = 0.012
+/** A line takes a few seconds; more than this is a recording left running. */
+const MOST_SECONDS = 30
 /** Less sound than this (about a quarter of a second) cannot be judged. */
 const SHORTEST = 14
 
@@ -41,7 +43,7 @@ interface Frame {
 
 function shrink({ samples, rate }: Sound): Float32Array {
   const step = rate / SMALL
-  const small = new Float32Array(Math.floor(samples.length / step))
+  const small = new Float32Array(Math.min(MOST_SECONDS * SMALL, Math.floor(samples.length / step)))
   for (let i = 0; i < small.length; i++) {
     const from = Math.floor(i * step)
     const to = Math.max(from + 1, Math.floor((i + 1) * step))
@@ -150,9 +152,11 @@ export function compareRhythm(friend: Sound, mine: Sound): Rhythm {
 
   // 0 at the same speed, 1 at twice or half the speed.
   const speed = Math.abs(Math.log2(b.frames.length / a.frames.length))
+  // Twice as long or half as long: no need to line them up.
+  if (speed > 0.9) return { result: 'very', ...shapes }
   const difference = distance(a.frames, b.frames)
   // Limits measured on computer speech: the same sentence in other voices stayed under 0.12,
   // other sentences came out above 0.23. Real people vary more, so "close" is kept generous.
-  const result = difference > 0.28 || speed > 0.9 ? 'very' : difference > 0.16 || speed > 0.5 ? 'bit' : 'close'
+  const result = difference > 0.28 ? 'very' : difference > 0.16 || speed > 0.5 ? 'bit' : 'close'
   return { result, ...shapes }
 }
