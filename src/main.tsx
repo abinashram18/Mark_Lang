@@ -1,4 +1,5 @@
 import { render } from 'preact'
+import { decodeSound } from './audio/decode.ts'
 import { createRecorder } from './audio/recorder.ts'
 import { createSpeaker } from './audio/speaker.ts'
 import { ensureCourse, loadCourse } from './content/load.ts'
@@ -33,6 +34,7 @@ Promise.all([openStore(), createSrs()]).then(
           download,
           share,
           picture: progressCard,
+          decode: typeof AudioContext === 'function' ? decodeSound : undefined,
         }}
       />,
       root,

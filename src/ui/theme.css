@@ -106,3 +106,5 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 html[data-text='big'] { font-size: 125%; }
 html[data-text='big'] body { font-size: 21px; }
 .friend { margin: 0.3rem 0; }
+.rhythm { margin: 0.6rem 0 0; }
+.rhythm svg { display: block; height: 3rem; fill: var(--green); }

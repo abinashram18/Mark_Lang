@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks'
 import type { Take } from '../../audio/recorder.ts'
 import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
+import { RhythmCheck } from '../RhythmCheck.tsx'
 
 type State = 'idle' | 'starting' | 'recording' | 'done' | 'denied' | 'unsupported'
 
@@ -10,7 +11,8 @@ type State = 'idle' | 'starting' | 'recording' | 'done' | 'denied' | 'unsupporte
  * With a `line`, one tap plays the right way of saying it and then the learner's own.
  */
 export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void; onFail?(): void; max?: number; line?: Line }) {
-  const { deps, tr, say } = useApp()
+  const { deps, tr, say, friend } = useApp()
+  const [mine, setMine] = useState<Blob | null>(null)
   const [state, setState] = useState<State>('idle')
   const [url, setUrl] = useState<string | null>(null)
   const [left, setLeft] = useState(max ?? 0)
@@ -59,6 +61,7 @@ export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void
     const take = await deps.recorder.stop()
     if (!alive.current) return
     setState('done')
+    setMine(take.blob)
     // Count the speaking first: playback is a bonus and must not get in the way.
     onTake(take)
     try {
@@ -74,6 +77,10 @@ export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void
     await say(line!)
     if (alive.current) playMine()
   }
+
+  // The rhythm check needs something to copy: a friend's recording of this line, or a published one.
+  const clip = line && friend?.clips[line.id]
+  const reference = clip ? `data:${clip.type};base64,${clip.data}` : line?.audio
 
   if (state === 'denied' || state === 'unsupported') {
     return <p class="card warn">{tr(state === 'denied' ? 'mic_denied' : 'mic_unsupported')}</p>
@@ -103,6 +110,9 @@ export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void
           <span aria-hidden="true">🔁 </span>
           {tr('compare_voice')}
         </button>
+      )}
+      {mine && reference && state === 'done' && deps.decode && (
+        <RhythmCheck key={url} reference={reference} name={clip ? friend!.from : tr('rhythm_them')} take={mine} />
       )}
     </div>
   )

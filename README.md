@@ -21,7 +21,21 @@ job interview, with a minute of free speaking after every five lessons.
 
 - **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
   answer, change one word, short role-plays and a self-introduction.
+- **Grammar tip:** one short tip in every lesson.
 - **Compare my voice:** one tap plays the right line, then your recording.
+- **Check my rhythm:** compares your loudness and tune with a friend's recording
+  of the same line. It does not check the words. It is a rough guide.
+- **Friend voices:** hear the lines in a friend's own voice and everyday words.
+- **Travel mode:** hear the meaning, then say it before you hear it. No tapping.
+  Keep the screen on.
+- **Words you already know:** Malayalam, Kannada and Telugu words that are close
+  to Tamil words.
+- **My life:** build your own introduction from your name, town, job and likes.
+- **Today's mission:** one line to say to a real person.
+- **Pass the phone:** practise a role-play with a friend.
+- **Goals:** a daily speaking goal, a weekly challenge, new outfits for Kili and
+  a progress picture to share.
+- **Easier to use:** bigger text, an install button and sending a backup to yourself.
 - **Speaking chart:** the minutes you spoke on each of the last seven days.
 - **Games:** Echo Beat, Sound Twins and Auto Bargain.
 - **Letters:** letters for Hindi, Tamil, Malayalam, Telugu and Kannada, and the
@@ -39,14 +53,31 @@ job interview, with a minute of free speaking after every five lessons.
 The AI speaking test is visible but switched off.
 
 **No native speaker has checked these lessons yet.** The app shows "Not
-verified" on each line. The app also speaks with your phone's voice, so how it
-sounds depends on the phone.
+verified" on each line. The grammar tips, the cousin words and the "My life"
+sentences are unchecked drafts too. The app speaks with your phone's voice, so
+how it sounds depends on the phone. A friend's recordings sound natural.
+
+## Get a natural voice from a friend
+
+This needs no computer. Your friend's voice stays on your phone.
+
+1. Your friend opens the app, then **Me → Checker mode**.
+2. They write their name and town (for example Madurai).
+3. For a line, they can write how they would really say it.
+4. They tick the consent box and record the line the way they speak.
+5. They tap the export button and send you the file.
+6. You open **Me → Friend voices** and choose the file.
+
+You can load several friends and pick one voice for each language. If a line has
+no recording, the phone voice speaks it. Friend voices are not in the backup, so
+keep the files.
 
 ## Ask a friend to check the lessons
 
 1. Give your friend the app address. They open **Me → Checker mode**.
 2. They mark each sentence and explanation right or wrong, and write a note.
-3. They can record their own voice, only after they tick the consent box.
+3. They can write how they would really say a line, and record their own voice
+   after they tick the consent box.
 4. They tap the export button and send you the file.
 5. On your computer, in the project folder, run this with the file's name:
 
@@ -137,8 +168,8 @@ your recordings, because those stay on your phone.
 ## Keep your progress safe
 
 Open **Me** and tap **Save a backup**. Keep the file somewhere safe, for example
-in your email or Google Drive. Voice recordings are not in the backup. Share the
-ones you want to keep.
+in your email or Google Drive. Voice recordings and friend voices are not in the
+backup. Share the recordings you want to keep, and keep your friends' files.
 
 If you clear Chrome's data or lose the phone, your progress is gone unless you
 have a backup.
@@ -151,6 +182,8 @@ These need a real phone. The automated tests cannot prove them.
 - [ ] It opens with mobile data and Wi-Fi off.
 - [ ] The voice of each language you learn speaks.
 - [ ] Recording your voice and playing it back works.
+- [ ] A friend's voice file opens, plays, and "Check my rhythm" gives an answer.
+- [ ] Travel mode keeps the screen on.
 - [ ] "Share" on a recording opens your apps.
 - [ ] The "Add to calendar" file creates a daily reminder.
 
