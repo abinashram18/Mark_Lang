@@ -116,6 +116,14 @@ export function Home({ go }: { go(view: View): void }) {
               <span aria-hidden="true">🎧 </span>
               {tr('travel')}
             </button>
+            <button onClick={() => go({ name: 'shadow' })}>
+              <span aria-hidden="true">🗣️ </span>
+              {tr('shadow')}
+            </button>
+            <button onClick={() => go({ name: 'loop' })}>
+              <span aria-hidden="true">🔁 </span>
+              {tr('loop')}
+            </button>
             {course.cousins.length > 0 && (
               <button onClick={() => go({ name: 'cousins' })}>
                 <span aria-hidden="true">👪 </span>

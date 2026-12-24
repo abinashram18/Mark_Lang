@@ -13,19 +13,21 @@ import { Journal } from './Journal.tsx'
 import { Letters } from './Letters.tsx'
 import { Listening } from './Listening.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
+import { Loop } from './Loop.tsx'
 import { Me } from './Me.tsx'
 import { MyLife } from './MyLife.tsx'
 import { PassPhone } from './PassPhone.tsx'
 import { Phrases } from './Phrases.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
+import { Shadow } from './Shadow.tsx'
 import { Today } from './Today.tsx'
 import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'cousins' | 'life' | 'pass' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'cousins' | 'life' | 'pass' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -180,6 +182,10 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Me go={go} />
         ) : view.name === 'travel' ? (
           <Travel />
+        ) : view.name === 'shadow' ? (
+          <Shadow />
+        ) : view.name === 'loop' ? (
+          <Loop />
         ) : view.name === 'cousins' ? (
           <Cousins />
         ) : view.name === 'life' ? (

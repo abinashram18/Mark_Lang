@@ -42,3 +42,20 @@ export function VoiceHelp() {
     </>
   )
 }
+
+/** Picks which lesson's lines to practise. */
+export function LessonSelect({ lessons, value, onChange }: { lessons: { id: string; title: string }[]; value: string; onChange(id: string): void }) {
+  const { tr } = useApp()
+  return (
+    <label>
+      {tr('which_lesson')}
+      <select value={value} onChange={(e) => onChange(e.currentTarget.value)}>
+        {lessons.map((l) => (
+          <option key={l.id} value={l.id}>
+            {l.title}
+          </option>
+        ))}
+      </select>
+    </label>
+  )
+}
