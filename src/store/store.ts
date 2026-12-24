@@ -11,6 +11,8 @@ export interface Settings {
   reminderTime: string
   diaryConsent: 'unasked' | 'yes' | 'no'
   lastBackupAt: string | null
+  /** Minutes of speaking the learner aims for each day. */
+  goalMinutes: 5 | 10 | 15
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -22,6 +24,7 @@ export const DEFAULT_SETTINGS: Settings = {
   reminderTime: '19:00',
   diaryConsent: 'unasked',
   lastBackupAt: null,
+  goalMinutes: 10,
 }
 
 export interface Profile {

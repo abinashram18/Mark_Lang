@@ -5,6 +5,7 @@ import { ensureCourse, loadCourse } from './content/load.ts'
 import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
+import { progressCard } from './ui/card.ts'
 import { download, share } from './ui/files.ts'
 import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
@@ -28,6 +29,7 @@ Promise.all([openStore(), createSrs()]).then(
           updates,
           download,
           share,
+          picture: progressCard,
         }}
       />,
       root,

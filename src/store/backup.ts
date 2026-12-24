@@ -24,6 +24,7 @@ const data = z.object({
     reminderTime: z.string(),
     diaryConsent: z.enum(['unasked', 'yes', 'no']),
     lastBackupAt: z.string().nullable(),
+    goalMinutes: z.literal([5, 10, 15]).default(10),
   }),
   profile: z.object({
     streak: z.number().int().nonnegative(),

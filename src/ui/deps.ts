@@ -4,6 +4,7 @@ import type { loadCourse } from '../content/load.ts'
 import type { Srs } from '../core/srs.ts'
 import type { Store } from '../store/store.ts'
 import type { TargetLang } from '../content/types.ts'
+import type { CardFacts } from './card.ts'
 
 /** Everything the screens need from outside. Tests pass fakes. */
 export interface Deps {
@@ -20,6 +21,8 @@ export interface Deps {
   download(name: string, blob: Blob): void
   /** Opens the phone's share sheet, or saves the file when there is none. */
   share(name: string, blob: Blob): void
+  /** Draws the progress picture the learner can send to a friend. */
+  picture(facts: CardFacts): Promise<Blob>
   updates: {
     /** Calls `show` when a new version waits. Returns a function that stops listening. */
     subscribe(show: (apply: () => void) => void): () => void

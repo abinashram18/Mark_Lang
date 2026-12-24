@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
-import { lessonState, localDate, minutes, speakingTotals } from '../core/progress.ts'
+import { addBadges, lessonState, localDate, minutes, speakingTotals, weekDays } from '../core/progress.ts'
 import type { View } from './App.tsx'
 import { Compare } from './Compare.tsx'
+import { Goals } from './Goals.tsx'
 import { useApp, useLoad } from './context.ts'
 import { Kili, type Mood } from './kili/Kili.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
@@ -16,12 +17,20 @@ export function Home({ go }: { go(view: View): void }) {
   const today = localDate(deps.now())
 
   const data = useLoad(
-    async () => ({
-      profile: await deps.store.getProfile(),
-      progress: await deps.store.getCourse(settings.target),
-      speaking: await deps.store.getSpeaking(),
-    }),
-    [settings.target],
+    async () => {
+      const progress = await deps.store.getCourse(settings.target)
+      const speaking = await deps.store.getSpeaking()
+      const saved = await deps.store.getProfile()
+      // Some rewards come from speaking alone, so Home hands them out too.
+      const profile = addBadges(saved, {
+        lessonsDone: progress.completed.length,
+        lessonsTotal: course?.lessons.length,
+        weekDays: weekDays(speaking, localDate(deps.now())),
+      })
+      if (profile.badges.length > saved.badges.length) await deps.store.saveProfile(profile)
+      return { profile, progress, speaking }
+    },
+    [settings.target, course?.lessons.length],
   )
 
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null)
@@ -64,6 +73,7 @@ export function Home({ go }: { go(view: View): void }) {
             <span>⭐ {tr('points', { n: data?.profile.points ?? 0 })}</span>
           </div>
           <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
+          {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
           {data && <WeekChart log={data.speaking} today={today} />}
 
           {app.voice === false && (

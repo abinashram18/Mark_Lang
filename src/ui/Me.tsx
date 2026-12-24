@@ -58,6 +58,16 @@ export function Me({ go }: { go(view: View): void }) {
           <span>{tr('motion')}</span>
         </label>
         <label>
+          {tr('daily_goal')}
+          <select value={settings.goalMinutes} onChange={(e) => update({ goalMinutes: Number(e.currentTarget.value) as 5 | 10 | 15 })}>
+            {[5, 10, 15].map((n) => (
+              <option key={n} value={n}>
+                {tr('minutes_a_day', { n })}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
           {tr('voice_speed')}: {settings.voiceRate.toFixed(1)}
           <input
             type="range"

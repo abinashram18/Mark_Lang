@@ -101,3 +101,5 @@ button[aria-pressed='true'] { background: var(--green); color: #fff; }
 .week-chart p { min-height: 1.3rem; margin: 0.3rem 0 0; text-align: center; }
 .tip summary { font-weight: 700; cursor: pointer; }
 .tip p { margin: 0.5rem 0 0; }
+.goals progress { width: 100%; height: 0.8rem; accent-color: var(--green); }
+.goals p { margin: 0.4rem 0; }

@@ -34,11 +34,30 @@ export function awardPoints(p: Profile, kind: keyof typeof POINTS): Profile {
   return { ...p, points: p.points + POINTS[kind] }
 }
 
-export function addBadges(p: Profile, facts: { lessonsDone: number; levelPassed?: Level }): Profile {
+/** Days with speaking in the week (Monday to Sunday) that holds `today`. */
+export function weekDays(log: Record<string, number>, today: string): number {
+  const end = dayNumber(today)
+  // Day 0, 1 January 1970, was a Thursday.
+  const monday = end - ((end + 3) % 7)
+  return Object.entries(log).filter(([date, seconds]) => seconds > 0 && dayNumber(date) >= monday && dayNumber(date) < monday + 7)
+    .length
+}
+
+/** The weekly challenge: speak on this many days. */
+export const WEEK_GOAL = 5
+
+export function addBadges(
+  p: Profile,
+  facts: { lessonsDone: number; levelPassed?: Level; lessonsTotal?: number; weekDays?: number },
+): Profile {
   const earned = [
     facts.lessonsDone >= 1 && 'first-stamp',
     p.streak >= 7 && 'streak-7',
     facts.levelPassed === 'A0' && 'a0-passed',
+    p.points >= 500 && 'points-500',
+    p.streak >= 30 && 'streak-30',
+    (facts.weekDays ?? 0) >= WEEK_GOAL && 'week-5',
+    !!facts.lessonsTotal && facts.lessonsDone >= facts.lessonsTotal && 'all-lessons',
   ].filter((b): b is string => typeof b === 'string' && !p.badges.includes(b))
   return { ...p, badges: [...p.badges, ...earned] }
 }
