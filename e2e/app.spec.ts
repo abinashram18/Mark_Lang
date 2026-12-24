@@ -241,6 +241,22 @@ test('a recording that a phone call cuts off can still be stopped', async ({ pag
   await expect(button(page, ta('play_mine'))).toBeVisible({ timeout: 3000 })
 })
 
+test('the progress picture is a real picture', async ({ page }) => {
+  await page.addInitScript(() => {
+    // No share sheet here, so the picture is saved as a file.
+    Object.defineProperty(navigator, 'canShare', { value: undefined, configurable: true })
+  })
+  await page.goto('./')
+  const saved = page.waitForEvent('download')
+  await button(page, ta('share_progress')).click()
+  const file = await saved
+  expect(file.suggestedFilename()).toMatch(/^mozhi-progress-.*\.png$/)
+  const bytes = readFileSync(await file.path())
+  expect(bytes.subarray(1, 4).toString()).toBe('PNG')
+  expect(bytes.length).toBeGreaterThan(20_000)
+  await file.saveAs('test-results/progress.png')
+})
+
 const COURSES = [
   ...(['hi', 'en', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'ta'] as const),
   ...(['hi', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const).map((lang) => [lang, 'en'] as const),
@@ -286,6 +302,17 @@ for (const [lang, base] of COURSES) {
       if (key === 'letters' && lang === 'en') continue
       await button(page, ui(key)).first().click()
       await expect(page.getByRole('heading', { name: ui(heading) })).toBeVisible()
+      await button(page, ui('tab_home')).click()
+    }
+
+    const modes = ['travel', 'my_life', 'pass_phone', ...(['ml', 'te', 'kn'].includes(lang) ? (['cousins'] as const) : [])] as const
+    for (const key of modes) {
+      await button(page, ui(key)).first().click()
+      await expect(page.getByRole('heading', { name: ui(key) })).toBeVisible()
+      if (key === 'travel') {
+        await button(page, ui('travel_start')).click()
+        await exactly(page, ui('stop')).click()
+      }
       await button(page, ui('tab_home')).click()
     }
 

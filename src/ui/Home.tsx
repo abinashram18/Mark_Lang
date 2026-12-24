@@ -77,6 +77,12 @@ export function Home({ go }: { go(view: View): void }) {
             <span>⭐ {tr('points', { n: data?.profile.points ?? 0 })}</span>
           </div>
           <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
+          {data && !next && <p class="card">{tr('all_done')}</p>}
+          <button class="big" onClick={() => go({ name: 'today' })}>
+            <span aria-hidden="true">▶ </span>
+            {tr('start_today')}
+          </button>
+
           {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
           {data && <WeekChart log={data.speaking} today={today} />}
 
@@ -100,12 +106,6 @@ export function Home({ go }: { go(view: View): void }) {
               {tr('install_app')}
             </button>
           )}
-          {data && !next && <p class="card">{tr('all_done')}</p>}
-          <button class="big" onClick={() => go({ name: 'today' })}>
-            <span aria-hidden="true">▶ </span>
-            {tr('start_today')}
-          </button>
-
           <Compare />
           {data && <Mission profile={data.profile} completed={completed} />}
 
