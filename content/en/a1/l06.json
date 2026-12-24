@@ -1,0 +1,275 @@
+{
+  "id": "en-a1-06",
+  "lang": "en",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "en-a1-06-01",
+      "native": "What would you like to eat?",
+      "roman": "What would you like to eat?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-02",
+      "native": "I would like rice",
+      "roman": "I would like rice",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-03",
+      "native": "Please show me the menu",
+      "roman": "Please show me the menu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-04",
+      "native": "Anything to drink?",
+      "roman": "Anything to drink?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-05",
+      "native": "Just water, please",
+      "roman": "Just water, please",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-06",
+      "native": "How is the food?",
+      "roman": "How is the food?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-07",
+      "native": "The food is very tasty",
+      "roman": "The food is very tasty",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-08",
+      "native": "Please bring the bill",
+      "roman": "Please bring the bill",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-09",
+      "native": "Soup",
+      "roman": "Soup",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-10",
+      "native": "I would like soup",
+      "roman": "I would like soup",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-11",
+      "native": "Bread",
+      "roman": "Bread",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a1-06-12",
+      "native": "I would like bread",
+      "roman": "I would like bread",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a1-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a1-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a1-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a1-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a1-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a1-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a1-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a1-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a1-06-04",
+      "wrong": [
+        "en-a1-06-01",
+        "en-a1-06-06",
+        "en-a1-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a1-06-07",
+      "wrong": [
+        "en-a1-06-03",
+        "en-a1-06-05",
+        "en-a1-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a1-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a1-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a1-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a1-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a1-06-03",
+      "extra": [
+        "I"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a1-06-07",
+      "extra": [
+        "I"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a1-06-02",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a1-06-02",
+      "swaps": [
+        {
+          "cue": "en-a1-06-09",
+          "answer": "en-a1-06-10"
+        },
+        {
+          "cue": "en-a1-06-11",
+          "answer": "en-a1-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a1-06-01",
+          "replies": [
+            {
+              "line": "en-a1-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a1-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a1-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a1-06-04",
+          "replies": [
+            {
+              "line": "en-a1-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a1-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a1-06-06",
+          "replies": [
+            {
+              "line": "en-a1-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a1-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

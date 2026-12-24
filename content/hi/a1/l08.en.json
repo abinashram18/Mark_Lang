@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-08",
+  "title": "At the doctor",
+  "story": "You feel hot all over. The doctor has many questions ready.",
+  "notes": {
+    "rp_goal": "Explain what is wrong.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-08-01",
+      "pron": "KYAA TAK-leef hai?",
+      "meaning": "What is the problem?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-02",
+      "pron": "MU-jhe bu-KHAAR hai",
+      "meaning": "I have a fever",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-03",
+      "pron": "ME-ree ta-BEE-yat TEEK na-HEEN hai",
+      "meaning": "I do not feel well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-04",
+      "pron": "KAB se?",
+      "meaning": "Since when?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-05",
+      "pron": "KAL se",
+      "meaning": "Since yesterday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-06",
+      "pron": "KYAA aap KO-ee da-VAA LE RA-he hain?",
+      "meaning": "Are you taking any medicine?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-07",
+      "pron": "na-HEEN, MAI-ne KUCHH na-HEEN li-YAA",
+      "meaning": "No, I have not taken anything",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-08",
+      "pron": "AA-raam KEE-ji-e AUR PAA-nee PEE-ji-e",
+      "meaning": "Please rest and drink water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-09",
+      "pron": "SIR-dard",
+      "meaning": "A headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-10",
+      "pron": "MU-jhe SIR-dard hai",
+      "meaning": "I have a headache",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-11",
+      "pron": "KHAAN-see",
+      "meaning": "A cough",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-08-12",
+      "pron": "MU-jhe KHAAN-see hai",
+      "meaning": "I have a cough",
+      "status": "ai_draft"
+    }
+  ]
+}

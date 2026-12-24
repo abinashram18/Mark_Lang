@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-06",
+  "title": "Comparing things",
+  "story": "Two things on the table. Which one is better? Somebody wants your advice.",
+  "notes": {
+    "rp_goal": "Compare and choose.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-06-01",
+      "pron": "AAP-ko KAUN SAA pa-SAND hai?",
+      "meaning": "Which one do you prefer?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-02",
+      "pron": "yeh US-se ACH-chhaa hai",
+      "meaning": "This one is better than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-03",
+      "pron": "yeh SAS-taa BHEE hai",
+      "meaning": "It is also cheaper",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-04",
+      "pron": "KYAA DOOS-raa VAA-laa ACH-chhaa na-HEEN hai?",
+      "meaning": "Is the other one not good?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-05",
+      "pron": "ACH-chhaa hai, par BHAA-ree hai",
+      "meaning": "It is good, but it is heavier",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-06",
+      "pron": "SAB-se ba-DAA KAUN SAA hai?",
+      "meaning": "Which is the biggest?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-07",
+      "pron": "LAAL VAA-laa SAB-se ba-DAA hai",
+      "meaning": "The red one is the biggest",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-08",
+      "pron": "TO main LAAL VAA-laa LE LOON-gaa",
+      "meaning": "Then I will take the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-09",
+      "pron": "ZYAA-daa ba-DAA",
+      "meaning": "Bigger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-10",
+      "pron": "yeh US-se ba-DAA hai",
+      "meaning": "This one is bigger than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-11",
+      "pron": "ZYAA-daa chho-TAA",
+      "meaning": "Smaller",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-06-12",
+      "pron": "yeh US-se chho-TAA hai",
+      "meaning": "This one is smaller than that one",
+      "status": "ai_draft"
+    }
+  ]
+}

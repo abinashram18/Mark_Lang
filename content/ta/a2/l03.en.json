@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-03-01",
+      "pron": "PUG pan-ni-ruk-KEEN-ga-laa?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-02",
+      "pron": "NAAN REN-du NAA-laik-ku O-ru ROOM PUG PAN-ni-ruk-keyn",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-03",
+      "pron": "EN PEYR-la PUK-king i-RUK-ku",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-04",
+      "pron": "VEY-ra EY-dhaa-va-dhu VEY-nu-maa?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-05",
+      "pron": "su-du-DHAN-ni VA-ra-la",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-06",
+      "pron": "EP-po ROOM KAA-li pan-nu-VEEN-ga?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-07",
+      "pron": "THIN-gad-ki-zha-mai KAA-lai-la",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-08",
+      "pron": "SAA-vi ku-DUN-ga",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-09",
+      "pron": "MOO-nu NAAL",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-10",
+      "pron": "NAAN MOO-nu NAA-laik-ku O-ru ROOM PUG PAN-ni-ruk-keyn",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-11",
+      "pron": "O-ru VAA-ram",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-03-12",
+      "pron": "NAAN O-ru VAA-rat-thuk-ku O-ru ROOM PUG PAN-ni-ruk-keyn",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

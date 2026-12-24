@@ -1,0 +1,83 @@
+{
+  "id": "ta-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a1-07-01",
+      "pron": "in-NAIK-ku VE-dhar EP-pa-di i-RUK-ku?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-02",
+      "pron": "in-NAIK-ku ROM-ba VE-yi-laa i-RUK-ku",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-03",
+      "pron": "MA-zhai VA-ra PO-gu-dhu",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-04",
+      "pron": "UN-ga-git-ta KU-dai i-RUK-kaa?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-05",
+      "pron": "IL-la, VEED-la ma-RAN-dhut-teyn",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-06",
+      "pron": "UN-ga-luk-ku MA-zhai pi-DIK-ku-maa?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-07",
+      "pron": "pi-DIK-kum, AA-naa na-NAI-ya pi-dik-KAA-dhu",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-08",
+      "pron": "UL-la PO-ga-laam",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-09",
+      "pron": "KU-lir",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-10",
+      "pron": "in-NAIK-ku ROM-ba KU-li-raa i-RUK-ku",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-11",
+      "pron": "KAAT-thu",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-07-12",
+      "pron": "in-NAIK-ku ROM-ba KAAT-thaa i-RUK-ku",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

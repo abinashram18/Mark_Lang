@@ -1,0 +1,284 @@
+{
+  "id": "ta-a1-06",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "ta-a1-06-01",
+      "native": "என்ன சாப்பிடுறீங்க?",
+      "roman": "enna saappidureenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-02",
+      "native": "எனக்குச் சாதம் வேணும்",
+      "roman": "enakku saadham venum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-03",
+      "native": "மெனு காட்டுங்க",
+      "roman": "menu kaattunga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-04",
+      "native": "குடிக்க ஏதாவது வேணுமா?",
+      "roman": "kudikka edhaavadhu venumaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-05",
+      "native": "தண்ணி மட்டும் போதும்",
+      "roman": "thanni mattum podhum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-06",
+      "native": "சாப்பாடு எப்படி இருக்கு?",
+      "roman": "saappaadu eppadi irukku?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-07",
+      "native": "சாப்பாடு ரொம்ப நல்லா இருக்கு",
+      "roman": "saappaadu romba nallaa irukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-08",
+      "native": "பில் குடுங்க",
+      "roman": "bill kudunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pil kudunga"
+      ]
+    },
+    {
+      "id": "ta-a1-06-09",
+      "native": "சூப்",
+      "roman": "soup",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "soob"
+      ]
+    },
+    {
+      "id": "ta-a1-06-10",
+      "native": "எனக்கு சூப் வேணும்",
+      "roman": "enakku soup venum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku soob venum"
+      ]
+    },
+    {
+      "id": "ta-a1-06-11",
+      "native": "ரொட்டி",
+      "roman": "rotti",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-12",
+      "native": "எனக்கு ரொட்டி வேணும்",
+      "roman": "enakku rotti venum",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-06-04",
+      "wrong": [
+        "ta-a1-06-01",
+        "ta-a1-06-06",
+        "ta-a1-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-06-07",
+      "wrong": [
+        "ta-a1-06-03",
+        "ta-a1-06-05",
+        "ta-a1-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-06-02",
+      "extra": [
+        "எனக்கு"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-06-07",
+      "extra": [
+        "எனக்கு"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-06-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-06-02",
+      "swaps": [
+        {
+          "cue": "ta-a1-06-09",
+          "answer": "ta-a1-06-10"
+        },
+        {
+          "cue": "ta-a1-06-11",
+          "answer": "ta-a1-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-06-01",
+          "replies": [
+            {
+              "line": "ta-a1-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-06-04",
+          "replies": [
+            {
+              "line": "ta-a1-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a1-06-06",
+          "replies": [
+            {
+              "line": "ta-a1-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

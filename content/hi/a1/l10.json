@@ -1,0 +1,314 @@
+{
+  "id": "hi-a1-10",
+  "lang": "hi",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "hi-a1-10-01",
+      "native": "आप कहाँ रहते हैं?",
+      "roman": "aap kahaan rahte hain?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "आप कहाँ रहती हैं"
+      ]
+    },
+    {
+      "id": "hi-a1-10-02",
+      "native": "मैं पार्क के पास रहता हूँ",
+      "roman": "main paark ke paas rahtaa hoon",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं पार्क के पास रहती हूँ"
+      ]
+    },
+    {
+      "id": "hi-a1-10-03",
+      "native": "मैं अपने परिवार के साथ रहता हूँ",
+      "roman": "main apne parivaar ke saath rahtaa hoon",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं अपने परिवार के साथ रहती हूँ"
+      ]
+    },
+    {
+      "id": "hi-a1-10-04",
+      "native": "क्या आपका घर बड़ा है?",
+      "roman": "kyaa aapkaa ghar badaa hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-05",
+      "native": "नहीं, छोटा है पर अच्छा है",
+      "roman": "naheen, chhotaa hai par acchhaa hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-06",
+      "native": "आपके पड़ोसी कैसे हैं?",
+      "roman": "aapke padosi kaise hain?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-07",
+      "native": "वे बहुत अच्छे हैं",
+      "roman": "ve bahut acchhe hain",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-08",
+      "native": "एक दिन मेरे घर आइए",
+      "roman": "ek din mere ghar aaie",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-09",
+      "native": "स्टेशन",
+      "roman": "station",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "steshan"
+      ]
+    },
+    {
+      "id": "hi-a1-10-10",
+      "native": "मैं स्टेशन के पास रहता हूँ",
+      "roman": "main station ke paas rahta hoon",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं स्टेशन के पास रहती हूँ",
+        "main steshan ke paas rahtaa hoon"
+      ]
+    },
+    {
+      "id": "hi-a1-10-11",
+      "native": "स्कूल",
+      "roman": "school",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "skool"
+      ]
+    },
+    {
+      "id": "hi-a1-10-12",
+      "native": "मैं स्कूल के पास रहता हूँ",
+      "roman": "main school ke paas rahta hoon",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "मैं स्कूल के पास रहती हूँ",
+        "main skool ke paas rahtaa hoon"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a1-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a1-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a1-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a1-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a1-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a1-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "hi-a1-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a1-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a1-10-04",
+      "wrong": [
+        "hi-a1-10-01",
+        "hi-a1-10-06",
+        "hi-a1-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "hi-a1-10-07",
+      "wrong": [
+        "hi-a1-10-03",
+        "hi-a1-10-05",
+        "hi-a1-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a1-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a1-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a1-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a1-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "hi-a1-10-02",
+      "extra": [
+        "स्कूल"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "hi-a1-10-03",
+      "extra": [
+        "स्कूल"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "hi-a1-10-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "hi-a1-10-02",
+      "swaps": [
+        {
+          "cue": "hi-a1-10-09",
+          "answer": "hi-a1-10-10"
+        },
+        {
+          "cue": "hi-a1-10-11",
+          "answer": "hi-a1-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a1-10-01",
+          "replies": [
+            {
+              "line": "hi-a1-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a1-10-04",
+          "replies": [
+            {
+              "line": "hi-a1-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a1-10-06",
+          "replies": [
+            {
+              "line": "hi-a1-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a1-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "hi-a1-06-02",
+        "hi-a1-08-02",
+        "hi-a1-10-02"
+      ]
+    }
+  ]
+}

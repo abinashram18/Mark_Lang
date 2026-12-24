@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-04",
+  "title": "Asking for help",
+  "story": "You step off and then you see it: your bag has left with the bus.",
+  "notes": {
+    "rp_goal": "Say what happened and ask for help.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-04-01",
+      "pron": "KYAA hu-AA?",
+      "meaning": "What happened?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-02",
+      "pron": "me-RAA BAIG KHO ga-YAA hai",
+      "meaning": "I have lost my bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-03",
+      "pron": "ME-ree ma-DAD KEE-ji-e",
+      "meaning": "Please help me",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-04",
+      "pron": "AAP-ne AA-khi-ree BAAR ka-HAAN de-KHAA THAA?",
+      "meaning": "Where did you see it last?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-05",
+      "pron": "MAI-ne BAS mein CHHOD di-YAA",
+      "meaning": "I left it on the bus",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-06",
+      "pron": "US-mein KYAA THAA?",
+      "meaning": "What was in it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-07",
+      "pron": "US-mein ME-re PAI-se AUR FON THAA",
+      "meaning": "My money and my phone were in it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-08",
+      "pron": "ma-DAD ke LI-e dha-nya-VAAD",
+      "meaning": "Thank you for your help",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-09",
+      "pron": "me-RAA FON",
+      "meaning": "My phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-10",
+      "pron": "me-RAA FON KHO ga-YAA hai",
+      "meaning": "I have lost my phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-11",
+      "pron": "ME-ree CHAA-bee",
+      "meaning": "My key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-04-12",
+      "pron": "ME-ree CHAA-bee KHO GA-ee hai",
+      "meaning": "I have lost my key",
+      "status": "ai_draft"
+    }
+  ]
+}

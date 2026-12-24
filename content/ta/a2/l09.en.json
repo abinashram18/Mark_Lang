@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-09",
+  "title": "My opinion",
+  "story": "A debate starts at the dinner table: are phones good or bad?",
+  "notes": {
+    "rp_goal": "Give your opinion and reply to theirs.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-09-01",
+      "pron": "PON PAT-thi NEEN-ga EN-na ni-NAIK-ki-reen-ga?",
+      "meaning": "What do you think about phones?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-02",
+      "pron": "A-dhu ROM-ba u-ba-yo-ga-MAA-na-dhun-nu ni-NAIK-ki-reyn",
+      "meaning": "I think they are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-03",
+      "pron": "EN-nai KEYT-taa, NAA-ma A-dhai ROM-ba YOOS PAN-drom",
+      "meaning": "In my opinion, we use them too much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-04",
+      "pron": "pa-SAN-ga-luk-ku A-dhu THEY-vai-yil-lai-yaa?",
+      "meaning": "Do you not think children need them?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-05",
+      "pron": "OT-thuk-ki-reyn, AA-naa KONJ-ja NEY-ram MAT-tum",
+      "meaning": "I agree, but only for a short time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-06",
+      "pron": "AP-po EN-na PAN-na-num?",
+      "meaning": "So what should we do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-07",
+      "pron": "NAA-ma o-RUT-tha-ruk-ko-rut-thar ni-RAI-ya PEY-sa-num",
+      "meaning": "We should talk to each other more",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-08",
+      "pron": "NAL-la PAA-yind",
+      "meaning": "That is a good point",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-09",
+      "pron": "PUT-tha-gam",
+      "meaning": "Books",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-10",
+      "pron": "PUT-tha-gam ROM-ba u-ba-yo-ga-MAA-na-dhun-nu ni-NAIK-ki-reyn",
+      "meaning": "I think books are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-11",
+      "pron": "kamb-YOOT-tar",
+      "meaning": "Computers",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-09-12",
+      "pron": "kamb-YOOT-tar ROM-ba u-ba-yo-ga-MAA-na-dhun-nu ni-NAIK-ki-reyn",
+      "meaning": "I think computers are very useful",
+      "status": "ai_draft"
+    }
+  ]
+}

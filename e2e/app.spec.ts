@@ -6,11 +6,9 @@ import { t, type StringKey } from '../src/i18n/index.ts'
 /** The course being played: the language learned and the language of the menus. */
 let course: { lang: string; base: BaseLang } = { lang: 'hi', base: 'ta' }
 const read = (path: string) => JSON.parse(readFileSync(new URL(`../content/${course.lang}/${path}`, import.meta.url), 'utf8'))
-/** Lessons 1-10 are A0, the ones after are A1. */
-const folder = (number: number) => {
-  const [level, n] = number <= 10 ? ['a0', number] : ['a1', number - 10]
-  return `${level}/l${String(n).padStart(2, '0')}`
-}
+/** Ten lessons to a level: A0, then A1, then A2. */
+const folder = (number: number) =>
+  `a${Math.floor((number - 1) / 10)}/l${String(((number - 1) % 10) + 1).padStart(2, '0')}`
 const lessonId = (number: number) => `${course.lang}-${folder(number).replace('/l', '-')}`
 const ta = (key: StringKey, vars?: Record<string, string | number>) => t('ta', key, vars)
 const ui = (key: StringKey, vars?: Record<string, string | number>) => t(course.base, key, vars)

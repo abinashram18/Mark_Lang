@@ -1,0 +1,275 @@
+{
+  "id": "en-a2-01",
+  "lang": "en",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "en-a2-01-01",
+      "native": "What work do you do?",
+      "roman": "What work do you do?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-02",
+      "native": "I work in an office",
+      "roman": "I work in an office",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-03",
+      "native": "I have been working there for two years",
+      "roman": "I have been working there for two years",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-04",
+      "native": "Do you like your work?",
+      "roman": "Do you like your work?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-05",
+      "native": "Yes, my colleagues are nice",
+      "roman": "Yes, my colleagues are nice",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-06",
+      "native": "Why are you late today?",
+      "roman": "Why are you late today?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-07",
+      "native": "There was a lot of traffic",
+      "roman": "There was a lot of traffic",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-08",
+      "native": "I have a meeting now",
+      "roman": "I have a meeting now",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-09",
+      "native": "A hospital",
+      "roman": "A hospital",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-10",
+      "native": "I work in a hospital",
+      "roman": "I work in a hospital",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-11",
+      "native": "A shop",
+      "roman": "A shop",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-01-12",
+      "native": "I work in a shop",
+      "roman": "I work in a shop",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a2-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a2-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a2-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a2-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a2-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a2-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a2-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a2-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a2-01-04",
+      "wrong": [
+        "en-a2-01-01",
+        "en-a2-01-06",
+        "en-a2-01-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a2-01-07",
+      "wrong": [
+        "en-a2-01-03",
+        "en-a2-01-05",
+        "en-a2-01-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a2-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a2-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a2-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a2-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a2-01-02",
+      "extra": [
+        "a"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a2-01-07",
+      "extra": [
+        "I"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a2-01-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a2-01-02",
+      "swaps": [
+        {
+          "cue": "en-a2-01-09",
+          "answer": "en-a2-01-10"
+        },
+        {
+          "cue": "en-a2-01-11",
+          "answer": "en-a2-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a2-01-01",
+          "replies": [
+            {
+              "line": "en-a2-01-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-01-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a2-01-04",
+          "replies": [
+            {
+              "line": "en-a2-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a2-01-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a2-01-06",
+          "replies": [
+            {
+              "line": "en-a2-01-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a2-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

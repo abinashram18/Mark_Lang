@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-09",
+  "title": "My opinion",
+  "story": "A debate starts at the dinner table: are phones good or bad?",
+  "notes": {
+    "rp_goal": "Give your opinion and reply to theirs.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-09-01",
+      "pron": "aap FON ke BAA-re mein KYAA SOCH-te hain?",
+      "meaning": "What do you think about phones?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-02",
+      "pron": "MU-jhe LAG-taa hai VE ba-HUT KAAM ke hain",
+      "meaning": "I think they are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-03",
+      "pron": "ME-re kha-YAAL se HAM UN-kaa ZYAA-daa IS-te-maal KAR-te hain",
+      "meaning": "In my opinion, we use them too much",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-04",
+      "pron": "KYAA BACH-chon ko UN-kee za-ROO-rat na-HEEN hai?",
+      "meaning": "Do you not think children need them?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-05",
+      "pron": "main SAH-mat HOON, par SIRF THO-dee DER ke LI-e",
+      "meaning": "I agree, but only for a short time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-06",
+      "pron": "TO ha-MEN KYAA KAR-naa CHAA-hi-e?",
+      "meaning": "So what should we do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-07",
+      "pron": "ha-MEN AA-pas mein ZYAA-daa BAAT KAR-nee CHAA-hi-e",
+      "meaning": "We should talk to each other more",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-08",
+      "pron": "ACH-chhee BAAT hai",
+      "meaning": "That is a good point",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-09",
+      "pron": "ki-TAA-ben",
+      "meaning": "Books",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-10",
+      "pron": "MU-jhe LAG-taa hai ki-TAA-ben ba-HUT KAAM KEE hain",
+      "meaning": "I think books are very useful",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-11",
+      "pron": "KAM-pyoo-tar",
+      "meaning": "Computers",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-09-12",
+      "pron": "MU-jhe LAG-taa hai KAM-pyoo-tar ba-HUT KAAM ke hain",
+      "meaning": "I think computers are very useful",
+      "status": "ai_draft"
+    }
+  ]
+}

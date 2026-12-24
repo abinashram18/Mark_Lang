@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-07-01",
+      "pron": "NEEN-ga EN-ga va-larn-DHEEN-ga?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-02",
+      "pron": "SIN-na VA-ya-su-la NAAN O-ru ki-RAA-mat-thu-la i-RUN-dheyn",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-03",
+      "pron": "SKOO-luk-ku na-DAN-dhu PO-veyn",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-04",
+      "pron": "EN-na vi-LAI-yaa-du-veen-ga?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-05",
+      "pron": "THI-na-mum SAA-yan-gaa-lam VE-li-ya vi-LAI-yaa-du-vom",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-06",
+      "pron": "IP-pa-vum AN-ga po-REEN-ga-laa?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-07",
+      "pron": "AA-maa, va-ru-SHAT-thuk-ku O-ru THA-da-vai",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-08",
+      "pron": "AN-dha NAAL NJAA-ba-gam VA-ru-dhu",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-09",
+      "pron": "O-ru SIN-na OOR",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-10",
+      "pron": "SIN-na VA-ya-su-la NAAN O-ru SIN-na OOR-la i-RUN-dheyn",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-11",
+      "pron": "O-ru PE-ri-ya SIT-ti",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-12",
+      "pron": "SIN-na VA-ya-su-la NAAN O-ru PE-ri-ya SIT-ti-la i-RUN-dheyn",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

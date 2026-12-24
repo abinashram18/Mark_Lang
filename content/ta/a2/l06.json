@@ -1,0 +1,281 @@
+{
+  "id": "ta-a2-06",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "ta-a2-06-01",
+      "native": "உங்களுக்கு எது பிடிச்சிருக்கு?",
+      "roman": "ungalukku edhu pidichirukku?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-02",
+      "native": "அதை விட இது நல்லா இருக்கு",
+      "roman": "adhai vida idhu nallaa irukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-03",
+      "native": "விலையும் கம்மி",
+      "roman": "vilaiyum kammi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-04",
+      "native": "அந்த இன்னொன்னு நல்லா இல்லையா?",
+      "roman": "andha innonnu nallaa illaiyaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-05",
+      "native": "நல்லாதான் இருக்கு, ஆனா கனமா இருக்கு",
+      "roman": "nallaadhaan irukku, aanaa kanamaa irukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-06",
+      "native": "எல்லாத்துலயும் பெருசு எது?",
+      "roman": "ellaathulayum perusu edhu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-07",
+      "native": "சிவப்புதான் ரொம்பப் பெருசு",
+      "roman": "sivappudhaan romba perusu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-08",
+      "native": "அப்போ சிவப்பை எடுத்துக்கிறேன்",
+      "roman": "appo sivappai eduthukkiren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-09",
+      "native": "பெருசு",
+      "roman": "perusu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-10",
+      "native": "அதை விட இது பெருசு",
+      "roman": "adhai vida idhu perusu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-11",
+      "native": "சின்னது",
+      "roman": "chinnadhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sinnadhu"
+      ]
+    },
+    {
+      "id": "ta-a2-06-12",
+      "native": "அதை விட இது சின்னது",
+      "roman": "adhai vida idhu chinnadhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "adhai vida idhu sinnadhu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-06-04",
+      "wrong": [
+        "ta-a2-06-01",
+        "ta-a2-06-06",
+        "ta-a2-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-06-07",
+      "wrong": [
+        "ta-a2-06-03",
+        "ta-a2-06-05",
+        "ta-a2-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-06-02",
+      "extra": [
+        "சின்னது"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-06-05",
+      "extra": [
+        "அதை"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-06-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-06-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-06-09",
+          "answer": "ta-a2-06-10"
+        },
+        {
+          "cue": "ta-a2-06-11",
+          "answer": "ta-a2-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-06-01",
+          "replies": [
+            {
+              "line": "ta-a2-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-06-04",
+          "replies": [
+            {
+              "line": "ta-a2-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-06-06",
+          "replies": [
+            {
+              "line": "ta-a2-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

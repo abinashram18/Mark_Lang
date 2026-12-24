@@ -1,0 +1,83 @@
+{
+  "id": "ml-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a2-08-01",
+      "pron": "a-TUTH-tha VAR-sham EN-thu che-YYAA-naa-nu AA-gra-ham?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-02",
+      "pron": "e-NIK-ku DRAI-vin-gu pa-TIK-ka-nam",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-03",
+      "pron": "e-NIK-ku PA-na-vum SEY-vu CHE-yya-nam",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-04",
+      "pron": "A-thu en-thu-kon-TAA-nu pra-DHAA-nam?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-05",
+      "pron": "KAA-ra-nam A-thu EN-de jo-LIK-ku sa-HAA-yik-kum",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-06",
+      "pron": "SA-ma-yam KIT-ti-yaal EN-thu CHE-yyum?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-07",
+      "pron": "SA-ma-yam KIT-ti-yaal NYAAN YAA-thra CHE-yyum",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-08",
+      "pron": "NING-nga-lu-te SVAP-nam na-TAK-kat-te",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-09",
+      "pron": "PAA-cha-kam",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-10",
+      "pron": "e-NIK-ku PAA-cha-kam pa-TIK-ka-nam",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-11",
+      "pron": "NEEN-thal",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-12",
+      "pron": "e-NIK-ku NEEN-thal pa-TIK-ka-nam",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

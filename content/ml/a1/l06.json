@@ -1,0 +1,284 @@
+{
+  "id": "ml-a1-06",
+  "lang": "ml",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "ml-a1-06-01",
+      "native": "എന്താണ് കഴിക്കാൻ വേണ്ടത്?",
+      "roman": "enthaanu kazhikkaan ventathu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-02",
+      "native": "എനിക്ക് ചോറ് വേണം",
+      "roman": "enikku choru venam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-03",
+      "native": "മെനു കാണിക്കൂ",
+      "roman": "menu kaanikkoo",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-04",
+      "native": "കുടിക്കാൻ എന്തെങ്കിലും വേണോ?",
+      "roman": "kutikkaan enthengkilum veno?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-05",
+      "native": "വെള്ളം മാത്രം മതി",
+      "roman": "vellam maathram mathi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-06",
+      "native": "ഭക്ഷണം എങ്ങനെയുണ്ട്?",
+      "roman": "bhakshanam enganeyuntu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-07",
+      "native": "ഭക്ഷണത്തിന് നല്ല രുചിയുണ്ട്",
+      "roman": "bhakshanathinu nalla ruchiyuntu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-08",
+      "native": "ബിൽ തരൂ",
+      "roman": "bill tharoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bil tharoo"
+      ]
+    },
+    {
+      "id": "ml-a1-06-09",
+      "native": "സൂപ്പ്",
+      "roman": "soup",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sooppu"
+      ]
+    },
+    {
+      "id": "ml-a1-06-10",
+      "native": "എനിക്ക് സൂപ്പ് വേണം",
+      "roman": "enikku soup venam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku sooppu venam"
+      ]
+    },
+    {
+      "id": "ml-a1-06-11",
+      "native": "റൊട്ടി",
+      "roman": "rotti",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-06-12",
+      "native": "എനിക്ക് റൊട്ടി വേണം",
+      "roman": "enikku rotti venam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a1-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a1-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a1-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a1-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a1-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a1-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a1-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a1-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a1-06-04",
+      "wrong": [
+        "ml-a1-06-01",
+        "ml-a1-06-06",
+        "ml-a1-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a1-06-07",
+      "wrong": [
+        "ml-a1-06-03",
+        "ml-a1-06-05",
+        "ml-a1-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a1-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a1-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a1-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a1-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a1-06-02",
+      "extra": [
+        "റൊട്ടി"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a1-06-05",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a1-06-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a1-06-02",
+      "swaps": [
+        {
+          "cue": "ml-a1-06-09",
+          "answer": "ml-a1-06-10"
+        },
+        {
+          "cue": "ml-a1-06-11",
+          "answer": "ml-a1-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a1-06-01",
+          "replies": [
+            {
+              "line": "ml-a1-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a1-06-04",
+          "replies": [
+            {
+              "line": "ml-a1-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a1-06-06",
+          "replies": [
+            {
+              "line": "ml-a1-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a1-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

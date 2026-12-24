@@ -1,0 +1,83 @@
+{
+  "id": "ml-a1-09",
+  "title": "Buying clothes",
+  "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "notes": {
+    "rp_goal": "Choose a colour and a size, then buy.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a1-09-01",
+      "pron": "en-THAA-nu VEYN-ta-thu?",
+      "meaning": "Can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-02",
+      "pron": "e-NIK-ku O-ru SHART-tu VEY-nam",
+      "meaning": "I want a shirt",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-03",
+      "pron": "NYAAN VE-ru-the nok-ku-ka-YAA-nu",
+      "meaning": "I am only looking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-04",
+      "pron": "EY-thu ni-ra-MAA-nu VEYN-ta-thu?",
+      "meaning": "What colour do you want?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-05",
+      "pron": "NEE-la ni-RATH-thil UN-to?",
+      "meaning": "Do you have it in blue?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-06",
+      "pron": "EE SAI-su sha-ri-YAA-no?",
+      "meaning": "Is this size all right?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-07",
+      "pron": "AL-la, I-thu VA-la-re va-lu-THAA-nu",
+      "meaning": "No, this is too big",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-08",
+      "pron": "NYAAN I-thu e-TUK-kaam",
+      "meaning": "I will take this one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-09",
+      "pron": "O-ru BAA-gu",
+      "meaning": "A bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-10",
+      "pron": "e-NIK-ku O-ru BAA-gu VEY-nam",
+      "meaning": "I want a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-11",
+      "pron": "O-ru THOP-pi",
+      "meaning": "A cap",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-09-12",
+      "pron": "e-NIK-ku O-ru THOP-pi VEY-nam",
+      "meaning": "I want a cap",
+      "status": "ai_draft"
+    }
+  ]
+}

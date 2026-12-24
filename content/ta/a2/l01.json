@@ -1,0 +1,287 @@
+{
+  "id": "ta-a2-01",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "ta-a2-01-01",
+      "native": "நீங்க என்ன வேலை பாக்குறீங்க?",
+      "roman": "neenga enna velai paakkureenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-02",
+      "native": "நான் ஒரு ஆபீஸ்ல வேலை பாக்குறேன்",
+      "roman": "naan oru office-la velai paakkuren",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan oru aabeesla velai paakkuren"
+      ]
+    },
+    {
+      "id": "ta-a2-01-03",
+      "native": "ரெண்டு வருஷமா அங்க வேலை பாக்குறேன்",
+      "roman": "rendu varushamaa anga velai paakkuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-04",
+      "native": "உங்க வேலை பிடிச்சிருக்கா?",
+      "roman": "unga velai pidichirukkaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-05",
+      "native": "ஆமா, கூட வேலை பாக்குறவங்க நல்லவங்க",
+      "roman": "aamaa, kooda velai paakkuravanga nallavanga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-06",
+      "native": "இன்னைக்கு ஏன் லேட்?",
+      "roman": "innaikku yen late?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "innaikku en led?"
+      ]
+    },
+    {
+      "id": "ta-a2-01-07",
+      "native": "நிறைய டிராஃபிக் இருந்துச்சு",
+      "roman": "niraiya traffic irundhuchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "niraiya diraafig irundhuchu"
+      ]
+    },
+    {
+      "id": "ta-a2-01-08",
+      "native": "எனக்கு இப்ப ஒரு மீட்டிங் இருக்கு",
+      "roman": "enakku ippa oru meeting irukku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku ippa oru meetting irukku"
+      ]
+    },
+    {
+      "id": "ta-a2-01-09",
+      "native": "ஒரு ஆஸ்பத்திரி",
+      "roman": "oru aaspathiri",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-10",
+      "native": "நான் ஒரு ஆஸ்பத்திரில வேலை பாக்குறேன்",
+      "roman": "naan oru aaspathirila velai paakkuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-11",
+      "native": "ஒரு கடை",
+      "roman": "oru kadai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-12",
+      "native": "நான் ஒரு கடைல வேலை பாக்குறேன்",
+      "roman": "naan oru kadaila velai paakkuren",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-01-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-01-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-01-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-01-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-01-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-01-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-01-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-01-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-01-04",
+      "wrong": [
+        "ta-a2-01-01",
+        "ta-a2-01-06",
+        "ta-a2-01-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-01-07",
+      "wrong": [
+        "ta-a2-01-03",
+        "ta-a2-01-05",
+        "ta-a2-01-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-01-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-01-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-01-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-01-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-01-02",
+      "extra": [
+        "கடைல"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-01-03",
+      "extra": [
+        "நான்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-01-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-01-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-01-09",
+          "answer": "ta-a2-01-10"
+        },
+        {
+          "cue": "ta-a2-01-11",
+          "answer": "ta-a2-01-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-01-01",
+          "replies": [
+            {
+              "line": "ta-a2-01-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-01-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-01-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-01-04",
+          "replies": [
+            {
+              "line": "ta-a2-01-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-01-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-01-06",
+          "replies": [
+            {
+              "line": "ta-a2-01-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-01-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

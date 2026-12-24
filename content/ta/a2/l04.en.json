@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-04",
+  "title": "Asking for help",
+  "story": "You step off and then you see it: your bag has left with the bus.",
+  "notes": {
+    "rp_goal": "Say what happened and ask for help.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-04-01",
+      "pron": "EN-na AA-chu?",
+      "meaning": "What happened?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-02",
+      "pron": "EN PAI tho-LAINJ-ji-du-chu",
+      "meaning": "I have lost my bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-03",
+      "pron": "KONJ-jam U-dha-vi PAN-nun-ga",
+      "meaning": "Please help me",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-04",
+      "pron": "ka-DAI-si-yaa EN-ga PAAT-theen-ga?",
+      "meaning": "Where did you see it last?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-05",
+      "pron": "PAS-la VIT-tut-teyn",
+      "meaning": "I left it on the bus",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-06",
+      "pron": "A-dhu-la EN-na i-RUN-dhu-chu?",
+      "meaning": "What was in it?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-07",
+      "pron": "EN PA-na-mum PO-num i-RUN-dhu-chu",
+      "meaning": "My money and my phone were in it",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-08",
+      "pron": "u-dha-VIK-ku ROM-ba NAN-dri",
+      "meaning": "Thank you for your help",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-09",
+      "pron": "EN PON",
+      "meaning": "My phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-10",
+      "pron": "EN PON tho-LAINJ-ji-du-chu",
+      "meaning": "I have lost my phone",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-11",
+      "pron": "EN SAA-vi",
+      "meaning": "My key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-12",
+      "pron": "EN SAA-vi tho-LAINJ-ji-du-chu",
+      "meaning": "I have lost my key",
+      "status": "ai_draft"
+    }
+  ]
+}

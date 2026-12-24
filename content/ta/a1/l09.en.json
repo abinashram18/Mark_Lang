@@ -1,0 +1,83 @@
+{
+  "id": "ta-a1-09",
+  "title": "Buying clothes",
+  "story": "You came for one shirt. The shopkeeper has already unfolded fifty.",
+  "notes": {
+    "rp_goal": "Choose a colour and a size, then buy.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a1-09-01",
+      "pron": "EN-na VEY-num?",
+      "meaning": "Can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-02",
+      "pron": "e-NAK-ku O-ru SAT-tai VEY-num",
+      "meaning": "I want a shirt",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-03",
+      "pron": "SUM-maa PAAK-ku-reyn",
+      "meaning": "I am only looking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-04",
+      "pron": "EN-na KA-lar VEY-num?",
+      "meaning": "What colour do you want?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-05",
+      "pron": "NEE-la ka-LAR-la i-RUK-kaa?",
+      "meaning": "Do you have it in blue?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-06",
+      "pron": "IN-dha SAIS SA-ri-yaa?",
+      "meaning": "Is this size all right?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-07",
+      "pron": "IL-la, I-dhu ROM-ba PE-ru-su",
+      "meaning": "No, this is too big",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-08",
+      "pron": "I-dhai e-DUT-thuk-ki-reyn",
+      "meaning": "I will take this one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-09",
+      "pron": "O-ru PAI",
+      "meaning": "A bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-10",
+      "pron": "e-NAK-ku O-ru PAI VEY-num",
+      "meaning": "I want a bag",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-11",
+      "pron": "O-ru THOP-pi",
+      "meaning": "A cap",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-09-12",
+      "pron": "e-NAK-ku O-ru THOP-pi VEY-num",
+      "meaning": "I want a cap",
+      "status": "ai_draft"
+    }
+  ]
+}

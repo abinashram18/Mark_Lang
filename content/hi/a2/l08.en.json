@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-08-01",
+      "pron": "aap AG-le SAAL KYAA KAR-naa CHAAH-te hain?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-02",
+      "pron": "main GAA-dee cha-LAA-naa SEEKH-naa CHAAH-taa HOON",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-03",
+      "pron": "main PAI-se BHEE ba-CHAA-naa CHAAH-taa HOON",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-04",
+      "pron": "yeh AAP-ke LI-e za-ROO-ree KYON hai?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-05",
+      "pron": "KYON-ki IS-se ME-re KAAM mein ma-DAD HO-gee",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-06",
+      "pron": "sa-MAY MI-le TO aap KYAA ka-REN-ge?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-07",
+      "pron": "sa-MAY mi-LAA TO main GHOO-moon-gaa",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-08",
+      "pron": "AAP-kaa SAP-naa POO-raa HO",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-09",
+      "pron": "KHAA-naa ba-NAA-naa",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-10",
+      "pron": "main KHAA-naa ba-NAA-naa SEEKH-naa CHAAH-taa HOON",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-11",
+      "pron": "TAIR-naa",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-08-12",
+      "pron": "main TAIR-naa SEEKH-naa CHAAH-taa HOON",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

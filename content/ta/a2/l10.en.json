@@ -1,0 +1,88 @@
+{
+  "id": "ta-a2-10",
+  "title": "A job interview",
+  "story": "You knock and walk in. Three faces look up. Breathe.",
+  "ending": "A month of lessons, done! Riya is clapping. Now keep speaking every day.",
+  "notes": {
+    "rp_goal": "Introduce yourself clearly and calmly.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute: who you are, one opinion and your plan.",
+    "c_one": "I introduced myself",
+    "c_two": "I gave an opinion with a reason",
+    "c_three": "I talked about my plan"
+  },
+  "lines": [
+    {
+      "id": "ta-a2-10-01",
+      "pron": "UN-ga-lai PAT-thi SOL-lun-ga",
+      "meaning": "Please tell me about yourself",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-02",
+      "pron": "NAAN MOO-nu VA-ru-sham SEYLS-la VEY-lai PAAT-thi-ruk-keyn",
+      "meaning": "I have worked in sales for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-03",
+      "pron": "PU-dhu-saa AA-lun-ga-lai PAAK-ku-ra-dhu e-NAK-ku pi-DIK-kum",
+      "meaning": "I enjoy meeting new people",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-04",
+      "pron": "UN-ga PA-lam EN-na?",
+      "meaning": "What is your strength?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-05",
+      "pron": "NAAN NAL-laa u-ZHAIP-peyn, SEEK-ki-ram KAT-thuk-ku-veyn",
+      "meaning": "I work hard and I learn quickly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-06",
+      "pron": "UN-ga-lai EYN e-DUK-ka-num?",
+      "meaning": "Why should we choose you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-07",
+      "pron": "EYN-naa IN-dha VEY-lai-yai en-NAA-la NAL-laa PAN-na MU-di-yum",
+      "meaning": "Because I can do this work well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-08",
+      "pron": "NEY-ram o-DHUK-ki-na-dhuk-ku NAN-dri",
+      "meaning": "Thank you for your time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-09",
+      "pron": "DEE-ching",
+      "meaning": "Teaching",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-10",
+      "pron": "NAAN MOO-nu VA-ru-sham DEE-ching-la VEY-lai PAAT-thi-ruk-keyn",
+      "meaning": "I have worked in teaching for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-11",
+      "pron": "PEYNG",
+      "meaning": "Banking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-12",
+      "pron": "NAAN MOO-nu VA-ru-sham PEYNG-la VEY-lai PAAT-thi-ruk-keyn",
+      "meaning": "I have worked in banking for three years",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ml-a2-10",
+  "title": "A job interview",
+  "story": "You knock and walk in. Three faces look up. Breathe.",
+  "ending": "A month of lessons, done! Riya is clapping. Now keep speaking every day.",
+  "notes": {
+    "rp_goal": "Introduce yourself clearly and calmly.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute: who you are, one opinion and your plan.",
+    "c_one": "I introduced myself",
+    "c_two": "I gave an opinion with a reason",
+    "c_three": "I talked about my plan"
+  },
+  "lines": [
+    {
+      "id": "ml-a2-10-01",
+      "pron": "NING-nga-le ku-RICH-chu PA-ra-yoo",
+      "meaning": "Please tell me about yourself",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-02",
+      "pron": "NYAAN MOON-nu VAR-sham se-YIL-sil JO-li CHEY-thit-tun-tu",
+      "meaning": "I have worked in sales for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-03",
+      "pron": "PU-thi-ya AA-lu-ka-le KAA-nun-na-thu e-NIK-ku ish-ta-MAA-nu",
+      "meaning": "I enjoy meeting new people",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-04",
+      "pron": "NING-nga-lu-te SHAK-thi en-THAA-nu?",
+      "meaning": "What is your strength?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-05",
+      "pron": "NYAAN ka-ti-na-MAA-yi adh-VAA-nik-kum, VEY-gam pa-TIK-kum",
+      "meaning": "I work hard and I learn quickly",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-06",
+      "pron": "NING-nga-le EN-thi-nu thi-RANY-nye-tuk-ka-nam?",
+      "meaning": "Why should we choose you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-07",
+      "pron": "KAA-ra-nam EE JO-li e-NIK-ku nan-NAA-yi CHE-yyaan KA-zhi-yum",
+      "meaning": "Because I can do this work well",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-08",
+      "pron": "SA-ma-yam THAN-na-thi-nu NAN-di",
+      "meaning": "Thank you for your time",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-09",
+      "pron": "a-DHYAA-pa-nam",
+      "meaning": "Teaching",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-10",
+      "pron": "NYAAN MOON-nu VAR-sham a-DHYAA-pa-nath-thil JO-li CHEY-thit-tun-tu",
+      "meaning": "I have worked in teaching for three years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-11",
+      "pron": "BAANG-ku",
+      "meaning": "Banking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-10-12",
+      "pron": "NYAAN MOON-nu VAR-sham BAANG-kil JO-li CHEY-thit-tun-tu",
+      "meaning": "I have worked in banking for three years",
+      "status": "ai_draft"
+    }
+  ]
+}

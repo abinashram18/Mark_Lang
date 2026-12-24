@@ -1,0 +1,284 @@
+{
+  "id": "ta-a1-08",
+  "lang": "ta",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "ta-a1-08-01",
+      "native": "என்ன பிரச்சனை?",
+      "roman": "enna prachanai?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enna pirachanai?"
+      ]
+    },
+    {
+      "id": "ta-a1-08-02",
+      "native": "எனக்குக் காய்ச்சல் இருக்கு",
+      "roman": "enakku kaaichal irukku",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku kaaychal irukku"
+      ]
+    },
+    {
+      "id": "ta-a1-08-03",
+      "native": "எனக்கு உடம்பு சரியில்ல",
+      "roman": "enakku udambu sariyilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-04",
+      "native": "எப்போலேர்ந்து?",
+      "roman": "eppolerndhu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-05",
+      "native": "நேத்துலேர்ந்து",
+      "roman": "nethulerndhu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-06",
+      "native": "ஏதாவது மருந்து சாப்பிடுறீங்களா?",
+      "roman": "edhaavadhu marundhu saappidureengalaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-07",
+      "native": "இல்ல, எதுவும் சாப்பிடல",
+      "roman": "illa, edhuvum saappidala",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-08",
+      "native": "ரெஸ்ட் எடுங்க, தண்ணி குடிங்க",
+      "roman": "rest edunga, thanni kudinga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "resd edunga, thanni kudinga"
+      ]
+    },
+    {
+      "id": "ta-a1-08-09",
+      "native": "தலைவலி",
+      "roman": "thalaivali",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-10",
+      "native": "எனக்குத் தலைவலி இருக்கு",
+      "roman": "enakku thalaivali irukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-11",
+      "native": "இருமல்",
+      "roman": "irumal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-08-12",
+      "native": "எனக்கு இருமல் இருக்கு",
+      "roman": "enakku irumal irukku",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a1-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a1-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a1-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a1-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a1-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a1-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a1-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a1-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a1-08-04",
+      "wrong": [
+        "ta-a1-08-01",
+        "ta-a1-08-06",
+        "ta-a1-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a1-08-07",
+      "wrong": [
+        "ta-a1-08-03",
+        "ta-a1-08-05",
+        "ta-a1-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a1-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a1-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a1-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a1-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a1-08-02",
+      "extra": [
+        "எனக்கு"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a1-08-08",
+      "extra": [
+        "எனக்கு"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a1-08-03",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a1-08-02",
+      "swaps": [
+        {
+          "cue": "ta-a1-08-09",
+          "answer": "ta-a1-08-10"
+        },
+        {
+          "cue": "ta-a1-08-11",
+          "answer": "ta-a1-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a1-08-01",
+          "replies": [
+            {
+              "line": "ta-a1-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a1-08-04",
+          "replies": [
+            {
+              "line": "ta-a1-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a1-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a1-08-06",
+          "replies": [
+            {
+              "line": "ta-a1-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a1-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

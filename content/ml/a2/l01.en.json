@@ -1,0 +1,83 @@
+{
+  "id": "ml-a2-01",
+  "title": "My job",
+  "story": "It is always the first question: so, what do you do?",
+  "notes": {
+    "rp_goal": "Talk about your work.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a2-01-01",
+      "pron": "NING-ngal EN-thu jo-li-YAA-nu che-YYUN-na-thu?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-02",
+      "pron": "NYAAN O-ru o-PHEE-sil JO-li che-YYUN-nu",
+      "meaning": "I work in an office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-03",
+      "pron": "RAN-tu var-sha-MAA-yi A-vi-te JO-li che-YYUN-nu",
+      "meaning": "I have been working there for two years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-04",
+      "pron": "NING-nga-lu-te JO-li ish-ta-MAA-no?",
+      "meaning": "Do you like your work?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-05",
+      "pron": "A-the, KOO-te JO-li che-YYUN-na-var nal-la-va-RAA-nu",
+      "meaning": "Yes, my colleagues are nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-06",
+      "pron": "IN-nu EN-thaa VAI-ki-ya-thu?",
+      "meaning": "Why are you late today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-07",
+      "pron": "NAL-la TRAA-phi-ku un-TAA-yi-run-nu",
+      "meaning": "There was a lot of traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-08",
+      "pron": "e-NIK-ku IP-pol O-ru MEET-tin-gu UN-tu",
+      "meaning": "I have a meeting now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-09",
+      "pron": "O-ru AA-shu-pa-thri",
+      "meaning": "A hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-10",
+      "pron": "NYAAN O-ru AA-shu-pa-thri-yil JO-li che-YYUN-nu",
+      "meaning": "I work in a hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-11",
+      "pron": "O-ru KA-ta",
+      "meaning": "A shop",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-01-12",
+      "pron": "NYAAN O-ru KA-ta-yil JO-li che-YYUN-nu",
+      "meaning": "I work in a shop",
+      "status": "ai_draft"
+    }
+  ]
+}

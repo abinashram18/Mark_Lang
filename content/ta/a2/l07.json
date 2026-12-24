@@ -1,0 +1,299 @@
+{
+  "id": "ta-a2-07",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "ta-a2-07-01",
+      "native": "நீங்க எங்க வளர்ந்தீங்க?",
+      "roman": "neenga enga valarndheenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-02",
+      "native": "சின்ன வயசுல நான் ஒரு கிராமத்துல இருந்தேன்",
+      "roman": "chinna vayasula naan oru giraamathula irundhen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sinna vayasula naan oru kiraamathula irundhen"
+      ]
+    },
+    {
+      "id": "ta-a2-07-03",
+      "native": "ஸ்கூலுக்கு நடந்து போவேன்",
+      "roman": "school-ukku nadandhu poven",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "skoolukku nadandhu poven"
+      ]
+    },
+    {
+      "id": "ta-a2-07-04",
+      "native": "என்ன விளையாடுவீங்க?",
+      "roman": "enna vilaiyaaduveenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-05",
+      "native": "தினமும் சாயங்காலம் வெளிய விளையாடுவோம்",
+      "roman": "dhinamum saayangaalam veliya vilaiyaaduvom",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "thinamum saayangaalam veliya vilaiyaaduvom"
+      ]
+    },
+    {
+      "id": "ta-a2-07-06",
+      "native": "இப்பவும் அங்க போறீங்களா?",
+      "roman": "ippavum anga poreengalaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-07",
+      "native": "ஆமா, வருஷத்துக்கு ஒரு தடவை",
+      "roman": "aamaa, varushathukku oru thadavai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-07-08",
+      "native": "அந்த நாள் ஞாபகம் வருது",
+      "roman": "andha naal nyaabagam varudhu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "andha naal njaabagam varudhu"
+      ]
+    },
+    {
+      "id": "ta-a2-07-09",
+      "native": "ஒரு சின்ன ஊர்",
+      "roman": "oru chinna oor",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "oru sinna oor"
+      ]
+    },
+    {
+      "id": "ta-a2-07-10",
+      "native": "சின்ன வயசுல நான் ஒரு சின்ன ஊர்ல இருந்தேன்",
+      "roman": "chinna vayasula naan oru chinna oorla irundhen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sinna vayasula naan oru sinna oorla irundhen"
+      ]
+    },
+    {
+      "id": "ta-a2-07-11",
+      "native": "ஒரு பெரிய சிட்டி",
+      "roman": "oru periya city",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "oru periya sitti"
+      ]
+    },
+    {
+      "id": "ta-a2-07-12",
+      "native": "சின்ன வயசுல நான் ஒரு பெரிய சிட்டில இருந்தேன்",
+      "roman": "chinna vayasula naan oru periya city-la irundhen",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "sinna vayasula naan oru periya sittila irundhen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-07-04",
+      "wrong": [
+        "ta-a2-07-01",
+        "ta-a2-07-06",
+        "ta-a2-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-07-07",
+      "wrong": [
+        "ta-a2-07-03",
+        "ta-a2-07-05",
+        "ta-a2-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-07-02",
+      "extra": [
+        "பெரிய"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-07-05",
+      "extra": [
+        "சின்ன"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-07-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-07-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-07-09",
+          "answer": "ta-a2-07-10"
+        },
+        {
+          "cue": "ta-a2-07-11",
+          "answer": "ta-a2-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-07-01",
+          "replies": [
+            {
+              "line": "ta-a2-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-07-04",
+          "replies": [
+            {
+              "line": "ta-a2-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-07-06",
+          "replies": [
+            {
+              "line": "ta-a2-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

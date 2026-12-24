@@ -32,13 +32,21 @@ describe('levels', () => {
     expect(screen.queryByRole('button', { name: /meaning A1-/ })).toBeNull()
   })
 
-  it.each(['hi', 'en', 'ta', 'ml'] as const)('has five A1 lessons for %s', (lang) => {
-    const course = loadCourse(lang, lang === 'ta' ? 'en' : 'ta')!
-    const lessons = course.lessons.filter((l) => l.level === 'A1')
-    expect(lessons).toHaveLength(5)
-    for (const lesson of lessons) {
-      expect(lesson.lineIds).toHaveLength(12)
-      expect(lesson.steps.some((s) => s.type === 'roleplay'), lesson.id).toBe(true)
+  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const)('has a month of lessons for %s', (lang) => {
+    for (const base of ['ta', 'en'] as const) {
+      if (base === lang) continue
+      const course = loadCourse(lang, base)
+      if (!course) continue
+      expect(course.lessons.map((l) => l.level)).toEqual(['A0', 'A1', 'A2'].flatMap((level) => Array(10).fill(level)))
+      for (const lesson of course.lessons.filter((l) => l.level !== 'A0')) {
+        expect(lesson.lineIds, lesson.id).toHaveLength(12)
+        expect(lesson.steps.some((s) => s.type === 'roleplay'), lesson.id).toBe(true)
+      }
+      // Every block of five ends with a minute of free speaking.
+      const talks = course.lessons.filter((l) => l.level !== 'A0' && l.steps.some((s) => s.type === 'talk'))
+      expect(talks.map((l) => l.id)).toEqual(['a1-05', 'a1-10', 'a2-05', 'a2-10'].map((id) => `${lang}-${id}`))
+      // No two lessons of one course share a title.
+      expect(new Set(course.lessons.map((l) => l.title)).size).toBe(30)
     }
   })
 })

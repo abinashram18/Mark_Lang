@@ -1,0 +1,315 @@
+{
+  "id": "ta-a2-10",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "ta-a2-10-01",
+      "native": "உங்களைப் பத்திச் சொல்லுங்க",
+      "roman": "ungalai pathi sollunga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-02",
+      "native": "நான் மூணு வருஷம் சேல்ஸ்ல வேலை பாத்திருக்கேன்",
+      "roman": "naan moonu varusham sales-la velai paathirukken",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan moonu varusham selsla velai paathirukken"
+      ]
+    },
+    {
+      "id": "ta-a2-10-03",
+      "native": "புதுசா ஆளுங்களைப் பாக்குறது எனக்குப் பிடிக்கும்",
+      "roman": "pudhusaa aalungalai paakkuradhu enakku pidikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-04",
+      "native": "உங்க பலம் என்ன?",
+      "roman": "unga balam enna?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "unga palam enna?"
+      ]
+    },
+    {
+      "id": "ta-a2-10-05",
+      "native": "நான் நல்லா உழைப்பேன், சீக்கிரம் கத்துக்குவேன்",
+      "roman": "naan nallaa uzhaippen, seekkiram kathukkuven",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-06",
+      "native": "உங்களை ஏன் எடுக்கணும்?",
+      "roman": "ungalai yen edukkanum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ungalai en edukkanum?"
+      ]
+    },
+    {
+      "id": "ta-a2-10-07",
+      "native": "ஏன்னா இந்த வேலையை என்னால நல்லா பண்ண முடியும்",
+      "roman": "yennaa indha velaiyai ennaala nallaa panna mudiyum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ennaa indha velaiyai ennaala nallaa panna mudiyum"
+      ]
+    },
+    {
+      "id": "ta-a2-10-08",
+      "native": "நேரம் ஒதுக்கினதுக்கு நன்றி",
+      "roman": "neram odhukkinadhukku nandri",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-10-09",
+      "native": "டீச்சிங்",
+      "roman": "teaching",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "deeching"
+      ]
+    },
+    {
+      "id": "ta-a2-10-10",
+      "native": "நான் மூணு வருஷம் டீச்சிங்ல வேலை பாத்திருக்கேன்",
+      "roman": "naan moonu varusham teaching-la velai paathirukken",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan moonu varusham deechingla velai paathirukken"
+      ]
+    },
+    {
+      "id": "ta-a2-10-11",
+      "native": "பேங்க்",
+      "roman": "bank",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "peng"
+      ]
+    },
+    {
+      "id": "ta-a2-10-12",
+      "native": "நான் மூணு வருஷம் பேங்க்ல வேலை பாத்திருக்கேன்",
+      "roman": "naan moonu varusham bank-la velai paathirukken",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan moonu varusham pengla velai paathirukken"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-10-04",
+      "wrong": [
+        "ta-a2-10-01",
+        "ta-a2-10-06",
+        "ta-a2-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-10-07",
+      "wrong": [
+        "ta-a2-10-03",
+        "ta-a2-10-05",
+        "ta-a2-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-10-02",
+      "extra": [
+        "பேங்க்ல"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-10-07",
+      "extra": [
+        "நான்"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-10-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-10-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-10-09",
+          "answer": "ta-a2-10-10"
+        },
+        {
+          "cue": "ta-a2-10-11",
+          "answer": "ta-a2-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-10-01",
+          "replies": [
+            {
+              "line": "ta-a2-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-10-04",
+          "replies": [
+            {
+              "line": "ta-a2-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-10-06",
+          "replies": [
+            {
+              "line": "ta-a2-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "ta-a2-06-02",
+        "ta-a2-08-02",
+        "ta-a2-10-02"
+      ]
+    }
+  ]
+}

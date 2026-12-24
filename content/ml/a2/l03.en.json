@@ -1,0 +1,83 @@
+{
+  "id": "ml-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a2-03-01",
+      "pron": "NING-ngal BUK-ku CHEY-thit-tun-to?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-02",
+      "pron": "NYAAN RAN-tu di-va-sath-THEYK-ku O-ru MU-ri BUK-ku CHEY-thit-tun-tu",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-03",
+      "pron": "EN-de PEY-ri-laa-nu BUK-kin-gu",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-04",
+      "pron": "VEY-re EN-theng-ki-lum VEY-no?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-05",
+      "pron": "CHOO-tu-vel-lam va-RUN-nil-la",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-06",
+      "pron": "ep-po-ZHAA-nu MU-ri o-zhi-YUN-na-thu?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-07",
+      "pron": "thing-ka-LAAZH-cha RAA-vi-le",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-08",
+      "pron": "THAAK-kol THA-roo",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-09",
+      "pron": "MOON-nu DI-va-sam",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-10",
+      "pron": "NYAAN MOON-nu di-va-sath-THEYK-ku O-ru MU-ri BUK-ku CHEY-thit-tun-tu",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-11",
+      "pron": "O-ru AAZH-cha",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-03-12",
+      "pron": "NYAAN O-ru AAZH-chath-theyk-ku O-ru MU-ri BUK-ku CHEY-thit-tun-tu",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

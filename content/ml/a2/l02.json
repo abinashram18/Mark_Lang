@@ -1,0 +1,299 @@
+{
+  "id": "ml-a2-02",
+  "lang": "ml",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "ml-a2-02-01",
+      "native": "എന്ത് സഹായമാണ് വേണ്ടത്?",
+      "roman": "enthu sahaayamaanu ventathu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-02-02",
+      "native": "എനിക്ക് നാളത്തേക്ക് ഒരു ടിക്കറ്റ് വേണം",
+      "roman": "enikku naalathekku oru ticket venam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku naalathekku oru tikkattu venam"
+      ]
+    },
+    {
+      "id": "ml-a2-02-03",
+      "native": "എനിക്ക് ട്രെയിനിൽ പോകണം",
+      "roman": "enikku trainil pokanam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku treyinil pokanam"
+      ]
+    },
+    {
+      "id": "ml-a2-02-04",
+      "native": "രാവിലെയോ രാത്രിയോ?",
+      "roman": "raavileyo raathriyo?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-02-05",
+      "native": "രാവിലത്തെ ട്രെയിൻ തരൂ",
+      "roman": "raavilathe train tharoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "raavilathe treyin tharoo"
+      ]
+    },
+    {
+      "id": "ml-a2-02-06",
+      "native": "ഏത് സീറ്റ് വേണം?",
+      "roman": "ethu seat venam?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ethu seettu venam?"
+      ]
+    },
+    {
+      "id": "ml-a2-02-07",
+      "native": "ജനലിനടുത്തുള്ള സീറ്റ് തരൂ",
+      "roman": "janalinaduthulla seat tharoo",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "janalinatuthulla seettu tharoo"
+      ]
+    },
+    {
+      "id": "ml-a2-02-08",
+      "native": "ട്രെയിൻ എത്ര മണിക്ക് പുറപ്പെടും?",
+      "roman": "train ethra manikku purappedum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "treyin ethra manikku purappetum?"
+      ]
+    },
+    {
+      "id": "ml-a2-02-09",
+      "native": "ഇന്ന്",
+      "roman": "innu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-02-10",
+      "native": "എനിക്ക് ഇന്നത്തേക്ക് ഒരു ടിക്കറ്റ് വേണം",
+      "roman": "enikku innathekku oru ticket venam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku innathekku oru tikkattu venam"
+      ]
+    },
+    {
+      "id": "ml-a2-02-11",
+      "native": "ഞായറാഴ്ച",
+      "roman": "njaayaraazhcha",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-02-12",
+      "native": "എനിക്ക് ഞായറാഴ്ചത്തേക്ക് ഒരു ടിക്കറ്റ് വേണം",
+      "roman": "enikku njaayaraazhchathekku oru ticket venam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku njaayaraazhchathekku oru tikkattu venam"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a2-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a2-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a2-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a2-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a2-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a2-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a2-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a2-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a2-02-04",
+      "wrong": [
+        "ml-a2-02-01",
+        "ml-a2-02-06",
+        "ml-a2-02-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a2-02-07",
+      "wrong": [
+        "ml-a2-02-03",
+        "ml-a2-02-05",
+        "ml-a2-02-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a2-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a2-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a2-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a2-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a2-02-02",
+      "extra": [
+        "ഞായറാഴ്ചത്തേക്ക്"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a2-02-08",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a2-02-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a2-02-02",
+      "swaps": [
+        {
+          "cue": "ml-a2-02-09",
+          "answer": "ml-a2-02-10"
+        },
+        {
+          "cue": "ml-a2-02-11",
+          "answer": "ml-a2-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a2-02-01",
+          "replies": [
+            {
+              "line": "ml-a2-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-02-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-02-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a2-02-04",
+          "replies": [
+            {
+              "line": "ml-a2-02-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a2-02-06",
+          "replies": [
+            {
+              "line": "ml-a2-02-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a2-02-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

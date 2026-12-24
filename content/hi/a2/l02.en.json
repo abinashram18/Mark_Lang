@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-02",
+  "title": "Booking a ticket",
+  "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "notes": {
+    "rp_goal": "Buy a train ticket.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-02-01",
+      "pron": "main AAP-kee KYAA ma-DAD ka-ROON?",
+      "meaning": "How can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-02",
+      "pron": "MU-jhe KAL KAA ti-KAT CHAA-hi-e",
+      "meaning": "I want a ticket for tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-03",
+      "pron": "main TREN se JAA-naa CHAAH-taa HOON",
+      "meaning": "I want to go by train",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-04",
+      "pron": "su-BAH YAA RAAT?",
+      "meaning": "Morning or night?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-05",
+      "pron": "su-BAH VAA-lee TREN DEE-ji-e",
+      "meaning": "The morning train, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-06",
+      "pron": "AAP-ko KAUN SEE SEET CHAA-hi-e?",
+      "meaning": "Which seat would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-07",
+      "pron": "KHID-kee VAA-lee SEET DEE-ji-e",
+      "meaning": "A window seat, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-08",
+      "pron": "TREN KIT-ne BA-je CHAL-tee hai?",
+      "meaning": "What time does the train leave?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-09",
+      "pron": "AAJ",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-10",
+      "pron": "MU-jhe AAJ KAA ti-KAT CHAA-hi-e",
+      "meaning": "I want a ticket for today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-11",
+      "pron": "ra-vi-VAAR",
+      "meaning": "Sunday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-02-12",
+      "pron": "MU-jhe ra-vi-VAAR KAA ti-KAT CHAA-hi-e",
+      "meaning": "I want a ticket for Sunday",
+      "status": "ai_draft"
+    }
+  ]
+}

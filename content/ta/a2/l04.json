@@ -1,0 +1,296 @@
+{
+  "id": "ta-a2-04",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "ta-a2-04-01",
+      "native": "என்ன ஆச்சு?",
+      "roman": "enna aachu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-02",
+      "native": "என் பை தொலைஞ்சிடுச்சு",
+      "roman": "en pai tholainjiduchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en pai tholainjjiduchu"
+      ]
+    },
+    {
+      "id": "ta-a2-04-03",
+      "native": "கொஞ்சம் உதவி பண்ணுங்க",
+      "roman": "konjam udhavi pannunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "konjjam udhavi pannunga"
+      ]
+    },
+    {
+      "id": "ta-a2-04-04",
+      "native": "கடைசியா எங்க பாத்தீங்க?",
+      "roman": "kadaisiyaa enga paatheenga?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-05",
+      "native": "பஸ்ல விட்டுட்டேன்",
+      "roman": "bus-la vittutten",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "pasla vittutten"
+      ]
+    },
+    {
+      "id": "ta-a2-04-06",
+      "native": "அதுல என்ன இருந்துச்சு?",
+      "roman": "adhula enna irundhuchu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-07",
+      "native": "என் பணமும் போனும் இருந்துச்சு",
+      "roman": "en panamum phone-um irundhuchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en panamum ponum irundhuchu"
+      ]
+    },
+    {
+      "id": "ta-a2-04-08",
+      "native": "உதவிக்கு ரொம்ப நன்றி",
+      "roman": "udhavikku romba nandri",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-09",
+      "native": "என் போன்",
+      "roman": "en phone",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en pon"
+      ]
+    },
+    {
+      "id": "ta-a2-04-10",
+      "native": "என் போன் தொலைஞ்சிடுச்சு",
+      "roman": "en phone tholainjiduchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en pon tholainjjiduchu"
+      ]
+    },
+    {
+      "id": "ta-a2-04-11",
+      "native": "என் சாவி",
+      "roman": "en saavi",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-04-12",
+      "native": "என் சாவி தொலைஞ்சிடுச்சு",
+      "roman": "en saavi tholainjiduchu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "en saavi tholainjjiduchu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-04-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-04-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-04-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-04-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-04-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-04-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-04-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-04-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-04-04",
+      "wrong": [
+        "ta-a2-04-01",
+        "ta-a2-04-06",
+        "ta-a2-04-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-04-07",
+      "wrong": [
+        "ta-a2-04-03",
+        "ta-a2-04-05",
+        "ta-a2-04-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-04-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-04-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-04-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-04-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-04-02",
+      "extra": [
+        "சாவி"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-04-07",
+      "extra": [
+        "சாவி"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-04-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-04-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-04-09",
+          "answer": "ta-a2-04-10"
+        },
+        {
+          "cue": "ta-a2-04-11",
+          "answer": "ta-a2-04-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-04-01",
+          "replies": [
+            {
+              "line": "ta-a2-04-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-04-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-04-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-04-04",
+          "replies": [
+            {
+              "line": "ta-a2-04-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-04-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-04-06",
+          "replies": [
+            {
+              "line": "ta-a2-04-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-04-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

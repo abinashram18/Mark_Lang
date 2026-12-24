@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-07-01",
+      "pron": "AAJ MAU-sam KAI-saa hai?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-02",
+      "pron": "AAJ ba-HUT GAR-mee hai",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-03",
+      "pron": "BAA-rish HO-ne VAA-lee hai",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-04",
+      "pron": "KYAA AAP-ke PAAS CHHAA-taa hai?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-05",
+      "pron": "na-HEEN, main GHAR par BHOOL ga-YAA",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-06",
+      "pron": "KYAA AAP-ko BAA-rish pa-SAND hai?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-07",
+      "pron": "HAAN, le-KIN BHEEG-naa pa-SAND na-HEEN",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-08",
+      "pron": "AN-dar CHAL-te hain",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-09",
+      "pron": "TAND",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-10",
+      "pron": "AAJ ba-HUT TAND hai",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-11",
+      "pron": "ha-VAA",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-12",
+      "pron": "AAJ ba-HUT ha-VAA hai",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

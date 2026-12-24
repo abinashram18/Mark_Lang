@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-06",
+  "title": "Comparing things",
+  "story": "Two things on the table. Which one is better? Somebody wants your advice.",
+  "notes": {
+    "rp_goal": "Compare and choose.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-06-01",
+      "pron": "UN-ga-luk-ku E-dhu pi-di-chi-RUK-ku?",
+      "meaning": "Which one do you prefer?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-02",
+      "pron": "A-dhai VI-da I-dhu NAL-laa i-RUK-ku",
+      "meaning": "This one is better than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-03",
+      "pron": "vi-LAI-yum KAM-mi",
+      "meaning": "It is also cheaper",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-04",
+      "pron": "AN-dha IN-non-nu NAL-laa il-LAI-yaa?",
+      "meaning": "Is the other one not good?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-05",
+      "pron": "nal-LAA-dhaan i-RUK-ku, AA-naa KA-na-maa i-RUK-ku",
+      "meaning": "It is good, but it is heavier",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-06",
+      "pron": "el-LAAT-thu-la-yum PE-ru-su E-dhu?",
+      "meaning": "Which is the biggest?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-07",
+      "pron": "si-VAP-pu-dhaan ROM-ba PE-ru-su",
+      "meaning": "The red one is the biggest",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-08",
+      "pron": "AP-po si-VAP-pai e-DUT-thuk-ki-reyn",
+      "meaning": "Then I will take the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-09",
+      "pron": "PE-ru-su",
+      "meaning": "Bigger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-10",
+      "pron": "A-dhai VI-da I-dhu PE-ru-su",
+      "meaning": "This one is bigger than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-11",
+      "pron": "SIN-na-dhu",
+      "meaning": "Smaller",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-06-12",
+      "pron": "A-dhai VI-da I-dhu SIN-na-dhu",
+      "meaning": "This one is smaller than that one",
+      "status": "ai_draft"
+    }
+  ]
+}

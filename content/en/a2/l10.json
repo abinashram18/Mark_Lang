@@ -1,0 +1,291 @@
+{
+  "id": "en-a2-10",
+  "lang": "en",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "en-a2-10-01",
+      "native": "Please tell me about yourself",
+      "roman": "Please tell me about yourself",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-02",
+      "native": "I have worked in sales for three years",
+      "roman": "I have worked in sales for three years",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-03",
+      "native": "I enjoy meeting new people",
+      "roman": "I enjoy meeting new people",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-04",
+      "native": "What is your strength?",
+      "roman": "What is your strength?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-05",
+      "native": "I work hard and I learn quickly",
+      "roman": "I work hard and I learn quickly",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-06",
+      "native": "Why should we choose you?",
+      "roman": "Why should we choose you?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-07",
+      "native": "Because I can do this work well",
+      "roman": "Because I can do this work well",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-08",
+      "native": "Thank you for your time",
+      "roman": "Thank you for your time",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-09",
+      "native": "Teaching",
+      "roman": "Teaching",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-10",
+      "native": "I have worked in teaching for three years",
+      "roman": "I have worked in teaching for three years",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-11",
+      "native": "Banking",
+      "roman": "Banking",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-10-12",
+      "native": "I have worked in banking for three years",
+      "roman": "I have worked in banking for three years",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a2-10-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a2-10-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a2-10-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a2-10-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a2-10-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a2-10-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a2-10-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a2-10-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a2-10-04",
+      "wrong": [
+        "en-a2-10-01",
+        "en-a2-10-06",
+        "en-a2-10-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a2-10-07",
+      "wrong": [
+        "en-a2-10-03",
+        "en-a2-10-05",
+        "en-a2-10-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a2-10-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a2-10-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a2-10-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a2-10-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a2-10-05",
+      "extra": [
+        "have"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a2-10-07",
+      "extra": [
+        "have"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a2-10-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a2-10-02",
+      "swaps": [
+        {
+          "cue": "en-a2-10-09",
+          "answer": "en-a2-10-10"
+        },
+        {
+          "cue": "en-a2-10-11",
+          "answer": "en-a2-10-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a2-10-01",
+          "replies": [
+            {
+              "line": "en-a2-10-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-10-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-10-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a2-10-04",
+          "replies": [
+            {
+              "line": "en-a2-10-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a2-10-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a2-10-06",
+          "replies": [
+            {
+              "line": "en-a2-10-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a2-10-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "en-a2-06-02",
+        "en-a2-08-02",
+        "en-a2-10-02"
+      ]
+    }
+  ]
+}

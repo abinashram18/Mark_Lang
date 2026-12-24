@@ -1,0 +1,88 @@
+{
+  "id": "hi-a2-05",
+  "title": "Free time",
+  "story": "Friday evening. Somebody is making weekend plans, and you are in them.",
+  "ending": "Ready to travel! Next: opinions, dreams and an interview...",
+  "notes": {
+    "rp_goal": "Share a hobby and make a plan.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about your work, a trip and your free time.",
+    "c_one": "I talked about my work",
+    "c_two": "I described a trip",
+    "c_three": "I talked about my free time"
+  },
+  "lines": [
+    {
+      "id": "hi-a2-05-01",
+      "pron": "aap KHAA-lee sa-MAY mein KYAA KAR-te hain?",
+      "meaning": "What do you do in your free time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-02",
+      "pron": "MU-jhe PAD-naa pa-SAND hai",
+      "meaning": "I like to read",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-03",
+      "pron": "KA-bhee KA-bhee main KHAA-naa ba-NAA-taa HOON",
+      "meaning": "Sometimes I cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-04",
+      "pron": "KYAA aap KO-ee KHEL KHEL-te hain?",
+      "meaning": "Do you play any sport?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-05",
+      "pron": "main ra-vi-VAAR ko kri-KET KHEL-taa HOON",
+      "meaning": "I play cricket on Sundays",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-06",
+      "pron": "IS VEE-kend FILM de-KHEN?",
+      "meaning": "Shall we watch a film this weekend?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-07",
+      "pron": "ACH-chhaa AA-i-di-yaa, main ti-KAT LAA-oon-gaa",
+      "meaning": "Good idea, I will get the tickets",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-08",
+      "pron": "sha-ni-VAAR ko MIL-te hain",
+      "meaning": "See you on Saturday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-09",
+      "pron": "TAIR-naa",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-10",
+      "pron": "MU-jhe TAIR-naa pa-SAND hai",
+      "meaning": "I like to swim",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-11",
+      "pron": "GHOOM-naa",
+      "meaning": "Travelling",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-05-12",
+      "pron": "MU-jhe GHOOM-naa pa-SAND hai",
+      "meaning": "I like to travel",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ml-a1-10",
+  "title": "Where I live",
+  "story": "A new friend asks about your home. It sounds like they want to be invited.",
+  "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "notes": {
+    "rp_goal": "Describe where you live.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about food, the weather and your home.",
+    "c_one": "I ordered some food",
+    "c_two": "I described the weather",
+    "c_three": "I talked about my home"
+  },
+  "lines": [
+    {
+      "id": "ml-a1-10-01",
+      "pron": "NING-ngal e-vi-te-YAA-nu THAA-ma-sik-kun-na-thu?",
+      "meaning": "Where do you live?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-02",
+      "pron": "NYAAN PAARK-ki-nu a-tuth-THAA-nu THAA-ma-sik-kun-na-thu",
+      "meaning": "I live near the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-03",
+      "pron": "NYAAN ku-tum-bath-tho-top-pa-MAA-nu THAA-ma-sik-kun-na-thu",
+      "meaning": "I live with my family",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-04",
+      "pron": "NING-nga-lu-te VEE-tu va-lu-THAA-no?",
+      "meaning": "Is your house big?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-05",
+      "pron": "AL-la, che-ru-THAA-nu, PAK-she nal-la-THAA-nu",
+      "meaning": "No, it is small but nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-06",
+      "pron": "a-YALK-kaar ENG-nga-ne-yun-tu?",
+      "meaning": "How are your neighbours?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-07",
+      "pron": "A-var VA-la-re nal-la-va-RAA-nu",
+      "meaning": "They are very kind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-08",
+      "pron": "O-ru DI-va-sam EN-de VEET-ti-leyk-ku VA-roo",
+      "meaning": "Come to my house one day",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-09",
+      "pron": "SRREY-shan",
+      "meaning": "The station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-10",
+      "pron": "NYAAN SRREY-sha-nu a-tuth-THAA-nu THAA-ma-sik-kun-na-thu",
+      "meaning": "I live near the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-11",
+      "pron": "SKOOL",
+      "meaning": "The school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-10-12",
+      "pron": "NYAAN SKOO-li-nu a-tuth-THAA-nu THAA-ma-sik-kun-na-thu",
+      "meaning": "I live near the school",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "ml-a1-08",
+  "lang": "ml",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "ml-a1-08-01",
+      "native": "എന്താണ് പ്രശ്നം?",
+      "roman": "enthaanu prashnam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-02",
+      "native": "എനിക്ക് പനിയുണ്ട്",
+      "roman": "enikku paniyuntu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-03",
+      "native": "എനിക്ക് സുഖമില്ല",
+      "roman": "enikku sukhamilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-04",
+      "native": "എപ്പോൾ മുതൽ?",
+      "roman": "eppol muthal?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-05",
+      "native": "ഇന്നലെ മുതൽ",
+      "roman": "innale muthal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-06",
+      "native": "എന്തെങ്കിലും മരുന്ന് കഴിക്കുന്നുണ്ടോ?",
+      "roman": "enthengkilum marunnu kazhikkunnunto?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-07",
+      "native": "ഇല്ല, ഒന്നും കഴിച്ചിട്ടില്ല",
+      "roman": "illa, onnum kazhichittilla",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-08",
+      "native": "വിശ്രമിക്കൂ, വെള്ളം കുടിക്കൂ",
+      "roman": "vishramikkoo, vellam kutikkoo",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-09",
+      "native": "തലവേദന",
+      "roman": "thalavedana",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-10",
+      "native": "എനിക്ക് തലവേദനയുണ്ട്",
+      "roman": "enikku thalavedanayuntu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-11",
+      "native": "ചുമ",
+      "roman": "chuma",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-08-12",
+      "native": "എനിക്ക് ചുമയുണ്ട്",
+      "roman": "enikku chumayuntu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a1-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a1-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a1-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a1-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a1-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a1-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a1-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a1-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a1-08-04",
+      "wrong": [
+        "ml-a1-08-01",
+        "ml-a1-08-06",
+        "ml-a1-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a1-08-07",
+      "wrong": [
+        "ml-a1-08-03",
+        "ml-a1-08-05",
+        "ml-a1-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a1-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a1-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a1-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a1-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a1-08-07",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a1-08-08",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a1-08-05",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a1-08-02",
+      "swaps": [
+        {
+          "cue": "ml-a1-08-09",
+          "answer": "ml-a1-08-10"
+        },
+        {
+          "cue": "ml-a1-08-11",
+          "answer": "ml-a1-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a1-08-01",
+          "replies": [
+            {
+              "line": "ml-a1-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a1-08-04",
+          "replies": [
+            {
+              "line": "ml-a1-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a1-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a1-08-06",
+          "replies": [
+            {
+              "line": "ml-a1-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a1-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

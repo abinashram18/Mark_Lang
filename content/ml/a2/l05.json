@@ -1,0 +1,300 @@
+{
+  "id": "ml-a2-05",
+  "lang": "ml",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "ml-a2-05-01",
+      "native": "ഒഴിവു സമയത്ത് എന്താണ് ചെയ്യുന്നത്?",
+      "roman": "ozhivu samayathu enthaanu cheyyunnathu?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-02",
+      "native": "എനിക്ക് വായിക്കാൻ ഇഷ്ടമാണ്",
+      "roman": "enikku vaayikkaan ishtamaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-03",
+      "native": "ചിലപ്പോൾ ഞാൻ പാചകം ചെയ്യും",
+      "roman": "chilappol njaan paachakam cheyyum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-04",
+      "native": "എന്തെങ്കിലും കളിക്കാറുണ്ടോ?",
+      "roman": "enthengkilum kalikkaarunto?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-05",
+      "native": "ഞായറാഴ്ച ഞാൻ ക്രിക്കറ്റ് കളിക്കും",
+      "roman": "njaayaraazhcha njaan cricket kalikkum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "njaayaraazhcha njaan krikkattu kalikkum"
+      ]
+    },
+    {
+      "id": "ml-a2-05-06",
+      "native": "ഈ ആഴ്ച ഒരു സിനിമ കണ്ടാലോ?",
+      "roman": "ee aazhcha oru sinima kandaalo?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "ee aazhcha oru sinima kantaalo?"
+      ]
+    },
+    {
+      "id": "ml-a2-05-07",
+      "native": "നല്ല ഐഡിയ, ഞാൻ ടിക്കറ്റ് എടുക്കാം",
+      "roman": "nalla idea, njaan ticket edukkaam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "nalla aidiya, njaan tikkattu etukkaam"
+      ]
+    },
+    {
+      "id": "ml-a2-05-08",
+      "native": "ശനിയാഴ്ച കാണാം",
+      "roman": "shaniyaazhcha kaanaam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-09",
+      "native": "നീന്തൽ",
+      "roman": "neenthal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-10",
+      "native": "എനിക്ക് നീന്താൻ ഇഷ്ടമാണ്",
+      "roman": "enikku neenthaan ishtamaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-11",
+      "native": "യാത്ര",
+      "roman": "yaathra",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-05-12",
+      "native": "എനിക്ക് യാത്ര ചെയ്യാൻ ഇഷ്ടമാണ്",
+      "roman": "enikku yaathra cheyyaan ishtamaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a2-05-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a2-05-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a2-05-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a2-05-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a2-05-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a2-05-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a2-05-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a2-05-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a2-05-04",
+      "wrong": [
+        "ml-a2-05-01",
+        "ml-a2-05-06",
+        "ml-a2-05-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a2-05-07",
+      "wrong": [
+        "ml-a2-05-03",
+        "ml-a2-05-05",
+        "ml-a2-05-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a2-05-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a2-05-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a2-05-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a2-05-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a2-05-03",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a2-05-07",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a2-05-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a2-05-02",
+      "swaps": [
+        {
+          "cue": "ml-a2-05-09",
+          "answer": "ml-a2-05-10"
+        },
+        {
+          "cue": "ml-a2-05-11",
+          "answer": "ml-a2-05-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a2-05-01",
+          "replies": [
+            {
+              "line": "ml-a2-05-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-05-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-05-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a2-05-04",
+          "replies": [
+            {
+              "line": "ml-a2-05-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-05-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a2-05-06",
+          "replies": [
+            {
+              "line": "ml-a2-05-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a2-05-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "talk",
+      "prompt": "talk_block",
+      "seconds": 60,
+      "checklist": [
+        "c_one",
+        "c_two",
+        "c_three"
+      ],
+      "models": [
+        "ml-a2-01-02",
+        "ml-a2-03-02",
+        "ml-a2-05-02"
+      ]
+    }
+  ]
+}

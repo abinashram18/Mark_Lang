@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-01",
+  "title": "My job",
+  "story": "It is always the first question: so, what do you do?",
+  "notes": {
+    "rp_goal": "Talk about your work.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-01-01",
+      "pron": "NEEN-ga EN-na VEY-lai PAAK-ku-reen-ga?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-02",
+      "pron": "NAAN O-ru AA-bees-la VEY-lai PAAK-ku-reyn",
+      "meaning": "I work in an office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-03",
+      "pron": "REN-du VA-ru-sha-maa AN-ga VEY-lai PAAK-ku-reyn",
+      "meaning": "I have been working there for two years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-04",
+      "pron": "UN-ga VEY-lai pi-di-chi-RUK-kaa?",
+      "meaning": "Do you like your work?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-05",
+      "pron": "AA-maa, KOO-da VEY-lai PAAK-ku-ra-van-ga NAL-la-van-ga",
+      "meaning": "Yes, my colleagues are nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-06",
+      "pron": "in-NAIK-ku EYN LEYD?",
+      "meaning": "Why are you late today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-07",
+      "pron": "ni-RAI-ya di-RAA-fig i-RUN-dhu-chu",
+      "meaning": "There was a lot of traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-08",
+      "pron": "e-NAK-ku IP-pa O-ru MEET-ting i-RUK-ku",
+      "meaning": "I have a meeting now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-09",
+      "pron": "O-ru AAS-pat-thi-ri",
+      "meaning": "A hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-10",
+      "pron": "NAAN O-ru AAS-pat-thi-ri-la VEY-lai PAAK-ku-reyn",
+      "meaning": "I work in a hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-11",
+      "pron": "O-ru KA-dai",
+      "meaning": "A shop",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-01-12",
+      "pron": "NAAN O-ru ka-DAI-la VEY-lai PAAK-ku-reyn",
+      "meaning": "I work in a shop",
+      "status": "ai_draft"
+    }
+  ]
+}

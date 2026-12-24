@@ -1,0 +1,88 @@
+{
+  "id": "hi-a1-10",
+  "title": "Where I live",
+  "story": "A new friend asks about your home. It sounds like they want to be invited.",
+  "ending": "You can manage out and about now! Next is A2: work, travel and more...",
+  "notes": {
+    "rp_goal": "Describe where you live.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about food, the weather and your home.",
+    "c_one": "I ordered some food",
+    "c_two": "I described the weather",
+    "c_three": "I talked about my home"
+  },
+  "lines": [
+    {
+      "id": "hi-a1-10-01",
+      "pron": "aap ka-HAAN RAH-te hain?",
+      "meaning": "Where do you live?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-02",
+      "pron": "main PAARK ke PAAS RAH-taa HOON",
+      "meaning": "I live near the park",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-03",
+      "pron": "main AP-ne pa-ri-VAAR ke SAATH RAH-taa HOON",
+      "meaning": "I live with my family",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-04",
+      "pron": "KYAA AAP-kaa GHAR ba-DAA hai?",
+      "meaning": "Is your house big?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-05",
+      "pron": "na-HEEN, chho-TAA hai par ACH-chhaa hai",
+      "meaning": "No, it is small but nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-06",
+      "pron": "AAP-ke PA-do-see KAI-se hain?",
+      "meaning": "How are your neighbours?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-07",
+      "pron": "VE ba-HUT ACH-chhe hain",
+      "meaning": "They are very kind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-08",
+      "pron": "EK DIN ME-re GHAR AA-i-e",
+      "meaning": "Come to my house one day",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-09",
+      "pron": "ste-SHAN",
+      "meaning": "The station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-10",
+      "pron": "main ste-SHAN ke PAAS RAH-taa HOON",
+      "meaning": "I live near the station",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-11",
+      "pron": "SKOOL",
+      "meaning": "The school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-10-12",
+      "pron": "main SKOOL ke PAAS RAH-taa HOON",
+      "meaning": "I live near the school",
+      "status": "ai_draft"
+    }
+  ]
+}

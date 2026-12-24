@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-08",
+  "title": "Plans and dreams",
+  "story": "New Year’s Eve. Everybody is making big promises.",
+  "notes": {
+    "rp_goal": "Say your plan and why it matters.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-08-01",
+      "pron": "a-DUT-tha VA-ru-sham EN-na PAN-na-num-nu i-ruk-KEEN-ga?",
+      "meaning": "What do you want to do next year?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-02",
+      "pron": "NAAN KAAR OT-ta KAT-thuk-ka-num",
+      "meaning": "I want to learn to drive",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-03",
+      "pron": "KAA-sum SEYRK-ka-num",
+      "meaning": "I also want to save money",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-04",
+      "pron": "A-dhu EYN UN-ga-luk-ku MUK-ki-yam?",
+      "meaning": "Why is that important to you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-05",
+      "pron": "EYN-naa A-dhu EN VEY-laik-ku U-dha-vum",
+      "meaning": "Because it will help me in my work",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-06",
+      "pron": "NEY-ram ki-DAI-chaa EN-na pan-nu-VEEN-ga?",
+      "meaning": "What will you do if you get time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-07",
+      "pron": "NEY-ram ki-DAI-chaa OOR SUT-thu-veyn",
+      "meaning": "If I get time, I will travel",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-08",
+      "pron": "UN-ga KA-na-vu ni-RAI-vey-rat-tum",
+      "meaning": "I hope your dream comes true",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-09",
+      "pron": "sa-MAI-yal",
+      "meaning": "Cooking",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-10",
+      "pron": "NAAN sa-MAIK-ka KAT-thuk-ka-num",
+      "meaning": "I want to learn to cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-11",
+      "pron": "NEE-chal",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-08-12",
+      "pron": "NAAN NEE-chal KAT-thuk-ka-num",
+      "meaning": "I want to learn to swim",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "en-a2-07",
+  "lang": "en",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "en-a2-07-01",
+      "native": "Where did you grow up?",
+      "roman": "Where did you grow up?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-02",
+      "native": "When I was small, I lived in a village",
+      "roman": "When I was small, I lived in a village",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-03",
+      "native": "I used to walk to school",
+      "roman": "I used to walk to school",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-04",
+      "native": "What did you use to play?",
+      "roman": "What did you use to play?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-05",
+      "native": "We used to play outside every evening",
+      "roman": "We used to play outside every evening",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-06",
+      "native": "Do you still go there?",
+      "roman": "Do you still go there?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-07",
+      "native": "Yes, once a year",
+      "roman": "Yes, once a year",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-08",
+      "native": "I miss those days",
+      "roman": "I miss those days",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-09",
+      "native": "A small town",
+      "roman": "A small town",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-10",
+      "native": "When I was small, I lived in a small town",
+      "roman": "When I was small, I lived in a small town",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-11",
+      "native": "A big city",
+      "roman": "A big city",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-07-12",
+      "native": "When I was small, I lived in a big city",
+      "roman": "When I was small, I lived in a big city",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a2-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a2-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a2-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a2-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a2-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a2-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a2-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a2-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a2-07-04",
+      "wrong": [
+        "en-a2-07-01",
+        "en-a2-07-06",
+        "en-a2-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a2-07-07",
+      "wrong": [
+        "en-a2-07-03",
+        "en-a2-07-05",
+        "en-a2-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a2-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a2-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a2-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a2-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a2-07-03",
+      "extra": [
+        "When"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a2-07-05",
+      "extra": [
+        "When"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a2-07-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a2-07-02",
+      "swaps": [
+        {
+          "cue": "en-a2-07-09",
+          "answer": "en-a2-07-10"
+        },
+        {
+          "cue": "en-a2-07-11",
+          "answer": "en-a2-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a2-07-01",
+          "replies": [
+            {
+              "line": "en-a2-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a2-07-04",
+          "replies": [
+            {
+              "line": "en-a2-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a2-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a2-07-06",
+          "replies": [
+            {
+              "line": "en-a2-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a2-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

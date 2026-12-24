@@ -1,0 +1,290 @@
+{
+  "id": "hi-a1-06",
+  "lang": "hi",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "hi-a1-06-01",
+      "native": "आप क्या खाएँगे?",
+      "roman": "aap kyaa khaaenge?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "आप क्या खाएँगी"
+      ]
+    },
+    {
+      "id": "hi-a1-06-02",
+      "native": "मुझे चावल चाहिए",
+      "roman": "mujhe chaaval chaahie",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-03",
+      "native": "मेन्यू दिखाइए",
+      "roman": "menu dikhaaie",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "menyoo dikhaaie"
+      ]
+    },
+    {
+      "id": "hi-a1-06-04",
+      "native": "कुछ पीने के लिए चाहिए?",
+      "roman": "kuchh peene ke lie chaahie?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-05",
+      "native": "बस पानी दीजिए",
+      "roman": "bas paani deejie",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-06",
+      "native": "खाना कैसा है?",
+      "roman": "khaanaa kaisaa hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-07",
+      "native": "खाना बहुत स्वादिष्ट है",
+      "roman": "khaanaa bahut svaadisht hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-08",
+      "native": "बिल लाइए",
+      "roman": "bill laaie",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "bil laaie"
+      ]
+    },
+    {
+      "id": "hi-a1-06-09",
+      "native": "सूप",
+      "roman": "soup",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "soop"
+      ]
+    },
+    {
+      "id": "hi-a1-06-10",
+      "native": "मुझे सूप चाहिए",
+      "roman": "mujhe soup chaahie",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "mujhe soop chaahie"
+      ]
+    },
+    {
+      "id": "hi-a1-06-11",
+      "native": "रोटी",
+      "roman": "roti",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-12",
+      "native": "मुझे रोटी चाहिए",
+      "roman": "mujhe roti chaahie",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a1-06-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a1-06-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a1-06-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a1-06-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a1-06-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a1-06-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "hi-a1-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a1-06-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a1-06-04",
+      "wrong": [
+        "hi-a1-06-01",
+        "hi-a1-06-06",
+        "hi-a1-06-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "hi-a1-06-07",
+      "wrong": [
+        "hi-a1-06-03",
+        "hi-a1-06-05",
+        "hi-a1-06-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a1-06-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a1-06-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a1-06-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a1-06-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "hi-a1-06-02",
+      "extra": [
+        "रोटी"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "hi-a1-06-07",
+      "extra": [
+        "मुझे"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "hi-a1-06-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "hi-a1-06-02",
+      "swaps": [
+        {
+          "cue": "hi-a1-06-09",
+          "answer": "hi-a1-06-10"
+        },
+        {
+          "cue": "hi-a1-06-11",
+          "answer": "hi-a1-06-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a1-06-01",
+          "replies": [
+            {
+              "line": "hi-a1-06-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-06-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-06-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a1-06-04",
+          "replies": [
+            {
+              "line": "hi-a1-06-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-06-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a1-06-06",
+          "replies": [
+            {
+              "line": "hi-a1-06-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a1-06-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-03",
+  "title": "At a hotel",
+  "story": "A long journey is over. All you want is a hot bath. But...",
+  "notes": {
+    "rp_goal": "Check in and report a problem.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-03-01",
+      "pron": "KYAA AAP-kee bu-KING hai?",
+      "meaning": "Do you have a booking?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-02",
+      "pron": "MAI-ne DO DIN ke LI-e KAM-raa BUK ki-YAA hai",
+      "meaning": "I have booked a room for two days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-03",
+      "pron": "bu-KING ME-re NAAM se hai",
+      "meaning": "The booking is in my name",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-04",
+      "pron": "AAP-ko AUR KUCHH CHAA-hi-e?",
+      "meaning": "Do you need anything else?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-05",
+      "pron": "ga-RAM PAA-nee na-HEEN AA ra-HAA hai",
+      "meaning": "There is no hot water",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-06",
+      "pron": "aap KAM-raa KAB KHAA-lee ka-REN-ge?",
+      "meaning": "When will you check out?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-07",
+      "pron": "SOM-vaar su-BAH",
+      "meaning": "On Monday morning",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-08",
+      "pron": "CHAA-bee DEE-ji-e",
+      "meaning": "Please give me the key",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-09",
+      "pron": "TEEN DIN",
+      "meaning": "Three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-10",
+      "pron": "MAI-ne TEEN DIN ke LI-e KAM-raa BUK ki-YAA hai",
+      "meaning": "I have booked a room for three days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-11",
+      "pron": "EK HAF-taa",
+      "meaning": "One week",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-03-12",
+      "pron": "MAI-ne EK HAF-te ke LI-e KAM-raa BUK ki-YAA hai",
+      "meaning": "I have booked a room for one week",
+      "status": "ai_draft"
+    }
+  ]
+}

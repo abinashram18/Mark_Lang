@@ -1,0 +1,278 @@
+{
+  "id": "hi-a1-07",
+  "lang": "hi",
+  "level": "A1",
+  "unit": 4,
+  "lines": [
+    {
+      "id": "hi-a1-07-01",
+      "native": "आज मौसम कैसा है?",
+      "roman": "aaj mausam kaisaa hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-02",
+      "native": "आज बहुत गर्मी है",
+      "roman": "aaj bahut garmi hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-03",
+      "native": "बारिश होने वाली है",
+      "roman": "baarish hone vaali hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-04",
+      "native": "क्या आपके पास छाता है?",
+      "roman": "kyaa aapke paas chhaataa hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-05",
+      "native": "नहीं, मैं घर पर भूल गया",
+      "roman": "naheen, main ghar par bhool gayaa",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "नहीं, मैं घर पर भूल गई"
+      ]
+    },
+    {
+      "id": "hi-a1-07-06",
+      "native": "क्या आपको बारिश पसंद है?",
+      "roman": "kyaa aapko baarish pasand hai?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-07",
+      "native": "हाँ, लेकिन भीगना पसंद नहीं",
+      "roman": "haan, lekin bheegnaa pasand naheen",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-08",
+      "native": "अंदर चलते हैं",
+      "roman": "andar chalte hain",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-09",
+      "native": "ठंड",
+      "roman": "thand",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-10",
+      "native": "आज बहुत ठंड है",
+      "roman": "aaj bahut thand hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-11",
+      "native": "हवा",
+      "roman": "havaa",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-07-12",
+      "native": "आज बहुत हवा है",
+      "roman": "aaj bahut havaa hai",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "hi-a1-07-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "hi-a1-07-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "hi-a1-07-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "hi-a1-07-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "hi-a1-07-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "hi-a1-07-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "hi-a1-07-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "hi-a1-07-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "hi-a1-07-04",
+      "wrong": [
+        "hi-a1-07-01",
+        "hi-a1-07-06",
+        "hi-a1-07-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "hi-a1-07-07",
+      "wrong": [
+        "hi-a1-07-03",
+        "hi-a1-07-05",
+        "hi-a1-07-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "hi-a1-07-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "hi-a1-07-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "hi-a1-07-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "hi-a1-07-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "hi-a1-07-05",
+      "extra": [
+        "आज"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "hi-a1-07-07",
+      "extra": [
+        "आज"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "hi-a1-07-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "hi-a1-07-02",
+      "swaps": [
+        {
+          "cue": "hi-a1-07-09",
+          "answer": "hi-a1-07-10"
+        },
+        {
+          "cue": "hi-a1-07-11",
+          "answer": "hi-a1-07-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "hi-a1-07-01",
+          "replies": [
+            {
+              "line": "hi-a1-07-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-07-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-07-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "hi-a1-07-04",
+          "replies": [
+            {
+              "line": "hi-a1-07-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "hi-a1-07-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "hi-a1-07-06",
+          "replies": [
+            {
+              "line": "hi-a1-07-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "hi-a1-07-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

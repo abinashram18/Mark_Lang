@@ -1,0 +1,281 @@
+{
+  "id": "ml-a2-08",
+  "lang": "ml",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "ml-a2-08-01",
+      "native": "അടുത്ത വർഷം എന്ത് ചെയ്യാനാണ് ആഗ്രഹം?",
+      "roman": "atutha varsham enthu cheyyaanaanu aagraham?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-02",
+      "native": "എനിക്ക് ഡ്രൈവിംഗ് പഠിക്കണം",
+      "roman": "enikku driving padikkanam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku draivingu pathikkanam"
+      ]
+    },
+    {
+      "id": "ml-a2-08-03",
+      "native": "എനിക്ക് പണവും സേവ് ചെയ്യണം",
+      "roman": "enikku panavum save cheyyanam",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enikku panavum sevu cheyyanam"
+      ]
+    },
+    {
+      "id": "ml-a2-08-04",
+      "native": "അത് എന്തുകൊണ്ടാണ് പ്രധാനം?",
+      "roman": "athu enthukontaanu pradhaanam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-05",
+      "native": "കാരണം അത് എന്റെ ജോലിക്ക് സഹായിക്കും",
+      "roman": "kaaranam athu ente jolikku sahaayikkum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-06",
+      "native": "സമയം കിട്ടിയാൽ എന്തു ചെയ്യും?",
+      "roman": "samayam kittiyaal enthu cheyyum?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-07",
+      "native": "സമയം കിട്ടിയാൽ ഞാൻ യാത്ര ചെയ്യും",
+      "roman": "samayam kittiyaal njaan yaathra cheyyum",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-08",
+      "native": "നിങ്ങളുടെ സ്വപ്നം നടക്കട്ടെ",
+      "roman": "ningalute svapnam natakkatte",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-09",
+      "native": "പാചകം",
+      "roman": "paachakam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-10",
+      "native": "എനിക്ക് പാചകം പഠിക്കണം",
+      "roman": "enikku paachakam pathikkanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-11",
+      "native": "നീന്തൽ",
+      "roman": "neenthal",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-08-12",
+      "native": "എനിക്ക് നീന്തൽ പഠിക്കണം",
+      "roman": "enikku neenthal pathikkanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a2-08-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a2-08-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a2-08-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a2-08-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a2-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a2-08-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a2-08-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a2-08-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a2-08-04",
+      "wrong": [
+        "ml-a2-08-01",
+        "ml-a2-08-06",
+        "ml-a2-08-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a2-08-07",
+      "wrong": [
+        "ml-a2-08-03",
+        "ml-a2-08-05",
+        "ml-a2-08-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a2-08-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a2-08-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a2-08-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a2-08-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a2-08-05",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a2-08-07",
+      "extra": [
+        "എനിക്ക്"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a2-08-02",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a2-08-02",
+      "swaps": [
+        {
+          "cue": "ml-a2-08-09",
+          "answer": "ml-a2-08-10"
+        },
+        {
+          "cue": "ml-a2-08-11",
+          "answer": "ml-a2-08-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a2-08-01",
+          "replies": [
+            {
+              "line": "ml-a2-08-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-08-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-08-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a2-08-04",
+          "replies": [
+            {
+              "line": "ml-a2-08-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-08-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a2-08-06",
+          "replies": [
+            {
+              "line": "ml-a2-08-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a2-08-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

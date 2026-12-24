@@ -1,0 +1,83 @@
+{
+  "id": "ta-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a1-06-01",
+      "pron": "EN-na SAAP-pi-du-reen-ga?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-02",
+      "pron": "e-NAK-ku SAA-dham VEY-num",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-03",
+      "pron": "ME-nu KAAT-tun-ga",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-04",
+      "pron": "ku-DIK-ka EY-dhaa-va-dhu VEY-nu-maa?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-05",
+      "pron": "THAN-ni MAT-tum PO-dhum",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-06",
+      "pron": "SAAP-paa-du EP-pa-di i-RUK-ku?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-07",
+      "pron": "SAAP-paa-du ROM-ba NAL-laa i-RUK-ku",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-08",
+      "pron": "PIL ku-DUN-ga",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-09",
+      "pron": "SOOB",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-10",
+      "pron": "e-NAK-ku SOOB VEY-num",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-11",
+      "pron": "ROT-ti",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a1-06-12",
+      "pron": "e-NAK-ku ROT-ti VEY-num",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

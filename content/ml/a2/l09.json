@@ -1,0 +1,281 @@
+{
+  "id": "ml-a2-09",
+  "lang": "ml",
+  "level": "A2",
+  "unit": 6,
+  "lines": [
+    {
+      "id": "ml-a2-09-01",
+      "native": "ഫോണിനെ കുറിച്ച് എന്താണ് അഭിപ്രായം?",
+      "roman": "phonine kurichu enthaanu abhipraayam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-02",
+      "native": "അത് വളരെ ഉപകാരമുള്ളതാണെന്ന് തോന്നുന്നു",
+      "roman": "athu valare upakaaramullathaanennu thonnunnu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-03",
+      "native": "എന്റെ അഭിപ്രായത്തിൽ, നമ്മൾ അത് കൂടുതൽ ഉപയോഗിക്കുന്നു",
+      "roman": "ente abhipraayathil, nammal athu kootuthal upayogikkunnu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-04",
+      "native": "കുട്ടികൾക്ക് അത് ആവശ്യമല്ലേ?",
+      "roman": "kuttikalkku athu aavashyamalle?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-05",
+      "native": "ശരിയാണ്, പക്ഷേ കുറച്ചു സമയം മാത്രം",
+      "roman": "shariyaanu, pakshe kurachu samayam maathram",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-06",
+      "native": "അപ്പോൾ നമ്മൾ എന്തു ചെയ്യണം?",
+      "roman": "appol nammal enthu cheyyanam?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-07",
+      "native": "നമ്മൾ തമ്മിൽ കൂടുതൽ സംസാരിക്കണം",
+      "roman": "nammal thammil kootuthal samsaarikkanam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-08",
+      "native": "നല്ല കാര്യമാണ്",
+      "roman": "nalla kaaryamaanu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-09",
+      "native": "പുസ്തകം",
+      "roman": "pusthakam",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-10",
+      "native": "പുസ്തകം വളരെ ഉപകാരമുള്ളതാണെന്ന് തോന്നുന്നു",
+      "roman": "pusthakam valare upakaaramullathaanennu thonnunnu",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-09-11",
+      "native": "കമ്പ്യൂട്ടർ",
+      "roman": "computer",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyoottar"
+      ]
+    },
+    {
+      "id": "ml-a2-09-12",
+      "native": "കമ്പ്യൂട്ടർ വളരെ ഉപകാരമുള്ളതാണെന്ന് തോന്നുന്നു",
+      "roman": "computer valare upakaaramullathaanennu thonnunnu",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kampyoottar valare upakaaramullathaanennu thonnunnu"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ml-a2-09-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ml-a2-09-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ml-a2-09-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ml-a2-09-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ml-a2-09-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ml-a2-09-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ml-a2-09-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ml-a2-09-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ml-a2-09-04",
+      "wrong": [
+        "ml-a2-09-01",
+        "ml-a2-09-06",
+        "ml-a2-09-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ml-a2-09-07",
+      "wrong": [
+        "ml-a2-09-03",
+        "ml-a2-09-05",
+        "ml-a2-09-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ml-a2-09-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ml-a2-09-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ml-a2-09-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ml-a2-09-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ml-a2-09-03",
+      "extra": [
+        "കമ്പ്യൂട്ടർ"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ml-a2-09-05",
+      "extra": [
+        "കമ്പ്യൂട്ടർ"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ml-a2-09-08",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ml-a2-09-02",
+      "swaps": [
+        {
+          "cue": "ml-a2-09-09",
+          "answer": "ml-a2-09-10"
+        },
+        {
+          "cue": "ml-a2-09-11",
+          "answer": "ml-a2-09-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ml-a2-09-01",
+          "replies": [
+            {
+              "line": "ml-a2-09-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-09-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-09-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ml-a2-09-04",
+          "replies": [
+            {
+              "line": "ml-a2-09-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ml-a2-09-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ml-a2-09-06",
+          "replies": [
+            {
+              "line": "ml-a2-09-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ml-a2-09-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

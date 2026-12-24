@@ -1,0 +1,88 @@
+{
+  "id": "ta-a2-05",
+  "title": "Free time",
+  "story": "Friday evening. Somebody is making weekend plans, and you are in them.",
+  "ending": "Ready to travel! Next: opinions, dreams and an interview...",
+  "notes": {
+    "rp_goal": "Share a hobby and make a plan.",
+    "not_asked": "That does not answer the question.",
+    "talk_block": "Speak for one minute about your work, a trip and your free time.",
+    "c_one": "I talked about my work",
+    "c_two": "I described a trip",
+    "c_three": "I talked about my free time"
+  },
+  "lines": [
+    {
+      "id": "ta-a2-05-01",
+      "pron": "FREE DAIM-la EN-na sey-VEEN-ga?",
+      "meaning": "What do you do in your free time?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-02",
+      "pron": "e-NAK-ku pa-DIK-ka pi-DIK-kum",
+      "meaning": "I like to read",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-03",
+      "pron": "SI-la NEY-ram sa-MAIP-peyn",
+      "meaning": "Sometimes I cook",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-04",
+      "pron": "EY-dhaa-va-dhu vi-LAI-yaa-du-veen-ga-laa?",
+      "meaning": "Do you play any sport?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-05",
+      "pron": "NJAA-yit-thuk-ki-zha-mai ki-RIK-ked vi-LAI-yaa-du-veyn",
+      "meaning": "I play cricket on Sundays",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-06",
+      "pron": "IN-dha VAA-ram O-ru PA-dam PAAK-ka-laa-maa?",
+      "meaning": "Shall we watch a film this weekend?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-07",
+      "pron": "NAL-la AI-di-yaa, NAAN DIK-ked e-DUK-ku-reyn",
+      "meaning": "Good idea, I will get the tickets",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-08",
+      "pron": "sa-NIK-ki-zha-mai PAAK-ka-laam",
+      "meaning": "See you on Saturday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-09",
+      "pron": "NEE-chal",
+      "meaning": "Swimming",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-10",
+      "pron": "e-NAK-ku NEE-chal a-DIK-ka pi-DIK-kum",
+      "meaning": "I like to swim",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-11",
+      "pron": "OOR SUT-thu-ra-dhu",
+      "meaning": "Travelling",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-05-12",
+      "pron": "e-NAK-ku OOR SUT-tha pi-DIK-kum",
+      "meaning": "I like to travel",
+      "status": "ai_draft"
+    }
+  ]
+}

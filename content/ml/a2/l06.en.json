@@ -1,0 +1,83 @@
+{
+  "id": "ml-a2-06",
+  "title": "Comparing things",
+  "story": "Two things on the table. Which one is better? Somebody wants your advice.",
+  "notes": {
+    "rp_goal": "Compare and choose.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a2-06-01",
+      "pron": "NING-ngalk-ku EY-thaa-nu ISH-tam?",
+      "meaning": "Which one do you prefer?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-02",
+      "pron": "a-thi-NEYK-kaal I-thu nal-la-THAA-nu",
+      "meaning": "This one is better than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-03",
+      "pron": "VI-la-yum ku-ra-VAA-nu",
+      "meaning": "It is also cheaper",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-04",
+      "pron": "mat-TEY-thu NAL-la-thal-le?",
+      "meaning": "Is the other one not good?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-05",
+      "pron": "nal-la-THAA-nu, PAK-she BHAA-ram KOO-tu-tha-laa-nu",
+      "meaning": "It is good, but it is heavier",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-06",
+      "pron": "EYT-ta-vum VA-lu-thu EY-thaa-nu?",
+      "meaning": "Which is the biggest?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-07",
+      "pron": "chu-van-na-THAA-nu EYT-ta-vum VA-lu-thu",
+      "meaning": "The red one is the biggest",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-08",
+      "pron": "EN-naal NYAAN chu-VAN-na-thu e-TUK-kaam",
+      "meaning": "Then I will take the red one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-09",
+      "pron": "VA-lu-thu",
+      "meaning": "Bigger",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-10",
+      "pron": "a-thi-NEYK-kaal I-thu va-lu-THAA-nu",
+      "meaning": "This one is bigger than that one",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-11",
+      "pron": "CHE-ru-thu",
+      "meaning": "Smaller",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-06-12",
+      "pron": "a-thi-NEYK-kaal I-thu che-ru-THAA-nu",
+      "meaning": "This one is smaller than that one",
+      "status": "ai_draft"
+    }
+  ]
+}

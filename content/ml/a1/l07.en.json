@@ -1,0 +1,83 @@
+{
+  "id": "ml-a1-07",
+  "title": "The weather",
+  "story": "The sky turns dark. Your umbrella is resting at home.",
+  "notes": {
+    "rp_goal": "Talk about the weather.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a1-07-01",
+      "pron": "IN-nu KAA-laa-vas-tha ENG-nga-ne-yun-tu?",
+      "meaning": "How is the weather today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-02",
+      "pron": "IN-nu NAL-la CHOO-taa-nu",
+      "meaning": "It is very hot today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-03",
+      "pron": "MA-zha PE-yyaan po-KUN-nu",
+      "meaning": "It is going to rain",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-04",
+      "pron": "NING-nga-lu-te KA-yyil ku-ta-YUN-to?",
+      "meaning": "Do you have an umbrella?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-05",
+      "pron": "IL-la, VEET-til ma-RAN-nu",
+      "meaning": "No, I forgot it at home",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-06",
+      "pron": "NING-ngalk-ku MA-zha ish-ta-MAA-no?",
+      "meaning": "Do you like the rain?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-07",
+      "pron": "ish-ta-MAA-nu, PAK-she NA-na-yaan ISH-ta-mal-la",
+      "meaning": "Yes, but I do not like getting wet",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-08",
+      "pron": "a-kath-THEYK-ku PO-kaam",
+      "meaning": "Let us go inside",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-09",
+      "pron": "tha-NUP-pu",
+      "meaning": "Cold",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-10",
+      "pron": "IN-nu NAL-la tha-nup-PAA-nu",
+      "meaning": "It is very cold today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-11",
+      "pron": "KAAT-tu",
+      "meaning": "Wind",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a1-07-12",
+      "pron": "IN-nu NAL-la KAAT-taa-nu",
+      "meaning": "It is very windy today",
+      "status": "ai_draft"
+    }
+  ]
+}

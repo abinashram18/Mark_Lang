@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-01",
+  "title": "My job",
+  "story": "It is always the first question: so, what do you do?",
+  "notes": {
+    "rp_goal": "Talk about your work.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-01-01",
+      "pron": "aap KYAA KAAM KAR-te hain?",
+      "meaning": "What work do you do?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-02",
+      "pron": "main EK OF-fis mein KAAM KAR-taa HOON",
+      "meaning": "I work in an office",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-03",
+      "pron": "main va-HAAN DO SAAL se KAAM KAR ra-HAA HOON",
+      "meaning": "I have been working there for two years",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-04",
+      "pron": "KYAA AAP-ko AP-naa KAAM pa-SAND hai?",
+      "meaning": "Do you like your work?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-05",
+      "pron": "HAAN, ME-re SAA-thee ACH-chhe hain",
+      "meaning": "Yes, my colleagues are nice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-06",
+      "pron": "AAJ DER KYON HU-ee?",
+      "meaning": "Why are you late today?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-07",
+      "pron": "RAAS-te mein ba-HUT TRAI-fik THAA",
+      "meaning": "There was a lot of traffic",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-08",
+      "pron": "A-bhee ME-ree EK MEE-ting hai",
+      "meaning": "I have a meeting now",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-09",
+      "pron": "EK AS-pa-taal",
+      "meaning": "A hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-10",
+      "pron": "main EK AS-pa-taal mein KAAM KAR-taa HOON",
+      "meaning": "I work in a hospital",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-11",
+      "pron": "EK du-KAAN",
+      "meaning": "A shop",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-01-12",
+      "pron": "main EK du-KAAN mein KAAM KAR-taa HOON",
+      "meaning": "I work in a shop",
+      "status": "ai_draft"
+    }
+  ]
+}

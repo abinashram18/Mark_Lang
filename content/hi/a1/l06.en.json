@@ -1,0 +1,83 @@
+{
+  "id": "hi-a1-06",
+  "title": "At a restaurant",
+  "story": "You are starving. The waiter is smiling. The menu is very long.",
+  "notes": {
+    "rp_goal": "Order your food and ask for the bill.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a1-06-01",
+      "pron": "aap KYAA KHAA-en-ge?",
+      "meaning": "What would you like to eat?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-02",
+      "pron": "MU-jhe CHAA-val CHAA-hi-e",
+      "meaning": "I would like rice",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-03",
+      "pron": "ME-nyoo di-KHAA-i-e",
+      "meaning": "Please show me the menu",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-04",
+      "pron": "KUCHH PEE-ne ke LI-e CHAA-hi-e?",
+      "meaning": "Anything to drink?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-05",
+      "pron": "BAS PAA-nee DEE-ji-e",
+      "meaning": "Just water, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-06",
+      "pron": "KHAA-naa KAI-saa hai?",
+      "meaning": "How is the food?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-07",
+      "pron": "KHAA-naa ba-HUT SVAA-disht hai",
+      "meaning": "The food is very tasty",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-08",
+      "pron": "BIL LAA-i-e",
+      "meaning": "Please bring the bill",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-09",
+      "pron": "SOOP",
+      "meaning": "Soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-10",
+      "pron": "MU-jhe SOOP CHAA-hi-e",
+      "meaning": "I would like soup",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-11",
+      "pron": "RO-tee",
+      "meaning": "Bread",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a1-06-12",
+      "pron": "MU-jhe RO-tee CHAA-hi-e",
+      "meaning": "I would like bread",
+      "status": "ai_draft"
+    }
+  ]
+}

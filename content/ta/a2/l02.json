@@ -1,0 +1,302 @@
+{
+  "id": "ta-a2-02",
+  "lang": "ta",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "ta-a2-02-01",
+      "native": "என்ன வேணும், சொல்லுங்க",
+      "roman": "enna venum, sollunga",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-02",
+      "native": "எனக்கு நாளைக்கு ஒரு டிக்கெட் வேணும்",
+      "roman": "enakku naalaikku oru ticket venum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku naalaikku oru dikked venum"
+      ]
+    },
+    {
+      "id": "ta-a2-02-03",
+      "native": "நான் ட்ரெயின்ல போகணும்",
+      "roman": "naan train-la poganum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "naan dreyinla poganum"
+      ]
+    },
+    {
+      "id": "ta-a2-02-04",
+      "native": "காலைலயா, ராத்திரியா?",
+      "roman": "kaalailayaa, raathiriyaa?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-05",
+      "native": "காலை ட்ரெயின் குடுங்க",
+      "roman": "kaalai train kudunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "kaalai dreyin kudunga"
+      ]
+    },
+    {
+      "id": "ta-a2-02-06",
+      "native": "எந்த சீட் வேணும்?",
+      "roman": "endha seat venum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "endha seed venum?"
+      ]
+    },
+    {
+      "id": "ta-a2-02-07",
+      "native": "ஜன்னல் சீட் குடுங்க",
+      "roman": "jannal seat kudunga",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "jannal seed kudunga"
+      ]
+    },
+    {
+      "id": "ta-a2-02-08",
+      "native": "ட்ரெயின் எத்தனை மணிக்குக் கிளம்பும்?",
+      "roman": "train ethanai manikku kilambum?",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "dreyin ethanai manikku kilambum?"
+      ]
+    },
+    {
+      "id": "ta-a2-02-09",
+      "native": "இன்னைக்கு",
+      "roman": "innaikku",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-10",
+      "native": "எனக்கு இன்னைக்கு ஒரு டிக்கெட் வேணும்",
+      "roman": "enakku innaikku oru ticket venum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku innaikku oru dikked venum"
+      ]
+    },
+    {
+      "id": "ta-a2-02-11",
+      "native": "ஞாயித்துக்கிழமை",
+      "roman": "nyaayithukkizhamai",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "njaayithukkizhamai"
+      ]
+    },
+    {
+      "id": "ta-a2-02-12",
+      "native": "எனக்கு ஞாயித்துக்கிழமைக்கு ஒரு டிக்கெட் வேணும்",
+      "roman": "enakku nyaayithukkizhamaikku oru ticket venum",
+      "register": "neutral",
+      "status": "ai_draft",
+      "accept": [
+        "enakku njaayithukkizhamaikku oru dikked venum"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "ta-a2-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "ta-a2-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "ta-a2-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "ta-a2-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "ta-a2-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "ta-a2-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "ta-a2-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "ta-a2-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "ta-a2-02-04",
+      "wrong": [
+        "ta-a2-02-01",
+        "ta-a2-02-06",
+        "ta-a2-02-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "ta-a2-02-07",
+      "wrong": [
+        "ta-a2-02-03",
+        "ta-a2-02-05",
+        "ta-a2-02-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "ta-a2-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "ta-a2-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "ta-a2-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "ta-a2-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "ta-a2-02-02",
+      "extra": [
+        "ஞாயித்துக்கிழமைக்கு"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "ta-a2-02-08",
+      "extra": [
+        "எனக்கு"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "ta-a2-02-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "ta-a2-02-02",
+      "swaps": [
+        {
+          "cue": "ta-a2-02-09",
+          "answer": "ta-a2-02-10"
+        },
+        {
+          "cue": "ta-a2-02-11",
+          "answer": "ta-a2-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "ta-a2-02-01",
+          "replies": [
+            {
+              "line": "ta-a2-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-02-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-02-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "ta-a2-02-04",
+          "replies": [
+            {
+              "line": "ta-a2-02-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "ta-a2-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "ta-a2-02-06",
+          "replies": [
+            {
+              "line": "ta-a2-02-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "ta-a2-02-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

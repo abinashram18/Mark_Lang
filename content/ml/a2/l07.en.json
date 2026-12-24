@@ -1,0 +1,83 @@
+{
+  "id": "ml-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ml-a2-07-01",
+      "pron": "NING-ngal e-vi-te-YAA-nu va-LARN-na-thu?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-02",
+      "pron": "che-RUP-path-thil NYAAN O-ru GRAA-math-thi-laa-yi-run-nu",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-03",
+      "pron": "NYAAN SKOO-li-leyk-ku na-TAN-nu po-ku-MAA-yi-run-nu",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-04",
+      "pron": "en-THAA-nu ka-LICH-chi-run-na-thu?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-05",
+      "pron": "NYANG-ngal EN-num VAI-kun-ney-ram pu-RATH-thu ka-lik-ku-MAA-yi-run-nu",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-06",
+      "pron": "IP-po-zhum A-vi-te po-KAA-run-to?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-07",
+      "pron": "A-the, VAR-shath-thil o-RIK-kal",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-08",
+      "pron": "AA di-va-SANG-ngal ORM-ma va-RUN-nu",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-09",
+      "pron": "O-ru CHE-ri-ya PAT-ta-nam",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-10",
+      "pron": "che-RUP-path-thil NYAAN O-ru CHE-ri-ya pat-ta-nath-thi-LAA-yi-run-nu",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-11",
+      "pron": "O-ru VA-li-ya NA-ga-ram",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ml-a2-07-12",
+      "pron": "che-RUP-path-thil NYAAN O-ru VA-li-ya na-ga-rath-thi-LAA-yi-run-nu",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "en-a2-02",
+  "lang": "en",
+  "level": "A2",
+  "unit": 5,
+  "lines": [
+    {
+      "id": "en-a2-02-01",
+      "native": "How can I help you?",
+      "roman": "How can I help you?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-02",
+      "native": "I want a ticket for tomorrow",
+      "roman": "I want a ticket for tomorrow",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-03",
+      "native": "I want to go by train",
+      "roman": "I want to go by train",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-04",
+      "native": "Morning or night?",
+      "roman": "Morning or night?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-05",
+      "native": "The morning train, please",
+      "roman": "The morning train, please",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-06",
+      "native": "Which seat would you like?",
+      "roman": "Which seat would you like?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-07",
+      "native": "A window seat, please",
+      "roman": "A window seat, please",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-08",
+      "native": "What time does the train leave?",
+      "roman": "What time does the train leave?",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-09",
+      "native": "Today",
+      "roman": "Today",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-10",
+      "native": "I want a ticket for today",
+      "roman": "I want a ticket for today",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-11",
+      "native": "Sunday",
+      "roman": "Sunday",
+      "register": "neutral",
+      "status": "ai_draft"
+    },
+    {
+      "id": "en-a2-02-12",
+      "native": "I want a ticket for Sunday",
+      "roman": "I want a ticket for Sunday",
+      "register": "neutral",
+      "status": "ai_draft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "listen",
+      "line": "en-a2-02-01"
+    },
+    {
+      "id": "s2",
+      "type": "listen",
+      "line": "en-a2-02-02"
+    },
+    {
+      "id": "s3",
+      "type": "listen",
+      "line": "en-a2-02-03"
+    },
+    {
+      "id": "s4",
+      "type": "listen",
+      "line": "en-a2-02-04"
+    },
+    {
+      "id": "s5",
+      "type": "listen",
+      "line": "en-a2-02-05"
+    },
+    {
+      "id": "s6",
+      "type": "listen",
+      "line": "en-a2-02-06"
+    },
+    {
+      "id": "s7",
+      "type": "listen",
+      "line": "en-a2-02-07"
+    },
+    {
+      "id": "s8",
+      "type": "listen",
+      "line": "en-a2-02-08"
+    },
+    {
+      "id": "s9",
+      "type": "choice",
+      "line": "en-a2-02-04",
+      "wrong": [
+        "en-a2-02-01",
+        "en-a2-02-06",
+        "en-a2-02-02"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "choice",
+      "line": "en-a2-02-07",
+      "wrong": [
+        "en-a2-02-03",
+        "en-a2-02-05",
+        "en-a2-02-08"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "listen",
+      "line": "en-a2-02-09"
+    },
+    {
+      "id": "s12",
+      "type": "listen",
+      "line": "en-a2-02-10"
+    },
+    {
+      "id": "s13",
+      "type": "listen",
+      "line": "en-a2-02-11"
+    },
+    {
+      "id": "s14",
+      "type": "listen",
+      "line": "en-a2-02-12"
+    },
+    {
+      "id": "s15",
+      "type": "tiles",
+      "line": "en-a2-02-02",
+      "extra": [
+        "Sunday"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "tiles",
+      "line": "en-a2-02-03",
+      "extra": [
+        "a"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "type",
+      "line": "en-a2-02-07",
+      "mistakes": []
+    },
+    {
+      "id": "s18",
+      "type": "drill",
+      "model": "en-a2-02-02",
+      "swaps": [
+        {
+          "cue": "en-a2-02-09",
+          "answer": "en-a2-02-10"
+        },
+        {
+          "cue": "en-a2-02-11",
+          "answer": "en-a2-02-12"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "roleplay",
+      "goal": "rp_goal",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "npc": "en-a2-02-01",
+          "replies": [
+            {
+              "line": "en-a2-02-02",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-02-03",
+              "next": "n2",
+              "ok": true
+            },
+            {
+              "line": "en-a2-02-05",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "npc": "en-a2-02-04",
+          "replies": [
+            {
+              "line": "en-a2-02-05",
+              "next": "n3",
+              "ok": true
+            },
+            {
+              "line": "en-a2-02-07",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        },
+        {
+          "id": "n3",
+          "npc": "en-a2-02-06",
+          "replies": [
+            {
+              "line": "en-a2-02-07",
+              "next": null,
+              "ok": true
+            },
+            {
+              "line": "en-a2-02-02",
+              "next": null,
+              "ok": false,
+              "note": "not_asked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

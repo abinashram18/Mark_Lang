@@ -1,0 +1,83 @@
+{
+  "id": "hi-a2-07",
+  "title": "When I was small",
+  "story": "An old photo turns up, and the stories start pouring out.",
+  "notes": {
+    "rp_goal": "Talk about your childhood.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "hi-a2-07-01",
+      "pron": "aap ka-HAAN BA-de HU-e?",
+      "meaning": "Where did you grow up?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-02",
+      "pron": "BACH-pan mein main EK GAANV mein RAH-taa THAA",
+      "meaning": "When I was small, I lived in a village",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-03",
+      "pron": "main PAI-dal SKOOL JAA-taa THAA",
+      "meaning": "I used to walk to school",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-04",
+      "pron": "aap KYAA KHEL-te THE?",
+      "meaning": "What did you use to play?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-05",
+      "pron": "HAM HAR SHAAM BAA-har KHEL-te THE",
+      "meaning": "We used to play outside every evening",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-06",
+      "pron": "KYAA aap AB BHEE va-HAAN JAA-te hain?",
+      "meaning": "Do you still go there?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-07",
+      "pron": "HAAN, SAAL mein EK BAAR",
+      "meaning": "Yes, once a year",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-08",
+      "pron": "MU-jhe VE DIN YAAD AA-te hain",
+      "meaning": "I miss those days",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-09",
+      "pron": "EK chho-TAA sha-HAR",
+      "meaning": "A small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-10",
+      "pron": "BACH-pan mein main EK CHHO-te sha-HAR mein RAH-taa THAA",
+      "meaning": "When I was small, I lived in a small town",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-11",
+      "pron": "EK ba-DAA sha-HAR",
+      "meaning": "A big city",
+      "status": "ai_draft"
+    },
+    {
+      "id": "hi-a2-07-12",
+      "pron": "BACH-pan mein main EK BA-de sha-HAR mein RAH-taa THAA",
+      "meaning": "When I was small, I lived in a big city",
+      "status": "ai_draft"
+    }
+  ]
+}

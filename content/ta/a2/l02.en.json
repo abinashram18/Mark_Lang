@@ -1,0 +1,83 @@
+{
+  "id": "ta-a2-02",
+  "title": "Booking a ticket",
+  "story": "It is your turn at the ticket counter. The queue behind you is long.",
+  "notes": {
+    "rp_goal": "Buy a train ticket.",
+    "not_asked": "That does not answer the question."
+  },
+  "lines": [
+    {
+      "id": "ta-a2-02-01",
+      "pron": "EN-na VEY-num, SOL-lun-ga",
+      "meaning": "How can I help you?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-02",
+      "pron": "e-NAK-ku NAA-laik-ku O-ru DIK-ked VEY-num",
+      "meaning": "I want a ticket for tomorrow",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-03",
+      "pron": "NAAN dre-YIN-la PO-ga-num",
+      "meaning": "I want to go by train",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-04",
+      "pron": "KAA-lai-la-yaa, RAAT-thi-ri-yaa?",
+      "meaning": "Morning or night?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-05",
+      "pron": "KAA-lai DRE-yin ku-DUN-ga",
+      "meaning": "The morning train, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-06",
+      "pron": "EN-dha SEED VEY-num?",
+      "meaning": "Which seat would you like?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-07",
+      "pron": "JAN-nal SEED ku-DUN-ga",
+      "meaning": "A window seat, please",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-08",
+      "pron": "DRE-yin ET-tha-nai ma-NIK-ku ki-LAM-bum?",
+      "meaning": "What time does the train leave?",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-09",
+      "pron": "in-NAIK-ku",
+      "meaning": "Today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-10",
+      "pron": "e-NAK-ku in-NAIK-ku O-ru DIK-ked VEY-num",
+      "meaning": "I want a ticket for today",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-11",
+      "pron": "NJAA-yit-thuk-ki-zha-mai",
+      "meaning": "Sunday",
+      "status": "ai_draft"
+    },
+    {
+      "id": "ta-a2-02-12",
+      "pron": "e-NAK-ku NJAA-yit-thuk-ki-zha-maik-ku O-ru DIK-ked VEY-num",
+      "meaning": "I want a ticket for Sunday",
+      "status": "ai_draft"
+    }
+  ]
+}
