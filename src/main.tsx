@@ -9,6 +9,7 @@ import { App } from './ui/App.tsx'
 import { progressCard } from './ui/card.ts'
 import { download, share, shrink } from './ui/files.ts'
 import { watchForInstall } from './install.ts'
+import './ui/themes.css'
 import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
 

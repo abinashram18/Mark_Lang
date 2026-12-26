@@ -9,7 +9,7 @@ const PAUSE = 2000
 
 /** Hands-free: hear the meaning, say it yourself, then hear how it goes. */
 export function Travel() {
-  const { deps, base, settings, course, tr, say } = useApp()
+  const { deps, base, settings, course, tr, say, speak } = useApp()
   const progress = useLoad(() => deps.store.getCourse(settings.target), [settings.target])
   const [picked, setPicked] = useState<string | null>(null)
   const [now, setNow] = useState<{ index: number; shown: boolean } | null>(null)
@@ -25,7 +25,7 @@ export function Travel() {
       for (let at = 0; alive(); at = (at + 1) % lines.length) {
         const line = lines[at]
         setNow({ index: at, shown: false })
-        await deps.speaker.say(spoken(line.meaning), base === 'ta' ? 'ta-IN' : 'en-IN', settings.voiceRate)
+        await speak(spoken(line.meaning), base === 'ta' ? 'ta-IN' : 'en-IN', settings.voiceRate)
         if (!alive()) return
         await wait(THINK)
         if (!alive()) return

@@ -16,6 +16,8 @@ export interface Settings {
   bigText: boolean
   /** A mascot's name, or 'daily' for a different one each day. */
   mascot: string
+  /** A theme's id from ui/themes.ts. */
+  theme: string
   /** Filled in by a friend who records, so the file says who spoke. */
   checkerName: string
   checkerRegion: string
@@ -35,6 +37,7 @@ export const DEFAULT_SETTINGS: Settings = {
   goalMinutes: 10,
   bigText: false,
   mascot: 'daily',
+  theme: 'light',
   checkerName: '',
   checkerRegion: '',
   voicePick: {},

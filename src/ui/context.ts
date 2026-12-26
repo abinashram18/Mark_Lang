@@ -4,6 +4,7 @@ import type { BaseLang, Line, LoadedCourse } from '../content/types.ts'
 import { t, type StringKey } from '../i18n/index.ts'
 import type { Settings, VoicePack } from '../store/store.ts'
 import type { Deps } from './deps.ts'
+import type { Talk } from './mascot/talk.ts'
 
 export interface AppState {
   deps: Deps
@@ -17,6 +18,10 @@ export interface AppState {
   /** The friend whose voice was chosen for this language. */
   friend: VoicePack | null
   say(line: Line): Promise<void>
+  /** Like say, for a line in another language or at another speed. */
+  speak(line: Line, tag: string, rate: number): Promise<void>
+  /** What is being said right now, for the buddy to act out. */
+  talk: Talk
 }
 
 export const AppContext = createContext<AppState | null>(null)

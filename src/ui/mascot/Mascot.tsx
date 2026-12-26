@@ -1,6 +1,9 @@
 import { localDate } from '../../core/progress.ts'
 import { useApp } from '../context.ts'
+import { useAct, type Act } from './acts.ts'
 import { BODIES } from './bodies.tsx'
+import { POWERS } from './powers.tsx'
+import { reducedMotion, useMouth, type Shape } from './talk.ts'
 
 export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
 
@@ -42,7 +45,7 @@ function Eyes({ mood }: { mood: Mood }) {
   }
   const lift = mood === 'think' ? -4 : 0
   return (
-    <g>
+    <g class="eyes">
       {[47, 73].map((x) => (
         <g key={x}>
           <circle cx={x} cy="46" r="9" fill="#fff" />
@@ -117,23 +120,36 @@ function Outfits({ badges }: { badges: string[] }) {
 }
 
 /** One friend, drawn with a mood and the outfits of the earned badges. */
-export function MascotArt({ id, mood, badges, label }: { id: MascotId; mood: Mood; badges: string[]; label: string }) {
-  const { body, mouth } = BODIES[id]
+export function MascotArt(props: { id: MascotId; mood: Mood; badges: string[]; label: string; shape?: Shape | null; act?: Act | null }) {
+  const { id, mood, badges, label, shape, act } = props
+  const { body, mouth, talk } = BODIES[id]
   return (
-    <svg class={`mascot mascot-${mood}`} data-mascot={id} viewBox="0 0 120 130" role="img" aria-label={label}>
+    <svg class={`mascot mascot-${mood}${shape ? ' talking' : ''}${act ? ` act-${act}` : ''}`} data-mascot={id} data-act={act ?? undefined} viewBox="0 0 120 130" role="img" aria-label={label}>
       {body}
       <Eyes mood={mood} />
-      {mouth(mood === 'cheer')}
+      {shape ? <g data-shape={shape}>{talk(shape)}</g> : mouth(mood === 'cheer')}
       <Outfits badges={badges} />
-      {mood === 'think' && <text x="98" y="30" font-size="26" fill={INK}>?</text>}
-      {mood === 'sleep' && <text x="94" y="28" font-size="18" fill={INK}>Zz</text>}
+      {act === 'power' && <g data-power={id}>{POWERS[id]}</g>}
+      {shape && (
+        <g class="waves" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="M104 52 q6 8 0 16" />
+          <path d="M111 46 q11 14 0 28" />
+        </g>
+      )}
+      {mood === 'think' && <text x="98" y="30" font-size="26" fill="currentColor">?</text>}
+      {mood === 'sleep' && <text x="94" y="28" font-size="18" fill="currentColor">Zz</text>}
     </svg>
   )
 }
 
 /** Today's friend, or the one the learner chose. */
 export function Mascot({ mood, badges }: { mood: Mood; badges: string[] }) {
-  const { deps, settings, tr } = useApp()
+  const { deps, settings, tr, talk } = useApp()
   const id = chosenMascot(settings.mascot, localDate(deps.now()))
-  return <MascotArt id={id} mood={mood} badges={badges} label={tr(`mascot_${id}`)} />
+  const { shape } = useMouth(talk, settings.motion)
+  // A sleeping buddy wakes up to speak.
+  const face = shape && mood === 'sleep' ? 'happy' : mood
+  const free = settings.motion && !shape && mood === 'happy' && !reducedMotion()
+  const act = useAct(free)
+  return <MascotArt id={id} mood={face} badges={badges} label={tr(`mascot_${id}`)} shape={shape} act={act} />
 }

@@ -32,7 +32,7 @@ export function Listening() {
 }
 
 function Player({ dialogue, onBack }: { dialogue: Dialogue; onBack(): void }) {
-  const { deps, settings, course, base, tr } = useApp()
+  const { deps, settings, course, base, tr, speak } = useApp()
   const [questions] = useState(() => {
     const all = [...new Set(course!.lessons.flatMap((l) => l.lineIds.map((id) => l.line(id).meaning)))]
     return dialogue.ask.map((turn) => {
@@ -51,7 +51,7 @@ function Player({ dialogue, onBack }: { dialogue: Dialogue; onBack(): void }) {
     for (const line of dialogue.turns) {
       // A second press or leaving the screen ends the first playing.
       if (playing.current !== run) return
-      await deps.speaker.say(line, course!.course.ttsTag, rate)
+      await speak(line, course!.course.ttsTag, rate)
     }
   }
 

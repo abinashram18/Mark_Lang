@@ -1,5 +1,6 @@
 import type { ComponentChildren } from 'preact'
 import type { MascotId } from './Mascot.tsx'
+import type { Shape } from './talk.ts'
 
 /**
  * What makes each friend itself. Every head is centred at (60, 50) with the eyes at (47, 46) and
@@ -9,6 +10,8 @@ interface Body {
   body: ComponentChildren
   /** `open` for a big happy mouth. */
   mouth(open: boolean): ComponentChildren
+  /** The mouth while speaking. */
+  talk(shape: Shape): ComponentChildren
 }
 
 const smile = (y: number, color: string) => (open: boolean) =>
@@ -17,6 +20,20 @@ const smile = (y: number, color: string) => (open: boolean) =>
   ) : (
     <path d={`M50 ${y} q10 9 20 0`} fill="none" stroke={color} stroke-width="3" stroke-linecap="round" />
   )
+
+/** An open mouth with a tongue, or closed lips, centred a little below the resting smile. */
+const voice = (y: number, color: string) => (shape: Shape) => {
+  if (shape === 'closed') {
+    return <path d={`M51 ${y + 3} q9 4 18 0`} fill="none" stroke={color} stroke-width="3" stroke-linecap="round" />
+  }
+  const [rx, ry] = { half: [9, 4], wide: [10, 8], round: [6, 7] }[shape]
+  return (
+    <>
+      <ellipse cx="60" cy={y + 5} rx={rx} ry={ry} fill={color} />
+      <ellipse cx="60" cy={y + 5 + ry * 0.5} rx={rx * 0.6} ry={ry * 0.4} fill="#f27a8a" />
+    </>
+  )
+}
 
 export const BODIES: Record<MascotId, Body> = {
   // A friendly ghost with rosy cheeks.
@@ -30,6 +47,7 @@ export const BODIES: Record<MascotId, Body> = {
       </>
     ),
     mouth: smile(65, '#4b3f9e'),
+    talk: voice(65, '#4b3f9e'),
   },
   // A lamp genie with a turban, rising out of an old brass lamp.
   genie: {
@@ -46,6 +64,7 @@ export const BODIES: Record<MascotId, Body> = {
       </>
     ),
     mouth: smile(64, '#1d4e63'),
+    talk: voice(64, '#1d4e63'),
   },
   // A masked fruit bat.
   bat: {
@@ -69,6 +88,12 @@ export const BODIES: Record<MascotId, Body> = {
         <path d="M54 73 l2 5 l2 -5 z M62 73 l2 5 l2 -5 z" fill="#fff" />
       </>
     ),
+    talk: (shape) => (
+      <>
+        {voice(70, '#3a1f12')(shape)}
+        <path d="M54 71 l2 5 l2 -5 z M62 71 l2 5 l2 -5 z" fill="#fff" />
+      </>
+    ),
   },
   // A young flying hero with goggles pushed up and a lightning badge.
   flyer: {
@@ -88,6 +113,7 @@ export const BODIES: Record<MascotId, Body> = {
       </>
     ),
     mouth: smile(64, '#6b2b1c'),
+    talk: voice(64, '#6b2b1c'),
   },
   // An explorer ant with long feelers.
   ant: {
@@ -105,6 +131,7 @@ export const BODIES: Record<MascotId, Body> = {
       </>
     ),
     mouth: smile(62, '#3a130b'),
+    talk: voice(62, '#3a130b'),
   },
   // A dented little space robot.
   robot: {
@@ -130,6 +157,18 @@ export const BODIES: Record<MascotId, Body> = {
         <path d={`M53 66 v${open ? 13 : 7} M60 66 v${open ? 13 : 7} M67 66 v${open ? 13 : 7}`} stroke="#c9d4e2" stroke-width="2" />
       </g>
     ),
+    // A speaker grille: the bars jump with the voice.
+    talk: (shape) => {
+      const tall = { closed: [3, 3, 3], half: [6, 10, 6], wide: [12, 16, 12], round: [10, 7, 10] }[shape]
+      return (
+        <g fill="#2bd4a8">
+          <rect x="44" y="63" width="32" height="18" rx="4" fill="#263347" />
+          {tall.map((h, i) => (
+            <rect key={i} x={50 + i * 8} y={72 - h / 2} width="4" height={h} rx="2" />
+          ))}
+        </g>
+      )
+    },
   },
   // A small dragon who has not quite learned to fly.
   dragon: {
@@ -150,6 +189,7 @@ export const BODIES: Record<MascotId, Body> = {
       </>
     ),
     mouth: smile(70, '#7a2c10'),
+    talk: voice(70, '#7a2c10'),
   },
   // The first friend: an original green parrot.
   parrot: {
@@ -171,5 +211,15 @@ export const BODIES: Record<MascotId, Body> = {
         <path d={open ? 'M54 74 q6 12 12 0 q-6 4 -12 0z' : 'M55 69 q5 4 10 0'} fill="#c63b22" stroke="#c63b22" stroke-width="2" />
       </>
     ),
+    // The upper beak stays; the lower one drops.
+    talk: (shape) => {
+      const drop = { closed: 0, half: 6, wide: 12, round: 9 }[shape]
+      return (
+        <>
+          <path d={`M52 70 q8 ${8 + drop} 16 0 q-8 ${drop / 2} -16 0 z`} fill="#c63b22" />
+          <path d="M50 58 q10 -8 20 0 q-2 14 -10 18 q-8 -4 -10 -18 z" fill="#f25c3b" />
+        </>
+      )
+    },
   },
 }

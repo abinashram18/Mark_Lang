@@ -27,6 +27,7 @@ const data = z.object({
     goalMinutes: z.literal([5, 10, 15]).default(10),
     bigText: z.boolean().default(false),
     mascot: z.string().default('daily'),
+    theme: z.string().default('light'),
     checkerName: z.string().default(''),
     checkerRegion: z.string().default(''),
     voicePick: z.record(z.string(), z.string()).default({}),

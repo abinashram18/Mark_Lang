@@ -1,0 +1,170 @@
+/* Colours only. theme.css uses these names; each look gives them its own values. */
+:root {
+  color-scheme: light;
+  --bg: #fff8e8;
+  --ink: #1c1c28;
+  --card: #ffffff;
+  --accent: #11875d;
+  --accent-dark: #0b6444;
+  --accent-text: #0b6e4c;
+  --on-accent: #ffffff;
+  --line: #eadfba;
+  --field: #d9cfae;
+  --chosen-bg: #d8f3e7;
+  --warn-bg: #fff3c4;
+  --good-bg: #e3f6ee;
+  --bad-bg: #ffe9e5;
+  --badge-bg: #ffe2a8;
+  --yellow: #f2a900;
+  --red: #d63d2e;
+  --glow: #f2a900;
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #14141c;
+  --ink: #f2f1ea;
+  --card: #1f1f2b;
+  --accent: #3fd39a;
+  --accent-dark: #228a63;
+  --accent-text: #5fe0ad;
+  --on-accent: #08120e;
+  --line: #34343f;
+  --field: #4a4a58;
+  --chosen-bg: #1d4636;
+  --warn-bg: #3d3212;
+  --good-bg: #123828;
+  --bad-bg: #45201f;
+  --badge-bg: #4a3a10;
+  --yellow: #f2a900;
+  --red: #ff7a6b;
+  --glow: #3fd39a;
+}
+html[data-theme='sunlight'] {
+  color-scheme: light;
+  --bg: #ffe9a8;
+  --ink: #2a1700;
+  --card: #fff6d6;
+  --accent: #a63c00;
+  --accent-dark: #6f2700;
+  --accent-text: #8a3200;
+  --on-accent: #ffffff;
+  --line: #d9a441;
+  --field: #b8862c;
+  --chosen-bg: #ffd98a;
+  --warn-bg: #ffd35c;
+  --good-bg: #d8eda0;
+  --bad-bg: #ffc4ae;
+  --badge-bg: #ffcc4d;
+  --yellow: #c77700;
+  --red: #b3261e;
+  --glow: #ffb300;
+}
+html[data-theme='ocean'] {
+  color-scheme: dark;
+  --bg: #041c2c;
+  --ink: #e6fbff;
+  --card: #0a2c42;
+  --accent: #35e0e8;
+  --accent-dark: #148c99;
+  --accent-text: #6cf0f5;
+  --on-accent: #02222b;
+  --line: #1c5b78;
+  --field: #2b7a99;
+  --chosen-bg: #0e4a5e;
+  --warn-bg: #4a3d10;
+  --good-bg: #0c4a3a;
+  --bad-bg: #4d2233;
+  --badge-bg: #12506a;
+  --yellow: #ffd66b;
+  --red: #ff8a9a;
+  --glow: #35e0e8;
+}
+html[data-theme='lightning'] {
+  color-scheme: dark;
+  --bg: #120f2e;
+  --ink: #f4f2ff;
+  --card: #1e1a47;
+  --accent: #ffe14d;
+  --accent-dark: #b89a00;
+  --accent-text: #ffe96b;
+  --on-accent: #1a1300;
+  --line: #3d3580;
+  --field: #5a50a8;
+  --chosen-bg: #3b2f7a;
+  --warn-bg: #4d3c00;
+  --good-bg: #12463a;
+  --bad-bg: #52204a;
+  --badge-bg: #3b2f7a;
+  --yellow: #ffe14d;
+  --red: #ff7ab0;
+  --glow: #8f7bff;
+}
+html[data-theme='armour'] {
+  color-scheme: dark;
+  --bg: #3a0a0c;
+  --ink: #fff3d6;
+  --card: #54121a;
+  --accent: #ffc933;
+  --accent-dark: #a87a00;
+  --accent-text: #ffd65c;
+  --on-accent: #2a0e00;
+  --line: #8a2b2b;
+  --field: #b0473c;
+  --chosen-bg: #7a2420;
+  --warn-bg: #5e3c00;
+  --good-bg: #1f4a2a;
+  --bad-bg: #7a1626;
+  --badge-bg: #6e2a10;
+  --yellow: #6fe3ff;
+  --red: #ff9c8f;
+  --glow: #ffc933;
+}
+html[data-theme='cricket'] {
+  color-scheme: dark;
+  --bg: #0d0d0f;
+  --ink: #f7f3ea;
+  --card: #1a1a1e;
+  --accent: #d8121f;
+  --accent-dark: #8c0912;
+  --accent-text: #f0c14b;
+  --on-accent: #ffffff;
+  --line: #3a2a2c;
+  --field: #5a3a3e;
+  --chosen-bg: #4a1216;
+  --warn-bg: #3d3212;
+  --good-bg: #143524;
+  --bad-bg: #501318;
+  --badge-bg: #4a3a10;
+  --yellow: #f0c14b;
+  --red: #ff6b6b;
+  --glow: #e0a92e;
+}
+
+/* Water, lightning and glow. All of it stops when movement is turned off. */
+html[data-theme='ocean'] .card, html[data-theme='ocean'] button.big { box-shadow: 0 0 16px #35e0e855; }
+html[data-theme='lightning'] .card, html[data-theme='lightning'] button.big { box-shadow: 0 0 16px #8f7bff66; }
+html[data-theme='armour'] .card { box-shadow: inset 0 0 0 1px #ffc93366, 0 0 12px #6fe3ff33; }
+html[data-theme='armour'] .mascot, html[data-theme='ocean'] .mascot, html[data-theme='lightning'] .mascot,
+html[data-theme='dark'] .mascot, html[data-theme='cricket'] .mascot { filter: drop-shadow(0 0 8px var(--glow)); }
+html[data-theme='ocean'] body::before, html[data-theme='lightning'] body::before {
+  content: '';
+  position: fixed;
+  inset: -30%;
+  z-index: -1;
+  pointer-events: none;
+}
+html[data-theme='ocean'] body::before {
+  background:
+    radial-gradient(circle at 30% 30%, #0f6b8c88, transparent 35%),
+    radial-gradient(circle at 70% 65%, #128c8c77, transparent 30%),
+    radial-gradient(circle at 45% 85%, #1c4fa066, transparent 35%);
+  animation: water 14s ease-in-out infinite alternate;
+}
+html[data-theme='lightning'] body::before {
+  background: radial-gradient(ellipse at 60% 20%, #8f7bff, transparent 55%);
+  opacity: 0.18;
+  animation: storm 9s linear infinite;
+}
+@keyframes water { to { transform: translate(8%, -6%) rotate(12deg); } }
+/* One soft flicker every nine seconds, never a bright flash. */
+@keyframes storm { 0%, 90%, 94%, 100% { opacity: 0.18; } 92% { opacity: 0.38; } }

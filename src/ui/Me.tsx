@@ -10,6 +10,7 @@ import { readText } from './files.ts'
 import { Mascot, MASCOTS } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
+import { THEMES } from './themes.ts'
 import { Voices } from './Voices.tsx'
 
 const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
@@ -59,6 +60,32 @@ export function Me({ go }: { go(view: View): void }) {
 
   return (
     <>
+      <h2>{tr('look')}</h2>
+      <div class="card">
+        <div class="themes" role="group" aria-label={tr('look')}>
+          {THEMES.map(({ id, swatch }) => (
+            <button key={id} aria-pressed={settings.theme === id} onClick={() => void update({ theme: id })}>
+              <span class="swatch" aria-hidden="true" style={{ background: `linear-gradient(135deg, ${swatch[0]} 50%, ${swatch[1]} 50%)` }} />
+              {tr(`theme_${id}`)}
+            </button>
+          ))}
+        </div>
+        <div class="hero">
+          <Mascot mood="happy" badges={[]} />
+          <label>
+            {tr('buddy')}
+            <select value={settings.mascot} onChange={(e) => void update({ mascot: e.currentTarget.value })}>
+              <option value="daily">{tr('buddy_daily')}</option>
+              {MASCOTS.map((id) => (
+                <option key={id} value={id}>
+                  {tr(`mascot_${id}`)}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </div>
+
       <h2>{tr('settings')}</h2>
       <div class="card">
         <LanguagePickers />
@@ -128,21 +155,6 @@ export function Me({ go }: { go(view: View): void }) {
         </label>
         {message && <p role="status">{tr(message)}</p>}
         <p class="small">{tr('backup_note')}</p>
-      </div>
-
-      <div class="hero">
-        <Mascot mood="happy" badges={[]} />
-        <label>
-          {tr('buddy')}
-          <select value={settings.mascot} onChange={(e) => void update({ mascot: e.currentTarget.value })}>
-            <option value="daily">{tr('buddy_daily')}</option>
-            {MASCOTS.map((id) => (
-              <option key={id} value={id}>
-                {tr(`mascot_${id}`)}
-              </option>
-            ))}
-          </select>
-        </label>
       </div>
 
       <Voices />

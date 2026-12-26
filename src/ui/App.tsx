@@ -15,6 +15,8 @@ import { Listening } from './Listening.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { Loop } from './Loop.tsx'
 import { Me } from './Me.tsx'
+import { Companion } from './mascot/Companion.tsx'
+import { createTalk } from './mascot/talk.ts'
 import { MyLife } from './MyLife.tsx'
 import { PassPhone } from './PassPhone.tsx'
 import { Photos } from './Photos.tsx'
@@ -29,6 +31,7 @@ import { Today } from './Today.tsx'
 import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
+import { applyTheme } from './themes.ts'
 
 export type View =
   | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' }
@@ -49,6 +52,9 @@ export function App({ deps }: { deps: Deps }) {
   useEffect(() => {
     void deps.store.getSettings().then(setSettings)
   }, [deps])
+
+  const talk = useMemo(createTalk, [])
+  const speaker = useMemo(() => talk.wrap(deps.speaker), [deps, talk])
 
   const [arrived, setArrived] = useState<{ lang: string; ok: boolean } | null>(null)
   const [attempt, setAttempt] = useState(0)
@@ -100,6 +106,10 @@ export function App({ deps }: { deps: Deps }) {
     document.documentElement.dataset.text = settings.bigText ? 'big' : 'normal'
   }, [settings?.base, settings?.motion, settings?.bigText])
 
+  useEffect(() => {
+    if (settings) applyTheme(settings.theme)
+  }, [settings?.theme])
+
   if (!settings || (deps.prepare && arrived?.lang !== settings.target)) {
     return (
       <main>
@@ -111,6 +121,8 @@ export function App({ deps }: { deps: Deps }) {
 
   const state: AppState = {
     deps,
+    speak: (line, tag, rate) => speaker.say(line, tag, rate),
+    talk,
     settings,
     course,
     voice,
@@ -138,7 +150,7 @@ export function App({ deps }: { deps: Deps }) {
       // A friend's own recording of this line comes before any other voice.
       const clip = state.friend?.clips[line.id]
       const heard = clip ? { ...line, audio: `data:${clip.type};base64,${clip.data}` } : line
-      return deps.speaker.say(heard, course.course.ttsTag, settings.voiceRate)
+      return speaker.say(heard, course.course.ttsTag, settings.voiceRate)
     },
   }
 
@@ -167,7 +179,7 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
   const { tr } = useApp()
   return (
     <>
-      <main>
+      <main class={view.name !== 'home' ? 'with-buddy' : undefined}>
         {view.name !== 'home' && (
           <button class="back" onClick={() => go({ name: 'home' })}>
             <span aria-hidden="true">← </span>
@@ -224,6 +236,7 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Journal />
         ) : null}
       </main>
+      {view.name !== 'home' && <Companion screen={view.name} />}
       <nav class="tabs">
         {TABS.map(([name, label, icon]) => (
           <button key={name} aria-current={view.name === name ? 'page' : undefined} onClick={() => go({ name })}>

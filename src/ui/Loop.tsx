@@ -29,7 +29,7 @@ export function weakLines(course: LoadedCourse, completed: string[], mistakes: M
 
 /** For the bus or before sleep: the weakest lines, over and over, until the time is up. */
 export function Loop() {
-  const { deps, base, settings, course, tr, say } = useApp()
+  const { deps, base, settings, course, tr, say, speak } = useApp()
   const data = useLoad(
     async () => ({
       progress: await deps.store.getCourse(settings.target),
@@ -53,7 +53,7 @@ export function Loop() {
       for (let at = 0; alive() && Date.now() < end; at = (at + 1) % lines.length) {
         const next = lines[at]
         setLine(next)
-        await deps.speaker.say(spoken(next.meaning), base === 'ta' ? 'ta-IN' : 'en-IN', settings.voiceRate)
+        await speak(spoken(next.meaning), base === 'ta' ? 'ta-IN' : 'en-IN', settings.voiceRate)
         await wait(1000)
         for (let time = 0; time < 2 && alive(); time++) {
           await say(next)
