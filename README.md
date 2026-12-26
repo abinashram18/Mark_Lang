@@ -24,6 +24,11 @@ job interview, with a minute of free speaking after every five lessons.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
+- **A lively buddy:** it sits on every screen, keeps moving, shows its own power
+  and moves its mouth with the words while a line plays. The mouth follows the
+  spelling, so its timing is close but not exact. "Movement" on the Me tab stops it.
+- **Themes:** daylight, dark, sunlight, glowing water, lightning, red and gold
+  armour, and red and black cricket. Pick one on the Me tab.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply
   changes how the story ends.
 - **Swap a word:** one sentence shape, thirty words. Say it, then check.
