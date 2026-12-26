@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "ta-bd-tap",
+   "pron": "UN-ga BA-dhi-lai tho-DUN-ga",
+   "meaning": "Please tap your answer",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-price",
+   "pron": "I-dhu EV-va-la-vu?",
+   "meaning": "How much is this?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-atm",
+   "pron": "ay-tee-em EN-ge i-RUK-ku?",
+   "meaning": "Where is the ATM?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-water",
+   "pron": "KON-jam THAN-ni ki-DAIK-ku-maa?",
+   "meaning": "Can I get some water?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-address",
+   "pron": "EN-nai IN-dha address-uk-ku koot-TIT-tu PON-ga",
+   "meaning": "Please take me to this address",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-slow",
+   "pron": "KON-jam ME-dhu-vaa PAY-sun-ga",
+   "meaning": "Please speak slowly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-yes",
+   "pron": "AA-maa",
+   "meaning": "Yes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-no",
+   "pron": "IL-la",
+   "meaning": "No",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-dunno",
+   "pron": "e-NAK-ku the-ri-YAA-dhu",
+   "meaning": "I do not know",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-wait",
+   "pron": "O-ru ni-MI-sham i-RUN-ga",
+   "meaning": "Please wait a minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-here",
+   "pron": "in-DHAAN-ga",
+   "meaning": "Here it is",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-come",
+   "pron": "en-KOO-da VAAN-ga",
+   "meaning": "Come with me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-ask",
+   "pron": "VAY-ra YAAR-kit-ta-yaa-va-dhu KAY-lun-ga",
+   "meaning": "Please ask someone else",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-straight",
+   "pron": "NAY-raa PON-ga",
+   "meaning": "Go straight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-left",
+   "pron": "I-da-dhu PAK-kam thi-RUM-bun-ga",
+   "meaning": "Turn left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-right",
+   "pron": "VA-la-dhu PAK-kam thi-RUM-bun-ga",
+   "meaning": "Turn right",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-near",
+   "pron": "ROM-ba pak-KAT-thu-la dhaan",
+   "meaning": "It is very near",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-far",
+   "pron": "ROM-ba DHOO-ram",
+   "meaning": "It is far",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-there",
+   "pron": "AN-ga dhaan",
+   "meaning": "It is over there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p1",
+   "pron": "ON-naam NUM-ber PLAT-form",
+   "meaning": "Platform number one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p2",
+   "pron": "REN-daam NUM-ber PLAT-form",
+   "meaning": "Platform number two",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p3",
+   "pron": "MOO-naam NUM-ber PLAT-form",
+   "meaning": "Platform number three",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p4",
+   "pron": "NAA-laam NUM-ber PLAT-form",
+   "meaning": "Platform number four",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m1",
+   "pron": "i-RU-ba-dhu ROO-baai",
+   "meaning": "Twenty rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m2",
+   "pron": "AIM-ba-dhu ROO-baai",
+   "meaning": "Fifty rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m3",
+   "pron": "NOO-ru ROO-baai",
+   "meaning": "One hundred rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m4",
+   "pron": "ai-NOO-ru ROO-baai",
+   "meaning": "Five hundred rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-ok",
+   "pron": "SA-ri",
+   "meaning": "Okay",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-sorry",
+   "pron": "man-NIK-ka-num, naan BUSY-yaa i-RUK-ken",
+   "meaning": "Sorry, I am busy",
+   "status": "ai_draft"
+  }
+ ]
+}

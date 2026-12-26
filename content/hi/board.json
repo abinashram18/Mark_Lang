@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "hi-bd-tap",
+   "native": "अपना जवाब चुनिए",
+   "roman": "apna jawaab chuniye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-price",
+   "native": "यह कितने का है?",
+   "roman": "yeh kitne ka hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-atm",
+   "native": "एटीएम कहाँ है?",
+   "roman": "ATM kahaan hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-water",
+   "native": "थोड़ा पानी मिलेगा?",
+   "roman": "thoda paani milega?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-address",
+   "native": "मुझे इस पते पर ले चलिए",
+   "roman": "mujhe is pate par le chaliye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-slow",
+   "native": "ज़रा धीरे बोलिए",
+   "roman": "zara dheere boliye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-yes",
+   "native": "हाँ",
+   "roman": "haan",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-no",
+   "native": "नहीं",
+   "roman": "nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-dunno",
+   "native": "मुझे नहीं पता",
+   "roman": "mujhe nahin pata",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-wait",
+   "native": "एक मिनट रुकिए",
+   "roman": "ek minute rukiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-here",
+   "native": "यह लीजिए",
+   "roman": "yeh leejiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-come",
+   "native": "मेरे साथ आइए",
+   "roman": "mere saath aaiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ask",
+   "native": "किसी और से पूछिए",
+   "roman": "kisi aur se poochhiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-straight",
+   "native": "सीधे जाइए",
+   "roman": "seedhe jaaiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-left",
+   "native": "बाएँ मुड़िए",
+   "roman": "baayen mudiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-right",
+   "native": "दाएँ मुड़िए",
+   "roman": "daayen mudiye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-near",
+   "native": "बहुत पास है",
+   "roman": "bahut paas hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-far",
+   "native": "बहुत दूर है",
+   "roman": "bahut door hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-there",
+   "native": "वहाँ है",
+   "roman": "vahaan hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p1",
+   "native": "प्लेटफ़ॉर्म नंबर एक",
+   "roman": "platform number ek",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p2",
+   "native": "प्लेटफ़ॉर्म नंबर दो",
+   "roman": "platform number do",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p3",
+   "native": "प्लेटफ़ॉर्म नंबर तीन",
+   "roman": "platform number teen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p4",
+   "native": "प्लेटफ़ॉर्म नंबर चार",
+   "roman": "platform number chaar",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m1",
+   "native": "बीस रुपये",
+   "roman": "bees rupaye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m2",
+   "native": "पचास रुपये",
+   "roman": "pachaas rupaye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m3",
+   "native": "सौ रुपये",
+   "roman": "sau rupaye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m4",
+   "native": "पाँच सौ रुपये",
+   "roman": "paanch sau rupaye",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ok",
+   "native": "ठीक है",
+   "roman": "theek hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-sorry",
+   "native": "माफ़ कीजिए, मैं व्यस्त हूँ",
+   "roman": "maaf keejiye, main vyast hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

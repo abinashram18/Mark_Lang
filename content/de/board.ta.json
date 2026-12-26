@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "de-bd-tap",
+   "pron": "பி³ட்டெ டிப்பென் ஜீ ஈரெ ஆன்ட்வொர்ட் ஆன்",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-price",
+   "pron": "வீ ஃபீல் கோஸ்டெட் தா³ஸ்?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-atm",
+   "pron": "வோ இஸ்ட் டே³ர் கெ³ல்ட்ஔடோமாட்?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-water",
+   "pron": "கன் இஷ் எட்வஸ் வஸ்ஸர் பெ³கொம்மென்?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-address",
+   "pron": "பி³ட்டெ ப்³ரிங்கென் ஜீ மிஷ் ட்ஸூ டீ³ஸர் அட்³ரெஸ்ஸெ",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-slow",
+   "pron": "பி³ட்டெ ஷ்ப்ரெஷென் ஜீ லாங்ஜாம்",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-yes",
+   "pron": "யா",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-no",
+   "pron": "நைன்",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-dunno",
+   "pron": "இஷ் வைஸ் எஸ் நிஷ்ட்",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-wait",
+   "pron": "ஐனென் மொமென்ட், பி³ட்டெ",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-here",
+   "pron": "பி³ட்டெ ஷோன்",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-come",
+   "pron": "கொம்மென் ஜீ மிட் மீர்",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ask",
+   "pron": "பி³ட்டெ ஃப்ராகென் ஜீ யேமான்ட் ஆன்டெ³ரென்",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-straight",
+   "pron": "கே³ஹென் ஜீ கெ³ராடெ³ஔஸ்",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-left",
+   "pron": "பீ³கென் ஜீ லிங்க்ஸ் அப்",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-right",
+   "pron": "பீ³கென் ஜீ ரெஷ்ட்ஸ் அப்",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-near",
+   "pron": "எஸ் இஸ்ட் கா³ன்ட்ஸ் நா",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-far",
+   "pron": "எஸ் இஸ்ட் வைட்",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-there",
+   "pron": "எஸ் இஸ்ட் தா³ ட்³ரூபென்",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p1",
+   "pron": "க்³லைஸ் ஐன்ஸ்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p2",
+   "pron": "க்³லைஸ் ட்ஸ்வை",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p3",
+   "pron": "க்³லைஸ் ட்³ரை",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p4",
+   "pron": "க்³லைஸ் ஃபீர்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m1",
+   "pron": "ட்ஸ்வை ஒய்ரோ",
+   "meaning": "ரெண்டு யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m2",
+   "pron": "ஃப்யூன்ஃப் ஒய்ரோ",
+   "meaning": "அஞ்சு யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m3",
+   "pron": "ட்ஸேன் ஒய்ரோ",
+   "meaning": "பத்து யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m4",
+   "pron": "ட்ஸ்வான்ட்ஸிஷ் ஒய்ரோ",
+   "meaning": "இருபது யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ok",
+   "pron": "ஓகே",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-sorry",
+   "pron": "என்ட்ஷுல்டி³கு³ங், இஷ் ஹாபெ³ கைனெ ட்ஸைட்",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

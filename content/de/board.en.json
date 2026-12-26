@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "de-bd-tap",
+   "pron": "BIT-teh TIP-pen zee EE-reh ANT-vort an",
+   "meaning": "Please tap your answer",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-price",
+   "pron": "vee feel KOS-tet das?",
+   "meaning": "How much is this?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-atm",
+   "pron": "vo ist dehr GELT-ow-toh-maat?",
+   "meaning": "Where is the ATM?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-water",
+   "pron": "kan ikh ET-vas VAS-ser be-KOM-men?",
+   "meaning": "Can I get some water?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-address",
+   "pron": "BIT-teh BRING-en zee mikh tsoo DEE-zer a-DRES-seh",
+   "meaning": "Please take me to this address",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-slow",
+   "pron": "BIT-teh SHPREKH-en zee LANG-zaam",
+   "meaning": "Please speak slowly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-yes",
+   "pron": "yaa",
+   "meaning": "Yes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-no",
+   "pron": "nine",
+   "meaning": "No",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-dunno",
+   "pron": "ikh vice es nikht",
+   "meaning": "I do not know",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-wait",
+   "pron": "EYE-nen mo-MENT, BIT-teh",
+   "meaning": "Please wait a minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-here",
+   "pron": "BIT-teh shurn",
+   "meaning": "Here it is",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-come",
+   "pron": "KOM-men zee mit meer",
+   "meaning": "Come with me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ask",
+   "pron": "BIT-teh FRAA-gen zee YAY-mant AN-de-ren",
+   "meaning": "Please ask someone else",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-straight",
+   "pron": "GAY-en zee ge-RAA-de-ows",
+   "meaning": "Go straight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-left",
+   "pron": "BEE-gen zee links ap",
+   "meaning": "Turn left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-right",
+   "pron": "BEE-gen zee rekhts ap",
+   "meaning": "Turn right",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-near",
+   "pron": "es ist gants naa",
+   "meaning": "It is very near",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-far",
+   "pron": "es ist vite",
+   "meaning": "It is far",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-there",
+   "pron": "es ist daa DRUE-ben",
+   "meaning": "It is over there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p1",
+   "pron": "glice ines",
+   "meaning": "Platform number one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p2",
+   "pron": "glice tsvai",
+   "meaning": "Platform number two",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p3",
+   "pron": "glice dry",
+   "meaning": "Platform number three",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p4",
+   "pron": "glice feer",
+   "meaning": "Platform number four",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m1",
+   "pron": "tsvai OY-roh",
+   "meaning": "Two euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m2",
+   "pron": "fuenf OY-roh",
+   "meaning": "Five euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m3",
+   "pron": "tsayn OY-roh",
+   "meaning": "Ten euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m4",
+   "pron": "TSVAN-tsikh OY-roh",
+   "meaning": "Twenty euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ok",
+   "pron": "oh-KAY",
+   "meaning": "Okay",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-sorry",
+   "pron": "ent-SHOOL-di-goong, ikh HAA-beh KY-neh tsite",
+   "meaning": "Sorry, I am busy",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -335,6 +335,27 @@ for (const [lang, base] of COURSES) {
       await button(page, ui('tab_home')).click()
     }
 
+    // Look a sentence up by its meaning.
+    const toilet = read('phrases.json').lines[5]
+    await exactly(page, ui('search_title')).click()
+    await page.getByRole('searchbox').fill(read(`phrases.${base}.json`).lines[5].meaning)
+    await expect(page.locator('.phrases .native', { hasText: toilet.native }).first()).toBeVisible()
+    await button(page, ui('tab_home')).click()
+
+    // Ask the price, and have it answered both ways.
+    const said = (file: string, id: string) => read(file).lines.find((l: any) => l.id === `${lang}-${id}`)
+    await exactly(page, ui('board_title')).click()
+    await button(page, ui('ph_shop')).click()
+    await page.locator('.picks button').first().click()
+    await expect(page.locator('.show-big')).toHaveText(said('board.json', 'bd-price').native)
+    await page.locator('.show-reply').first().click()
+    await expect(page.locator('.show-meaning')).toHaveText(said(`board.${base}.json`, 'bd-m1').meaning)
+    await button(page, ui('board_back')).click()
+    await page.getByRole('spinbutton').fill('35')
+    await exactly(page, '✓').click()
+    await expect(page.locator('.show-meaning')).toContainText('35')
+    await button(page, ui('tab_home')).click()
+
     await button(page, ui('tab_play')).click()
     await button(page, ui('bargain_title')).click()
     await expect(page.getByRole('heading', { name: ui('bargain_title') })).toBeVisible()

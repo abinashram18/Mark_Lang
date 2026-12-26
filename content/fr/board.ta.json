@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "fr-bd-tap",
+   "pron": "டூஷே வோட்ர் ரேபோன்ஸ், ஸில் வூ ப்ளே",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-price",
+   "pron": "ஸே கோம்பியான்?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-atm",
+   "pron": "ஊ எ ல டி³ஸ்ட்ரிப்யூடர்?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-water",
+   "pron": "ஜெ³ பெ அவ்வார் தெ³ லோ?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-address",
+   "pron": "எம்மெனே முவா அ ஸெட் அட்³ரெஸ், ஸில் வூ ப்ளே",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-slow",
+   "pron": "பார்லே லான்ட்மான், ஸில் வூ ப்ளே",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-yes",
+   "pron": "ஊயி",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-no",
+   "pron": "நோன்",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-dunno",
+   "pron": "ஜெ³ ந ஸே பா",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-wait",
+   "pron": "அன் அன்ஸ்டான், ஸில் வூ ப்ளே",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-here",
+   "pron": "வ்வாலா",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-come",
+   "pron": "வெனே அவெக் முவா",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ask",
+   "pron": "தெ³மான்டே³ அ கெல்கன் டோ³த்ர், ஸில் வூ ப்ளே",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-straight",
+   "pron": "அலே டூ த்³ருவா",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-left",
+   "pron": "டூர்னே அ கோ³ஷ்",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-right",
+   "pron": "டூர்னே அ த்³ருவாட்",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-near",
+   "pron": "ஸே டூ ப்ரே",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-far",
+   "pron": "ஸே லுவான்",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-there",
+   "pron": "ஸே லாபா³",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p1",
+   "pron": "கே ந்யூமெரோ அன்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p2",
+   "pron": "கே ந்யூமெரோ தெ³",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p3",
+   "pron": "கே ந்யூமெரோ த்ருவா",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p4",
+   "pron": "கே ந்யூமெரோ காட்ர்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m1",
+   "pron": "தெ³ஸெரோ",
+   "meaning": "ரெண்டு யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m2",
+   "pron": "ஸான்கெரோ",
+   "meaning": "அஞ்சு யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m3",
+   "pron": "டீ³ஸெரோ",
+   "meaning": "பத்து யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m4",
+   "pron": "வான்டெரோ",
+   "meaning": "இருபது யூரோ",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ok",
+   "pron": "டா³கோர்",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-sorry",
+   "pron": "தேஸோலே, ஜெ³ ஸ்வி ஓக்யுபே",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

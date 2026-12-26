@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks'
 import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings, VoicePack } from '../store/store.ts'
+import { Board } from './Board.tsx'
 import { Checker } from './Checker.tsx'
 import { Cousins } from './Cousins.tsx'
 import { Culture } from './Culture.tsx'
@@ -24,6 +25,7 @@ import { Phrases } from './Phrases.tsx'
 import { Play } from './Play.tsx'
 import { ReviewTab } from './Review.tsx'
 import { Sayings } from './Sayings.tsx'
+import { Search } from './Search.tsx'
 import { Shadow } from './Shadow.tsx'
 import { Stories } from './Stories.tsx'
 import { Swap } from './Swap.tsx'
@@ -36,7 +38,7 @@ import { Backdrop } from './scenes/Backdrop.tsx'
 import { Icon } from './icons.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' | 'search' | 'board' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -185,6 +187,9 @@ const LEARNING: ReadonlySet<View['name']> = new Set([
   'listening', 'letters', 'travel', 'cousins', 'life', 'pass',
 ])
 
+/** Screens another person reads: nothing sits on top of the words. */
+const BARE: ReadonlySet<View['name']> = new Set(['board'])
+
 function Screen({ view, go }: { view: View; go(view: View): void }) {
   const { tr } = useApp()
   const learning = LEARNING.has(view.name)
@@ -221,6 +226,10 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <PassPhone />
         ) : view.name === 'culture' ? (
           <Culture />
+        ) : view.name === 'search' ? (
+          <Search />
+        ) : view.name === 'board' ? (
+          <Board />
         ) : view.name === 'phrases' ? (
           <Phrases />
         ) : view.name === 'words' ? (
@@ -240,7 +249,7 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
         ) : null
   return (
     <>
-      <main key={learning ? view.name : 'page'} class={learning ? 'learning' : view.name !== 'home' ? 'with-buddy' : undefined}>
+      <main key={learning ? view.name : 'page'} class={learning ? 'learning' : view.name !== 'home' && !BARE.has(view.name) ? 'with-buddy' : undefined}>
         {view.name !== 'home' && (
           <button class="back" onClick={() => go({ name: 'home' })}>
             <span aria-hidden="true">← </span>
@@ -256,7 +265,7 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           screen
         )}
       </main>
-      {view.name !== 'home' && !learning && <Companion screen={view.name} />}
+      {view.name !== 'home' && !learning && !BARE.has(view.name) && <Companion screen={view.name} />}
       <nav class="tabs">
         {TABS.map(([name, label, icon]) => (
           <button key={name} aria-current={view.name === name ? 'page' : undefined} onClick={() => go({ name })}>

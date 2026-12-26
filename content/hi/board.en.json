@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "hi-bd-tap",
+   "pron": "AP-na ja-VAAB CHU-ni-ye",
+   "meaning": "Please tap your answer",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-price",
+   "pron": "yeh KIT-ne kaa hai?",
+   "meaning": "How much is this?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-atm",
+   "pron": "ay-tee-em ka-HAAN hai?",
+   "meaning": "Where is the ATM?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-water",
+   "pron": "THO-da PAA-nee mi-LE-gaa?",
+   "meaning": "Can I get some water?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-address",
+   "pron": "MU-jhe is PA-te par le CHA-li-ye",
+   "meaning": "Please take me to this address",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-slow",
+   "pron": "za-RAA DHEE-re BO-li-ye",
+   "meaning": "Please speak slowly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-yes",
+   "pron": "haan",
+   "meaning": "Yes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-no",
+   "pron": "na-HEEN",
+   "meaning": "No",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-dunno",
+   "pron": "MU-jhe na-HEEN pa-TAA",
+   "meaning": "I do not know",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-wait",
+   "pron": "ek MI-nat RU-ki-ye",
+   "meaning": "Please wait a minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-here",
+   "pron": "yeh LEE-ji-ye",
+   "meaning": "Here it is",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-come",
+   "pron": "ME-re saath AA-i-ye",
+   "meaning": "Come with me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ask",
+   "pron": "KI-see aur se POOCH-hi-ye",
+   "meaning": "Please ask someone else",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-straight",
+   "pron": "SEE-dhe JAA-i-ye",
+   "meaning": "Go straight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-left",
+   "pron": "BAA-yen MU-di-ye",
+   "meaning": "Turn left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-right",
+   "pron": "DAA-yen MU-di-ye",
+   "meaning": "Turn right",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-near",
+   "pron": "ba-HUT paas hai",
+   "meaning": "It is very near",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-far",
+   "pron": "ba-HUT door hai",
+   "meaning": "It is far",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-there",
+   "pron": "va-HAAN hai",
+   "meaning": "It is over there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p1",
+   "pron": "PLAT-form NUM-ber ek",
+   "meaning": "Platform number one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p2",
+   "pron": "PLAT-form NUM-ber do",
+   "meaning": "Platform number two",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p3",
+   "pron": "PLAT-form NUM-ber teen",
+   "meaning": "Platform number three",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p4",
+   "pron": "PLAT-form NUM-ber chaar",
+   "meaning": "Platform number four",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m1",
+   "pron": "bees RU-pa-ye",
+   "meaning": "Twenty rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m2",
+   "pron": "pa-CHAAS RU-pa-ye",
+   "meaning": "Fifty rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m3",
+   "pron": "sau RU-pa-ye",
+   "meaning": "One hundred rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m4",
+   "pron": "paanch sau RU-pa-ye",
+   "meaning": "Five hundred rupees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ok",
+   "pron": "theek hai",
+   "meaning": "Okay",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-sorry",
+   "pron": "maaf KEE-ji-ye, main vyast hoon",
+   "meaning": "Sorry, I am busy",
+   "status": "ai_draft"
+  }
+ ]
+}

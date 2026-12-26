@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "ml-bd-tap",
+   "native": "ഉത്തരം തിരഞ്ഞെടുക്കൂ",
+   "roman": "utharam thiranjedukkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-price",
+   "native": "ഇതിന് എത്ര രൂപ?",
+   "roman": "ithinu ethra roopa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-atm",
+   "native": "എടിഎം എവിടെയാണ്?",
+   "roman": "ATM evideyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-water",
+   "native": "കുറച്ച് വെള്ളം കിട്ടുമോ?",
+   "roman": "kurachu vellam kittumo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-address",
+   "native": "എന്നെ ഈ അഡ്രസ്സിൽ കൊണ്ടുപോകാമോ?",
+   "roman": "enne ee address-il kondupokaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-slow",
+   "native": "ഒന്ന് പതുക്കെ പറയാമോ?",
+   "roman": "onnu pathukke parayaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-yes",
+   "native": "അതെ",
+   "roman": "athe",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-no",
+   "native": "ഇല്ല",
+   "roman": "illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-dunno",
+   "native": "എനിക്ക് അറിയില്ല",
+   "roman": "enikku ariyilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-wait",
+   "native": "ഒരു മിനിറ്റ് നിൽക്കൂ",
+   "roman": "oru minute nilkkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-here",
+   "native": "ഇതാ",
+   "roman": "ithaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-come",
+   "native": "എന്റെ കൂടെ വരൂ",
+   "roman": "ente koode varoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-ask",
+   "native": "വേറെ ആരോടെങ്കിലും ചോദിക്കൂ",
+   "roman": "vere aarodenkilum chodikkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-straight",
+   "native": "നേരെ പോകൂ",
+   "roman": "nere pokoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-left",
+   "native": "ഇടത്തോട്ട് തിരിയൂ",
+   "roman": "idathottu thiriyoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-right",
+   "native": "വലത്തോട്ട് തിരിയൂ",
+   "roman": "valathottu thiriyoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-near",
+   "native": "വളരെ അടുത്താണ്",
+   "roman": "valare aduthaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-far",
+   "native": "കുറേ ദൂരമുണ്ട്",
+   "roman": "kure dooramundu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-there",
+   "native": "അവിടെയാണ്",
+   "roman": "avideyaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-p1",
+   "native": "ഒന്നാം നമ്പർ പ്ലാറ്റ്ഫോം",
+   "roman": "onnaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-p2",
+   "native": "രണ്ടാം നമ്പർ പ്ലാറ്റ്ഫോം",
+   "roman": "randaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-p3",
+   "native": "മൂന്നാം നമ്പർ പ്ലാറ്റ്ഫോം",
+   "roman": "moonnaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-p4",
+   "native": "നാലാം നമ്പർ പ്ലാറ്റ്ഫോം",
+   "roman": "naalaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-m1",
+   "native": "ഇരുപത് രൂപ",
+   "roman": "irupathu roopa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-m2",
+   "native": "അമ്പത് രൂപ",
+   "roman": "ampathu roopa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-m3",
+   "native": "നൂറ് രൂപ",
+   "roman": "nooru roopa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-m4",
+   "native": "അഞ്ഞൂറ് രൂപ",
+   "roman": "anjooru roopa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-ok",
+   "native": "ശരി",
+   "roman": "shari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-bd-sorry",
+   "native": "ക്ഷമിക്കണം, എനിക്ക് തിരക്കുണ്ട്",
+   "roman": "kshamikkanam, enikku thirakkundu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

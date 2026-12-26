@@ -101,6 +101,24 @@ export const phraseTextSchema = z.strictObject({ lines: lessonTextSchema.shape.l
 
 const ref = z.string().regex(/^\d\d-\d\d$/)
 
+export const boardLinesSchema = z.strictObject({ lines: z.array(targetLine).min(1) })
+
+const boardRef = z.string().regex(/^(bd-[a-z0-9]+|ph-\d\d)$/)
+
+export const boardSchema = z.strictObject({
+  prompt: boardRef,
+  cards: z
+    .array(
+      z.strictObject({
+        group: z.enum(['help', 'health', 'travel', 'shop']),
+        say: boardRef,
+        replies: z.array(boardRef).min(2),
+        number: z.enum(['money', 'platform']).optional(),
+      }),
+    )
+    .min(1),
+})
+
 export const bargainSchema = z.strictObject({
   start: z.number().int().positive(),
   rounds: z.array(z.strictObject({ npc: ref, right: ref, wrong: z.array(ref).min(1), fare: z.number().int().positive() })).min(1),

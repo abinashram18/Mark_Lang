@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "hi-bd-tap",
+   "pron": "அப்னா ஜவாப் சுனியே",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-price",
+   "pron": "யே கித்னே கா ஹை?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-atm",
+   "pron": "ஏடிஎம் கஹான் ஹை?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-water",
+   "pron": "தோடா³ பானீ மிலேகா³?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-address",
+   "pron": "முஜே⁴ இஸ் பதே பர் லே சலியே",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-slow",
+   "pron": "ஸரா தீ⁴ரே போ³லியே",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-yes",
+   "pron": "ஹான்",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-no",
+   "pron": "நஹீன்",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-dunno",
+   "pron": "முஜே⁴ நஹீன் பதா",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-wait",
+   "pron": "ஏக் மினட் ருகியே",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-here",
+   "pron": "யே லீஜியே",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-come",
+   "pron": "மேரே ஸாத் ஆயியே",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ask",
+   "pron": "கிஸீ ஔர் ஸே பூசி²யே",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-straight",
+   "pron": "ஸீதே⁴ ஜாயியே",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-left",
+   "pron": "பா³யேன் முடி³யே",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-right",
+   "pron": "தா³யேன் முடி³யே",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-near",
+   "pron": "ப³ஹுத் பாஸ் ஹை",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-far",
+   "pron": "ப³ஹுத் தூ³ர் ஹை",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-there",
+   "pron": "வஹான் ஹை",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p1",
+   "pron": "பிளாட்ஃபார்ம் நம்ப³ர் ஏக்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p2",
+   "pron": "பிளாட்ஃபார்ம் நம்ப³ர் தோ³",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p3",
+   "pron": "பிளாட்ஃபார்ம் நம்ப³ர் தீன்",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-p4",
+   "pron": "பிளாட்ஃபார்ம் நம்ப³ர் சார்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m1",
+   "pron": "பீ³ஸ் ருபயே",
+   "meaning": "இருபது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m2",
+   "pron": "பசாஸ் ருபயே",
+   "meaning": "ஐம்பது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m3",
+   "pron": "ஸௌ ருபயே",
+   "meaning": "நூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-m4",
+   "pron": "பான்ச் ஸௌ ருபயே",
+   "meaning": "ஐநூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-ok",
+   "pron": "டீ²க் ஹை",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-bd-sorry",
+   "pron": "மாஃப் கீஜியே, மைன் வ்யஸ்த் ஹூன்",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

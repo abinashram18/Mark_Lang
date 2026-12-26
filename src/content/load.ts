@@ -1,6 +1,8 @@
 import type {
   BaseLang,
   BaseLine,
+  Board,
+  SharedBoard,
   Course,
   CousinWord,
   LifePack,
@@ -25,6 +27,7 @@ import type {
   TargetLang,
   TargetLine,
 } from './types.ts'
+import type { Searchable } from '../core/search.ts'
 import { lessonPath } from './validate.ts'
 
 /** Content files by their path inside content/. The list of courses and the shared files are always here. */
@@ -145,7 +148,30 @@ export function buildCourse(source: Record<string, unknown>, lang: TargetLang, b
     }
   const sayings = source[`${lang}/sayings.json`] as SayingPack | undefined
 
-  return { swap, stories, sayings, course, lessons, line, bargain, exam, culture, cousins, life, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
+  const own = source[`${lang}/board.json`] as { lines: TargetLine[] } | undefined
+  const ownText = source[`${lang}/board.${base}.json`] as { lines: BaseLine[] } | undefined
+  const onBoard = (own?.lines ?? []).map((target) => mergeLine(target, ownText!.lines.find((l) => l.id === target.id)!))
+  const sharedBoard = source['shared/board.json'] as SharedBoard | undefined
+  const byShort = new Map([...phrases, ...onBoard].map((l) => [l.id.slice(lang.length + 1), l]))
+  const card = (short: string) => byShort.get(short)!
+  const board: Board | undefined = own &&
+    sharedBoard && {
+      prompt: card(sharedBoard.prompt),
+      cards: sharedBoard.cards.map((c) => ({ ...c, say: card(c.say), replies: c.replies.map(card) })),
+    }
+
+  // The learner may type in either of the two languages they might know.
+  const other: BaseLang = base === 'ta' ? 'en' : 'ta'
+  const otherFiles = [...course.lessons.map((id) => lessonPath(id, other)), `${lang}/phrases.${other}.json`, `${lang}/board.${other}.json`]
+  const also = new Map(otherFiles.flatMap((path) => (source[path] as { lines?: BaseLine[] } | undefined)?.lines ?? []).map((l) => [l.id, l.meaning]))
+  const findable: Searchable[] = [...lines.values(), ...phrases, ...onBoard].map((l) => ({ line: l, also: also.get(l.id) }))
+  for (const [key, told] of Object.entries(stories?.lines ?? {})) {
+    const id = `${lang}-story-${key}`
+    const pron = (base === 'ta' ? told.pron : told.say) ?? ''
+    findable.push({ line: { ...spoken(told.native, told.roman), id, pron, meaning: told[base] }, also: told[other] })
+  }
+
+  return { board, findable, swap, stories, sayings, course, lessons, line, bargain, exam, culture, cousins, life, phrases, dialogues, script: source[`${lang}/script.json`] as Script | undefined }
 }
 
 /** Returns null when the language is not loaded or has no lessons for this base language yet. */

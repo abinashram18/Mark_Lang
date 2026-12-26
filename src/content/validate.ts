@@ -1,5 +1,7 @@
 import {
   bargainSchema,
+  boardLinesSchema,
+  boardSchema,
   cousinsSchema,
   lifeSchema,
   courseSchema,
@@ -17,7 +19,7 @@ import {
   swapSharedSchema,
   swapTextSchema,
 } from './schema.ts'
-import type { BaseLang, BaseLine, Course, LifePack, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedDialogue, Step, Guided, SayingPack, Story, StoryShared, SwapShared, SwapText, TargetLang } from './types.ts'
+import type { BaseLang, BaseLine, Course, LifePack, Lesson, LessonText, RoleNode, Script, SharedBargain, SharedBoard, SharedDialogue, Step, Guided, SayingPack, Story, StoryShared, SwapShared, SwapText, TargetLang } from './types.ts'
 
 /** Path of a lesson file under content/, for example "hi/a0/l01.json". */
 export function lessonPath(lessonId: string, base?: BaseLang): string {
@@ -134,6 +136,22 @@ export function validateContent(files: Record<string, unknown>): string[] {
         const path = `${course.lang}/phrases.${base}.json`
         const byId = new Map(parse<{ lines: BaseLine[] }>(path, phraseTextSchema)?.lines.map((l) => [l.id, l]))
         for (const line of phrases) checkExplanation(path, base, line.id, byId.get(line.id), errors)
+      }
+    }
+
+    const boardPath = `${course.lang}/board.json`
+    if (boardPath in files && 'shared/board.json' in files) {
+      const own = parse<{ lines: Lesson['lines'] }>(boardPath, boardLinesSchema)?.lines ?? []
+      for (const base of course.basesReady) {
+        const path = `${course.lang}/board.${base}.json`
+        const byId = new Map(parse<{ lines: BaseLine[] }>(path, phraseTextSchema)?.lines.map((l) => [l.id, l]))
+        for (const line of own) checkExplanation(path, base, line.id, byId.get(line.id), errors)
+      }
+      const phrases = (files[phrasePath] as { lines?: { id: string }[] } | undefined)?.lines ?? []
+      const known = new Set([...own, ...phrases].map((l) => l.id))
+      const board = parse<SharedBoard>('shared/board.json', boardSchema)
+      for (const ref of board ? [board.prompt, ...board.cards.flatMap((c) => [c.say, ...c.replies])] : []) {
+        if (!known.has(`${course.lang}-${ref}`)) errors.push(`shared/board.json: unknown line ${course.lang}-${ref}`)
       }
     }
 

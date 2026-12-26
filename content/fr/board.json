@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "fr-bd-tap",
+   "native": "Touchez votre réponse, s'il vous plaît",
+   "roman": "Touchez votre réponse, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-price",
+   "native": "C'est combien ?",
+   "roman": "C'est combien ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-atm",
+   "native": "Où est le distributeur ?",
+   "roman": "Où est le distributeur ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-water",
+   "native": "Je peux avoir de l'eau ?",
+   "roman": "Je peux avoir de l'eau ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-address",
+   "native": "Emmenez-moi à cette adresse, s'il vous plaît",
+   "roman": "Emmenez-moi à cette adresse, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-slow",
+   "native": "Parlez lentement, s'il vous plaît",
+   "roman": "Parlez lentement, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-yes",
+   "native": "Oui",
+   "roman": "Oui",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-no",
+   "native": "Non",
+   "roman": "Non",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-dunno",
+   "native": "Je ne sais pas",
+   "roman": "Je ne sais pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-wait",
+   "native": "Un instant, s'il vous plaît",
+   "roman": "Un instant, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-here",
+   "native": "Voilà",
+   "roman": "Voilà",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-come",
+   "native": "Venez avec moi",
+   "roman": "Venez avec moi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ask",
+   "native": "Demandez à quelqu'un d'autre, s'il vous plaît",
+   "roman": "Demandez à quelqu'un d'autre, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-straight",
+   "native": "Allez tout droit",
+   "roman": "Allez tout droit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-left",
+   "native": "Tournez à gauche",
+   "roman": "Tournez à gauche",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-right",
+   "native": "Tournez à droite",
+   "roman": "Tournez à droite",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-near",
+   "native": "C'est tout près",
+   "roman": "C'est tout près",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-far",
+   "native": "C'est loin",
+   "roman": "C'est loin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-there",
+   "native": "C'est là-bas",
+   "roman": "C'est là-bas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p1",
+   "native": "Quai numéro un",
+   "roman": "Quai numéro un",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p2",
+   "native": "Quai numéro deux",
+   "roman": "Quai numéro deux",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p3",
+   "native": "Quai numéro trois",
+   "roman": "Quai numéro trois",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p4",
+   "native": "Quai numéro quatre",
+   "roman": "Quai numéro quatre",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m1",
+   "native": "Deux euros",
+   "roman": "Deux euros",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m2",
+   "native": "Cinq euros",
+   "roman": "Cinq euros",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m3",
+   "native": "Dix euros",
+   "roman": "Dix euros",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m4",
+   "native": "Vingt euros",
+   "roman": "Vingt euros",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ok",
+   "native": "D'accord",
+   "roman": "D'accord",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-sorry",
+   "native": "Désolé, je suis occupé",
+   "roman": "Désolé, je suis occupé",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import type { Take } from '../audio/recorder.ts'
-import type { Line } from '../content/types.ts'
+import type { Board, Line } from '../content/types.ts'
 import type { Check } from '../store/store.ts'
 import { useApp, useLoad } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
@@ -11,6 +11,12 @@ async function base64(blob: Blob): Promise<string> {
   let text = ''
   for (let i = 0; i < bytes.length; i += 0x8000) text += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
   return btoa(text)
+}
+
+/** The board's own sentences. The ones it borrows are already listed under "I need it now". */
+function boardLines(board: Board): Line[] {
+  const all = [board.prompt, ...board.cards.flatMap((c) => [c.say, ...c.replies])]
+  return [...new Map(all.filter((l) => l.id.includes('-bd-')).map((l) => [l.id, l])).values()]
 }
 
 /** For a friend who speaks the language: mark each line, add a note, record it, send one file. */
@@ -32,6 +38,7 @@ export function Checker() {
   const groups = [
     ...course.lessons.map((l) => ({ title: l.title, lines: l.lineIds.map(l.line) })),
     ...(course.phrases.length ? [{ title: tr('need_now'), lines: course.phrases as Line[] }] : []),
+    ...(course.board ? [{ title: tr('board_title'), lines: boardLines(course.board) }] : []),
   ]
   const lines: Line[] = groups[group].lines
   const line = lines[index]

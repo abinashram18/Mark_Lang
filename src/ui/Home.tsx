@@ -90,6 +90,18 @@ export function Home({ go }: { go(view: View): void }) {
               {tr('start_today')}
             </button>
           </section>
+          <div class="tools">
+            <button onClick={() => go({ name: 'search' })}>
+              <Art name="speech" />
+              {tr('search_title')}
+            </button>
+            {course.board && (
+              <button onClick={() => go({ name: 'board' })}>
+                <Art name="handshake" />
+                {tr('board_title')}
+              </button>
+            )}
+          </div>
           <div class="stats">
             <span>
               <Art name="fire" />

@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "de-bd-tap",
+   "native": "Bitte tippen Sie Ihre Antwort an",
+   "roman": "Bitte tippen Sie Ihre Antwort an",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-price",
+   "native": "Wie viel kostet das?",
+   "roman": "Wie viel kostet das?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-atm",
+   "native": "Wo ist der Geldautomat?",
+   "roman": "Wo ist der Geldautomat?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-water",
+   "native": "Kann ich etwas Wasser bekommen?",
+   "roman": "Kann ich etwas Wasser bekommen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-address",
+   "native": "Bitte bringen Sie mich zu dieser Adresse",
+   "roman": "Bitte bringen Sie mich zu dieser Adresse",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-slow",
+   "native": "Bitte sprechen Sie langsam",
+   "roman": "Bitte sprechen Sie langsam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-yes",
+   "native": "Ja",
+   "roman": "Ja",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-no",
+   "native": "Nein",
+   "roman": "Nein",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-dunno",
+   "native": "Ich weiß es nicht",
+   "roman": "Ich weiß es nicht",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-wait",
+   "native": "Einen Moment, bitte",
+   "roman": "Einen Moment, bitte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-here",
+   "native": "Bitte schön",
+   "roman": "Bitte schön",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-come",
+   "native": "Kommen Sie mit mir",
+   "roman": "Kommen Sie mit mir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ask",
+   "native": "Bitte fragen Sie jemand anderen",
+   "roman": "Bitte fragen Sie jemand anderen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-straight",
+   "native": "Gehen Sie geradeaus",
+   "roman": "Gehen Sie geradeaus",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-left",
+   "native": "Biegen Sie links ab",
+   "roman": "Biegen Sie links ab",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-right",
+   "native": "Biegen Sie rechts ab",
+   "roman": "Biegen Sie rechts ab",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-near",
+   "native": "Es ist ganz nah",
+   "roman": "Es ist ganz nah",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-far",
+   "native": "Es ist weit",
+   "roman": "Es ist weit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-there",
+   "native": "Es ist da drüben",
+   "roman": "Es ist da drüben",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p1",
+   "native": "Gleis eins",
+   "roman": "Gleis eins",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p2",
+   "native": "Gleis zwei",
+   "roman": "Gleis zwei",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p3",
+   "native": "Gleis drei",
+   "roman": "Gleis drei",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-p4",
+   "native": "Gleis vier",
+   "roman": "Gleis vier",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m1",
+   "native": "Zwei Euro",
+   "roman": "Zwei Euro",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m2",
+   "native": "Fünf Euro",
+   "roman": "Fünf Euro",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m3",
+   "native": "Zehn Euro",
+   "roman": "Zehn Euro",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-m4",
+   "native": "Zwanzig Euro",
+   "roman": "Zwanzig Euro",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-ok",
+   "native": "Okay",
+   "roman": "Okay",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-bd-sorry",
+   "native": "Entschuldigung, ich habe keine Zeit",
+   "roman": "Entschuldigung, ich habe keine Zeit",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "prompt": "bd-tap",
+ "cards": [
+  {
+   "group": "help",
+   "say": "ph-05",
+   "replies": [
+    "bd-yes",
+    "bd-wait",
+    "bd-sorry",
+    "bd-ask"
+   ]
+  },
+  {
+   "group": "help",
+   "say": "ph-02",
+   "replies": [
+    "bd-come",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-ask"
+   ]
+  },
+  {
+   "group": "help",
+   "say": "ph-04",
+   "replies": [
+    "bd-come",
+    "bd-wait",
+    "bd-ask",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "help",
+   "say": "ph-03",
+   "replies": [
+    "bd-ok",
+    "bd-wait",
+    "bd-come"
+   ]
+  },
+  {
+   "group": "help",
+   "say": "ph-06",
+   "replies": [
+    "bd-there",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "help",
+   "say": "bd-slow",
+   "replies": [
+    "bd-ok",
+    "bd-sorry"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-07",
+   "replies": [
+    "bd-come",
+    "bd-wait",
+    "bd-there",
+    "bd-ok"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-08",
+   "replies": [
+    "bd-near",
+    "bd-far",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-12",
+   "replies": [
+    "bd-near",
+    "bd-far",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-09",
+   "replies": [
+    "bd-come",
+    "bd-wait",
+    "bd-there"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-10",
+   "replies": [
+    "bd-come",
+    "bd-wait",
+    "bd-there"
+   ]
+  },
+  {
+   "group": "health",
+   "say": "ph-11",
+   "replies": [
+    "bd-come",
+    "bd-wait",
+    "bd-there"
+   ]
+  },
+  {
+   "group": "travel",
+   "say": "ph-13",
+   "replies": [
+    "bd-near",
+    "bd-far",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "travel",
+   "say": "ph-14",
+   "replies": [
+    "bd-yes",
+    "bd-no",
+    "bd-ask",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "travel",
+   "say": "ph-15",
+   "replies": [
+    "bd-ok",
+    "bd-here",
+    "bd-m1",
+    "bd-m2",
+    "bd-m3",
+    "bd-wait"
+   ]
+  },
+  {
+   "group": "travel",
+   "say": "ph-16",
+   "replies": [
+    "bd-p1",
+    "bd-p2",
+    "bd-p3",
+    "bd-p4",
+    "bd-dunno"
+   ],
+   "number": "platform"
+  },
+  {
+   "group": "travel",
+   "say": "bd-address",
+   "replies": [
+    "bd-ok",
+    "bd-no",
+    "bd-far",
+    "bd-m2",
+    "bd-m3",
+    "bd-m4"
+   ],
+   "number": "money"
+  },
+  {
+   "group": "shop",
+   "say": "bd-price",
+   "replies": [
+    "bd-m1",
+    "bd-m2",
+    "bd-m3",
+    "bd-m4",
+    "bd-wait"
+   ],
+   "number": "money"
+  },
+  {
+   "group": "shop",
+   "say": "ph-17",
+   "replies": [
+    "bd-yes",
+    "bd-no",
+    "bd-wait"
+   ]
+  },
+  {
+   "group": "shop",
+   "say": "ph-18",
+   "replies": [
+    "bd-ok",
+    "bd-wait",
+    "bd-m3",
+    "bd-m4"
+   ]
+  },
+  {
+   "group": "shop",
+   "say": "bd-atm",
+   "replies": [
+    "bd-near",
+    "bd-far",
+    "bd-straight",
+    "bd-left",
+    "bd-right",
+    "bd-dunno"
+   ]
+  },
+  {
+   "group": "shop",
+   "say": "bd-water",
+   "replies": [
+    "bd-yes",
+    "bd-here",
+    "bd-wait",
+    "bd-no"
+   ]
+  }
+ ]
+}

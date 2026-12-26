@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "fr-bd-tap",
+   "pron": "too-SHAY VOH-truh ray-PONS, seel voo PLAY",
+   "meaning": "Please tap your answer",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-price",
+   "pron": "say kom-BYEN?",
+   "meaning": "How much is this?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-atm",
+   "pron": "oo ay luh dees-tree-bue-TUR?",
+   "meaning": "Where is the ATM?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-water",
+   "pron": "zhuh puh a-VWAR duh LOH?",
+   "meaning": "Can I get some water?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-address",
+   "pron": "em-me-NAY mwa a set a-DRESS, seel voo PLAY",
+   "meaning": "Please take me to this address",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-slow",
+   "pron": "par-LAY lahnt-MAHN, seel voo PLAY",
+   "meaning": "Please speak slowly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-yes",
+   "pron": "wee",
+   "meaning": "Yes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-no",
+   "pron": "nohn",
+   "meaning": "No",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-dunno",
+   "pron": "zhuh nuh say PAA",
+   "meaning": "I do not know",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-wait",
+   "pron": "un an-STAHN, seel voo PLAY",
+   "meaning": "Please wait a minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-here",
+   "pron": "vwa-LAA",
+   "meaning": "Here it is",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-come",
+   "pron": "ve-NAY a-VEK mwa",
+   "meaning": "Come with me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ask",
+   "pron": "duh-mahn-DAY a kel-KUN DOH-truh, seel voo PLAY",
+   "meaning": "Please ask someone else",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-straight",
+   "pron": "a-LAY too DRWAA",
+   "meaning": "Go straight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-left",
+   "pron": "toor-NAY a GOHSH",
+   "meaning": "Turn left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-right",
+   "pron": "toor-NAY a DRWAAT",
+   "meaning": "Turn right",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-near",
+   "pron": "say too PRAY",
+   "meaning": "It is very near",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-far",
+   "pron": "say LWAN",
+   "meaning": "It is far",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-there",
+   "pron": "say la-BAA",
+   "meaning": "It is over there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p1",
+   "pron": "kay nue-may-ROH un",
+   "meaning": "Platform number one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p2",
+   "pron": "kay nue-may-ROH duh",
+   "meaning": "Platform number two",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p3",
+   "pron": "kay nue-may-ROH trwaa",
+   "meaning": "Platform number three",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-p4",
+   "pron": "kay nue-may-ROH KAA-truh",
+   "meaning": "Platform number four",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m1",
+   "pron": "duh-ZUH-roh",
+   "meaning": "Two euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m2",
+   "pron": "san-KUH-roh",
+   "meaning": "Five euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m3",
+   "pron": "dee-ZUH-roh",
+   "meaning": "Ten euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-m4",
+   "pron": "van-TUH-roh",
+   "meaning": "Twenty euros",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-ok",
+   "pron": "da-KOR",
+   "meaning": "Okay",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-bd-sorry",
+   "pron": "day-zo-LAY, zhuh swee o-kue-PAY",
+   "meaning": "Sorry, I am busy",
+   "status": "ai_draft"
+  }
+ ]
+}

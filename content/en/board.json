@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "en-bd-tap",
+   "native": "Please tap your answer",
+   "roman": "Please tap your answer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-price",
+   "native": "How much is this?",
+   "roman": "How much is this?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-atm",
+   "native": "Where is the ATM?",
+   "roman": "Where is the ATM?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-water",
+   "native": "Can I get some water?",
+   "roman": "Can I get some water?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-address",
+   "native": "Please take me to this address",
+   "roman": "Please take me to this address",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-slow",
+   "native": "Please speak slowly",
+   "roman": "Please speak slowly",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-yes",
+   "native": "Yes",
+   "roman": "Yes",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-no",
+   "native": "No",
+   "roman": "No",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-dunno",
+   "native": "I do not know",
+   "roman": "I do not know",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-wait",
+   "native": "Please wait a minute",
+   "roman": "Please wait a minute",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-here",
+   "native": "Here it is",
+   "roman": "Here it is",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-come",
+   "native": "Come with me",
+   "roman": "Come with me",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-ask",
+   "native": "Please ask someone else",
+   "roman": "Please ask someone else",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-straight",
+   "native": "Go straight",
+   "roman": "Go straight",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-left",
+   "native": "Turn left",
+   "roman": "Turn left",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-right",
+   "native": "Turn right",
+   "roman": "Turn right",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-near",
+   "native": "It is very near",
+   "roman": "It is very near",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-far",
+   "native": "It is far",
+   "roman": "It is far",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-there",
+   "native": "It is over there",
+   "roman": "It is over there",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p1",
+   "native": "Platform number one",
+   "roman": "Platform number one",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p2",
+   "native": "Platform number two",
+   "roman": "Platform number two",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p3",
+   "native": "Platform number three",
+   "roman": "Platform number three",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p4",
+   "native": "Platform number four",
+   "roman": "Platform number four",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m1",
+   "native": "Twenty rupees",
+   "roman": "Twenty rupees",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m2",
+   "native": "Fifty rupees",
+   "roman": "Fifty rupees",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m3",
+   "native": "One hundred rupees",
+   "roman": "One hundred rupees",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m4",
+   "native": "Five hundred rupees",
+   "roman": "Five hundred rupees",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-ok",
+   "native": "Okay",
+   "roman": "Okay",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-sorry",
+   "native": "Sorry, I am busy",
+   "roman": "Sorry, I am busy",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "kn-bd-tap",
+   "native": "ನಿಮ್ಮ ಉತ್ತರ ಆಯ್ಕೆ ಮಾಡಿ",
+   "roman": "nimma uttara aayke maadi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-price",
+   "native": "ಇದು ಎಷ್ಟು?",
+   "roman": "idu eshtu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-atm",
+   "native": "ಎಟಿಎಂ ಎಲ್ಲಿದೆ?",
+   "roman": "ATM ellide?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-water",
+   "native": "ಸ್ವಲ್ಪ ನೀರು ಸಿಗುತ್ತಾ?",
+   "roman": "swalpa neeru siguttaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-address",
+   "native": "ನನ್ನನ್ನು ಈ ವಿಳಾಸಕ್ಕೆ ಕರೆದುಕೊಂಡು ಹೋಗಿ",
+   "roman": "nannannu ee vilaasakke karedukondu hogi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-slow",
+   "native": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ",
+   "roman": "swalpa nidhaanavaagi maataadi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-yes",
+   "native": "ಹೌದು",
+   "roman": "haudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-no",
+   "native": "ಇಲ್ಲ",
+   "roman": "illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-dunno",
+   "native": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+   "roman": "nanage gottilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-wait",
+   "native": "ಒಂದು ನಿಮಿಷ ಇರಿ",
+   "roman": "ondu nimisha iri",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-here",
+   "native": "ಇದೋ ತಗೊಳ್ಳಿ",
+   "roman": "ido tagolli",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-come",
+   "native": "ನನ್ನ ಜೊತೆ ಬನ್ನಿ",
+   "roman": "nanna jote banni",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-ask",
+   "native": "ಬೇರೆಯವರನ್ನು ಕೇಳಿ",
+   "roman": "bereyavarannu keli",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-straight",
+   "native": "ನೇರವಾಗಿ ಹೋಗಿ",
+   "roman": "neravaagi hogi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-left",
+   "native": "ಎಡಕ್ಕೆ ತಿರುಗಿ",
+   "roman": "edakke tirugi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-right",
+   "native": "ಬಲಕ್ಕೆ ತಿರುಗಿ",
+   "roman": "balakke tirugi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-near",
+   "native": "ತುಂಬಾ ಹತ್ತಿರ",
+   "roman": "tumbaa hattira",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-far",
+   "native": "ತುಂಬಾ ದೂರ",
+   "roman": "tumbaa doora",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-there",
+   "native": "ಅಲ್ಲಿದೆ",
+   "roman": "allide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p1",
+   "native": "ಒಂದನೇ ನಂಬರ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್",
+   "roman": "ondane number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p2",
+   "native": "ಎರಡನೇ ನಂಬರ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್",
+   "roman": "eradane number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p3",
+   "native": "ಮೂರನೇ ನಂಬರ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್",
+   "roman": "moorane number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p4",
+   "native": "ನಾಲ್ಕನೇ ನಂಬರ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್",
+   "roman": "naalkane number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m1",
+   "native": "ಇಪ್ಪತ್ತು ರೂಪಾಯಿ",
+   "roman": "ippattu roopaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m2",
+   "native": "ಐವತ್ತು ರೂಪಾಯಿ",
+   "roman": "aivattu roopaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m3",
+   "native": "ನೂರು ರೂಪಾಯಿ",
+   "roman": "nooru roopaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m4",
+   "native": "ಐನೂರು ರೂಪಾಯಿ",
+   "roman": "ainooru roopaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-ok",
+   "native": "ಸರಿ",
+   "roman": "sari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-sorry",
+   "native": "ಕ್ಷಮಿಸಿ, ನಾನು ಬ್ಯುಸಿ ಇದ್ದೀನಿ",
+   "roman": "kshamisi, naanu busy iddeeni",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "te-bd-tap",
+   "pron": "மீ ஸமாதா⁴னம் எஞ்சுகோண்டி³",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-price",
+   "pron": "இதி³ எந்த?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-atm",
+   "pron": "ஏடிஎம் எக்கட³ உந்தி³?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-water",
+   "pron": "கொஞ்செம் நீள்ளு தொ³ருகுதாயா?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-address",
+   "pron": "நன்னு ஈ அட்ரஸ்கி தீஸுகெள்ளண்டி³",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-slow",
+   "pron": "கொஞ்செம் நெம்மதி³கா³ மாட்லாட³ண்டி³",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-yes",
+   "pron": "அவுனு",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-no",
+   "pron": "லேது³",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-dunno",
+   "pron": "நாகு தெலியது³",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-wait",
+   "pron": "ஒக்க நிமிஷம் ஆக³ண்டி³",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-here",
+   "pron": "இதி³கோ³ண்டி³",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-come",
+   "pron": "நாதோ ரண்டி³",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-ask",
+   "pron": "இங்கெவரினைனா அட³க³ண்டி³",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-straight",
+   "pron": "நேருகா³ வெள்ளண்டி³",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-left",
+   "pron": "எட³ம வைபு திரக³ண்டி³",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-right",
+   "pron": "குடி³ வைபு திரக³ண்டி³",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-near",
+   "pron": "சாலா த³க்³க³ரே",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-far",
+   "pron": "சாலா தூ³ரம்",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-there",
+   "pron": "அக்கட³ உந்தி³",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p1",
+   "pron": "ஒகடோ நம்பர் பிளாட்ஃபாரம்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p2",
+   "pron": "ரெண்டோ³ நம்பர் பிளாட்ஃபாரம்",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p3",
+   "pron": "மூடோ³ நம்பர் பிளாட்ஃபாரம்",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p4",
+   "pron": "நாலுகோ³ நம்பர் பிளாட்ஃபாரம்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m1",
+   "pron": "இரவை ரூபாயலு",
+   "meaning": "இருபது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m2",
+   "pron": "யாபை⁴ ரூபாயலு",
+   "meaning": "ஐம்பது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m3",
+   "pron": "வந்த³ ரூபாயலு",
+   "meaning": "நூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m4",
+   "pron": "ஐது³ வந்த³ல ரூபாயலு",
+   "meaning": "ஐநூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-ok",
+   "pron": "ஸரே",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-sorry",
+   "pron": "க்ஷமிஞ்சண்டி³, நேனு பி³ஜீகா³ உன்னானு",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

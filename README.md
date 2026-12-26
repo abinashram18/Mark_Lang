@@ -85,6 +85,12 @@ job interview, with a minute of free speaking after every five lessons.
 - **Letters:** letters for Hindi, Tamil, Malayalam, Telugu and Kannada, and the
   special sounds of German and French.
 - **Listening Lab:** short talks at normal or slow speed, with a question.
+- **How do I say…?** type a word or a sentence in Tamil or English and get matching
+  sentences to read and hear. It searches the sentences in the app; it does not
+  translate new ones. Tamil typed in English letters is not understood.
+- **Show and reply:** pick a sentence for help, a doctor, travel or paying. The
+  phone says it and shows it big. The other person taps a reply in their own
+  language, or types a price or platform number, and you read it in yours.
 - **I need it now:** phrases for help, health, travel, shops and friends.
 - **My words:** save your own words and review them.
 - **Culture notes:** short tips on polite behaviour.

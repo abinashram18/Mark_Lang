@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "en-bd-tap",
+   "pron": "ப்ளீஸ் டேப் யுவர் ஆன்ஸர்",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-price",
+   "pron": "ஹவ் மச் இஸ் தி³ஸ்?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-atm",
+   "pron": "வேர் இஸ் தி³ ஏடிஎம்?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-water",
+   "pron": "கேன் ஐ கெட் ஸம் வாட்டர்?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-address",
+   "pron": "ப்ளீஸ் டேக் மீ டு தி³ஸ் அட்ரஸ்",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-slow",
+   "pron": "ப்ளீஸ் ஸ்பீக் ஸ்லோலி",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-yes",
+   "pron": "யெஸ்",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-no",
+   "pron": "நோ",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-dunno",
+   "pron": "ஐ டூ நாட் நோ",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-wait",
+   "pron": "ப்ளீஸ் வெய்ட் அ மினிட்",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-here",
+   "pron": "ஹியர் இட் இஸ்",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-come",
+   "pron": "கம் வித் மீ",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-ask",
+   "pron": "ப்ளீஸ் ஆஸ்க் ஸம்ஒன் எல்ஸ்",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-straight",
+   "pron": "கோ³ ஸ்ட்ரெய்ட்",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-left",
+   "pron": "டர்ன் லெஃப்ட்",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-right",
+   "pron": "டர்ன் ரைட்",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-near",
+   "pron": "இட் இஸ் வெரி நியர்",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-far",
+   "pron": "இட் இஸ் ஃபார்",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-there",
+   "pron": "இட் இஸ் ஓவர் தே³ர்",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p1",
+   "pron": "பிளாட்ஃபார்ம் நம்பர் ஒன்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p2",
+   "pron": "பிளாட்ஃபார்ம் நம்பர் டூ",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p3",
+   "pron": "பிளாட்ஃபார்ம் நம்பர் த்ரீ",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-p4",
+   "pron": "பிளாட்ஃபார்ம் நம்பர் ஃபோர்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m1",
+   "pron": "ட்வென்டி ருபீஸ்",
+   "meaning": "இருபது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m2",
+   "pron": "ஃபிஃப்டி ருபீஸ்",
+   "meaning": "ஐம்பது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m3",
+   "pron": "ஒன் ஹண்ட்ரட் ருபீஸ்",
+   "meaning": "நூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-m4",
+   "pron": "ஃபைவ் ஹண்ட்ரட் ருபீஸ்",
+   "meaning": "ஐநூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-ok",
+   "pron": "ஓகே",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-bd-sorry",
+   "pron": "ஸாரி, ஐ ஆம் பிஸி",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

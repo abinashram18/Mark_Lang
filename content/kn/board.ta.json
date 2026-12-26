@@ -1,0 +1,178 @@
+{
+ "lines": [
+  {
+   "id": "kn-bd-tap",
+   "pron": "நிம்ம உத்தர ஆய்கெ மாடி³",
+   "meaning": "உங்க பதிலைத் தொடுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-price",
+   "pron": "இது³ எஷ்டு?",
+   "meaning": "இது எவ்வளவு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-atm",
+   "pron": "ஏடிஎம் எல்லிதெ³?",
+   "meaning": "ஏடிஎம் எங்கே இருக்கு?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-water",
+   "pron": "ஸ்வல்ப நீரு ஸிகு³த்தா?",
+   "meaning": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-address",
+   "pron": "நன்னன்னு ஈ விளாஸக்கெ கரெது³கொண்டு³ ஹோகி³",
+   "meaning": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-slow",
+   "pron": "ஸ்வல்ப நிதா⁴னவாகி³ மாதாடி³",
+   "meaning": "கொஞ்சம் மெதுவா பேசுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-yes",
+   "pron": "ஹௌது³",
+   "meaning": "ஆமா",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-no",
+   "pron": "இல்ல",
+   "meaning": "இல்ல",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-dunno",
+   "pron": "நனகெ³ கொ³த்தில்ல",
+   "meaning": "எனக்குத் தெரியாது",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-wait",
+   "pron": "ஒந்து³ நிமிஷ இரி",
+   "meaning": "ஒரு நிமிஷம் இருங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-here",
+   "pron": "இதோ³ தகொ³ள்ளி",
+   "meaning": "இந்தாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-come",
+   "pron": "நன்ன ஜொதெ ப³ன்னி",
+   "meaning": "என்கூட வாங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-ask",
+   "pron": "பே³ரெயவரன்னு கேளி",
+   "meaning": "வேற யார்கிட்டயாவது கேளுங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-straight",
+   "pron": "நேரவாகி³ ஹோகி³",
+   "meaning": "நேரா போங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-left",
+   "pron": "எட³க்கெ திருகி³",
+   "meaning": "இடது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-right",
+   "pron": "ப³லக்கெ திருகி³",
+   "meaning": "வலது பக்கம் திரும்புங்க",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-near",
+   "pron": "தும்பா³ ஹத்திர",
+   "meaning": "ரொம்பப் பக்கத்துல தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-far",
+   "pron": "தும்பா³ தூ³ர",
+   "meaning": "ரொம்ப தூரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-there",
+   "pron": "அல்லிதெ³",
+   "meaning": "அங்க தான்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p1",
+   "pron": "ஒந்த³னே நம்பர் பிளாட்ஃபார்ம்",
+   "meaning": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p2",
+   "pron": "எரட³னே நம்பர் பிளாட்ஃபார்ம்",
+   "meaning": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p3",
+   "pron": "மூரனே நம்பர் பிளாட்ஃபார்ம்",
+   "meaning": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-p4",
+   "pron": "நால்கனே நம்பர் பிளாட்ஃபார்ம்",
+   "meaning": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m1",
+   "pron": "இப்பத்து ரூபாயி",
+   "meaning": "இருபது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m2",
+   "pron": "ஐவத்து ரூபாயி",
+   "meaning": "ஐம்பது ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m3",
+   "pron": "நூரு ரூபாயி",
+   "meaning": "நூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-m4",
+   "pron": "ஐனூரு ரூபாயி",
+   "meaning": "ஐநூறு ரூபாய்",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-ok",
+   "pron": "ஸரி",
+   "meaning": "சரி",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-bd-sorry",
+   "pron": "க்ஷமிஸி, நானு பி³ஸி இத்³தீ³னி",
+   "meaning": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "status": "ai_draft"
+  }
+ ]
+}

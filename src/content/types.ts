@@ -1,3 +1,4 @@
+import type { Searchable } from '../core/search.ts'
 export type TargetLang = 'hi' | 'en' | 'ta' | 'ml' | 'te' | 'kn' | 'de' | 'fr'
 export type BaseLang = 'ta' | 'en'
 export type Level = 'A0' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
@@ -108,6 +109,30 @@ export type PhraseGroup = 'help' | 'health' | 'travel' | 'shop' | 'casual'
 
 export interface Phrase extends Line {
   group: PhraseGroup
+}
+
+export type BoardGroup = 'help' | 'health' | 'travel' | 'shop'
+
+/** The other person may also type a number: a price, or a platform. */
+export type BoardNumber = 'money' | 'platform'
+
+/** What the learner can show, and the answers the other person can tap. Ids are short: "bd-yes", "ph-05". */
+export interface SharedBoard {
+  prompt: string
+  cards: { group: BoardGroup; say: string; replies: string[]; number?: BoardNumber }[]
+}
+
+export interface BoardCard {
+  group: BoardGroup
+  say: Line
+  replies: Line[]
+  number?: BoardNumber
+}
+
+export interface Board {
+  /** Asks the other person to tap an answer. */
+  prompt: Line
+  cards: BoardCard[]
 }
 
 export interface SharedBargain {
@@ -270,6 +295,9 @@ export interface LoadedCourse {
   script?: Script
   dialogues: Dialogue[]
   phrases: Phrase[]
+  board?: Board
+  /** Every sentence that can be looked up. */
+  findable: Searchable[]
   bargain?: Bargain
   exam?: ExamPack
   culture: CultureNote[]

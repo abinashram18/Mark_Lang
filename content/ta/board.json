@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "ta-bd-tap",
+   "native": "உங்க பதிலைத் தொடுங்க",
+   "roman": "unga badhilai thodunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-price",
+   "native": "இது எவ்வளவு?",
+   "roman": "idhu evvalavu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-atm",
+   "native": "ஏடிஎம் எங்கே இருக்கு?",
+   "roman": "ATM enge irukku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-water",
+   "native": "கொஞ்சம் தண்ணி கிடைக்குமா?",
+   "roman": "konjam thanni kidaikkumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-address",
+   "native": "என்னை இந்த அட்ரஸுக்குக் கூட்டிட்டுப் போங்க",
+   "roman": "ennai indha address-ukku koottittu ponga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-slow",
+   "native": "கொஞ்சம் மெதுவா பேசுங்க",
+   "roman": "konjam medhuvaa pesunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-yes",
+   "native": "ஆமா",
+   "roman": "aamaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-no",
+   "native": "இல்ல",
+   "roman": "illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-dunno",
+   "native": "எனக்குத் தெரியாது",
+   "roman": "enakku theriyaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-wait",
+   "native": "ஒரு நிமிஷம் இருங்க",
+   "roman": "oru nimisham irunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-here",
+   "native": "இந்தாங்க",
+   "roman": "indhaanga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-come",
+   "native": "என்கூட வாங்க",
+   "roman": "enkooda vaanga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-ask",
+   "native": "வேற யார்கிட்டயாவது கேளுங்க",
+   "roman": "vera yaarkittayaavadhu kelunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-straight",
+   "native": "நேரா போங்க",
+   "roman": "neraa ponga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-left",
+   "native": "இடது பக்கம் திரும்புங்க",
+   "roman": "idadhu pakkam thirumbunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-right",
+   "native": "வலது பக்கம் திரும்புங்க",
+   "roman": "valadhu pakkam thirumbunga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-near",
+   "native": "ரொம்பப் பக்கத்துல தான்",
+   "roman": "romba pakkathula dhaan",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-far",
+   "native": "ரொம்ப தூரம்",
+   "roman": "romba dhooram",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-there",
+   "native": "அங்க தான்",
+   "roman": "anga dhaan",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p1",
+   "native": "ஒண்ணாம் நம்பர் பிளாட்பாரம்",
+   "roman": "onnaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p2",
+   "native": "ரெண்டாம் நம்பர் பிளாட்பாரம்",
+   "roman": "rendaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p3",
+   "native": "மூணாம் நம்பர் பிளாட்பாரம்",
+   "roman": "moonaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-p4",
+   "native": "நாலாம் நம்பர் பிளாட்பாரம்",
+   "roman": "naalaam number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m1",
+   "native": "இருபது ரூபாய்",
+   "roman": "irubadhu roobaai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m2",
+   "native": "ஐம்பது ரூபாய்",
+   "roman": "aimbadhu roobaai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m3",
+   "native": "நூறு ரூபாய்",
+   "roman": "nooru roobaai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-m4",
+   "native": "ஐநூறு ரூபாய்",
+   "roman": "ainooru roobaai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-ok",
+   "native": "சரி",
+   "roman": "sari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-bd-sorry",
+   "native": "மன்னிக்கணும், நான் பிஸியா இருக்கேன்",
+   "roman": "mannikkanum, naan busy-yaa irukken",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}

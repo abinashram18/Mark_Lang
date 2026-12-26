@@ -1,0 +1,207 @@
+{
+ "lines": [
+  {
+   "id": "te-bd-tap",
+   "native": "మీ సమాధానం ఎంచుకోండి",
+   "roman": "mee samaadhaanam enchukondi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-price",
+   "native": "ఇది ఎంత?",
+   "roman": "idi enta?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-atm",
+   "native": "ఏటీఎం ఎక్కడ ఉంది?",
+   "roman": "ATM ekkada undi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-water",
+   "native": "కొంచెం నీళ్ళు దొరుకుతాయా?",
+   "roman": "konchem neellu dorukutaayaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-address",
+   "native": "నన్ను ఈ అడ్రస్‌కి తీసుకెళ్ళండి",
+   "roman": "nannu ee address-ki teesukellandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-slow",
+   "native": "కొంచెం నెమ్మదిగా మాట్లాడండి",
+   "roman": "konchem nemmadigaa maatlaadandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-yes",
+   "native": "అవును",
+   "roman": "avunu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-no",
+   "native": "లేదు",
+   "roman": "ledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-dunno",
+   "native": "నాకు తెలియదు",
+   "roman": "naaku teliyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-wait",
+   "native": "ఒక్క నిమిషం ఆగండి",
+   "roman": "okka nimisham aagandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-here",
+   "native": "ఇదిగోండి",
+   "roman": "idigondi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-come",
+   "native": "నాతో రండి",
+   "roman": "naato randi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-ask",
+   "native": "ఇంకెవరినైనా అడగండి",
+   "roman": "inkevarinainaa adagandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-straight",
+   "native": "నేరుగా వెళ్ళండి",
+   "roman": "nerugaa vellandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-left",
+   "native": "ఎడమ వైపు తిరగండి",
+   "roman": "edama vaipu tiragandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-right",
+   "native": "కుడి వైపు తిరగండి",
+   "roman": "kudi vaipu tiragandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-near",
+   "native": "చాలా దగ్గరే",
+   "roman": "chaalaa daggare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-far",
+   "native": "చాలా దూరం",
+   "roman": "chaalaa dooram",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-there",
+   "native": "అక్కడ ఉంది",
+   "roman": "akkada undi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p1",
+   "native": "ఒకటో నంబర్ ప్లాట్‌ఫారం",
+   "roman": "okato number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p2",
+   "native": "రెండో నంబర్ ప్లాట్‌ఫారం",
+   "roman": "rendo number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p3",
+   "native": "మూడో నంబర్ ప్లాట్‌ఫారం",
+   "roman": "moodo number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-p4",
+   "native": "నాలుగో నంబర్ ప్లాట్‌ఫారం",
+   "roman": "naalugo number platform",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m1",
+   "native": "ఇరవై రూపాయలు",
+   "roman": "iravai roopaayalu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m2",
+   "native": "యాభై రూపాయలు",
+   "roman": "yaabhai roopaayalu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m3",
+   "native": "వంద రూపాయలు",
+   "roman": "vanda roopaayalu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-m4",
+   "native": "ఐదు వందల రూపాయలు",
+   "roman": "aidu vandala roopaayalu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-ok",
+   "native": "సరే",
+   "roman": "sare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-bd-sorry",
+   "native": "క్షమించండి, నేను బిజీగా ఉన్నాను",
+   "roman": "kshaminchandi, nenu busy-gaa unnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ]
+}
