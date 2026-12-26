@@ -5,6 +5,7 @@ import type { Mistake, StoredCard } from '../store/store.ts'
 import { useApp, useLoad } from './context.ts'
 import { openLessons, usePlayer } from './player.ts'
 import { findLine } from './lines.ts'
+import { Icon } from './icons.tsx'
 
 const MOST = 12
 const MINUTES = [5, 10, 20]
@@ -88,7 +89,7 @@ export function Loop() {
             {tr('stop')}
           </button>
           <button onClick={() => setDark(true)}>
-            <span aria-hidden="true">🌙 </span>
+            <Icon name="moon" />
             {tr('dark_screen')}
           </button>
           {dark && (
@@ -99,7 +100,7 @@ export function Loop() {
         </>
       ) : (
         <button class="big" onClick={() => void start()}>
-          <span aria-hidden="true">▶ </span>
+          <Icon name="play" />
           {tr('loop_start')}
         </button>
       )}

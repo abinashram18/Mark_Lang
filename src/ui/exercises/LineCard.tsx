@@ -1,5 +1,6 @@
 import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
+import { Icon } from '../icons.tsx'
 
 export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: boolean }) {
   const { tr, say, settings, friend } = useApp()
@@ -25,7 +26,7 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
       )}
       <div class="row">
         <button onClick={() => void say(line)}>
-          <span aria-hidden="true">🔊 </span>
+          <Icon name="speaker" />
           {tr('play')}
         </button>
       </div>

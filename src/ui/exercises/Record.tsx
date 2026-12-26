@@ -3,6 +3,7 @@ import type { Take } from '../../audio/recorder.ts'
 import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
 import { RhythmCheck } from '../RhythmCheck.tsx'
+import { Icon } from '../icons.tsx'
 
 type State = 'idle' | 'starting' | 'recording' | 'done' | 'denied' | 'unsupported'
 
@@ -89,25 +90,25 @@ export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void
     <div class="row">
       {state === 'recording' ? (
         <button onClick={() => void stop()}>
-          <span aria-hidden="true">⏹ </span>
+          <Icon name="stop" />
           {tr('stop')}
         </button>
       ) : (
         <button disabled={state === 'starting'} onClick={() => void start()}>
-          <span aria-hidden="true">🎙 </span>
+          <Icon name="mic" />
           {tr('record')}
         </button>
       )}
       {max && state === 'recording' && <span class="badge">{tr('seconds_left', { n: left })}</span>}
       {url && state === 'done' && (
         <button onClick={playMine}>
-          <span aria-hidden="true">▶ </span>
+          <Icon name="play" />
           {tr('play_mine')}
         </button>
       )}
       {url && line && state === 'done' && (
         <button onClick={() => void compare()}>
-          <span aria-hidden="true">🔁 </span>
+          <Icon name="review" />
           {tr('compare_voice')}
         </button>
       )}

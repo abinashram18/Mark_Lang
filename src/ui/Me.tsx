@@ -7,11 +7,12 @@ import type { Recording } from '../store/store.ts'
 import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
 import { readText } from './files.ts'
-import { Mascot, BUDDIES } from './mascot/Mascot.tsx'
+import { Mascot, MASCOTS } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 import { THEMES } from './themes.ts'
 import { Voices } from './Voices.tsx'
+import { Icon } from './icons.tsx'
 
 const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
 
@@ -76,7 +77,7 @@ export function Me({ go }: { go(view: View): void }) {
             {tr('buddy')}
             <select value={settings.mascot} onChange={(e) => void update({ mascot: e.currentTarget.value })}>
               <option value="daily">{tr('buddy_daily')}</option>
-              {BUDDIES.map((id) => (
+              {MASCOTS.map((id) => (
                 <option key={id} value={id}>
                   {tr(`mascot_${id}`)}
                 </option>
@@ -146,7 +147,7 @@ export function Me({ go }: { go(view: View): void }) {
           {tr('save_backup')}
         </button>
         <button class="plain" onClick={() => void sendBackup()}>
-          <span aria-hidden="true">📤 </span>
+          <Icon name="share" />
           {tr('send_backup')}
         </button>
         <label>

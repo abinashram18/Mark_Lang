@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
 import { compareRhythm, type Rhythm, type Shape } from '../core/rhythm.ts'
 import { useApp } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** The loudness of one recording. Both pictures share the time scale, so a slower one is wider. */
 function Curve({ shape, label, longest }: { shape: Shape; label: string; longest: number }) {
@@ -43,7 +44,7 @@ export function RhythmCheck({ reference, name, take }: { reference: string; name
   return (
     <div>
       <button onClick={() => void check()}>
-        <span aria-hidden="true">🎵 </span>
+        <Icon name="music" />
         {tr('rhythm_check')}
       </button>
       {result && (

@@ -9,8 +9,7 @@ import { TapBuddy, chosenMascot, type Mood } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
-
-const STOPS = ['☕', '🛺', '🚆', '🏢', '🛒', '🍛', '🏥', '📱', '🎬', '🏏']
+import { Icon } from './icons.tsx'
 
 export function Home({ go }: { go(view: View): void }) {
   const app = useApp()
@@ -64,7 +63,7 @@ export function Home({ go }: { go(view: View): void }) {
       )}
       {!deps.store.persistent && <p class="card warn">{tr('not_saved')}</p>}
 
-      <section class="hero">
+      <section class="stage">
         <TapBuddy mood={mood} badges={data?.profile.badges ?? []} />
         <p class="bubble">{line}</p>
       </section>
@@ -74,13 +73,19 @@ export function Home({ go }: { go(view: View): void }) {
       ) : (
         <>
           <div class="stats">
-            <span>🔥 {tr('streak', { n: data?.profile.streak ?? 0 })}</span>
-            <span>⭐ {tr('points', { n: data?.profile.points ?? 0 })}</span>
+            <span>
+              <Icon name="flame" />
+              {tr('streak', { n: data?.profile.streak ?? 0 })}
+            </span>
+            <span>
+              <Icon name="star" />
+              {tr('points', { n: data?.profile.points ?? 0 })}
+            </span>
           </div>
           <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
           {data && !next && <p class="card">{tr('all_done')}</p>}
           <button class="big" onClick={() => go({ name: 'today' })}>
-            <span aria-hidden="true">▶ </span>
+            <Icon name="play" />
             {tr('start_today')}
           </button>
 
@@ -103,7 +108,7 @@ export function Home({ go }: { go(view: View): void }) {
 
           {install && (
             <button class="plain" onClick={install}>
-              <span aria-hidden="true">📲 </span>
+              <Icon name="install" />
               {tr('install_app')}
             </button>
           )}
@@ -113,76 +118,76 @@ export function Home({ go }: { go(view: View): void }) {
           <h2>{tr('more_practice')}</h2>
           <div class="tiles">
             <button onClick={() => go({ name: 'travel' })}>
-              <span aria-hidden="true">🎧 </span>
+              <Icon name="headphones" />
               {tr('travel')}
             </button>
             <button onClick={() => go({ name: 'stories' })}>
-              <span aria-hidden="true">📖 </span>
+              <Icon name="book" />
               {tr('stories')}
             </button>
             <button onClick={() => go({ name: 'swap' })}>
-              <span aria-hidden="true">🧩 </span>
+              <Icon name="puzzle" />
               {tr('swap')}
             </button>
             <button onClick={() => go({ name: 'sayings' })}>
-              <span aria-hidden="true">👅 </span>
+              <Icon name="chat" />
               {tr('sayings')}
             </button>
             <button onClick={() => go({ name: 'photos' })}>
-              <span aria-hidden="true">📷 </span>
+              <Icon name="camera" />
               {tr('photos')}
             </button>
             <button onClick={() => go({ name: 'shadow' })}>
-              <span aria-hidden="true">🗣️ </span>
+              <Icon name="mic" />
               {tr('shadow')}
             </button>
             <button onClick={() => go({ name: 'loop' })}>
-              <span aria-hidden="true">🔁 </span>
+              <Icon name="review" />
               {tr('loop')}
             </button>
             {course.cousins.length > 0 && (
               <button onClick={() => go({ name: 'cousins' })}>
-                <span aria-hidden="true">👪 </span>
+                <Icon name="users" />
                 {tr('cousins')}
               </button>
             )}
             {course.life && (
               <button onClick={() => go({ name: 'life' })}>
-                <span aria-hidden="true">🪪 </span>
+                <Icon name="card" />
                 {tr('my_life')}
               </button>
             )}
             {course.lessons.some((l) => l.steps.some((s) => s.type === 'roleplay')) && (
               <button onClick={() => go({ name: 'pass' })}>
-                <span aria-hidden="true">🤝 </span>
+                <Icon name="phone" />
                 {tr('pass_phone')}
               </button>
             )}
             {course.script && (
               <button onClick={() => go({ name: 'letters' })}>
-                <span aria-hidden="true">🔤 </span>
+                <Icon name="letters" />
                 {tr('letters')}
               </button>
             )}
             {course.dialogues.length > 0 && (
               <button onClick={() => go({ name: 'listening' })}>
-                <span aria-hidden="true">👂 </span>
+                <Icon name="ear" />
                 {tr('listening')}
               </button>
             )}
             {course.phrases.length > 0 && (
               <button onClick={() => go({ name: 'phrases' })}>
-                <span aria-hidden="true">🆘 </span>
+                <Icon name="help" />
                 {tr('need_now')}
               </button>
             )}
             <button onClick={() => go({ name: 'words' })}>
-              <span aria-hidden="true">✏️ </span>
+              <Icon name="pencil" />
               {tr('my_words')}
             </button>
             {course.culture.length > 0 && (
               <button onClick={() => go({ name: 'culture' })}>
-                <span aria-hidden="true">🌍 </span>
+                <Icon name="globe" />
                 {tr('culture')}
               </button>
             )}
@@ -200,8 +205,8 @@ export function Home({ go }: { go(view: View): void }) {
                 ),
                 <li key={lesson.id} data-state={status}>
                   <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
-                    <span class="icon" aria-hidden="true">
-                      {status === 'locked' ? '🔒' : STOPS[i % STOPS.length]}
+                    <span class="stop" aria-hidden="true">
+                      {status === 'locked' ? <Icon name="lock" /> : status === 'done' ? <Icon name="check" /> : i + 1}
                     </span>
                     <span class="title">{lesson.title}</span>
                     <span class="state">{tr(`stop_${status}`)}</span>
@@ -212,7 +217,7 @@ export function Home({ go }: { go(view: View): void }) {
           </ol>
 
           <button class="plain" onClick={() => go({ name: 'exam' })}>
-            <span aria-hidden="true">🎓 </span>
+            <Icon name="cap" />
             {tr('exam_room')}
           </button>
         </>

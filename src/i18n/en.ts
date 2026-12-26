@@ -114,7 +114,6 @@ export const en = {
   theme_cricket: 'Red and black cricket',
   buddy: 'Your buddy',
   buddy_daily: 'A new one every day',
-  mascot_nova: 'Nova (3D)',
   buddy_tap: 'Tap your buddy',
   mascot_ghost: 'Boo the ghost',
   mascot_genie: 'Jinni',

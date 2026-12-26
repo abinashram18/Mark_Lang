@@ -1,5 +1,6 @@
 import { useApp, useLoad } from './context.ts'
 import { findLine } from './lines.ts'
+import { Icon } from './icons.tsx'
 
 export function Journal() {
   const { deps, settings, course, tr, say } = useApp()
@@ -28,7 +29,7 @@ export function Journal() {
           <div class="row">
             <span class="badge">×{m.count}</span>
             <button onClick={() => void say(line)}>
-              <span aria-hidden="true">🔊 </span>
+              <Icon name="speaker" />
               {tr('play')}
             </button>
           </div>

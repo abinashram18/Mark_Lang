@@ -116,7 +116,6 @@ export const ta: typeof en = {
   theme_cricket: 'சிவப்பு-கருப்பு கிரிக்கெட்',
   buddy: 'உங்கள் தோழன்',
   buddy_daily: 'தினமும் ஒரு புதியவர்',
-  mascot_nova: 'நோவா (3D)',
   buddy_tap: 'உங்கள் தோழனைத் தொடுங்கள்',
   mascot_ghost: 'பூ பூதம்',
   mascot_genie: 'ஜின்னி',

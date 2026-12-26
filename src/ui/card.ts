@@ -1,6 +1,6 @@
 export interface CardFacts {
-  /** The learner's buddy as SVG markup, wearing what was earned. */
-  buddy: string
+  /** The learner's buddy wearing what was earned: a 3D picture, or SVG markup on phones without 3D. */
+  buddy: string | HTMLCanvasElement
   title: string
   lines: string[]
 }
@@ -13,25 +13,36 @@ export async function progressCard({ buddy, title, lines }: CardFacts): Promise<
   canvas.width = canvas.height = SIZE
   const paint = canvas.getContext('2d')
   if (!paint) throw new Error('This phone cannot draw pictures.')
-  paint.fillStyle = '#0f8a5f'
+  // The same dark studio as the stage on the home screen.
+  const night = paint.createLinearGradient(0, 0, 0, SIZE)
+  night.addColorStop(0, '#1a2240')
+  night.addColorStop(1, '#070a13')
+  paint.fillStyle = night
   paint.fillRect(0, 0, SIZE, SIZE)
-  paint.fillStyle = '#fffaf0'
-  paint.fillRect(60, 60, SIZE - 120, SIZE - 120)
+  const light = paint.createRadialGradient(SIZE / 2, 330, 20, SIZE / 2, 330, 520)
+  light.addColorStop(0, 'rgba(91, 124, 255, 0.55)')
+  light.addColorStop(1, 'rgba(91, 124, 255, 0)')
+  paint.fillStyle = light
+  paint.fillRect(0, 0, SIZE, SIZE)
 
-  const bird = new Image()
-  bird.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(buddy)}`
-  await bird.decode()
-  paint.drawImage(bird, (SIZE - 420) / 2, 100, 420, 455)
+  let bird: CanvasImageSource
+  if (typeof buddy === 'string') {
+    const drawing = new Image()
+    drawing.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(buddy)}`
+    await drawing.decode()
+    bird = drawing
+  } else bird = buddy
+  paint.drawImage(bird, (SIZE - 470) / 2, 70, 470, 540)
 
-  paint.fillStyle = '#1c1c28'
+  paint.fillStyle = '#f4f6ff'
   paint.textAlign = 'center'
   const write = (text: string, y: number, size: number, bold = false) => {
-    paint.font = `${bold ? '700 ' : ''}${size}px system-ui, sans-serif`
+    paint.font = `${bold ? '700 ' : ''}${size}px Manrope, system-ui, sans-serif`
     paint.fillText(text, SIZE / 2, y, SIZE - 180)
   }
-  write(title, 640, 56, true)
-  lines.forEach((line, i) => write(line, 725 + i * 68, 44))
-  write('Mozhi', 990, 36, true)
+  write(title, 670, 56, true)
+  lines.forEach((line, i) => write(line, 752 + i * 68, 44))
+  write('Mozhi', 1035, 36, true)
 
   return new Promise((resolve, reject) =>
     canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('No picture'))), 'image/png'),

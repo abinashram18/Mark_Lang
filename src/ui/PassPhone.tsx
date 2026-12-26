@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
 import type { LoadedLesson, RoleNode, Step } from '../content/types.ts'
 import { useApp, useLoad } from './context.ts'
+import { Icon } from './icons.tsx'
 
 const scene = (lesson: LoadedLesson) => lesson.steps.find((s): s is Extract<Step, { type: 'roleplay' }> => s.type === 'roleplay')
 
@@ -78,7 +79,7 @@ export function PassPhone() {
               <p class="pron">{mine.pron}</p>
               <div class="row">
                 <button onClick={() => void say(mine)}>
-                  <span aria-hidden="true">🔊 </span>
+                  <Icon name="speaker" />
                   {tr('play')}
                 </button>
                 <button onClick={() => setAt({ node: reply.next, turn: 'friend' })}>

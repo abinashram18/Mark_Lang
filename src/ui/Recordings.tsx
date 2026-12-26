@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
 import type { Recording } from '../store/store.ts'
 import { useApp } from './context.ts'
+import { Icon } from './icons.tsx'
 
 export function playBlob(blob: Blob) {
   try {
@@ -30,7 +31,7 @@ export function Recordings({
           <li key={r.id} class="row">
             <span class="small">{r.at.toLocaleDateString()}</span>
             <button onClick={() => playBlob(r.blob)}>
-              <span aria-hidden="true">▶ </span>
+              <Icon name="play" />
               {tr('play_mine')}
             </button>
             {onShare && <button onClick={() => onShare(r)}>{tr('share')}</button>}

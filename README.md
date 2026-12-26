@@ -24,13 +24,15 @@ job interview, with a minute of free speaking after every five lessons.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
-- **A lively buddy:** it sits on every screen, keeps moving, shows its own power
-  and moves its mouth with the words while a line plays. It starts when the voice
-  starts and learns how fast your phone talks. Phones do not report each sound, so
-  timing is close but not exact. "Movement" on the Me tab stops it.
-- **Nova, a 3D buddy (first try):** pick it on the Me tab. Real lips, teeth and
-  tongue, shaped from the letters of each line.
+- **3D buddies:** all eight stand in real 3D, with fur, feathers, scales or metal,
+  eyes that look and blink, and lips, teeth and tongue. They keep moving and show
+  their own power. The shapes are built in code, so they are stylised, not photos.
+- **Lips follow the words:** mouth shapes come from the letters of each line. They
+  start when the voice starts and learn how fast your phone talks. Phones do not
+  report each sound, so timing is close but not exact.
 - **Tap the buddy:** a sound, its power, and hello in the language you are learning.
+- **Slow or old phones:** the 3D is drawn less often when drawing is slow. A phone
+  that cannot show 3D gets flat drawings.
 - **Themes:** daylight, dark, sunlight, glowing water, lightning, red and gold
   armour, and red and black cricket. Pick one on the Me tab.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply

@@ -3,6 +3,7 @@ import { countableSeconds } from '../../core/progress.ts'
 import { useApp } from '../context.ts'
 import { Record } from './Record.tsx'
 import type { ExerciseProps, LineResult } from './types.ts'
+import { Icon } from '../icons.tsx'
 
 /** A short scene: the other person speaks, the learner picks a reply and says it. */
 export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
@@ -42,7 +43,10 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
       <p class="card warn">{lesson.notes[step.goal]}</p>
       {said.map((turn, i) => (
         <div key={i} class="small">
-          <p>🗨 {turn.npc}</p>
+          <p>
+          <Icon name="chat" />
+          {turn.npc}
+        </p>
           <p class="reply">{turn.reply}</p>
         </div>
       ))}
@@ -59,7 +63,7 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
             {showMeaning && <p class="meaning">{npc.meaning}</p>}
             <div class="row">
               <button onClick={() => void say(npc)}>
-                <span aria-hidden="true">🔊 </span>
+                <Icon name="speaker" />
                 {tr('play')}
               </button>
               {!showMeaning && <button onClick={() => setShowMeaning(true)}>{tr('show_meaning')}</button>}

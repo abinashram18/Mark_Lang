@@ -5,6 +5,7 @@ import { useApp } from '../context.ts'
 import { LineCard } from '../exercises/LineCard.tsx'
 import { GameOver } from './GameOver.tsx'
 import { useScore } from './useScore.ts'
+import { Icon } from '../icons.tsx'
 
 const ROUNDS = 8
 
@@ -39,7 +40,7 @@ export function SoundTwins({ pairs, onDone }: { pairs: [string, string][]; onDon
       <p class="small">{tr('step_count', { n: at + 1, total: ROUNDS })}</p>
       <p>{tr('twins_help')}</p>
       <button class="plain" onClick={() => void say(course!.line(round.answer))}>
-        <span aria-hidden="true">🔊 </span>
+        <Icon name="speaker" />
         {tr('play_again')}
       </button>
       <div class="row">

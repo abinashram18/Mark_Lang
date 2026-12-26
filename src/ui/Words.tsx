@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks'
 import { useApp, useLoad } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** Words heard outside join the review. */
 export function Words() {
@@ -46,7 +47,7 @@ export function Words() {
           <p class="meaning">{word.meaning}</p>
           <div class="row">
             <button onClick={() => void say({ ...word, roman: word.native, register: 'neutral', pron: '', verified: false, accept: [] })}>
-              <span aria-hidden="true">🔊 </span>
+              <Icon name="speaker" />
               {tr('play')}
             </button>
             <button

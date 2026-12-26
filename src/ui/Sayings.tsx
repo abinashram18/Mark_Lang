@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import type { Saying } from '../content/types.ts'
 import { useApp, useLoad } from './context.ts'
 import { PlayButton, useGuide, useMeaning } from './guided.tsx'
+import { Icon } from './icons.tsx'
 
 /** Tongue twisters against the clock, and proverbs to sound like a local. */
 export function Sayings() {
@@ -47,7 +48,7 @@ export function Sayings() {
       ) : (
         timed && (
           <button onClick={() => setTiming({ native: saying.native, from: deps.now().getTime() })}>
-            <span aria-hidden="true">⏱️ </span>
+            <Icon name="slow" />
             {tr('say_three')}
           </button>
         )

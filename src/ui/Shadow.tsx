@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import { useApp, useLoad } from './context.ts'
 import { LessonSelect } from './parts.tsx'
 import { openLessons, usePlayer } from './player.ts'
+import { Icon } from './icons.tsx'
 
 /** A short word still needs a moment to be said back. */
 const SHORTEST_GAP = 1200
@@ -61,7 +62,7 @@ export function Shadow() {
         </>
       ) : (
         <button class="big" onClick={() => void start()}>
-          <span aria-hidden="true">▶ </span>
+          <Icon name="play" />
           {tr('shadow_start')}
         </button>
       )}

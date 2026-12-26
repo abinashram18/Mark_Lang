@@ -1,5 +1,6 @@
 import { spoken } from '../content/load.ts'
 import { useApp } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** Words that sound like Tamil words the learner already knows. */
 export function Cousins() {
@@ -21,7 +22,7 @@ export function Cousins() {
           </p>
           {base === 'en' && <p class="meaning">{word.en}</p>}
           <button onClick={() => void say(spoken(word.native, word.roman))}>
-            <span aria-hidden="true">🔊 </span>
+            <Icon name="speaker" />
             {tr('play')}
           </button>
         </div>

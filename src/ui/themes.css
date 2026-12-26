@@ -1,43 +1,43 @@
 /* Colours only. theme.css uses these names; each look gives them its own values. */
 :root {
   color-scheme: light;
-  --bg: #fff8e8;
-  --ink: #1c1c28;
+  --bg: #edf0f5;
+  --ink: #121826;
   --card: #ffffff;
-  --accent: #11875d;
-  --accent-dark: #0b6444;
-  --accent-text: #0b6e4c;
+  --accent: #2f49c9;
+  --accent-dark: #1c2c85;
+  --accent-text: #2a3fb0;
   --on-accent: #ffffff;
-  --line: #eadfba;
-  --field: #d9cfae;
-  --chosen-bg: #d8f3e7;
-  --warn-bg: #fff3c4;
-  --good-bg: #e3f6ee;
-  --bad-bg: #ffe9e5;
-  --badge-bg: #ffe2a8;
-  --yellow: #f2a900;
-  --red: #d63d2e;
-  --glow: #f2a900;
+  --line: #dbe0ea;
+  --field: #b9c2d3;
+  --chosen-bg: #dfe6fd;
+  --warn-bg: #fdf1d2;
+  --good-bg: #daf2e6;
+  --bad-bg: #fce5e2;
+  --badge-bg: #f8e6b8;
+  --yellow: #b98220;
+  --red: #c22d21;
+  --glow: #5b7cff;
 }
 html[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #14141c;
-  --ink: #f2f1ea;
-  --card: #1f1f2b;
-  --accent: #3fd39a;
-  --accent-dark: #228a63;
-  --accent-text: #5fe0ad;
-  --on-accent: #08120e;
-  --line: #34343f;
-  --field: #4a4a58;
-  --chosen-bg: #1d4636;
-  --warn-bg: #3d3212;
-  --good-bg: #123828;
-  --bad-bg: #45201f;
-  --badge-bg: #4a3a10;
-  --yellow: #f2a900;
-  --red: #ff7a6b;
-  --glow: #3fd39a;
+  --bg: #0e121b;
+  --ink: #eef1f8;
+  --card: #171d2b;
+  --accent: #7ea4ff;
+  --accent-dark: #3f5fbe;
+  --accent-text: #9ebcff;
+  --on-accent: #08112a;
+  --line: #29324a;
+  --field: #404b68;
+  --chosen-bg: #23325c;
+  --warn-bg: #3d3114;
+  --good-bg: #12382c;
+  --bad-bg: #452024;
+  --badge-bg: #3d3418;
+  --yellow: #e2ab3a;
+  --red: #ff8074;
+  --glow: #6b8cff;
 }
 html[data-theme='sunlight'] {
   color-scheme: light;

@@ -12,6 +12,7 @@ import { Tiles } from './exercises/Tiles.tsx'
 import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
 import { Mascot } from './mascot/Mascot.tsx'
+import { Icon } from './icons.tsx'
 
 export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
   const { deps, settings, course, voice, tr } = useApp()
@@ -117,7 +118,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
       {lesson.tip && (
         <details key={lessonId} class="card tip" open={index === 0}>
           <summary>
-            <span aria-hidden="true">💡 </span>
+            <Icon name="bulb" />
             {tr('grammar_tip')}
           </summary>
           <p>{lesson.tip}</p>

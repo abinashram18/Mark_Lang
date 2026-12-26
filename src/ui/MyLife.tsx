@@ -4,6 +4,7 @@ import type { LifeSentence } from '../content/types.ts'
 import { countableSeconds, localDate } from '../core/progress.ts'
 import { useApp } from './context.ts'
 import { Record } from './exercises/Record.tsx'
+import { Icon } from './icons.tsx'
 
 /** The learner's own introduction, built from their name, town, work and liking. */
 export function MyLife() {
@@ -86,7 +87,7 @@ export function MyLife() {
           <p class="meaning">{s[base]}</p>
           {s.note && <p class="small">{s.note[base]}</p>}
           <button onClick={() => void say(spoken(s.native, s.roman))}>
-            <span aria-hidden="true">🔊 </span>
+            <Icon name="speaker" />
             {tr('play')}
           </button>
         </div>

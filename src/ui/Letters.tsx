@@ -4,6 +4,7 @@ import { awardPoints } from '../core/progress.ts'
 import { passed } from '../core/levelTest.ts'
 import { shuffle } from '../core/shuffle.ts'
 import { useApp, useLoad } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** Learn the letters: groups, then each letter's sound, tracing and a quiz. */
 export function Letters() {
@@ -21,7 +22,7 @@ export function Letters() {
       <div class="stack">
         {course.script.groups.map((group) => (
           <button key={group.id} onClick={() => setOpen(group)}>
-            {done?.includes(group.id) && <span aria-hidden="true">✅ </span>}
+            {done?.includes(group.id) && <Icon name="check" />}
             {group.title[base]}
             <span class="glyphs" lang={settings.target}>
               {' '}

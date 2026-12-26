@@ -5,8 +5,8 @@ import { localDate } from '../../core/progress.ts'
 import { useApp } from '../context.ts'
 import { ACT_MS, useAct, type Act } from './acts.ts'
 import { BODIES } from './bodies.tsx'
-import { Nova } from './nova/Nova.tsx'
 import { POWERS } from './powers.tsx'
+import { Buddy3D } from './three/Buddy3D.tsx'
 import { reducedMotion, useMouth, type Shape } from './talk.ts'
 
 export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
@@ -14,10 +14,6 @@ export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
 /** The learner's friends. All of them are original drawings. */
 export const MASCOTS = ['ghost', 'genie', 'bat', 'flyer', 'ant', 'robot', 'dragon', 'parrot'] as const
 export type MascotId = (typeof MASCOTS)[number]
-
-/** The drawn friends and the 3D one, which only comes when asked for. */
-export type BuddyId = MascotId | 'nova'
-export const BUDDIES: readonly BuddyId[] = ['nova', ...MASCOTS]
 
 /** The parrot only comes when the learner asks for it. */
 const ROTATION = MASCOTS.filter((id) => id !== 'parrot')
@@ -28,8 +24,8 @@ export function mascotOfDay(date: string): MascotId {
 }
 
 /** The learner's choice, or today's friend. */
-export function chosenMascot(choice: string, date: string): BuddyId {
-  return BUDDIES.find((id) => id === choice) ?? mascotOfDay(date)
+export function chosenMascot(choice: string, date: string): MascotId {
+  return MASCOTS.find((id) => id === choice) ?? mascotOfDay(date)
 }
 
 const INK = '#1c1c28'
@@ -164,15 +160,24 @@ export function Mascot({ mood, badges, burst = 0 }: { mood: Mood; badges: string
   }, [burst])
   // A sleeping buddy wakes up to speak.
   const face = shape && mood === 'sleep' ? 'happy' : mood
-  const free = settings.motion && !shape && mood === 'happy' && !reducedMotion()
-  const act = useAct(free && id !== 'nova')
+  const moving = settings.motion && !reducedMotion()
+  const act = useAct(moving && !shape && mood === 'happy')
   const label = tr(`mascot_${id}`)
-  if (id === 'nova') {
-    const moving = settings.motion && !reducedMotion()
-    const flat = <MascotArt id="robot" mood={face} badges={badges} label={label} shape={shape} />
-    return <Nova label={label} shape={shape} moving={moving} burst={burst} power={boosted} talk={talk} fallback={flat} />
-  }
-  return <MascotArt id={id} mood={face} badges={badges} label={label} shape={shape} act={boosted ? 'power' : act} />
+  const now = boosted ? 'power' : act
+  return (
+    <Buddy3D
+      id={id}
+      label={label}
+      mood={face}
+      badges={badges}
+      shape={shape}
+      act={now}
+      moving={moving}
+      burst={burst}
+      talk={talk}
+      fallback={<MascotArt id={id} mood={face} badges={badges} label={label} shape={shape} act={now} />}
+    />
+  )
 }
 
 /** What the buddy says when tapped, in the language being learnt: hello and thank you. */

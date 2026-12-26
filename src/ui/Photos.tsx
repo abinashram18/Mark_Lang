@@ -3,6 +3,7 @@ import { spoken } from '../content/load.ts'
 import type { Photo } from '../store/store.ts'
 import { useApp, useLoad } from './context.ts'
 import { useGuide, useMeaning } from './guided.tsx'
+import { Icon } from './icons.tsx'
 
 const OWN = ''
 
@@ -181,7 +182,7 @@ export function Photos() {
           <img src={photo.image} alt={photo.meaning} />
           {label(photo)}
           <button onClick={() => void hear(photo)}>
-            <span aria-hidden="true">🔊 </span>
+            <Icon name="speaker" />
             {tr('play')}
           </button>
           {doomed === photo.id ? (

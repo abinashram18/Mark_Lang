@@ -3,6 +3,7 @@ import { spoken } from '../content/load.ts'
 import { useApp, useLoad } from './context.ts'
 import { LessonSelect } from './parts.tsx'
 import { openLessons, usePlayer } from './player.ts'
+import { Icon } from './icons.tsx'
 
 const THINK = 3000
 const PAUSE = 2000
@@ -68,7 +69,7 @@ export function Travel() {
         </>
       ) : (
         <button class="big" onClick={() => void start()}>
-          <span aria-hidden="true">▶ </span>
+          <Icon name="play" />
           {tr('travel_start')}
         </button>
       )}

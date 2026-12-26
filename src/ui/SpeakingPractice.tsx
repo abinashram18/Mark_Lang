@@ -3,6 +3,7 @@ import type { ExamPack, ExamPart } from '../content/types.ts'
 import { countableSeconds, localDate } from '../core/progress.ts'
 import { useApp } from './context.ts'
 import { Record } from './exercises/Record.tsx'
+import { Icon } from './icons.tsx'
 
 /** Original practice tasks in the shape of a speaking exam. Nothing is scored. */
 export function SpeakingPractice({ pack, onBack }: { pack: ExamPack; onBack(): void }) {
@@ -53,7 +54,7 @@ function Part({ part, onBack }: { part: ExamPart; onBack(): void }) {
           </p>
           <p class="meaning">{prompt.gloss[base]}</p>
           <button onClick={() => hear(prompt.q)}>
-            <span aria-hidden="true">🔊 </span>
+            <Icon name="speaker" />
             {tr('hear_question')}
           </button>
         </div>
@@ -83,7 +84,7 @@ function Part({ part, onBack }: { part: ExamPart; onBack(): void }) {
             {part.model}
           </p>
           <button onClick={() => hear(part.model)}>
-            <span aria-hidden="true">🔊 </span>
+            <Icon name="speaker" />
             {tr('play')}
           </button>
         </div>

@@ -1,6 +1,7 @@
 import { spoken } from '../content/load.ts'
 import type { Guided, Meaning } from '../content/types.ts'
 import { useApp } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** The guide the learner can read: Tamil letters, or English sounds. */
 export function useGuide() {
@@ -18,7 +19,7 @@ export function PlayButton({ line }: { line: Guided }) {
   const { tr, say } = useApp()
   return (
     <button onClick={() => void say(spoken(line.native, line.roman))}>
-      <span aria-hidden="true">🔊 </span>
+      <Icon name="speaker" />
       {tr('play')}
     </button>
   )

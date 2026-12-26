@@ -137,10 +137,4 @@ describe('tapping the buddy', () => {
     await waitFor(() => expect(document.querySelector('[data-power]')).toBeTruthy())
   })
 
-  it('offers the 3D buddy on the Me tab', async () => {
-    await setup()
-    await press(ta('tab_me'))
-    fireEvent.change(await screen.findByLabelText(ta('buddy')), { target: { value: 'nova' } })
-    await waitFor(() => expect(document.querySelector('.companion [data-mascot]')!.getAttribute('data-mascot')).toBe('nova'))
-  })
 })

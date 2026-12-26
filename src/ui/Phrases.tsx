@@ -2,13 +2,14 @@ import { useState } from 'preact/hooks'
 import type { PhraseGroup } from '../content/types.ts'
 import { useApp } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
+import { Icon, type IconName } from './icons.tsx'
 
-const GROUPS: [PhraseGroup, string][] = [
-  ['help', '🆘'],
-  ['health', '🏥'],
-  ['travel', '🚌'],
-  ['shop', '🛒'],
-  ['casual', '😎'],
+const GROUPS: [PhraseGroup, IconName][] = [
+  ['help', 'help'],
+  ['health', 'health'],
+  ['travel', 'bus'],
+  ['shop', 'cart'],
+  ['casual', 'smile'],
 ]
 
 /** Tap a situation and get the sentence in big letters. */
@@ -24,7 +25,7 @@ export function Phrases() {
       <div class="tiles">
         {GROUPS.map(([name, icon]) => (
           <button key={name} aria-pressed={group === name} onClick={() => setGroup(name)}>
-            <span aria-hidden="true">{icon} </span>
+            <Icon name={icon} />
             {tr(`ph_${name}`)}
           </button>
         ))}

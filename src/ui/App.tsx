@@ -32,16 +32,17 @@ import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
 import { applyTheme } from './themes.ts'
+import { Icon } from './icons.tsx'
 
 export type View =
   | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
-  ['home', 'tab_home', '🏠'],
-  ['play', 'tab_play', '🎮'],
-  ['review', 'tab_review', '🔁'],
-  ['me', 'tab_me', '🙂'],
+  ['home', 'tab_home', 'home'],
+  ['play', 'tab_play', 'game'],
+  ['review', 'tab_review', 'review'],
+  ['me', 'tab_me', 'me'],
 ] as const
 
 export function App({ deps }: { deps: Deps }) {
@@ -240,7 +241,7 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
       <nav class="tabs">
         {TABS.map(([name, label, icon]) => (
           <button key={name} aria-current={view.name === name ? 'page' : undefined} onClick={() => go({ name })}>
-            <span aria-hidden="true">{icon}</span>
+            <Icon name={icon} />
             {tr(label)}
           </button>
         ))}

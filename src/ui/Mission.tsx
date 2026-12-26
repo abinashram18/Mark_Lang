@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import { awardPoints, localDate, ofTheDay } from '../core/progress.ts'
 import type { Profile } from '../store/store.ts'
 import { useApp } from './context.ts'
+import { Icon } from './icons.tsx'
 
 /** One thing to say to a real person today. */
 export function Mission({ profile, completed }: { profile: Profile; completed: string[] }) {
@@ -30,7 +31,7 @@ export function Mission({ profile, completed }: { profile: Profile; completed: s
       <p class="meaning">{line.meaning}</p>
       <div class="row">
         <button onClick={() => void say(line)}>
-          <span aria-hidden="true">🔊 </span>
+          <Icon name="speaker" />
           {tr('play')}
         </button>
         {!done && <button onClick={() => void finish()}>{tr('mission_done_button')}</button>}

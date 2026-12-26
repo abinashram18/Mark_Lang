@@ -4,6 +4,7 @@ import { awardPoints } from '../core/progress.ts'
 import { shuffle } from '../core/shuffle.ts'
 import { useApp } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
+import { Icon } from './icons.tsx'
 
 const SLOW = 0.6
 
@@ -22,7 +23,7 @@ export function Listening() {
       <div class="stack">
         {course.dialogues.map((dialogue, i) => (
           <button key={dialogue.id} onClick={() => setOpen(dialogue)}>
-            <span aria-hidden="true">👂 </span>
+            <Icon name="ear" />
             {i + 1}. {dialogue.title[base]}
           </button>
         ))}
@@ -69,11 +70,11 @@ function Player({ dialogue, onBack }: { dialogue: Dialogue; onBack(): void }) {
       <h2>{dialogue.title[base]}</h2>
       <div class="row">
         <button onClick={() => void play(settings.voiceRate)}>
-          <span aria-hidden="true">🔊 </span>
+          <Icon name="speaker" />
           {tr('listen_normal')}
         </button>
         <button onClick={() => void play(SLOW)}>
-          <span aria-hidden="true">🐢 </span>
+          <Icon name="slow" />
           {tr('listen_slow')}
         </button>
       </div>

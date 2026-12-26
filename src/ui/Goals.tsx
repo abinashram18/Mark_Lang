@@ -2,7 +2,8 @@ import { useRef, useState } from 'preact/hooks'
 import { localDate, minutes, speakingTotals, WEEK_GOAL, weekDays } from '../core/progress.ts'
 import type { Profile } from '../store/store.ts'
 import { useApp } from './context.ts'
-import { Mascot } from './mascot/Mascot.tsx'
+import { MascotArt, chosenMascot } from './mascot/Mascot.tsx'
+import { Icon } from './icons.tsx'
 
 /** Today's speaking goal, the weekly challenge and the picture to share. */
 export function Goals({ log, profile, done, total }: { log: Record<string, number>; profile: Profile; done: number; total: number }) {
@@ -13,12 +14,26 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
   const days = weekDays(log, today)
   const bird = useRef<HTMLDivElement>(null)
   const [failed, setFailed] = useState(false)
+  const buddy = chosenMascot(settings.mascot, today)
+
+  /** The 3D friend where the phone can draw it, else the flat drawing. */
+  async function buddyPicture(): Promise<string | HTMLCanvasElement> {
+    if (typeof WebGLRenderingContext !== 'undefined') {
+      try {
+        const { snapshot } = await import('./mascot/three/scene.ts')
+        return snapshot({ id: buddy, badges: profile.badges })
+      } catch {
+        // No graphics chip: the drawing below is used.
+      }
+    }
+    return new XMLSerializer().serializeToString(bird.current!.querySelector('svg')!)
+  }
 
   async function shareProgress() {
     setFailed(false)
     try {
       const blob = await deps.picture({
-        buddy: new XMLSerializer().serializeToString(bird.current!.querySelector('svg')!),
+        buddy: await buddyPicture(),
         title: tr('card_title', { lang: tr(`lang_${settings.target}`) }),
         lines: [
           tr('streak', { n: profile.streak }),
@@ -36,23 +51,23 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
   return (
     <div class="card goals">
       <p>
-        <span aria-hidden="true">🎯 </span>
+        <Icon name="target" />
         {tr('goal_progress', { n: minutes(spoken), goal: settings.goalMinutes })}
       </p>
       <progress value={Math.min(spoken, goal)} max={goal} aria-label={tr('daily_goal')} />
       {spoken >= goal && <p>{tr('goal_done')}</p>}
       <p>
-        <span aria-hidden="true">🏆 </span>
+        <Icon name="trophy" />
         {tr('week_challenge', { n: days })}
       </p>
       {days >= WEEK_GOAL && <p>{tr('week_done')}</p>}
       <button class="plain" onClick={() => void shareProgress()}>
-        <span aria-hidden="true">📤 </span>
+        <Icon name="share" />
         {tr('share_progress')}
       </button>
       {failed && <p role="status">{tr('share_failed')}</p>}
       <div ref={bird} hidden>
-        <Mascot mood="cheer" badges={profile.badges} />
+        <MascotArt id={buddy} mood="cheer" badges={profile.badges} label={tr(`mascot_${buddy}`)} />
       </div>
     </div>
   )

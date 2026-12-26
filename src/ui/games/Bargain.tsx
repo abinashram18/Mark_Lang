@@ -3,6 +3,7 @@ import type { Bargain as Game } from '../../content/types.ts'
 import { awardPoints } from '../../core/progress.ts'
 import { shuffle } from '../../core/shuffle.ts'
 import { useApp } from '../context.ts'
+import { Icon } from '../icons.tsx'
 
 const PENALTY = 10
 
@@ -60,7 +61,7 @@ export function Bargain({ game, onDone }: { game: Game; onDone(): void }) {
           {round.npc.native}
         </p>
         <button onClick={() => void say(round.npc)}>
-          <span aria-hidden="true">🔊 </span>
+          <Icon name="speaker" />
           {tr('play')}
         </button>
       </div>
