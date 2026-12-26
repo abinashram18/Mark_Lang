@@ -10,6 +10,11 @@ import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
 import { Icon } from './icons.tsx'
+import { Art, lessonArt, lessonHue } from './art.tsx'
+import type { TargetLang } from '../content/types.ts'
+
+/** The first letter of each language, which stands behind the buddy. */
+const FIRST_LETTER: Record<TargetLang, string> = { hi: 'अ', en: 'A', ta: 'அ', ml: 'അ', te: 'అ', kn: 'ಅ', de: 'Ä', fr: 'É' }
 
 export function Home({ go }: { go(view: View): void }) {
   const app = useApp()
@@ -46,6 +51,7 @@ export function Home({ go }: { go(view: View): void }) {
   const order = course?.lessons.map((l) => l.id) ?? []
   const completed = data?.progress.completed ?? []
   const next = order.find((id) => !completed.includes(id))
+  const nextAt = next ? order.indexOf(next) : -1
   const speaking = speakingTotals(data?.speaking ?? {}, today)
 
   return (
@@ -64,6 +70,7 @@ export function Home({ go }: { go(view: View): void }) {
       {!deps.store.persistent && <p class="card warn">{tr('not_saved')}</p>}
 
       <section class="stage">
+        <span class="letter" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
         <TapBuddy mood={mood} badges={data?.profile.badges ?? []} />
         <p class="bubble">{line}</p>
       </section>
@@ -72,22 +79,27 @@ export function Home({ go }: { go(view: View): void }) {
         <p class="card">{tr('coming_soon_lang')}</p>
       ) : (
         <>
+          <section class="today" style={{ '--hue': next ? lessonHue(next) : 265 }}>
+            <Art name={next ? lessonArt(next) : 'trophy'} />
+            <p class="today-title">
+              {nextAt >= 0 ? tr('lesson_n', { n: nextAt + 1, title: course.lessons[nextAt].title }) : data ? tr('all_done') : ''}
+            </p>
+            <button class="big" onClick={() => go({ name: 'today' })}>
+              <Icon name="play" />
+              {tr('start_today')}
+            </button>
+          </section>
           <div class="stats">
             <span>
-              <Icon name="flame" />
+              <Art name="fire" />
               {tr('streak', { n: data?.profile.streak ?? 0 })}
             </span>
             <span>
-              <Icon name="star" />
+              <Art name="star" />
               {tr('points', { n: data?.profile.points ?? 0 })}
             </span>
           </div>
           <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
-          {data && !next && <p class="card">{tr('all_done')}</p>}
-          <button class="big" onClick={() => go({ name: 'today' })}>
-            <Icon name="play" />
-            {tr('start_today')}
-          </button>
 
           {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
           {data && <WeekChart log={data.speaking} today={today} />}
@@ -118,76 +130,76 @@ export function Home({ go }: { go(view: View): void }) {
           <h2>{tr('more_practice')}</h2>
           <div class="tiles">
             <button onClick={() => go({ name: 'travel' })}>
-              <Icon name="headphones" />
+              <Art name="bus" />
               {tr('travel')}
             </button>
             <button onClick={() => go({ name: 'stories' })}>
-              <Icon name="book" />
+              <Art name="theater" />
               {tr('stories')}
             </button>
             <button onClick={() => go({ name: 'swap' })}>
-              <Icon name="puzzle" />
+              <Art name="swap" />
               {tr('swap')}
             </button>
             <button onClick={() => go({ name: 'sayings' })}>
-              <Icon name="chat" />
+              <Art name="tongue" />
               {tr('sayings')}
             </button>
             <button onClick={() => go({ name: 'photos' })}>
-              <Icon name="camera" />
+              <Art name="camera" />
               {tr('photos')}
             </button>
             <button onClick={() => go({ name: 'shadow' })}>
-              <Icon name="mic" />
+              <Art name="mic" />
               {tr('shadow')}
             </button>
             <button onClick={() => go({ name: 'loop' })}>
-              <Icon name="review" />
+              <Art name="headphones" />
               {tr('loop')}
             </button>
             {course.cousins.length > 0 && (
               <button onClick={() => go({ name: 'cousins' })}>
-                <Icon name="users" />
+                <Art name="link" />
                 {tr('cousins')}
               </button>
             )}
             {course.life && (
               <button onClick={() => go({ name: 'life' })}>
-                <Icon name="card" />
+                <Art name="idcard" />
                 {tr('my_life')}
               </button>
             )}
             {course.lessons.some((l) => l.steps.some((s) => s.type === 'roleplay')) && (
               <button onClick={() => go({ name: 'pass' })}>
-                <Icon name="phone" />
+                <Art name="mobile" />
                 {tr('pass_phone')}
               </button>
             )}
             {course.script && (
               <button onClick={() => go({ name: 'letters' })}>
-                <Icon name="letters" />
+                <span class="art glyph-art" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
                 {tr('letters')}
               </button>
             )}
             {course.dialogues.length > 0 && (
               <button onClick={() => go({ name: 'listening' })}>
-                <Icon name="ear" />
+                <Art name="ear" />
                 {tr('listening')}
               </button>
             )}
             {course.phrases.length > 0 && (
               <button onClick={() => go({ name: 'phrases' })}>
-                <Icon name="help" />
+                <Art name="sos" />
                 {tr('need_now')}
               </button>
             )}
             <button onClick={() => go({ name: 'words' })}>
-              <Icon name="pencil" />
+              <Art name="memo" />
               {tr('my_words')}
             </button>
             {course.culture.length > 0 && (
               <button onClick={() => go({ name: 'culture' })}>
-                <Icon name="globe" />
+                <Art name="globe" />
                 {tr('culture')}
               </button>
             )}
@@ -199,14 +211,15 @@ export function Home({ go }: { go(view: View): void }) {
               const status = lessonState(lesson.id, order, completed)
               return [
                 lesson.level !== course.lessons[i - 1]?.level && (
-                  <li key={lesson.level} class="level">
+                  <li key={lesson.level} class="level" data-level={lesson.level}>
                     <h3>{tr('level_heading', { level: lesson.level })}</h3>
                   </li>
                 ),
-                <li key={lesson.id} data-state={status}>
+                <li key={lesson.id} data-state={status} style={{ '--hue': lessonHue(lesson.id) }}>
                   <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
                     <span class="stop" aria-hidden="true">
-                      {status === 'locked' ? <Icon name="lock" /> : status === 'done' ? <Icon name="check" /> : i + 1}
+                      <Art name={lessonArt(lesson.id)} />
+                      <span class="mark">{status === 'locked' ? <Icon name="lock" /> : status === 'done' ? <Icon name="check" /> : i + 1}</span>
                     </span>
                     <span class="title">{lesson.title}</span>
                     <span class="state">{tr(`stop_${status}`)}</span>
@@ -217,7 +230,7 @@ export function Home({ go }: { go(view: View): void }) {
           </ol>
 
           <button class="plain" onClick={() => go({ name: 'exam' })}>
-            <Icon name="cap" />
+            <Art name="gradcap" />
             {tr('exam_room')}
           </button>
         </>

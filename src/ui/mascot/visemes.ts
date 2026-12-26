@@ -187,3 +187,66 @@ export function soundAt(plan: Plan, units: number): Viseme {
   }
   return 'rest'
 }
+
+/** How long the mouth takes to travel from one shape to the next. */
+const GLIDE_MS = 70
+/** How early the lips start pushing forward for a rounded sound. */
+const ROUND_MS = 140
+
+/** Lips together (m, b, p) or teeth on the lip (f, v) must be fully there for the whole sound. */
+const firm = (viseme: Viseme) => viseme === 'mbp' || viseme === 'fv'
+const ease = (k: number) => k * k * (3 - 2 * k)
+
+function mix(from: Lips, to: Lips, k: number): Lips {
+  if (k <= 0) return from
+  const t = ease(Math.min(1, k))
+  const part = (name: keyof Lips) => from[name] + (to[name] - from[name]) * t
+  return { open: part('open'), wide: part('wide'), press: part('press'), bite: part('bite'), tongue: part('tongue') }
+}
+
+/**
+ * How the mouth is held `units` after the start, when one unit lasts `unitMs`.
+ * Real mouths never jump: each shape runs into the next, and gets ready for what is coming.
+ */
+export function lipsOn(plan: Plan, units: number, unitMs: number): Lips {
+  if (units < 0 || units >= plan.total) return LIPS.rest
+  let index = 0
+  let start = 0
+  while (units >= start + plan.sounds[index].units) start += plan.sounds[index++].units
+  const sound = plan.sounds[index]
+  const before = plan.sounds[index - 1]
+  const after = plan.sounds[index + 1]
+  let shape = LIPS[sound.viseme]
+
+  /** Where the change from one sound to the next happens: around the join, or all on one side. */
+  const share = (a: SoundAt, b: SoundAt) => {
+    const glide = Math.min(GLIDE_MS, a.units * unitMs * 0.6, b.units * unitMs * 0.8)
+    // The mouth gets ready during a silence, and before the lips must close.
+    if (firm(b.viseme) || a.viseme === 'rest') return { glide, early: glide }
+    if (firm(a.viseme) || b.viseme === 'rest') return { glide, early: 0 }
+    return { glide, early: glide / 2 }
+  }
+  if (after) {
+    const { glide, early } = share(sound, after)
+    const left = (start + sound.units - units) * unitMs
+    if (left < early) shape = mix(shape, LIPS[after.viseme], (early - left) / glide)
+  }
+  if (before) {
+    const { glide, early } = share(before, sound)
+    const since = (units - start) * unitMs
+    const late = glide - early
+    if (since < late) shape = mix(LIPS[before.viseme], shape, (early + since) / glide)
+  }
+
+  // Rounded lips start forming well before the sound arrives.
+  let ahead = start + sound.units
+  for (const next of plan.sounds.slice(index + 1, index + 3)) {
+    const wide = LIPS[next.viseme].wide
+    const away = (ahead - units) * unitMs
+    if (wide < 0 && away < ROUND_MS && !firm(sound.viseme) && shape.wide > wide) {
+      return { ...shape, wide: shape.wide + (wide - shape.wide) * (1 - away / ROUND_MS) }
+    }
+    ahead += next.units
+  }
+  return shape
+}

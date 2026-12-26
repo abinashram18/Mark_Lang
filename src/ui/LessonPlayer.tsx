@@ -13,6 +13,7 @@ import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
 import { Mascot } from './mascot/Mascot.tsx'
 import { Icon } from './icons.tsx'
+import { Art, lessonArt, lessonHue } from './art.tsx'
 
 export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
   const { deps, settings, course, voice, tr } = useApp()
@@ -95,7 +96,8 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
 
   if (finished) {
     return (
-      <div class="card good">
+      <div class="card good finish">
+        <Art name="trophy" />
         <Mascot mood="cheer" badges={badges} />
         <h2>{tr('lesson_done')}</h2>
         <p>{tr('points_earned', { n: earned })}</p>
@@ -110,9 +112,14 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   const step = lesson.steps[index]
   return (
     <>
-      <h2>{lesson.title}</h2>
-      <p class="small">{tr('step_count', { n: index + 1, total })}</p>
-      <progress value={index} max={total} />
+      <header class="lesson-top" style={{ '--hue': lessonHue(lessonId) }}>
+        <Art name={lessonArt(lessonId)} />
+        <div>
+          <h2>{lesson.title}</h2>
+          <p class="small">{tr('step_count', { n: index + 1, total })}</p>
+        </div>
+        <progress value={index} max={total} />
+      </header>
       {index === 0 && <p class="card">{lesson.story}</p>}
       {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
       {lesson.tip && (

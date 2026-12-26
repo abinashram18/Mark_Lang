@@ -181,7 +181,7 @@ export function Mascot({ mood, badges, burst = 0 }: { mood: Mood; badges: string
 }
 
 /** What the buddy says when tapped, in the language being learnt: hello and thank you. */
-const HELLO: Record<TargetLang, string> = {
+export const HELLO: Record<TargetLang, string> = {
   hi: 'नमस्ते! धन्यवाद!',
   en: 'Hello! Thank you!',
   ta: 'வணக்கம்! நன்றி!',
@@ -192,6 +192,8 @@ const HELLO: Record<TargetLang, string> = {
   fr: 'Bonjour ! Merci !',
 }
 
+export const helloLine = (lang: TargetLang) => ({ id: 'buddy-hello', native: HELLO[lang], roman: '', register: 'neutral' as const, pron: '', meaning: '', verified: false, accept: [] })
+
 /** A buddy that answers a tap: a sound, its power, and a greeting. */
 export function TapBuddy({ mood, badges }: { mood: Mood; badges: string[] }) {
   const { settings, course, speak, tr } = useApp()
@@ -201,9 +203,7 @@ export function TapBuddy({ mood, badges }: { mood: Mood; badges: string[] }) {
     setBurst((n) => n + 1)
     playSfx('power', settings.sound)
     if (!course) return
-    const native = HELLO[settings.target]
-    const line = { id: 'buddy-hello', native, roman: '', register: 'neutral' as const, pron: '', meaning: '', verified: false, accept: [] }
-    void speak(line, course.course.ttsTag, settings.voiceRate)
+    void speak(helloLine(settings.target), course.course.ttsTag, settings.voiceRate)
   }
 
   return (

@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import type { Line } from '../content/types.ts'
 import { shuffle } from '../core/shuffle.ts'
 import { useApp, useLoad } from './context.ts'
+import { Art } from './art.tsx'
 import { Bargain } from './games/Bargain.tsx'
 import { EchoBeat } from './games/EchoBeat.tsx'
 import { SoundTwins } from './games/SoundTwins.tsx'
@@ -39,21 +40,28 @@ export function Play({ game, onDone }: { game?: 'echo' | 'twins'; onDone?(): voi
 
   return (
     <div class="stack">
-      <button class="big" onClick={() => setPlaying('echo')}>
-        {tr('echo_title')}
-      </button>
-      <p>{tr('echo_help')}</p>
-      <button class="big" disabled={voice !== true || pairs.length === 0} onClick={() => setPlaying('twins')}>
-        {tr('twins_title')}
-      </button>
-      <p>{tr(twinsBlocked ?? 'twins_help')}</p>
+      <div class="game" style={{ '--hue': 205 }}>
+        <Art name="headphones" />
+        <button class="big" onClick={() => setPlaying('echo')}>
+          {tr('echo_title')}
+        </button>
+        <p>{tr('echo_help')}</p>
+      </div>
+      <div class="game" style={{ '--hue': 340 }}>
+        <Art name="ear" />
+        <button class="big" disabled={voice !== true || pairs.length === 0} onClick={() => setPlaying('twins')}>
+          {tr('twins_title')}
+        </button>
+        <p>{tr(twinsBlocked ?? 'twins_help')}</p>
+      </div>
       {course.bargain && (
-        <>
+        <div class="game" style={{ '--hue': 40 }}>
+          <Art name="money" />
           <button class="big" onClick={() => setPlaying('bargain')}>
             {tr('bargain_title')}
           </button>
           <p>{tr('bargain_help')}</p>
-        </>
+        </div>
       )}
     </div>
   )

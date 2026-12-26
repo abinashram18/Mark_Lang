@@ -89,12 +89,12 @@ export function Record({ onTake, onFail, max, line }: { onTake(take: Take): void
   return (
     <div class="row">
       {state === 'recording' ? (
-        <button onClick={() => void stop()}>
+        <button class="mic live" onClick={() => void stop()}>
           <Icon name="stop" />
           {tr('stop')}
         </button>
       ) : (
-        <button disabled={state === 'starting'} onClick={() => void start()}>
+        <button class="mic" disabled={state === 'starting'} onClick={() => void start()}>
           <Icon name="mic" />
           {tr('record')}
         </button>

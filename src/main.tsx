@@ -1,5 +1,6 @@
 import { render } from 'preact'
 import { decodeSound } from './audio/decode.ts'
+import { voiceSpeeds } from './audio/speeds.ts'
 import { createRecorder } from './audio/recorder.ts'
 import { createSpeaker } from './audio/speaker.ts'
 import { ensureCourse, loadCourse } from './content/load.ts'
@@ -37,6 +38,7 @@ Promise.all([openStore(), createSrs()]).then(
           share,
           picture: progressCard,
           decode: typeof AudioContext === 'function' ? decodeSound : undefined,
+          speeds: voiceSpeeds,
         }}
       />,
       root,

@@ -1,3 +1,4 @@
+import type { SpeedMemory } from './mascot/talk.ts'
 import type { Recorder } from '../audio/recorder.ts'
 import type { Speaker } from '../audio/speaker.ts'
 import type { loadCourse } from '../content/load.ts'
@@ -15,6 +16,8 @@ export interface Deps {
   recorder: Recorder
   /** Reads a recording's samples for the rhythm check; absent when the phone cannot. */
   decode?(source: Blob | string): Promise<Sound>
+  /** Keeps how fast each voice talks, so the lips are right from the first word next time. */
+  speeds?: SpeedMemory
   now(): Date
   random(): number
   courses: typeof loadCourse

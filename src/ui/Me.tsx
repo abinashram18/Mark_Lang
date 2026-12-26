@@ -7,7 +7,7 @@ import type { Recording } from '../store/store.ts'
 import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
 import { readText } from './files.ts'
-import { Mascot, MASCOTS } from './mascot/Mascot.tsx'
+import { helloLine, Mascot, MASCOTS } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 import { THEMES } from './themes.ts'
@@ -123,6 +123,16 @@ export function Me({ go }: { go(view: View): void }) {
             onInput={(e) => update({ voiceRate: Number(e.currentTarget.value) })}
           />
         </label>
+        <label>
+          {tr('lip_timing')}: {settings.lipShift > 0 ? '+' : ''}
+          {settings.lipShift} ms
+          <input type="range" min="-300" max="300" step="20" value={settings.lipShift} onInput={(e) => update({ lipShift: Number(e.currentTarget.value) })} />
+        </label>
+        <p class="small">{tr('lip_help')}</p>
+        <button class="plain" onClick={() => void app.say(helloLine(settings.target))}>
+          <Icon name="speaker" />
+          {tr('lip_try')}
+        </button>
       </div>
 
       <h2>{tr('reminder')}</h2>

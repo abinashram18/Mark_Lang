@@ -4,6 +4,7 @@ import type { Profile } from '../store/store.ts'
 import { useApp } from './context.ts'
 import { MascotArt, chosenMascot } from './mascot/Mascot.tsx'
 import { Icon } from './icons.tsx'
+import { Art } from './art.tsx'
 
 /** Today's speaking goal, the weekly challenge and the picture to share. */
 export function Goals({ log, profile, done, total }: { log: Record<string, number>; profile: Profile; done: number; total: number }) {
@@ -51,13 +52,13 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
   return (
     <div class="card goals">
       <p>
-        <Icon name="target" />
+        <Art name="target" />
         {tr('goal_progress', { n: minutes(spoken), goal: settings.goalMinutes })}
       </p>
       <progress value={Math.min(spoken, goal)} max={goal} aria-label={tr('daily_goal')} />
       {spoken >= goal && <p>{tr('goal_done')}</p>}
       <p>
-        <Icon name="trophy" />
+        <Art name="trophy" />
         {tr('week_challenge', { n: days })}
       </p>
       {days >= WEEK_GOAL && <p>{tr('week_done')}</p>}

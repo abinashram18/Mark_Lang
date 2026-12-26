@@ -82,6 +82,7 @@ function upright({ root, head }: Model) {
   root.scale.setScalar(1)
   head.position.set(0, 0, 0)
   head.rotation.set(0, 0, 0)
+  head.scale.setScalar(1)
 }
 
 /** One still picture of a friend, for the progress card. */
@@ -222,16 +223,19 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
 
   function draw(stamp: number) {
     frame = requestAnimationFrame(draw)
-    const { wait, ratio } = pace(cost, window.devicePixelRatio || 1)
+    const heard = listen()
+    const { wait, ratio } = pace(cost, window.devicePixelRatio || 1, heard.speaking)
     if (!seen || stamp - last < wait) return
     const dt = Math.min(0.1, (stamp - last) / 1000)
     last = stamp
     clock += dt
 
-    const { lips: target, speaking, mood, act, moving } = listen()
+    const { lips: target, speaking, mood, act, moving } = heard
     const ease = moving ? 1 - Math.exp(-dt * 24) : 1
+    // The lip shapes already glide, so the mouth follows them closely.
+    const follow = moving ? 1 - Math.exp(-dt * 55) : 1
     const goal = !speaking ? LIPS.rest : moving ? target : LIPS.a
-    for (const part of Object.keys(now) as (keyof Lips)[]) now[part] += (goal[part] - now[part]) * ease
+    for (const part of Object.keys(now) as (keyof Lips)[]) now[part] += (goal[part] - now[part]) * follow
 
     const width = Math.round(canvas.clientWidth * ratio)
     const height = Math.round(canvas.clientHeight * ratio)
@@ -264,7 +268,13 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
     if (mood === 'sulk' || mood === 'sleep') head.rotation.x += 0.2
     if (mood === 'think') head.rotation.z += 0.2
     if (mood === 'cheer') root.position.y += Math.abs(Math.sin(t * 4)) * 0.12
-    if (speaking && moving) head.rotation.x += now.open * 0.05 - 0.015
+    if (speaking && moving) {
+      // The jaw drops and the face stretches with it, keeping the top of the head still.
+      const jaw = now.open * (1 - now.press)
+      head.scale.set(1 - jaw * 0.018, 1 + jaw * 0.045, 1)
+      head.position.y = -jaw * 0.04
+      head.rotation.x += jaw * 0.05 - 0.015
+    }
     if (moving) perform(model, act, t, p)
 
     model.mouth(now, mood === 'sulk' ? -0.02 : mood === 'cheer' ? 0.05 : speaking ? 0.006 : 0.024)

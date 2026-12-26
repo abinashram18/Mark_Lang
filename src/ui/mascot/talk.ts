@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks'
 import type { Speaker, Watcher } from '../../audio/speaker.ts'
 import type { Line } from '../../content/types.ts'
 import type { Sound as Samples } from '../../core/rhythm.ts'
-import { LIPS, soundAt, speechPlan, type Lips, type Plan } from './visemes.ts'
+import { LIPS, lipsOn, speechPlan, type Lips, type Plan } from './visemes.ts'
 
 /** How open the mouth of a drawn (2D) buddy is. */
 export type Shape = 'closed' | 'half' | 'wide' | 'round'
@@ -38,14 +38,27 @@ function loudness({ samples, rate }: Samples): (seconds: number) => number {
   return (seconds) => (levels[Math.floor(seconds * 50)] ?? 0) / top
 }
 
+/** Keeps each voice's speed between visits. */
+export interface SpeedMemory {
+  get(tag: string): number | undefined
+  set(tag: string, unit: number): void
+}
+
 /**
  * Remembers what is being said and when the sound began, so the buddy can move its lips with it.
  * Only the buddy redraws when this changes.
  */
-export function createTalk(clock: () => number = () => performance.now(), decode?: (url: string) => Promise<Samples>) {
+export function createTalk(clock: () => number = () => performance.now(), decode?: (url: string) => Promise<Samples>, memory?: SpeedMemory) {
   let now: Saying | null = null
   let turn = 0
-  let usual = USUAL_UNIT
+  /** Milliseconds for one unit at rate 1, for each voice heard so far. */
+  const speeds = new Map<string, number>()
+  let lastTag = ''
+  const usualFor = (tag: string) => speeds.get(tag) ?? memory?.get(tag) ?? USUAL_UNIT
+  /** The learner's own correction: a positive number moves the lips later. */
+  let shift = 0
+  /** Where each written word starts, in units. */
+  let words: number[] = []
   let level: ((seconds: number) => number) | null = null
   let heard = false
   let measured = true
@@ -76,19 +89,29 @@ export function createTalk(clock: () => number = () => performance.now(), decode
   }
   const watching = new WeakSet<Speaker>()
 
+  const passed = () => clock() - now!.from! - shift
+
   return {
     get: () => now,
-    msPerUnit: () => usual,
+    msPerUnit: (tag = lastTag) => usualFor(tag),
+    setShift(ms: number) {
+      shift = ms
+    },
+    /** Which written word is being said, counting from 0, or -1. */
+    wordAt(): number {
+      if (!now || now.from === null) return -1
+      const units = passed() / now.unit
+      return words.findLastIndex((start) => units >= start)
+    },
     /** The mouth at this very moment. */
     lipsAt(): Lips {
       if (!now || now.from === null) return LIPS.rest
-      const passed = clock() - now.from
-      const viseme = soundAt(now.plan, passed / now.unit)
-      if (!level) return LIPS[viseme]
+      const time = passed()
+      const shape = lipsOn(now.plan, time / now.unit, now.unit)
+      if (!level || time < 0) return shape
       // With a recording we can also hear how loud it is, and go quiet when it does.
-      const loud = level(passed / 1000)
+      const loud = level(time / 1000)
       if (loud < 0.06) return LIPS.rest
-      const shape = LIPS[viseme]
       return { ...shape, open: clamp(shape.open * (0.5 + loud * 0.8), 0, 1) }
     },
     subscribe(tell: () => void) {
@@ -109,7 +132,10 @@ export function createTalk(clock: () => number = () => performance.now(), decode
           measured = true
           level = null
           const plan = speechPlan(line.native)
-          set({ text: line.native, turn: mine, plan, unit: usual / rate, from: speaker.watch ? null : clock() })
+          lastTag = tag
+          const written = line.native.split(/\s+/).filter(Boolean)
+          words = written.map((_, i) => speechPlan(written.slice(0, i).join(' ')).total)
+          set({ text: line.native, turn: mine, plan, unit: usualFor(tag) / rate, from: speaker.watch ? null : clock() })
           const late = speaker.watch
             ? setTimeout(() => mine === turn && now && now.from === null && set({ ...now, from: clock() }), START_WAIT)
             : undefined
@@ -129,7 +155,13 @@ export function createTalk(clock: () => number = () => performance.now(), decode
             if (mine === turn) {
               if (heard && measured && now?.from != null && plan.total >= 4) {
                 const unit = ((clock() - now.from) * rate) / plan.total
-                if (unit >= 40) usual = usual * 0.6 + clamp(unit, 55, 220) * 0.4
+                if (unit >= 40) {
+                  // The first line heard from a voice teaches the most.
+                  const trust = speeds.has(tag) || memory?.get(tag) ? 0.4 : 0.8
+                  const next = usualFor(tag) * (1 - trust) + clamp(unit, 55, 220) * trust
+                  speeds.set(tag, next)
+                  memory?.set(tag, next)
+                }
               }
               level = null
               set(null)

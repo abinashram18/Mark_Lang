@@ -1,14 +1,15 @@
 import type { Line } from '../../content/types.ts'
 import { useApp } from '../context.ts'
 import { Icon } from '../icons.tsx'
+import { Spoken } from '../Spoken.tsx'
 
 export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: boolean }) {
   const { tr, say, settings, friend } = useApp()
   const casual = friend?.casual[line.id]
   return (
-    <div class="card">
+    <div class="card line">
       <p class="native" lang={settings.target}>
-        {line.native}
+        <Spoken text={line.native} />
       </p>
       {line.pron && <p class="pron">{line.pron}</p>}
       {/[²³⁴≈]/.test(line.pron) && (
@@ -25,7 +26,7 @@ export function LineCard({ line, hideMeaning }: { line: Line; hideMeaning?: bool
         </p>
       )}
       <div class="row">
-        <button onClick={() => void say(line)}>
+        <button class="hear" onClick={() => void say(line)}>
           <Icon name="speaker" />
           {tr('play')}
         </button>

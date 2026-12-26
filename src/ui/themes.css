@@ -1,23 +1,23 @@
 /* Colours only. theme.css uses these names; each look gives them its own values. */
 :root {
   color-scheme: light;
-  --bg: #edf0f5;
-  --ink: #121826;
+  --bg: #f2f2fc;
+  --ink: #161a3a;
   --card: #ffffff;
-  --accent: #2f49c9;
-  --accent-dark: #1c2c85;
-  --accent-text: #2a3fb0;
+  --accent: #4f46e5;
+  --accent-dark: #322c9e;
+  --accent-text: #3d35c4;
   --on-accent: #ffffff;
-  --line: #dbe0ea;
-  --field: #b9c2d3;
-  --chosen-bg: #dfe6fd;
+  --line: #e4e4f4;
+  --field: #bdbfda;
+  --chosen-bg: #e7e6ff;
   --warn-bg: #fdf1d2;
   --good-bg: #daf2e6;
   --bad-bg: #fce5e2;
   --badge-bg: #f8e6b8;
   --yellow: #b98220;
   --red: #c22d21;
-  --glow: #5b7cff;
+  --glow: #6c63ff;
 }
 html[data-theme='dark'] {
   color-scheme: dark;

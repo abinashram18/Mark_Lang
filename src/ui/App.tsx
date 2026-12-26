@@ -54,7 +54,7 @@ export function App({ deps }: { deps: Deps }) {
     void deps.store.getSettings().then(setSettings)
   }, [deps])
 
-  const talk = useMemo(() => createTalk(undefined, deps.decode), [])
+  const talk = useMemo(() => createTalk(undefined, deps.decode, deps.speeds), [])
   const speaker = useMemo(() => talk.wrap(deps.speaker), [deps, talk])
 
   const [arrived, setArrived] = useState<{ lang: string; ok: boolean } | null>(null)
@@ -110,6 +110,7 @@ export function App({ deps }: { deps: Deps }) {
   useEffect(() => {
     if (settings) applyTheme(settings.theme)
   }, [settings?.theme])
+  useEffect(() => talk.setShift(settings?.lipShift ?? 0), [settings?.lipShift])
 
   if (!settings || (deps.prepare && arrived?.lang !== settings.target)) {
     return (

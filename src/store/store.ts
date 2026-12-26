@@ -8,6 +8,8 @@ export interface Settings {
   sound: boolean
   motion: boolean
   voiceRate: number
+  /** Milliseconds the lips are moved: positive is later than the built-in guess. */
+  lipShift: number
   reminderTime: string
   diaryConsent: 'unasked' | 'yes' | 'no'
   lastBackupAt: string | null
@@ -31,6 +33,7 @@ export const DEFAULT_SETTINGS: Settings = {
   sound: true,
   motion: true,
   voiceRate: 0.9,
+  lipShift: 0,
   reminderTime: '19:00',
   diaryConsent: 'unasked',
   lastBackupAt: null,

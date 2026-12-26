@@ -28,8 +28,13 @@ job interview, with a minute of free speaking after every five lessons.
   eyes that look and blink, and lips, teeth and tongue. They keep moving and show
   their own power. The shapes are built in code, so they are stylised, not photos.
 - **Lips follow the words:** mouth shapes come from the letters of each line. They
-  start when the voice starts and learn how fast your phone talks. Phones do not
-  report each sound, so timing is close but not exact.
+  glide from one sound to the next, close fully on m, b and p, and round early for
+  u and o. The jaw moves too, and the word being said lights up.
+- **Lip timing:** phones do not report each sound, so timing is a good guess. The
+  app remembers how fast each voice talks. If the lips are early or late on your
+  phone, move the **Lip timing** slider on the Me tab and tap **Try the lips**.
+- **A picture for every lesson:** each of the 30 lessons is a place with its own 3D
+  picture and colour, on the home screen, on the path and at the top of the lesson.
 - **Tap the buddy:** a sound, its power, and hello in the language you are learning.
 - **Slow or old phones:** the 3D is drawn less often when drawing is slow. A phone
   that cannot show 3D gets flat drawings.
@@ -224,3 +229,9 @@ Each lesson has one file with the sentences to learn (`l01.json`) and one file o
 explanations for each base language (`l01.ta.json`, `l01.en.json`).
 
 The design and the plan are in `docs/superpowers/`.
+
+## Credits
+
+The 3D pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by
+Microsoft, under the MIT licence (see `src/ui/art/LICENSE.txt`). The Latin font is
+Manrope, under the SIL Open Font Licence.

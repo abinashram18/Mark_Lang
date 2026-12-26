@@ -21,6 +21,7 @@ const data = z.object({
     sound: z.boolean(),
     motion: z.boolean(),
     voiceRate: z.number(),
+    lipShift: z.number().default(0),
     reminderTime: z.string(),
     diaryConsent: z.enum(['unasked', 'yes', 'no']),
     lastBackupAt: z.string().nullable(),

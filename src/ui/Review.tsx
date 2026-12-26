@@ -2,6 +2,7 @@ import { useRef, useState } from 'preact/hooks'
 import { addBadges, awardPoints, localDate, recordStudy } from '../core/progress.ts'
 import { dueCards } from '../core/srs.ts'
 import { useApp, useLoad } from './context.ts'
+import { Art } from './art.tsx'
 import { LineCard } from './exercises/LineCard.tsx'
 import { findLine } from './lines.ts'
 
@@ -88,9 +89,13 @@ export function ReviewTab({ onJournal }: { onJournal(): void }) {
         (due.ids.length > 0 ? (
           <Review key={round} lineIds={due.ids} onDone={() => setRound(round + 1)} />
         ) : (
-          <p class="card">{tr('nothing_due')}</p>
+          <div class="card empty">
+            <Art name="gift" />
+            <p>{tr('nothing_due')}</p>
+          </div>
         ))}
       <button class="plain" onClick={onJournal}>
+        <Art name="memo" />
         {tr('journal')}
       </button>
     </>
