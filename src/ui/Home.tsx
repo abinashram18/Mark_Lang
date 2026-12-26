@@ -5,7 +5,7 @@ import { Compare } from './Compare.tsx'
 import { Goals } from './Goals.tsx'
 import { Mission } from './Mission.tsx'
 import { useApp, useLoad } from './context.ts'
-import { Mascot, chosenMascot, type Mood } from './mascot/Mascot.tsx'
+import { TapBuddy, chosenMascot, type Mood } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
@@ -65,7 +65,7 @@ export function Home({ go }: { go(view: View): void }) {
       {!deps.store.persistent && <p class="card warn">{tr('not_saved')}</p>}
 
       <section class="hero">
-        <Mascot mood={mood} badges={data?.profile.badges ?? []} />
+        <TapBuddy mood={mood} badges={data?.profile.badges ?? []} />
         <p class="bubble">{line}</p>
       </section>
 

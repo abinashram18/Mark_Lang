@@ -4,7 +4,6 @@ import { t } from '../src/i18n/index.ts'
 import { App } from '../src/ui/App.tsx'
 import { MascotArt, MASCOTS, mascotOfDay } from '../src/ui/mascot/Mascot.tsx'
 import { ACTS } from '../src/ui/mascot/acts.ts'
-import { mouthShapes } from '../src/ui/mascot/talk.ts'
 import { fixtureCourses, makeDeps } from './helpers.ts'
 
 const ta = (key: Parameters<typeof t>[1], vars?: Record<string, string | number>) => t('ta', key, vars)
@@ -95,16 +94,6 @@ describe('the buddy on every screen', () => {
     const first = shape()
     await new Promise((r) => setTimeout(r, 400))
     expect(shape()).toBe(first)
-  })
-})
-
-describe('mouthShapes', () => {
-  it('opens for vowels and closes for m, b and p', () => {
-    expect(mouthShapes('mama')).toEqual(['closed', 'wide', 'closed', 'wide'])
-    expect(mouthShapes('bo pi')).toEqual(['closed', 'round', 'closed', 'closed', 'half'])
-  })
-  it('still moves for writing it cannot read', () => {
-    expect(new Set(mouthShapes('வணக்கம்')).size).toBeGreaterThan(1)
   })
 })
 

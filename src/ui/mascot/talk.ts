@@ -1,59 +1,139 @@
-import { useEffect, useMemo, useState } from 'preact/hooks'
-import type { Speaker } from '../../audio/speaker.ts'
+import { useEffect, useState } from 'preact/hooks'
+import type { Speaker, Watcher } from '../../audio/speaker.ts'
+import type { Line } from '../../content/types.ts'
+import type { Sound as Samples } from '../../core/rhythm.ts'
+import { LIPS, soundAt, speechPlan, type Lips, type Plan } from './visemes.ts'
 
-/** How open the mouth is at one moment. */
+/** How open the mouth of a drawn (2D) buddy is. */
 export type Shape = 'closed' | 'half' | 'wide' | 'round'
 
 /** The line being spoken right now. `turn` tells one line from the next. */
 export interface Saying {
   text: string
-  roman: string
-  rate: number
   turn: number
+  plan: Plan
+  /** When the sound began; null while the phone is still getting ready. */
+  from: number | null
+  /** Milliseconds for one unit of the plan. */
+  unit: number
 }
 
-const SOUNDS: Record<string, Shape> = {
-  a: 'wide', e: 'half', i: 'half', o: 'round', u: 'round', m: 'closed', b: 'closed', p: 'closed',
-}
+/** The phone's usual speed at rate 1, until we have heard it. */
+const USUAL_UNIT = 95
+/** If a phone never says that it started, begin anyway after this long. */
+const START_WAIT = 900
 
-/** Mouth shapes in the order the sounds come, read from the English-letter spelling. */
-export function mouthShapes(text: string): Shape[] {
-  const plain = text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-  if (!/[a-z]/.test(plain)) {
-    const cycle: Shape[] = ['half', 'wide', 'closed', 'round']
-    return Array.from({ length: Math.max(4, [...plain].length) }, (_, i) => cycle[i % cycle.length])
+const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value))
+
+/** How loud a recording is, moment by moment, from 0 to 1. */
+function loudness({ samples, rate }: Samples): (seconds: number) => number {
+  const step = Math.max(1, Math.round(rate / 50))
+  const levels: number[] = []
+  for (let i = 0; i < samples.length; i += step) {
+    let peak = 0
+    for (let j = i; j < Math.min(samples.length, i + step); j++) peak = Math.max(peak, Math.abs(samples[j]))
+    levels.push(peak)
   }
-  const shapes = [...plain].flatMap((c): Shape[] => (SOUNDS[c] ? [SOUNDS[c]] : /[\s.,!?]/.test(c) ? ['closed'] : []))
-  return shapes.length > 1 ? shapes : ['half', 'closed']
+  const top = Math.max(...levels, 0.01)
+  return (seconds) => (levels[Math.floor(seconds * 50)] ?? 0) / top
 }
 
-/** Remembers what is being said, so only the buddy has to redraw when it changes. */
-export function createTalk() {
+/**
+ * Remembers what is being said and when the sound began, so the buddy can move its lips with it.
+ * Only the buddy redraws when this changes.
+ */
+export function createTalk(clock: () => number = () => performance.now(), decode?: (url: string) => Promise<Samples>) {
   let now: Saying | null = null
   let turn = 0
+  let usual = USUAL_UNIT
+  let level: ((seconds: number) => number) | null = null
+  let heard = false
+  let measured = true
   const listeners = new Set<() => void>()
+
   function set(next: Saying | null) {
     now = next
     listeners.forEach((tell) => tell())
   }
+
+  const watcher: Watcher = {
+    start(line, sound) {
+      if (!now || line.native !== now.text) return
+      heard = true
+      const seconds = sound?.seconds
+      if (seconds && Number.isFinite(seconds) && now.plan.total > 0) {
+        // A recording has a known length, so the line is spread over exactly that.
+        measured = false
+        set({ ...now, from: clock(), unit: (seconds * 1000) / now.plan.total })
+      } else set({ ...now, from: clock() })
+    },
+    word(line, charIndex) {
+      if (!now || line.native !== now.text || charIndex <= 0) return
+      const before = speechPlan(now.text.slice(0, charIndex))
+      // The rest between the words has gone by too.
+      set({ ...now, from: clock() - (before.total + 0.5) * now.unit })
+    },
+  }
+  const watching = new WeakSet<Speaker>()
+
   return {
     get: () => now,
+    msPerUnit: () => usual,
+    /** The mouth at this very moment. */
+    lipsAt(): Lips {
+      if (!now || now.from === null) return LIPS.rest
+      const passed = clock() - now.from
+      const viseme = soundAt(now.plan, passed / now.unit)
+      if (!level) return LIPS[viseme]
+      // With a recording we can also hear how loud it is, and go quiet when it does.
+      const loud = level(passed / 1000)
+      if (loud < 0.06) return LIPS.rest
+      const shape = LIPS[viseme]
+      return { ...shape, open: clamp(shape.open * (0.5 + loud * 0.8), 0, 1) }
+    },
     subscribe(tell: () => void) {
       listeners.add(tell)
       return () => void listeners.delete(tell)
     },
-    /** The same voice, telling the buddy when it starts and stops. */
+    /** The same voice, telling the buddy what it says and when. */
     wrap(speaker: Speaker): Speaker {
+      if (speaker.watch && !watching.has(speaker)) {
+        watching.add(speaker)
+        speaker.watch(watcher)
+      }
       return {
         available: (tag) => speaker.available(tag),
-        async say(line, tag, rate) {
+        async say(line: Line, tag, rate) {
           const mine = ++turn
-          set({ text: line.native, roman: line.roman, rate, turn: mine })
+          heard = false
+          measured = true
+          level = null
+          const plan = speechPlan(line.native)
+          set({ text: line.native, turn: mine, plan, unit: usual / rate, from: speaker.watch ? null : clock() })
+          const late = speaker.watch
+            ? setTimeout(() => mine === turn && now && now.from === null && set({ ...now, from: clock() }), START_WAIT)
+            : undefined
+          if (line.audio && decode) {
+            void decode(line.audio).then(
+              (samples) => {
+                if (mine === turn) level = loudness(samples)
+              },
+              () => {},
+            )
+          }
           try {
             await speaker.say(line, tag, rate)
           } finally {
+            clearTimeout(late)
             // A newer line may have taken over while this one was ending.
-            if (mine === turn) set(null)
+            if (mine === turn) {
+              if (heard && measured && now?.from != null && plan.total >= 4) {
+                const unit = ((clock() - now.from) * rate) / plan.total
+                if (unit >= 40) usual = usual * 0.6 + clamp(unit, 55, 220) * 0.4
+              }
+              level = null
+              set(null)
+            }
           }
         },
       }
@@ -72,7 +152,12 @@ export function useSaying(talk: Talk): Saying | null {
   return saying
 }
 
-const BEAT_MS = 130
+/** The nearest of the drawn buddy's four mouths. */
+export function shapeOf(lips: Lips): Shape {
+  if (lips.press > 0.5 || lips.open < 0.1) return 'closed'
+  if (lips.wide < -0.4) return 'round'
+  return lips.open > 0.6 ? 'wide' : 'half'
+}
 
 /** The phone asks apps to keep still. */
 export const reducedMotion = () => globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
@@ -81,14 +166,13 @@ export const reducedMotion = () => globalThis.matchMedia?.('(prefers-reduced-mot
 export function useMouth(talk: Talk, motion: boolean): { saying: Saying | null; shape: Shape | null } {
   const saying = useSaying(talk)
   const moving = motion && !reducedMotion()
-  const shapes = useMemo(() => (saying ? mouthShapes(saying.roman || saying.text) : []), [saying?.turn])
-  const [beat, setBeat] = useState(0)
+  const [shape, setShape] = useState<Shape>('closed')
   useEffect(() => {
-    setBeat(0)
     if (!saying || !moving) return
-    const timer = setInterval(() => setBeat((n) => n + 1), BEAT_MS / saying.rate)
+    const draw = () => setShape(shapeOf(talk.lipsAt()))
+    draw()
+    const timer = setInterval(draw, 40)
     return () => clearInterval(timer)
-  }, [saying?.turn, moving])
-  const shape = !saying ? null : !moving ? 'half' : shapes[beat % shapes.length]
-  return { saying, shape }
+  }, [saying?.turn, saying?.from, moving])
+  return { saying, shape: !saying ? null : moving ? shape : 'half' }
 }

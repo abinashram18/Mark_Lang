@@ -53,7 +53,7 @@ export function App({ deps }: { deps: Deps }) {
     void deps.store.getSettings().then(setSettings)
   }, [deps])
 
-  const talk = useMemo(createTalk, [])
+  const talk = useMemo(() => createTalk(undefined, deps.decode), [])
   const speaker = useMemo(() => talk.wrap(deps.speaker), [deps, talk])
 
   const [arrived, setArrived] = useState<{ lang: string; ok: boolean } | null>(null)

@@ -25,8 +25,12 @@ job interview, with a minute of free speaking after every five lessons.
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
 - **A lively buddy:** it sits on every screen, keeps moving, shows its own power
-  and moves its mouth with the words while a line plays. The mouth follows the
-  spelling, so its timing is close but not exact. "Movement" on the Me tab stops it.
+  and moves its mouth with the words while a line plays. It starts when the voice
+  starts and learns how fast your phone talks. Phones do not report each sound, so
+  timing is close but not exact. "Movement" on the Me tab stops it.
+- **Nova, a 3D buddy (first try):** pick it on the Me tab. Real lips, teeth and
+  tongue, shaped from the letters of each line.
+- **Tap the buddy:** a sound, its power, and hello in the language you are learning.
 - **Themes:** daylight, dark, sunlight, glowing water, lightning, red and gold
   armour, and red and black cricket. Pick one on the Me tab.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply

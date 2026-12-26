@@ -7,7 +7,7 @@ import type { Recording } from '../store/store.ts'
 import type { View } from './App.tsx'
 import { useApp, useLoad } from './context.ts'
 import { readText } from './files.ts'
-import { Mascot, MASCOTS } from './mascot/Mascot.tsx'
+import { Mascot, BUDDIES } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 import { THEMES } from './themes.ts'
@@ -76,7 +76,7 @@ export function Me({ go }: { go(view: View): void }) {
             {tr('buddy')}
             <select value={settings.mascot} onChange={(e) => void update({ mascot: e.currentTarget.value })}>
               <option value="daily">{tr('buddy_daily')}</option>
-              {MASCOTS.map((id) => (
+              {BUDDIES.map((id) => (
                 <option key={id} value={id}>
                   {tr(`mascot_${id}`)}
                 </option>

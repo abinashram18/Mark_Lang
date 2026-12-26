@@ -3,6 +3,7 @@ const TUNES = {
   ok: [523, 784],
   soft: [330],
   done: [523, 659, 1047],
+  power: [196, 294, 440, 659, 988, 1319],
 }
 
 let context: AudioContext | null = null

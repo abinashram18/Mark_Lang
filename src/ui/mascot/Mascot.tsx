@@ -1,7 +1,11 @@
+import { useEffect, useState } from 'preact/hooks'
+import { playSfx } from '../../audio/sfx.ts'
+import type { TargetLang } from '../../content/types.ts'
 import { localDate } from '../../core/progress.ts'
 import { useApp } from '../context.ts'
-import { useAct, type Act } from './acts.ts'
+import { ACT_MS, useAct, type Act } from './acts.ts'
 import { BODIES } from './bodies.tsx'
+import { Nova } from './nova/Nova.tsx'
 import { POWERS } from './powers.tsx'
 import { reducedMotion, useMouth, type Shape } from './talk.ts'
 
@@ -10,6 +14,10 @@ export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
 /** The learner's friends. All of them are original drawings. */
 export const MASCOTS = ['ghost', 'genie', 'bat', 'flyer', 'ant', 'robot', 'dragon', 'parrot'] as const
 export type MascotId = (typeof MASCOTS)[number]
+
+/** The drawn friends and the 3D one, which only comes when asked for. */
+export type BuddyId = MascotId | 'nova'
+export const BUDDIES: readonly BuddyId[] = ['nova', ...MASCOTS]
 
 /** The parrot only comes when the learner asks for it. */
 const ROTATION = MASCOTS.filter((id) => id !== 'parrot')
@@ -20,8 +28,8 @@ export function mascotOfDay(date: string): MascotId {
 }
 
 /** The learner's choice, or today's friend. */
-export function chosenMascot(choice: string, date: string): MascotId {
-  return MASCOTS.find((id) => id === choice) ?? mascotOfDay(date)
+export function chosenMascot(choice: string, date: string): BuddyId {
+  return BUDDIES.find((id) => id === choice) ?? mascotOfDay(date)
 }
 
 const INK = '#1c1c28'
@@ -142,14 +150,60 @@ export function MascotArt(props: { id: MascotId; mood: Mood; badges: string[]; l
   )
 }
 
-/** Today's friend, or the one the learner chose. */
-export function Mascot({ mood, badges }: { mood: Mood; badges: string[] }) {
+/** Today's friend, or the one the learner chose. `burst` counts the taps that call up its power. */
+export function Mascot({ mood, badges, burst = 0 }: { mood: Mood; badges: string[]; burst?: number }) {
   const { deps, settings, tr, talk } = useApp()
   const id = chosenMascot(settings.mascot, localDate(deps.now()))
   const { shape } = useMouth(talk, settings.motion)
+  const [boosted, setBoosted] = useState(false)
+  useEffect(() => {
+    if (!burst) return
+    setBoosted(true)
+    const timer = setTimeout(() => setBoosted(false), ACT_MS)
+    return () => clearTimeout(timer)
+  }, [burst])
   // A sleeping buddy wakes up to speak.
   const face = shape && mood === 'sleep' ? 'happy' : mood
   const free = settings.motion && !shape && mood === 'happy' && !reducedMotion()
-  const act = useAct(free)
-  return <MascotArt id={id} mood={face} badges={badges} label={tr(`mascot_${id}`)} shape={shape} act={act} />
+  const act = useAct(free && id !== 'nova')
+  const label = tr(`mascot_${id}`)
+  if (id === 'nova') {
+    const moving = settings.motion && !reducedMotion()
+    const flat = <MascotArt id="robot" mood={face} badges={badges} label={label} shape={shape} />
+    return <Nova label={label} shape={shape} moving={moving} burst={burst} power={boosted} talk={talk} fallback={flat} />
+  }
+  return <MascotArt id={id} mood={face} badges={badges} label={label} shape={shape} act={boosted ? 'power' : act} />
+}
+
+/** What the buddy says when tapped, in the language being learnt: hello and thank you. */
+const HELLO: Record<TargetLang, string> = {
+  hi: 'नमस्ते! धन्यवाद!',
+  en: 'Hello! Thank you!',
+  ta: 'வணக்கம்! நன்றி!',
+  ml: 'നമസ്കാരം! നന്ദി!',
+  te: 'నమస్కారం! ధన్యవాదాలు!',
+  kn: 'ನಮಸ್ಕಾರ! ಧನ್ಯವಾದ!',
+  de: 'Hallo! Danke!',
+  fr: 'Bonjour ! Merci !',
+}
+
+/** A buddy that answers a tap: a sound, its power, and a greeting. */
+export function TapBuddy({ mood, badges }: { mood: Mood; badges: string[] }) {
+  const { settings, course, speak, tr } = useApp()
+  const [burst, setBurst] = useState(0)
+
+  function tap() {
+    setBurst((n) => n + 1)
+    playSfx('power', settings.sound)
+    if (!course) return
+    const native = HELLO[settings.target]
+    const line = { id: 'buddy-hello', native, roman: '', register: 'neutral' as const, pron: '', meaning: '', verified: false, accept: [] }
+    void speak(line, course.course.ttsTag, settings.voiceRate)
+  }
+
+  return (
+    <button class="buddy-tap" aria-label={tr('buddy_tap')} onClick={tap}>
+      <Mascot mood={mood} badges={badges} burst={burst} />
+    </button>
+  )
 }

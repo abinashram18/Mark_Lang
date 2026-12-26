@@ -11,9 +11,16 @@ export function findVoice<T extends { lang: string }>(voices: T[], tag: string):
   )
 }
 
+/** Told when the sound of a line really begins, and as each word comes, where the phone says so. */
+export interface Watcher {
+  start(line: Line, sound?: { seconds?: number }): void
+  word(line: Line, charIndex: number): void
+}
+
 export interface Speaker {
   available(tag: string): Promise<boolean>
   say(line: Line, tag: string, rate: number): Promise<void>
+  watch?(watcher: Watcher): () => void
 }
 
 export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.speechSynthesis): Speaker {
@@ -33,11 +40,14 @@ export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.sp
     })
   }
 
+  const watchers = new Set<Watcher>()
+
   /** False when this phone cannot play the recording. */
-  function playFile(url: string, rate: number): Promise<boolean> {
+  function playFile(line: Line, rate: number): Promise<boolean> {
     return new Promise((resolve) => {
-      const audio = new Audio(url)
+      const audio = new Audio(line.audio)
       audio.playbackRate = rate
+      audio.onplaying = () => watchers.forEach((w) => w.start(line, { seconds: audio.duration / rate }))
       audio.onended = () => resolve(true)
       audio.onerror = () => resolve(false)
       audio.play().catch(() => resolve(false))
@@ -45,11 +55,15 @@ export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.sp
   }
 
   return {
+    watch(watcher) {
+      watchers.add(watcher)
+      return () => void watchers.delete(watcher)
+    },
     async available(tag) {
       return findVoice(await voices(), tag) !== null
     },
     async say(line, tag, rate) {
-      if (line.audio && (await playFile(line.audio, rate))) return
+      if (line.audio && (await playFile(line, rate))) return
       if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return
       const voice = findVoice(await voices(), tag)
       await new Promise<void>((resolve) => {
@@ -59,6 +73,10 @@ export function createSpeaker(synth: SpeechSynthesis | undefined = globalThis.sp
         if (voice) utterance.voice = voice
         // Some phones never report the end, so we also stop waiting after a while.
         const timer = setTimeout(resolve, 3000 + (line.native.length * 200) / rate)
+        utterance.onstart = () => watchers.forEach((w) => w.start(line))
+        utterance.onboundary = (event) => {
+          if (event.name === 'word') watchers.forEach((w) => w.word(line, event.charIndex))
+        }
         utterance.onend = utterance.onerror = () => {
           clearTimeout(timer)
           resolve()
