@@ -100,8 +100,6 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 99px; }
 .checkline { display: flex; align-items: center; gap: 0.6rem; min-height: 48px; }
 .reply { text-align: right; }
 .choice-native { font-size: 1.2rem; }
-.steps { display: flex; gap: 0.5rem; margin: 0 0 0.5rem; }
-.steps button { flex: 1; min-height: 2.75rem; margin: 0; font-size: 0.95rem; }
 .stack button .meaning { display: block; font-size: 0.95rem; font-weight: 500; }
 .turn .meaning { display: block; font-size: 0.9rem; opacity: 0.85; }
 .recordings { list-style: none; margin: 0; padding: 0; }
@@ -316,6 +314,8 @@ main.learning:has(input:focus, textarea:focus) .companion.face { flex-basis: 9re
 .sheet .lesson-top { margin-top: 0.4rem; padding: 0.55rem 0.8rem; row-gap: 0.4rem; }
 .sheet .lesson-top .art { width: 2.6rem; height: 2.6rem; }
 .sheet .lesson-top h2 { margin: 0; font-size: 1rem; }
+.lesson-top.moves { grid-template-columns: auto 1fr auto; }
+.lesson-top .step-move { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; width: 3.6rem; min-height: 3rem; margin: 0; padding: 0.25rem; border-radius: 16px; background: var(--card); color: var(--ink); border: 1px solid var(--line); box-shadow: none; font-size: 0.68rem; line-height: 1.2; }
 .sheet .card.line { text-align: center; padding: 0.8rem; }
 .sheet .card.line .native { font-size: 2.3rem; }
 .sheet .finish .mascot { display: none; }

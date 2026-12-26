@@ -144,26 +144,28 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   const step = lesson.steps[index]
   return (
     <>
-      <header class="lesson-top" style={{ '--hue': lessonHue(lessonId) }}>
-        <Art name={lessonArt(lessonId)} />
+      <header class={index > 0 ? 'lesson-top moves' : 'lesson-top'} style={{ '--hue': lessonHue(lessonId) }}>
+        {/* After the first step, the two ways back take the picture's place, so nothing moves down. */}
+        {index > 0 ? (
+          <button class="step-move" aria-label={tr('prev_step')} onClick={() => void moveTo(index - 1)}>
+            <Icon name="left" />
+            {tr('prev_short')}
+          </button>
+        ) : (
+          <Art name={lessonArt(lessonId)} />
+        )}
         <div>
           <h2>{lesson.title}</h2>
           <p class="small">{tr('step_count', { n: index + 1, total })}</p>
         </div>
+        {index > 0 && (
+          <button class="step-move" aria-label={tr('restart_lesson')} onClick={() => void moveTo(0)}>
+            <Icon name="review" />
+            {tr('restart_short')}
+          </button>
+        )}
         <progress value={index} max={total} />
       </header>
-      {index > 0 && (
-        <nav class="steps" aria-label={tr('step_moves')}>
-          <button class="plain" onClick={() => void moveTo(index - 1)}>
-            <Icon name="left" />
-            {tr('prev_step')}
-          </button>
-          <button class="plain" onClick={() => void moveTo(0)}>
-            <Icon name="review" />
-            {tr('restart_lesson')}
-          </button>
-        </nav>
-      )}
       {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
       <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
       {/* The words to say come first; the story and the grammar wait below. */}

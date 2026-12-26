@@ -33,6 +33,14 @@ describe('going back inside a lesson', () => {
     expect(screen.getAllByText('शब्द 1-1').length).toBeGreaterThan(0)
   })
 
+  it('keeps the two buttons in the lesson header, so the exercise is not pushed down', async () => {
+    await start()
+    await press(ta('rate_good'))
+    await at(2)
+    expect(button(ta('prev_step'))!.closest('.lesson-top')).toBeTruthy()
+    expect(button(ta('restart_lesson'))!.closest('.lesson-top')).toBeTruthy()
+  })
+
   it('gives no second points or cards for a step done again, and carries on as before after it', async () => {
     const deps = await start()
     await press(ta('rate_good'))
