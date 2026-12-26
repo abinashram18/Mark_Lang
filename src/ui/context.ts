@@ -22,6 +22,13 @@ export interface AppState {
   speak(line: Line, tag: string, rate: number): Promise<void>
   /** What is being said right now, for the buddy to act out. */
   talk: Talk
+  /** What the open screen should still have after the app is closed and opened again. */
+  place: {
+    kept(key: string): unknown
+    keep(key: string, value: unknown): void
+    /** The screen has nothing left to come back to: open Home next time. */
+    close(): void
+  }
 }
 
 export const AppContext = createContext<AppState | null>(null)
@@ -45,4 +52,17 @@ export function useLoad<T>(load: () => Promise<T>, keys: unknown[]): T | undefin
     }
   }, keys)
   return value
+}
+
+/** State that is still there when the app is closed and opened again. */
+export function useKept<T>(key: string, initial: T): [T, (value: T) => void] {
+  const { place } = useContext(AppContext)!
+  const [value, setValue] = useState<T>(() => (place.kept(key) as T | undefined) ?? initial)
+  return [
+    value,
+    (next) => {
+      place.keep(key, next)
+      setValue(() => next)
+    },
+  ]
 }

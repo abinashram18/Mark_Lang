@@ -4,7 +4,6 @@ import { t } from '../src/i18n/index.ts'
 import { openStore } from '../src/store/store.ts'
 import { App } from '../src/ui/App.tsx'
 import { MascotArt } from '../src/ui/mascot/Mascot.tsx'
-import { MOOD_LINES } from '../src/ui/mascot/lines.ts'
 import { fixtureCourses, makeDeps } from './helpers.ts'
 
 const iSpeak = () => screen.getByTestId('pick-base') as HTMLSelectElement
@@ -93,13 +92,6 @@ describe('home', () => {
 })
 
 describe('the buddy', () => {
-  it('has at least 3 lines for every mood in both languages', () => {
-    for (const mood of ['happy', 'cheer', 'think', 'sulk', 'sleep'] as const) {
-      expect(MOOD_LINES.ta[mood].length).toBeGreaterThanOrEqual(3)
-      expect(MOOD_LINES.en[mood].length).toBeGreaterThanOrEqual(3)
-    }
-  })
-
   it('wears the outfit of each earned badge', () => {
     const worn = (badges: string[]) => {
       const { container, unmount } = render(<MascotArt id="parrot" mood="happy" badges={badges} label="Kili" />)

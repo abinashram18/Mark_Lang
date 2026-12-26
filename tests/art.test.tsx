@@ -37,7 +37,7 @@ describe('the home screen', () => {
   it('puts today’s lesson up front, with its picture', async () => {
     await home()
     await waitFor(() => expect(document.querySelector('.today')?.textContent).toContain('ta lesson 1'))
-    expect(document.querySelector('.today img')!.getAttribute('src')).toBeTruthy()
+    expect(document.querySelector('.today .wave')).toBeTruthy()
     expect(document.querySelector('.today button.big')!.textContent).toContain(t('ta', 'start_today'))
   })
 
@@ -49,6 +49,6 @@ describe('the home screen', () => {
   it('gives every stop on the path its picture', async () => {
     await home()
     await screen.findByText('ta lesson 3')
-    expect(document.querySelectorAll('.map li[data-state] img')).toHaveLength(3)
+    expect(document.querySelectorAll('.map li[data-state] svg.art')).toHaveLength(3)
   })
 })

@@ -69,7 +69,7 @@ describe('themes', () => {
     const deps = await makeDeps({ courses: fixtureCourses(2) })
     const first = render(<App deps={deps} />)
     await press(ta('tab_me'))
-    expect((await screen.findByRole('button', { name: ta('theme_light') })).getAttribute('aria-pressed')).toBe('true')
+    expect((await screen.findByRole('button', { name: ta('theme_nova') })).getAttribute('aria-pressed')).toBe('true')
     await press(ta('theme_ocean'))
     await waitFor(() => expect(document.documentElement.dataset.theme).toBe('ocean'))
     expect(meta.content).toBe(colours('ocean').bg)
@@ -87,6 +87,6 @@ describe('themes', () => {
   })
 
   it('offers a theme for each thing the learner asked for', () => {
-    expect(THEMES.map((theme) => theme.id)).toEqual(['light', 'dark', 'sunlight', 'ocean', 'lightning', 'armour', 'cricket'])
+    expect(THEMES.map((theme) => theme.id)).toEqual(['nova', 'light', 'dark', 'sunlight', 'ocean', 'lightning', 'armour', 'cricket'])
   })
 })

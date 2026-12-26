@@ -44,19 +44,24 @@ job interview, with a minute of free speaking after every five lessons.
 - **Lip timing:** phones do not report each sound, so timing is a good guess. The
   app remembers how fast each voice talks. If the lips are early or late on your
   phone, move the **Lip timing** slider on the Me tab and tap **Try the lips**.
-- **A picture for every lesson:** each of the 30 lessons is a place with its own 3D
-  picture and colour, on the home screen, on the path and at the top of the lesson.
+- **An icon for every lesson:** each of the 30 lessons is a place with its own line
+  icon, on the lesson path and at the top of the lesson.
+- **It stays where you were:** close the app and open it again, and you are on the
+  same screen, at the same lesson step, scrolled to the same place. The Home button
+  takes you home.
 - **Tap the buddy:** a sound, its power, and hello in the language you are learning.
 - **Slow or old phones:** the 3D is drawn less often when drawing is slow. A phone
   that cannot show 3D gets flat drawings.
-- **Living themes:** each look is a moving scene: sunlit clouds and birds, a moon,
+- **Living themes:** the app opens in **Nova**, a night-blue look with light ribbons
+  and a grid. Each look is a moving scene: sunlit clouds and birds, a moon,
   Milky Way and aurora, wind over golden fields, water with fish and kelp, a storm
   with forked lightning, brushed red-and-gold metal, and a floodlit cricket ground.
   Pick one on the Me tab. The scenes are drawn by the phone's graphics chip, so there
   are no videos to download. A slow phone draws them less finely. Turn off
   **movement** to freeze them and save battery.
-- **A tidy home:** today's lesson first, then your lesson path (locked levels stay
-  folded), then practice sorted into Speak, Listen and read, and Words and culture.
+- **A tidy home:** your streak and points at the top, then today's lesson with a
+  "voice wave" that has one bar for each lesson. Under it are three buttons for the
+  moment you are stuck, then your lesson path and the practice screens.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply
   changes how the story ends.
 - **Swap a word:** one sentence shape, thirty words. Say it, then check.
@@ -215,6 +220,10 @@ your recordings, because those stay on your phone.
 4. When the app asks for the microphone, tap **Allow**. You can still finish
    lessons without it.
 
+**The icon still looks old?** A phone keeps the icon it saved when you installed.
+Save a backup from **Me** first. Then remove Mozhi from the home screen and add it
+again. Do not tick "clear data" while removing it.
+
 ## Keep your progress safe
 
 Open **Me** and tap **Save a backup**. Keep the file somewhere safe, for example
@@ -255,6 +264,5 @@ The design and the plan are in `docs/superpowers/`.
 
 ## Credits
 
-The 3D pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by
-Microsoft, under the MIT licence (see `src/ui/art/LICENSE.txt`). The Latin font is
-Manrope, under the SIL Open Font Licence.
+The icons are [Lucide](https://lucide.dev), under the ISC licence. The Latin font is
+Manrope, under the SIL Open Font Licence. The app icon was drawn for Mozhi.

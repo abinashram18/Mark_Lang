@@ -78,8 +78,7 @@ describe('checker mode', () => {
 
     view.unmount()
     render(<App deps={deps} />)
-    await screen.findByTestId('pick-base')
-    await openChecker()
+    await screen.findByText('शब्द 1-1')
     const ok = screen.getByRole('button', { name: `${ta('check_sentence')}: ${ta('check_ok')}` })
     await waitFor(() => expect(ok.getAttribute('aria-pressed')).toBe('true'))
   })

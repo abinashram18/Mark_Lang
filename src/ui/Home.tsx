@@ -1,16 +1,17 @@
-import { useEffect, useMemo, useState } from 'preact/hooks'
+import { useEffect, useState } from 'preact/hooks'
 import { addBadges, lessonState, localDate, minutes, speakingTotals, weekDays } from '../core/progress.ts'
 import type { View } from './App.tsx'
 import { Compare } from './Compare.tsx'
 import { Goals } from './Goals.tsx'
 import { Mission } from './Mission.tsx'
 import { useApp, useLoad } from './context.ts'
-import { TapBuddy, chosenMascot, type Mood } from './mascot/Mascot.tsx'
+import { TapBuddy, type Mood } from './mascot/Mascot.tsx'
 import { LanguagePickers, VoiceHelp } from './parts.tsx'
-import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
 import { Icon } from './icons.tsx'
 import { Art, lessonArt } from './art.tsx'
+import { Mark } from './Mark.tsx'
+import { VoiceWave } from './VoiceWave.tsx'
 import type { TargetLang } from '../content/types.ts'
 
 /** The first letter of each language, which stands behind the buddy. */
@@ -18,7 +19,7 @@ const FIRST_LETTER: Record<TargetLang, string> = { hi: 'अ', en: 'A', ta: 'அ'
 
 export function Home({ go }: { go(view: View): void }) {
   const app = useApp()
-  const { deps, base, settings, course, tr } = app
+  const { deps, settings, course, tr } = app
   const today = localDate(deps.now())
 
   const data = useLoad(
@@ -45,8 +46,6 @@ export function Home({ go }: { go(view: View): void }) {
   useEffect(() => deps.install?.subscribe((run) => setInstall(() => run)), [deps])
 
   const mood = moodFor(data?.profile.lastStudy ?? null, today)
-  const buddy = chosenMascot(settings.mascot, today)
-  const line = useMemo(() => mascotLine(buddy, mood, base, deps.random), [buddy, mood, base])
 
   const order = course?.lessons.map((l) => l.id) ?? []
   const completed = data?.progress.completed ?? []
@@ -57,8 +56,21 @@ export function Home({ go }: { go(view: View): void }) {
 
   return (
     <>
-      <header>
-        <h1>Mozhi</h1>
+      <header class="top">
+        <div class="brand">
+          <Mark />
+          <h1>Mozhi</h1>
+          <div class="chips">
+            <span>
+              <Art name="fire" />
+              {tr('streak', { n: data?.profile.streak ?? 0 })}
+            </span>
+            <span>
+              <Art name="star" />
+              {tr('points', { n: data?.profile.points ?? 0 })}
+            </span>
+          </div>
+        </div>
         <LanguagePickers />
       </header>
 
@@ -70,47 +82,46 @@ export function Home({ go }: { go(view: View): void }) {
       )}
       {!deps.store.persistent && <p class="card warn">{tr('not_saved')}</p>}
 
-      <section class="stage">
-        <span class="letter" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
-        <TapBuddy mood={mood} badges={data?.profile.badges ?? []} />
-        <p class="bubble">{line}</p>
+      <section class="today">
+        <div class="stage">
+          <span class="letter" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
+          <TapBuddy mood={mood} badges={data?.profile.badges ?? []} />
+        </div>
+        {course && (
+          <>
+            <p class="today-title">
+              {nextAt >= 0 ? tr('lesson_n', { n: nextAt + 1, title: course.lessons[nextAt].title }) : data ? tr('all_done') : ''}
+            </p>
+            <VoiceWave lessons={order} completed={completed} label={tr('map_title')} />
+            <button class="big" onClick={() => go({ name: 'today' })}>
+              <Icon name="play" />
+              {tr('start_today')}
+            </button>
+          </>
+        )}
       </section>
 
       {!course ? (
         <p class="card">{tr('coming_soon_lang')}</p>
       ) : (
         <>
-          <section class="today">
-            <Art name={next ? lessonArt(next) : 'trophy'} />
-            <p class="today-title">
-              {nextAt >= 0 ? tr('lesson_n', { n: nextAt + 1, title: course.lessons[nextAt].title }) : data ? tr('all_done') : ''}
-            </p>
-            <button class="big" onClick={() => go({ name: 'today' })}>
-              <Icon name="play" />
-              {tr('start_today')}
-            </button>
-          </section>
-          <div class="tools">
+          <div class="quick">
             <button onClick={() => go({ name: 'search' })}>
-              <Art name="speech" />
+              <Art name="search" />
               {tr('search_title')}
             </button>
             {course.board && (
               <button onClick={() => go({ name: 'board' })}>
-                <Art name="handshake" />
+                <Art name="reply" />
                 {tr('board_title')}
               </button>
             )}
-          </div>
-          <div class="stats">
-            <span>
-              <Art name="fire" />
-              {tr('streak', { n: data?.profile.streak ?? 0 })}
-            </span>
-            <span>
-              <Art name="star" />
-              {tr('points', { n: data?.profile.points ?? 0 })}
-            </span>
+            {course.phrases.length > 0 && (
+              <button onClick={() => go({ name: 'phrases' })}>
+                <Art name="sos" />
+                {tr('need_now')}
+              </button>
+            )}
           </div>
           {app.voice === false && (
             <div class="card warn">
@@ -224,12 +235,6 @@ export function Home({ go }: { go(view: View): void }) {
               <Art name="memo" />
               {tr('my_words')}
             </button>
-            {course.phrases.length > 0 && (
-              <button onClick={() => go({ name: 'phrases' })}>
-                <Art name="sos" />
-                {tr('need_now')}
-              </button>
-            )}
             <button onClick={() => go({ name: 'photos' })}>
               <Art name="camera" />
               {tr('photos')}

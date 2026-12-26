@@ -391,8 +391,8 @@ test('a large photo is shrunk, labelled and still there after a restart', async 
   await button(page, ta('save_label')).click()
   await expect(page.getByText('एक कुर्सी')).toBeVisible()
 
+  // The app opens again on the screen that was open.
   await page.reload()
-  await button(page, ta('photos')).click()
   const kept = page.getByRole('img', { name: 'ஒரு நாற்காலி' })
   await expect(kept).toHaveJSProperty('naturalWidth', 640)
 

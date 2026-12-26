@@ -29,6 +29,7 @@ const data = z.object({
     bigText: z.boolean().default(false),
     mascot: z.string().default('daily'),
     theme: z.string().default('light'),
+    design: z.number().optional(),
     checkerName: z.string().default(''),
     checkerRegion: z.string().default(''),
     voicePick: z.record(z.string(), z.string()).default({}),

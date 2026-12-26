@@ -20,7 +20,7 @@ describe('a living scene behind every look', () => {
     render(<App deps={await makeDeps({ courses: fixtureCourses(1) })} />)
     await screen.findByTestId('pick-base')
     const scene = () => document.querySelector('canvas.backdrop')?.getAttribute('data-scene')
-    expect(scene()).toBe('light')
+    expect(scene()).toBe('nova')
     fireEvent.click(screen.getByRole('button', { name: ta('tab_me') }))
     fireEvent.click(await screen.findByRole('button', { name: ta('theme_ocean') }))
     await waitFor(() => expect(scene()).toBe('ocean'))

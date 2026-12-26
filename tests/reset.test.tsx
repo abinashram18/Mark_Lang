@@ -71,7 +71,6 @@ describe('going back inside a lesson', () => {
     await waitFor(async () => expect((await deps.store.getCourse('hi')).resume?.step).toBe(1))
     cleanup()
     render(<App deps={deps} />)
-    await open()
     await at(2)
     const before = await points(deps)
     await press(ta('rate_good'))

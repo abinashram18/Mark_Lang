@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
+import { createPlace } from './place.ts'
 import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings, VoicePack } from '../store/store.ts'
@@ -52,10 +53,17 @@ export function App({ deps }: { deps: Deps }) {
   const [settings, setSettings] = useState<Settings | null>(null)
   const [voice, setVoice] = useState<boolean | null>(null)
   const [view, setView] = useState<View>({ name: 'home' })
+  const place = useMemo(() => createPlace(deps.store), [deps])
 
+  // Open where the learner left off.
   useEffect(() => {
-    void deps.store.getSettings().then(setSettings)
+    void Promise.all([deps.store.getSettings(), place.load()]).then(([saved, left]) => {
+      setView(left)
+      setSettings(saved)
+    })
   }, [deps])
+
+  useEffect(() => place.watchScroll(), [place])
 
   const talk = useMemo(() => createTalk(undefined, deps.decode, deps.speeds), [])
   const speaker = useMemo(() => talk.wrap(deps.speaker), [deps, talk])
@@ -114,6 +122,16 @@ export function App({ deps }: { deps: Deps }) {
     if (settings) applyTheme(settings.theme)
   }, [settings?.theme])
   useEffect(() => talk.setShift(settings?.lipShift ?? 0), [settings?.lipShift])
+  // The screen comes back scrolled as it was, once it has its words.
+  useEffect(() => {
+    if (course) place.restoreScroll()
+  }, [course])
+
+  function go(next: View) {
+    place.go(next)
+    document.documentElement.scrollTop = 0
+    setView(next)
+  }
 
   if (!settings || (deps.prepare && arrived?.lang !== settings.target)) {
     return (
@@ -128,6 +146,7 @@ export function App({ deps }: { deps: Deps }) {
     deps,
     speak: (line, tag, rate) => speaker.say(line, tag, rate),
     talk,
+    place,
     settings,
     course,
     voice,
@@ -162,7 +181,7 @@ export function App({ deps }: { deps: Deps }) {
   return (
     <AppContext.Provider value={state}>
       <Backdrop theme={settings.theme} moving={settings.motion} />
-      {here ? <Screen view={view} go={setView} /> : <LoadFailed onRetry={() => setAttempt(attempt + 1)} />}
+      {here ? <Screen view={view} go={go} /> : <LoadFailed onRetry={() => setAttempt(attempt + 1)} />}
     </AppContext.Provider>
   )
 }

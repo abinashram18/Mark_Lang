@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { dailyPlan, localDate, speakingTotals } from '../core/progress.ts'
 import { dueCards } from '../core/srs.ts'
-import { useApp, useLoad } from './context.ts'
+import { useApp, useKept, useLoad } from './context.ts'
 import { Mascot } from './mascot/Mascot.tsx'
 import { LessonPlayer } from './LessonPlayer.tsx'
 import { findLine } from './lines.ts'
@@ -21,11 +21,23 @@ export function Today({ onExit }: { onExit(): void }) {
   const { deps, settings, course, tr } = useApp()
   const [plan, setPlan] = useState<Plan | null>(null)
   const [stage, setStage] = useState<Stage>('review')
+  const [left, keep] = useKept<{ date: string; lang: string; plan: Plan; stage: Stage } | null>('today', null)
+
+  useEffect(() => {
+    if (plan) keep({ date: localDate(deps.now()), lang: settings.target, plan, stage })
+  }, [plan, stage])
 
   useEffect(() => {
     void (async () => {
       if (!course) return
       const { store } = deps
+      // Closed in the middle of today's sitting: carry on from there.
+      if (left && left.date === localDate(deps.now()) && left.lang === settings.target) {
+        const done = (await store.getCourse(settings.target)).completed
+        setPlan(left.plan)
+        setStage(left.stage === 'lesson' && done.includes(left.plan.lesson!) ? 'game' : left.stage)
+        return
+      }
       const words = await store.getWords(settings.target)
       const cards = (await store.getCards(settings.target)).filter((c) => findLine(course, c.id, words))
       const progress = await store.getCourse(settings.target)

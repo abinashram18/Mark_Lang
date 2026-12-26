@@ -15,6 +15,8 @@ import './ui/theme.css'
 import { watchForUpdates } from './updates.ts'
 
 const root = document.getElementById('app')!
+// Ask the phone not to clear the learner's progress when it runs short of space.
+void navigator.storage?.persist?.().catch(() => {})
 const updates = watchForUpdates()
 const install = watchForInstall()
 

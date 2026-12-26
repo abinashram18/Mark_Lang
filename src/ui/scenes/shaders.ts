@@ -488,4 +488,43 @@ void main() {
 }
 `
 
-export const SCENES: Record<(typeof THEMES)[number]['id'], string> = { light, dark, sunlight, ocean, lightning, armour, cricket }
+/** Night on a clear grid: two slow ribbons of light, far points, and a floor running to the horizon. */
+const nova = `${HEAD}
+void main() {
+  vec2 uv = gl_FragCoord.xy / u_res;
+  float wide = u_res.x / u_res.y;
+  vec2 p = vec2(uv.x * wide, uv.y);
+  float t = u_time;
+  vec3 color = mix(vec3(0.020, 0.030, 0.085), vec3(0.045, 0.058, 0.155), uv.y);
+
+  for (int i = 0; i < 2; i++) {
+    float n = float(i);
+    float middle = 0.80 - 0.20 * n + 0.07 * sin(p.x * (2.6 - n) + t * (0.12 + 0.05 * n) + n * 2.0)
+      + 0.10 * (fbm(vec2(p.x * 1.7 + t * 0.03, n * 7.0)) - 0.5);
+    float off = uv.y - middle;
+    float ribbon = exp(-off * off * (off > 0.0 ? 160.0 : 1500.0));
+    float strands = 0.55 + 0.9 * noise(vec2(p.x * 26.0 + t * 0.2 * (n + 1.0), uv.y * 2.0));
+    color += mix(vec3(0.05, 0.42, 0.55), vec3(0.34, 0.20, 0.68), n) * ribbon * strands * 0.42;
+  }
+
+  for (int i = 0; i < 26; i++) {
+    float n = float(i);
+    vec2 at = vec2(hash(vec2(n, 3.0)) * wide, 0.34 + 0.66 * hash(vec2(n, 5.0)));
+    float size = 0.0016 + 0.0026 * pow(hash(vec2(n, 7.0)), 3.0);
+    color += vec3(0.75, 0.85, 1.0) * smoothstep(size, size * 0.2, length(p - at)) * (0.35 + 0.3 * sin(t * 0.9 + n * 3.0));
+  }
+
+  float horizon = 0.30;
+  if (uv.y < horizon) {
+    float deep = horizon - uv.y;
+    vec2 floorAt = vec2((p.x - wide * 0.5) / (deep + 0.02), 0.34 / (deep + 0.02) + t * 0.16);
+    vec2 cell = abs(fract(floorAt * vec2(1.6, 1.0)) - 0.5);
+    float grid = max(smoothstep(0.47, 0.5, cell.x), smoothstep(0.45, 0.5, cell.y));
+    color += vec3(0.10, 0.34, 0.60) * grid * smoothstep(0.0, 0.22, deep) * 0.34;
+  }
+  color += vec3(0.20, 0.22, 0.62) * exp(-abs(uv.y - horizon) * 38.0) * 0.30;
+  finish(color);
+}
+`
+
+export const SCENES: Record<(typeof THEMES)[number]['id'], string> = { nova, light, dark, sunlight, ocean, lightning, armour, cricket }

@@ -20,6 +20,8 @@ export interface Settings {
   mascot: string
   /** A theme's id from ui/themes.ts. */
   theme: string
+  /** Which design the settings were saved with; older ones move to the new default look. */
+  design?: number
   /** Filled in by a friend who records, so the file says who spoke. */
   checkerName: string
   checkerRegion: string
@@ -40,10 +42,20 @@ export const DEFAULT_SETTINGS: Settings = {
   goalMinutes: 10,
   bigText: false,
   mascot: 'daily',
-  theme: 'light',
+  theme: 'nova',
+  design: 2,
   checkerName: '',
   checkerRegion: '',
   voicePick: {},
+}
+
+/** The screen left open, so the app opens there again. */
+export interface Place {
+  view: { name: string; id?: string }
+  /** How far the screen was scrolled. */
+  y: number
+  /** Small things a screen wants back, such as what was typed. */
+  kept: Record<string, unknown>
 }
 
 export interface Profile {
@@ -160,6 +172,8 @@ export interface Store {
   persistent: boolean
   getSettings(): Promise<Settings>
   saveSettings(s: Settings): Promise<void>
+  getPlace(): Promise<Place | undefined>
+  savePlace(p: Place): Promise<void>
   getProfile(): Promise<Profile>
   saveProfile(p: Profile): Promise<void>
   getCourse(lang: TargetLang): Promise<CourseProgress>
@@ -265,8 +279,15 @@ function storeOn(backend: Backend, persistent: boolean): Store {
 
   const store: Store = {
     persistent,
-    getSettings: async () => ({ ...DEFAULT_SETTINGS, ...(await backend.get<Settings>('settings', 'me')) }),
+    async getSettings() {
+      const saved = await backend.get<Settings>('settings', 'me')
+      // The look the app started with has been replaced. A look the learner picked stays.
+      const old = saved && saved.design === undefined && (saved.theme ?? 'light') === 'light'
+      return { ...DEFAULT_SETTINGS, ...saved, ...(old ? { theme: 'nova' } : {}) }
+    },
     saveSettings: (s) => backend.put('settings', 'me', s),
+    getPlace: () => backend.get<Place>('settings', 'place'),
+    savePlace: (p) => backend.put('settings', 'place', p),
     getProfile: async () => ({ ...DEFAULT_PROFILE, ...(await backend.get<Profile>('profile', 'me')) }),
     saveProfile: (p) => backend.put('profile', 'me', p),
     getCourse: async (lang) =>

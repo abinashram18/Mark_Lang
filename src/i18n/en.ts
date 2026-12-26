@@ -120,6 +120,7 @@ export const en = {
   group_listen: 'Listen and read',
   group_words: 'Words and culture',
   your_progress: 'Your progress',
+  theme_nova: 'Nova',
   theme_light: 'Daylight',
   theme_dark: 'Dark',
   theme_sunlight: 'Sunlight',

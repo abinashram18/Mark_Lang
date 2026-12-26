@@ -16,7 +16,7 @@ import { Icon } from './icons.tsx'
 import { Art, lessonArt } from './art.tsx'
 
 export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
-  const { deps, settings, course, voice, tr } = useApp()
+  const { deps, settings, course, voice, tr, place } = useApp()
   const lesson = course?.lessons.find((l) => l.id === lessonId)
   const [index, setIndex] = useState<number | null>(null)
   const [earned, setEarned] = useState(0)
@@ -30,7 +30,9 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
     void deps.store.getCourse(settings.target).then(({ resume }) => {
       const here = resume?.lessonId === lessonId ? resume : null
       reached.current = here ? (here.reached ?? here.step) : 0
-      setIndex(here ? Math.min(here.step, lesson.steps.length - 1) : 0)
+      // A lesson being done again is not in the saved progress; the open screen remembers its step.
+      const step = here?.step ?? (place.kept(`step:${lessonId}`) as number | undefined) ?? 0
+      setIndex(Math.min(step, lesson.steps.length - 1))
     })
   }, [lessonId])
 
@@ -92,6 +94,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
     await store.saveProfile(profile)
     setBadges(profile.badges)
     setEarned((n) => n + profile.points - before.points)
+    if (last && !inFlow) place.close()
   }
 
   /** Back to an earlier step, and remember it in case the app is closed here. */
@@ -109,6 +112,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   }
 
   function show(step: number) {
+    place.keep(`step:${lessonId}`, step)
     setIndex(step)
     // A new step starts at its top.
     const sheet = document.querySelector('.sheet')

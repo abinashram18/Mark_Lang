@@ -1,12 +1,11 @@
-import { useState } from 'preact/hooks'
 import { searchable, searchLines } from '../core/search.ts'
-import { useApp } from './context.ts'
+import { useApp, useKept } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
 
 /** "How do I say…?": type in Tamil or English and get the sentence, ready to hear. */
 export function Search() {
   const { course, tr } = useApp()
-  const [query, setQuery] = useState('')
+  const [query, setQuery] = useKept('search', '')
   if (!course) return <p class="card">{tr('coming_soon_lang')}</p>
   const found = searchLines(query, course.findable)
 

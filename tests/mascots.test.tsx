@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { t } from '../src/i18n/index.ts'
 import { App } from '../src/ui/App.tsx'
 import { MascotArt, MASCOTS, mascotOfDay } from '../src/ui/mascot/Mascot.tsx'
-import { MASCOT_HELLO, MOOD_LINES } from '../src/ui/mascot/lines.ts'
+import { MASCOT_HELLO } from '../src/ui/mascot/lines.ts'
 import { fixtureCourses, makeDeps, NOW } from './helpers.ts'
 
 const ta = (key: Parameters<typeof t>[1], vars?: Record<string, string | number>) => t('ta', key, vars)
@@ -25,10 +25,9 @@ describe('mascots', () => {
     expect(container.querySelector('[data-mascot]')!.getAttribute('data-mascot')).toBe(id)
   })
 
-  it('has something to say for every friend, and only the parrot talks about parrots', () => {
+  it('has something to say for every friend', () => {
     for (const base of ['ta', 'en'] as const) {
       for (const id of MASCOTS) expect(MASCOT_HELLO[id][base].length).toBeGreaterThan(5)
-      expect(Object.values(MOOD_LINES[base]).flat().join(' ')).not.toMatch(/parrot|Kili|கிளி/i)
     }
   })
 

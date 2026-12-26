@@ -18,6 +18,7 @@
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
     "idb": "^8.0.4",
+    "lucide-preact": "^1.96.0",
     "preact": "^11.3.0",
     "three": "^0.188.0",
     "ts-fsrs": "^6.0.1",

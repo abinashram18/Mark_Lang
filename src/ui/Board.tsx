@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
 import type { BoardCard, BoardGroup, BoardNumber, Line } from '../content/types.ts'
-import { useApp } from './context.ts'
+import { useApp, useKept } from './context.ts'
 import { Icon, type IconName } from './icons.tsx'
 import { Spoken } from './Spoken.tsx'
 
@@ -17,11 +17,12 @@ const GROUPS: [BoardGroup, IconName][] = [
  */
 export function Board() {
   const { course, settings, say, tr } = useApp()
-  const [group, setGroup] = useState<BoardGroup | null>(null)
-  const [card, setCard] = useState<BoardCard | null>(null)
+  const [group, setGroup] = useKept<BoardGroup | null>('group', null)
+  const [picked, setPicked] = useKept<string | null>('card', null)
   const [reply, setReply] = useState<Line | { number: string; kind: BoardNumber } | null>(null)
   const [typed, setTyped] = useState('')
   const board = course?.board
+  const card = board?.cards.find((c) => c.say.id === picked) ?? null
 
   // Each step starts at the top, so the big sentence is what gets seen.
   useEffect(() => {
@@ -34,7 +35,7 @@ export function Board() {
   const money = lang === 'de' || lang === 'fr' ? '€' : '₹'
 
   function show(next: BoardCard | null) {
-    setCard(next)
+    setPicked(next?.say.id ?? null)
     setReply(null)
     setTyped('')
     if (next) void say(next.say)

@@ -38,7 +38,7 @@ describe('daily goal', () => {
   it('shows today against a goal of ten minutes', async () => {
     await open((deps) => deps.store.addSpeaking('2026-01-10', 90))
     expect(await screen.findByText(t('ta', 'goal_progress', { n: '1.5', goal: 10 }))).toBeTruthy()
-    const bar = screen.getByRole('progressbar') as HTMLProgressElement
+    const bar = screen.getByRole('progressbar', { name: t('ta', 'daily_goal') }) as HTMLProgressElement
     expect([bar.value, bar.max]).toEqual([90, 600])
   })
 

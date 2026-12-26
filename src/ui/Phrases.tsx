@@ -1,6 +1,5 @@
-import { useState } from 'preact/hooks'
 import type { PhraseGroup } from '../content/types.ts'
-import { useApp } from './context.ts'
+import { useApp, useKept } from './context.ts'
 import { LineCard } from './exercises/LineCard.tsx'
 import { Icon, type IconName } from './icons.tsx'
 
@@ -15,7 +14,7 @@ const GROUPS: [PhraseGroup, IconName][] = [
 /** Tap a situation and get the sentence in big letters. */
 export function Phrases() {
   const { course, tr } = useApp()
-  const [group, setGroup] = useState<PhraseGroup | null>(null)
+  const [group, setGroup] = useKept<PhraseGroup | null>('group', null)
   if (!course?.phrases.length) return <p class="card">{tr('coming_soon_lang')}</p>
 
   return (

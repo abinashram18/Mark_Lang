@@ -3,6 +3,7 @@
  * in code: `bar` for the phone's top bar and `swatch` for the picker button.
  */
 export const THEMES = [
+  { id: 'nova', bar: '#080b1c', swatch: ['#080b1c', '#6fdcff'] },
   { id: 'light', bar: '#f2f2fc', swatch: ['#f2f2fc', '#4f46e5'] },
   { id: 'dark', bar: '#0e121b', swatch: ['#0e121b', '#7ea4ff'] },
   { id: 'sunlight', bar: '#ffe9a8', swatch: ['#ffe9a8', '#a63c00'] },

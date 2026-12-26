@@ -65,7 +65,6 @@ describe('lesson player', () => {
     cleanup()
 
     render(<App deps={deps} />)
-    fireEvent.click((await screen.findByText('ta lesson 1')).closest('button')!)
     expect(await screen.findByText(ta('step_count', { n: 3, total: 3 }))).toBeTruthy()
     expect(await points(deps)).toBe(20)
     expect(await deps.store.getCards('hi')).toHaveLength(2)

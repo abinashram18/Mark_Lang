@@ -1,14 +1,30 @@
 /**
- * The 3D pictures. Each lesson is a place with its own picture, the same in every language,
- * because lesson 4 of level A0 is the tea shop everywhere. Colours come from the theme.
+ * One family of line icons for the whole app (Lucide). Each lesson is a place with its own
+ * icon, the same in every language, because lesson 4 of level A0 is the tea shop everywhere.
  */
-const files = import.meta.glob<string>('./art/*.webp', { eager: true, query: '?url', import: 'default' })
+import {
+  ArrowLeftRight, Baby, Banknote, BookOpen, Briefcase, Bus, Calendar, Camera, CarFront, CarTaxiFront, CircleDot,
+  Clock, CloudSun, Coffee, Drama, Ear, Flame, Gamepad2, Gift, Globe, GraduationCap, Hand, Handshake, Headphones,
+  Heart, Hotel, House, IdCard, LifeBuoy, Link, MessageSquare, MessagesSquare, Mic, NotebookPen, Phone,
+  Presentation, Quote, Rocket, Scale, Search, Shirt, Siren, Smartphone, Sparkles, Stethoscope, Sunrise, Tag,
+  Target, Ticket, TrainFront, Trophy, UserRound, Users, Utensils, Zap, type LucideIcon,
+} from 'lucide-preact'
 
-export const ART: Record<string, string> = Object.fromEntries(
-  Object.entries(files).map(([path, url]) => [path.slice('./art/'.length, -'.webp'.length), url]),
-)
+export const ART: Record<string, LucideIcon> = {
+  // Lessons.
+  wave: Hand, name: UserRound, money: Banknote, tea: Coffee, auto: CarFront, taxi: CarTaxiFront, station: TrainFront,
+  family: Users, clock: Clock, tag: Tag, handshake: Handshake, sunrise: Sunrise, calendar: Calendar, rocket: Rocket,
+  heart: Heart, telephone: Phone, plate: Utensils, weather: CloudSun, stethoscope: Stethoscope, sari: Shirt,
+  house: House, briefcase: Briefcase, ticket: Ticket, hotel: Hotel, buoy: LifeBuoy, cricket: CircleDot, scale: Scale,
+  teddy: Baby, wish: Sparkles, speech: MessageSquare, tie: Presentation, book: BookOpen,
+  // Everything else.
+  search: Search, reply: MessagesSquare, sos: Siren, trophy: Trophy, mic: Mic, swap: ArrowLeftRight, theater: Drama,
+  tongue: Quote, bus: Bus, mobile: Smartphone, idcard: IdCard, headphones: Headphones, ear: Ear, link: Link,
+  memo: NotebookPen, camera: Camera, globe: Globe, fire: Flame, star: Zap, gradcap: GraduationCap, gift: Gift,
+  game: Gamepad2, target: Target,
+}
 
-/** The picture of each lesson, in order within its level. */
+/** The icon of each lesson, in order within its level. */
 const LESSONS: Record<string, string[]> = {
   a0: ['wave', 'name', 'money', 'tea', 'auto', 'station', 'family', 'clock', 'tag', 'handshake'],
   a1: ['sunrise', 'calendar', 'rocket', 'heart', 'telephone', 'plate', 'weather', 'stethoscope', 'sari', 'house'],
@@ -29,5 +45,6 @@ export function lessonArt(id: string): string {
 
 /** A picture that only decorates: the words beside it say the same thing. */
 export function Art({ name }: { name: string }) {
-  return <img class="art" src={ART[name]} alt="" aria-hidden="true" draggable={false} />
+  const Drawing = ART[name]
+  return Drawing ? <Drawing class="art" strokeWidth={1.7} aria-hidden="true" /> : null
 }

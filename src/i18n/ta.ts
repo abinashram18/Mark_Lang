@@ -122,6 +122,7 @@ export const ta: typeof en = {
   group_listen: 'கேளுங்கள், படியுங்கள்',
   group_words: 'சொற்களும் பண்பாடும்',
   your_progress: 'உங்கள் முன்னேற்றம்',
+  theme_nova: 'நோவா',
   theme_light: 'பகல்',
   theme_dark: 'இருள்',
   theme_sunlight: 'வெயில்',

@@ -22,6 +22,31 @@
   --topic-end: #322c9e;
   --on-topic: #ffffff;
 }
+/* The look the app opens with: deep night blue lit in cyan and violet. */
+html[data-theme='nova'] {
+  color-scheme: dark;
+  --bg: #080b1c;
+  --ink: #edf1ff;
+  --card: #131938;
+  --accent: #6fdcff;
+  --accent-2: #a793ff;
+  --accent-dark: #2a6f9e;
+  --accent-text: #96e5ff;
+  --on-accent: #04121f;
+  --line: #2a3266;
+  --field: #46508c;
+  --chosen-bg: #1f2b60;
+  --warn-bg: #3a2f12;
+  --good-bg: #0f3a34;
+  --bad-bg: #44202e;
+  --badge-bg: #3b3320;
+  --yellow: #e7b34a;
+  --red: #ff8a80;
+  --glow: #7c6cff;
+  --topic: #20265a;
+  --topic-end: #111536;
+  --on-topic: #edf1ff;
+}
 html[data-theme='dark'] {
   color-scheme: dark;
   --bg: #0e121b;
