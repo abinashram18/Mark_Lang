@@ -20,17 +20,27 @@ float hash(vec2 p) {
 }
 float noise(vec2 p) {
   vec2 i = floor(p), f = fract(p);
-  f = f * f * (3.0 - 2.0 * f);
+  f = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);
   return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
 }
 float fbm(vec2 p) {
   float v = 0.0, a = 0.5;
+  /* Turning each layer hides the square grid the noise is built on. */
+  mat2 turn = mat2(1.62, 1.18, -1.18, 1.62);
   for (int i = 0; i < 5; i++) {
     v += a * noise(p);
-    p = p * 2.03 + vec2(1.7, 9.2);
+    p = turn * p + vec2(1.7, 9.2);
     a *= 0.5;
   }
   return v;
+}
+/* How thick a cloud is at a point, the edges curling slowly. */
+float cloudAt(vec2 p, float t) {
+  return fbm(p + vec2(t, 0.0) + 0.65 * vec2(fbm(p * 1.4 - t * 0.6), fbm(p * 1.4 + 4.0 + t * 0.4)));
+}
+/* A grain of noise finer than one colour step, so that gradients show no bands. */
+void finish(vec3 color) {
+  gl_FragColor = vec4(color + (hash(gl_FragCoord.xy * 0.7 + fract(u_time)) - 0.5) / 160.0, 1.0);
 }
 `
 
@@ -87,6 +97,46 @@ void main() {
     color = mix(sand, color, smoothstep(edge - 0.09, edge, uv.y));
   }
 
+  // Specks drifting in the water, near ones larger than far ones.
+  for (int i = 0; i < 2; i++) {
+    float n = float(i);
+    vec2 drift = p * (34.0 + 30.0 * n) + vec2(t * (0.22 - 0.08 * n), sin(t * 0.3 + p.x * 4.0) * 0.35 + t * 0.12);
+    vec2 cell = floor(drift), f = fract(drift) - 0.5;
+    float speck = step(0.9, hash(cell + n * 7.0)) * smoothstep(0.16, 0.0, length(f - (vec2(hash(cell + 3.0), hash(cell + 5.0)) - 0.5) * 0.6));
+    color += vec3(0.55, 0.8, 0.85) * speck * (0.3 - 0.12 * n);
+  }
+
+  // A school of small fish crossing, each with its own beat.
+  for (int i = 0; i < 9; i++) {
+    float n = float(i);
+    float cross = fract(t * 0.028 + hash(vec2(n, 7.0)) * 0.13);
+    vec2 at = vec2(cross * (wide + 0.5) - 0.25, 0.56 + 0.13 * hash(vec2(n, 3.0)) + 0.018 * sin(t * 1.7 + n * 2.0));
+    vec2 q = (p - at) * vec2(1.0, 1.0);
+    float size = 0.010 + 0.006 * hash(vec2(n, 11.0));
+    float tail = q.x + size * 1.6;
+    q.y += sin(t * 9.0 + n * 4.0) * size * 0.45 * smoothstep(size, -size * 2.0, q.x);
+    float body = smoothstep(1.0, 0.75, length(q / vec2(size * 1.8, size * 0.7)));
+    float fin = smoothstep(0.0015, 0.0, abs(q.y) - max(0.0, -tail) * 0.75) * step(-size * 1.0, tail) * step(tail, 0.0);
+    float fish = max(body, fin);
+    color = mix(color, vec3(0.012, 0.09, 0.13), fish * 0.75);
+    color += vec3(0.5, 0.8, 0.85) * body * smoothstep(0.0, size * 0.6, q.y) * 0.18;
+  }
+
+  // Kelp swaying at both sides.
+  for (int i = 0; i < 8; i++) {
+    float n = float(i);
+    float side = step(3.5, n);
+    float x = mix(0.015 + 0.028 * mod(n, 4.0), wide - 0.015 - 0.028 * mod(n, 4.0), side);
+    float tall = 0.22 + 0.30 * hash(vec2(n, 13.0));
+    float up = uv.y / tall;
+    if (up < 1.0) {
+      float bend = sin(t * 0.8 + uv.y * 9.0 + n * 2.1) * 0.028 * up;
+      float leaf = 0.010 * (1.0 - up * 0.7) * (0.65 + 0.35 * abs(sin(uv.y * 70.0 + n)));
+      float blade = smoothstep(leaf, leaf * 0.5, abs(p.x - x - bend));
+      color = mix(color, mix(vec3(0.010, 0.085, 0.060), vec3(0.04, 0.22, 0.14), up), blade * 0.92);
+    }
+  }
+
   // Bubbles rising.
   for (int i = 0; i < 16; i++) {
     float n = float(i);
@@ -100,136 +150,233 @@ void main() {
   }
 
   color *= 1.0 - 0.25 * pow(abs(uv.x - 0.5) * 2.0, 3.0);
-  gl_FragColor = vec4(color, 1.0);
+  finish(color);
 }
 `
 
-/** A soft morning sky for Daylight. */
+/** A soft morning sky for Daylight: sunlit clouds, birds and hills fading into haze. */
 const light = `${HEAD}
 void main() {
   vec2 uv = gl_FragCoord.xy / u_res;
   float wide = u_res.x / u_res.y;
   vec2 p = vec2(uv.x * wide, uv.y);
   float t = u_time;
-  vec3 color = mix(vec3(0.95, 0.94, 0.99), vec3(0.68, 0.80, 0.98), smoothstep(0.1, 1.0, uv.y));
-  color += vec3(0.10, 0.06, 0.02) * exp(-3.0 * length(p - vec2(wide * 0.85, 0.95)));
-  float cloud = fbm(p * vec2(2.2, 3.6) + vec2(t * 0.02, 0.0) + 0.6 * fbm(p * 3.0 - t * 0.012));
-  float body = smoothstep(0.45, 0.75, cloud);
-  color = mix(color, mix(vec3(0.89, 0.90, 0.98), vec3(1.0), smoothstep(0.55, 0.8, cloud)), body * 0.85);
-  gl_FragColor = vec4(color, 1.0);
+  vec3 color = mix(vec3(0.94, 0.93, 0.96), vec3(0.55, 0.72, 0.97), smoothstep(0.12, 1.0, uv.y));
+
+  vec2 sun = vec2(wide * 0.86, 0.95);
+  float d = length(p - sun);
+  color += vec3(0.20, 0.15, 0.06) * exp(-2.6 * d) + vec3(0.25, 0.22, 0.15) * exp(-11.0 * d);
+
+  // Two layers of cloud. The side facing the sun is bright, the far side in shade.
+  for (int i = 0; i < 2; i++) {
+    float n = float(i);
+    vec2 q = p * vec2(1.6 + 0.9 * (1.0 - n), 3.4 + 1.6 * (1.0 - n)) + n * 5.3;
+    float speed = t * (0.008 + 0.012 * n);
+    float thick = cloudAt(q, speed);
+    float lit = clamp(0.55 + (thick - cloudAt(q + normalize(sun - p) * 0.16, speed)) * 2.6, 0.0, 1.0);
+    float body = smoothstep(0.42, 0.68, thick) * smoothstep(0.18, 0.45, uv.y);
+    color = mix(color, mix(vec3(0.70, 0.75, 0.90), vec3(1.0, 0.99, 0.97), lit), body * (0.75 + 0.2 * n));
+  }
+
+  // Birds far off, their wings beating.
+  for (int i = 0; i < 4; i++) {
+    float n = float(i);
+    vec2 at = vec2(fract(t * 0.012 + n * 0.043) * (wide + 0.4) - 0.2, 0.74 + 0.035 * hash(vec2(n, 1.0)) + 0.008 * sin(t + n));
+    vec2 q = p - at;
+    float flap = 0.55 + 0.35 * sin(t * 5.0 + n * 2.0);
+    float wing = abs(q.y - sqrt(abs(q.x) * 0.02) * flap + 0.008 * flap);
+    color = mix(color, vec3(0.26, 0.32, 0.50), smoothstep(0.0028, 0.0008, wing) * step(abs(q.x), 0.017) * 0.8);
+  }
+
+  // Three ridges, each a little darker than the one behind it.
+  for (int i = 0; i < 3; i++) {
+    float n = float(i);
+    float ridge = 0.17 - 0.052 * n + 0.09 * fbm(vec2(p.x * (1.5 + 0.6 * n) + n * 11.0, n));
+    vec3 land = mix(vec3(0.76, 0.81, 0.93), vec3(0.60, 0.70, 0.84), n / 2.0);
+    land = mix(land, vec3(0.92, 0.92, 0.96), smoothstep(ridge - 0.07, 0.0, uv.y) * 0.5);
+    color = mix(color, land, smoothstep(ridge + 0.003, ridge - 0.001, uv.y));
+  }
+  finish(color);
 }
 `
 
-/** A clear night: stars, a moving aurora and far hills. */
+/** A clear night: the Milky Way, a moon, a moving aurora and mountains standing in mist. */
 const dark = `${HEAD}
 void main() {
   vec2 uv = gl_FragCoord.xy / u_res;
   float wide = u_res.x / u_res.y;
   vec2 p = vec2(uv.x * wide, uv.y);
   float t = u_time;
-  vec3 color = mix(vec3(0.055, 0.080, 0.14), vec3(0.010, 0.016, 0.040), uv.y);
+  vec3 color = mix(vec3(0.050, 0.078, 0.14), vec3(0.008, 0.012, 0.034), uv.y);
 
-  for (int layer = 0; layer < 2; layer++) {
-    float grid = layer == 0 ? 28.0 : 55.0;
+  // The Milky Way, a soft slanting river with dark lanes of dust.
+  float across = (uv.y - 0.78) - (uv.x - 0.5) * 0.42;
+  float river = exp(-across * across * 46.0);
+  float dust = fbm(p * 7.0 + 3.0);
+  color += vec3(0.14, 0.15, 0.24) * river * smoothstep(0.25, 0.85, fbm(p * 4.5)) * (1.0 - 0.7 * smoothstep(0.45, 0.7, dust));
+
+  for (int layer = 0; layer < 3; layer++) {
+    float grid = layer == 0 ? 24.0 : layer == 1 ? 52.0 : 110.0;
     vec2 cell = floor(p * grid), f = fract(p * grid) - 0.5;
     float seed = hash(cell + float(layer) * 31.0);
-    if (seed > 0.88) {
+    if (seed > (layer == 2 ? 0.93 - river * 0.12 : 0.89)) {
       vec2 at = vec2(hash(cell + 1.3), hash(cell + 2.9)) - 0.5;
-      float twinkle = 0.65 + 0.35 * sin(t * (1.0 + 3.0 * hash(cell + 4.0)) + seed * 40.0);
-      color += vec3(0.8, 0.86, 1.0) * smoothstep(0.09, 0.0, length(f - at * 0.7)) * twinkle * (layer == 0 ? 0.9 : 0.55);
+      float twinkle = 0.7 + 0.3 * sin(t * (0.8 + 2.2 * hash(cell + 4.0)) + seed * 40.0);
+      vec3 tint = mix(vec3(1.0, 0.86, 0.72), vec3(0.75, 0.84, 1.0), hash(cell + 8.0));
+      vec2 r = f - at * 0.7;
+      float star = smoothstep(layer == 2 ? 0.16 : 0.09, 0.0, length(r));
+      if (layer == 0) star += 0.35 * (exp(-90.0 * abs(r.x) - 14.0 * abs(r.y)) + exp(-90.0 * abs(r.y) - 14.0 * abs(r.x)));
+      color += tint * star * twinkle * (layer == 0 ? 0.85 : layer == 1 ? 0.55 : 0.28);
     }
   }
+
+  // A star falls now and then.
+  float turn = floor(t / 11.0);
+  float since = mod(t, 11.0);
+  if (since < 1.1) {
+    vec2 from = vec2((0.2 + 0.7 * hash(vec2(turn, 1.0))) * wide, 0.93);
+    vec2 way = normalize(vec2(-0.8, -0.45));
+    vec2 q = p - (from + way * since * 0.55);
+    float behind = dot(q, -way);
+    float beside = abs(q.x * way.y - q.y * way.x);
+    float tail = step(0.0, behind) * exp(-behind * 16.0) * smoothstep(0.0025, 0.0, beside);
+    color += vec3(0.85, 0.9, 1.0) * tail * sin(since / 1.1 * 3.14159);
+  }
+
+  // The moon, with its grey seas and a halo.
+  vec2 moonAt = vec2(wide * 0.80, 0.865);
+  float m = length(p - moonAt) / 0.042;
+  float seas = fbm((p - moonAt) * 48.0);
+  vec3 face = vec3(0.92, 0.92, 0.88) * (0.78 + 0.32 * smoothstep(0.62, 0.38, seas)) * (1.0 - 0.28 * m * m * m);
+  color += vec3(0.20, 0.26, 0.42) * exp(-1.7 * max(m - 1.0, 0.0)) * 0.55;
+  color = mix(color, face, smoothstep(1.04, 0.96, m));
 
   // The aurora hangs in curtains.
   for (int i = 0; i < 2; i++) {
     float n = float(i);
-    float base = 0.66 + 0.13 * n + 0.12 * (fbm(vec2(p.x * 1.6 + t * 0.04 + n * 7.0, n)) - 0.5);
+    float base = 0.58 + 0.12 * n + 0.14 * (fbm(vec2(p.x * 1.6 + t * 0.03 + n * 7.0, n)) - 0.5);
     float above = uv.y - base;
-    float curtain = smoothstep(-0.02, 0.02, above) * exp(-max(above, 0.0) * 8.0);
-    float streak = 0.35 + 0.65 * noise(vec2(p.x * 26.0 + t * 0.3 + n * 3.0, t * 0.1));
-    color += mix(vec3(0.05, 0.55, 0.40), vec3(0.25, 0.20, 0.65), clamp(above * 7.0 + n * 0.4, 0.0, 1.0)) * curtain * streak * 0.55;
+    float curtain = smoothstep(-0.035, 0.03, above) * exp(-max(above, 0.0) * 8.0);
+    float streak = 0.3 + 0.7 * fbm(vec2(p.x * 17.0 + t * 0.16 + n * 3.0, t * 0.05));
+    color += mix(vec3(0.05, 0.58, 0.42), vec3(0.28, 0.20, 0.66), clamp(above * 7.0 + n * 0.4, 0.0, 1.0)) * curtain * streak * 0.55;
   }
 
-  float far = 0.14 + 0.09 * fbm(vec2(p.x * 2.4, 2.0));
-  float near = 0.07 + 0.07 * fbm(vec2(p.x * 4.0, 8.0));
-  color = mix(color, vec3(0.030, 0.050, 0.085), smoothstep(far + 0.003, far, uv.y));
-  color = mix(color, vec3(0.012, 0.020, 0.038), smoothstep(near + 0.003, near, uv.y));
-  gl_FragColor = vec4(color, 1.0);
+  for (int i = 0; i < 3; i++) {
+    float n = float(i);
+    float ridge = 0.19 - 0.055 * n + (0.16 - 0.03 * n) * (fbm(vec2(p.x * (1.8 + 0.7 * n) + n * 9.0, n)) - 0.35);
+    vec3 rock = mix(vec3(0.050, 0.080, 0.135), vec3(0.008, 0.013, 0.028), n / 2.0);
+    float mist = fbm(vec2(p.x * 2.2 - t * 0.014 * (n + 1.0), uv.y * 7.0 + n));
+    rock += vec3(0.055, 0.085, 0.135) * smoothstep(ridge - 0.11, ridge - 0.02, uv.y) * 0.25 + vec3(0.06, 0.09, 0.14) * mist * smoothstep(ridge, 0.0, uv.y) * (1.0 - n * 0.4);
+    color = mix(color, rock, smoothstep(ridge + 0.003, ridge - 0.001, uv.y));
+  }
+  finish(color);
 }
 `
 
-/** A warm sky with a low sun, drifting clouds and golden fields. */
+/** A warm evening: sunlit clouds, blue hills, wind running over grain and seeds afloat. */
 const sunlight = `${HEAD}
 void main() {
   vec2 uv = gl_FragCoord.xy / u_res;
   float wide = u_res.x / u_res.y;
   vec2 p = vec2(uv.x * wide, uv.y);
   float t = u_time;
-  vec3 color = mix(vec3(1.0, 0.86, 0.55), vec3(0.62, 0.80, 0.96), smoothstep(0.22, 0.95, uv.y));
+  vec3 color = mix(vec3(1.0, 0.82, 0.52), vec3(0.55, 0.74, 0.95), smoothstep(0.24, 0.98, uv.y));
 
-  vec2 sun = vec2(wide * 0.78, 0.86);
+  vec2 sun = vec2(wide * 0.78, 0.84);
   float d = length(p - sun);
-  color += vec3(1.0, 0.72, 0.30) * exp(-4.5 * d) * 0.65;
+  color += vec3(1.0, 0.70, 0.28) * exp(-5.0 * d) * 0.45;
   vec2 to = p - sun;
-  float beams = noise(vec2(atan(to.y, to.x) * 9.0 + t * 0.12, 1.0));
-  color += vec3(1.0, 0.85, 0.5) * beams * exp(-2.4 * d) * 0.18;
-  color = mix(color, vec3(1.0, 0.98, 0.86), smoothstep(0.075, 0.062, d));
+  float turn = atan(to.y, to.x);
+  float beams = noise(vec2(turn * 9.0 + t * 0.10, 1.0)) * noise(vec2(turn * 23.0 - t * 0.07, 4.0));
+  color += vec3(1.0, 0.86, 0.52) * beams * exp(-2.4 * d) * 0.20;
+  color = mix(color, vec3(1.0, 0.98, 0.88), smoothstep(0.070, 0.056, d));
+  color += vec3(1.0, 0.85, 0.55) * exp(-abs(to.y) * 120.0 - abs(to.x) * 5.0) * 0.28;
 
-  float cloud = fbm(p * vec2(2.4, 4.2) + vec2(t * 0.025, 0.0) + 0.7 * fbm(p * 3.2 - t * 0.015));
-  float body = smoothstep(0.47, 0.74, cloud) * smoothstep(0.3, 0.6, uv.y);
-  color = mix(color, mix(vec3(0.98, 0.80, 0.55), vec3(1.0, 0.97, 0.90), smoothstep(0.52, 0.8, cloud)), body * 0.9);
+  vec2 q = p * vec2(2.0, 4.4);
+  float thick = cloudAt(q, t * 0.014);
+  float lit = clamp(0.5 + (thick - cloudAt(q + normalize(sun - p) * 0.18, t * 0.014)) * 3.2, 0.0, 1.0);
+  float body = smoothstep(0.50, 0.76, thick) * smoothstep(0.30, 0.56, uv.y);
+  color = mix(color, mix(vec3(0.86, 0.60, 0.52), vec3(1.0, 0.95, 0.82), lit), body * 0.9);
+
+  float blue = 0.245 + 0.09 * (fbm(vec2(p.x * 2.1, 3.0)) - 0.4);
+  color = mix(color, mix(vec3(0.66, 0.62, 0.72), vec3(0.98, 0.80, 0.60), smoothstep(blue - 0.07, 0.16, uv.y)), smoothstep(blue + 0.003, blue - 0.001, uv.y));
 
   for (int i = 0; i < 3; i++) {
     float n = float(i);
-    float hill = 0.20 - 0.065 * n + 0.07 * fbm(vec2(p.x * (1.7 + n) + n * 5.0, n));
+    float hill = 0.20 - 0.062 * n + 0.07 * fbm(vec2(p.x * (1.7 + n) + n * 5.0, n));
     if (uv.y < hill) {
-      vec3 grass = mix(vec3(0.86, 0.66, 0.30), vec3(0.62, 0.40, 0.12), n / 2.0);
-      // Stalks of grain, bending in the wind.
-      float sway = sin(t * 1.3 + p.x * 9.0) * 0.012 * (hill - uv.y) * 8.0;
-      float stalks = noise(vec2((p.x + sway) * (90.0 - n * 18.0), uv.y * 22.0));
-      color = grass * (0.82 + 0.36 * stalks);
+      vec3 grass = mix(vec3(0.88, 0.68, 0.30), vec3(0.58, 0.37, 0.11), n / 2.0);
+      // Gusts run across the field, and the stalks lean with them.
+      float gust = noise(vec2(p.x * 2.4 - t * 0.55, uv.y * 9.0 + n));
+      float sway = (gust - 0.5) * 0.05 * (1.0 - (hill - uv.y) * 5.0);
+      float stalks = noise(vec2((p.x + sway) * (110.0 - n * 24.0), uv.y * (30.0 - n * 6.0)));
+      color = grass * (0.76 + 0.42 * stalks + 0.20 * smoothstep(0.45, 0.85, gust));
+      color += vec3(0.35, 0.24, 0.06) * smoothstep(0.012, 0.0, hill - uv.y) * stalks;
     }
   }
-  gl_FragColor = vec4(color, 1.0);
+
+  // Seeds afloat, catching the light.
+  for (int i = 0; i < 18; i++) {
+    float n = float(i);
+    vec2 at = vec2(fract(hash(vec2(n, 2.0)) + t * (0.006 + 0.012 * hash(vec2(n, 4.0)))) * wide,
+                   0.10 + 0.45 * hash(vec2(n, 6.0)) + 0.04 * sin(t * 0.5 + n * 2.7));
+    float size = 0.002 + 0.007 * pow(hash(vec2(n, 8.0)), 3.0);
+    color += vec3(1.0, 0.92, 0.66) * smoothstep(size, size * 0.2, length(p - at)) * (0.35 + 0.35 * sin(t * 1.3 + n));
+  }
+  finish(color);
 }
 `
 
-/** A storm: rolling clouds, slanting rain and, now and then, a bolt. The flash is gentle. */
+/** A storm: heavy lit cloud, rain at three depths and, now and then, a forked bolt. */
 const lightning = `${HEAD}
+float fork(vec2 p, float x, float seed, float from, float lean) {
+  float path = x + lean * (1.0 - p.y - from)
+    + (fbm(vec2(p.y * 6.0, seed)) - 0.5) * 0.36 + (noise(vec2(p.y * 34.0, seed + 2.0)) - 0.5) * 0.028;
+  float away = abs(p.x - path);
+  return 0.0016 / (away + 0.0011) + 0.010 / (away + 0.04) * 0.45;
+}
 void main() {
   vec2 uv = gl_FragCoord.xy / u_res;
   float wide = u_res.x / u_res.y;
   vec2 p = vec2(uv.x * wide, uv.y);
   float t = u_time;
 
-  float strike = floor(t / 7.0);
-  float since = mod(t, 7.0) - 1.0;
-  float flash = since > 0.0 ? exp(-since * 4.0) * smoothstep(0.0, 0.08, since) : 0.0;
+  float strike = floor(t / 8.0);
+  float since = mod(t, 8.0) - 1.0;
+  // One flash and a soft afterglow. It never flickers quickly.
+  float flash = since > 0.0 ? exp(-since * 3.6) * smoothstep(0.0, 0.07, since) : 0.0;
+  flash += since > 0.42 ? 0.35 * exp(-(since - 0.42) * 6.0) * smoothstep(0.42, 0.52, since) : 0.0;
   float x = (0.2 + 0.6 * hash(vec2(strike, 3.0))) * wide;
 
-  float churn = fbm(p * 2.2 + vec2(t * 0.05, -t * 0.02) + 1.4 * fbm(p * 3.1 - t * 0.04));
-  vec3 color = mix(vec3(0.020, 0.015, 0.075), vec3(0.16, 0.12, 0.34), churn * smoothstep(0.1, 0.9, uv.y) * 1.35);
-  color += vec3(0.40, 0.34, 0.75) * flash * churn * exp(-2.0 * abs(p.x - x)) * smoothstep(0.3, 1.0, uv.y);
+  vec2 q = p * vec2(1.7, 2.6);
+  float thick = cloudAt(q, t * 0.035);
+  float under = cloudAt(q - vec2(0.0, 0.22), t * 0.035);
+  vec3 color = mix(vec3(0.016, 0.014, 0.058), vec3(0.17, 0.14, 0.34), smoothstep(0.30, 0.82, thick) * smoothstep(0.05, 0.85, uv.y));
+  color += vec3(0.10, 0.10, 0.20) * clamp((thick - under) * 2.4, 0.0, 1.0) * smoothstep(0.3, 1.0, uv.y);
+  color += vec3(0.46, 0.40, 0.82) * flash * smoothstep(0.34, 0.8, thick) * exp(-1.7 * abs(p.x - x)) * smoothstep(0.3, 1.0, uv.y);
 
-  float path = x + (fbm(vec2(uv.y * 7.0, strike * 9.0)) - 0.5) * 0.42 + (noise(vec2(uv.y * 40.0, strike)) - 0.5) * 0.025;
-  float bolt = 0.0022 / (abs(p.x - path) + 0.0015);
-  float reach = smoothstep(0.2, 0.32, uv.y);
-  color += vec3(0.85, 0.80, 1.0) * min(bolt, 1.2) * flash * reach;
+  float reach = smoothstep(0.17, 0.30, uv.y);
+  float bolt = fork(p, x, strike * 9.0, 0.0, 0.0);
+  bolt += 0.55 * fork(p, x, strike * 9.0 + 5.0, 0.35, 0.55) * smoothstep(0.66, 0.60, uv.y) * smoothstep(0.34, 0.45, uv.y);
+  bolt += 0.45 * fork(p, x, strike * 9.0 + 8.0, 0.50, -0.6) * smoothstep(0.52, 0.46, uv.y) * smoothstep(0.24, 0.34, uv.y);
+  color += vec3(0.86, 0.82, 1.0) * min(bolt, 1.25) * flash * reach;
 
-  for (int i = 0; i < 2; i++) {
+  for (int i = 0; i < 3; i++) {
     float n = float(i);
-    vec2 q = vec2(p.x + uv.y * 0.16, uv.y);
-    q *= vec2(55.0 + 45.0 * n, 5.0 + 3.0 * n);
-    q.y += t * (7.0 + 3.0 * n);
-    float column = floor(q.x);
-    q.y += hash(vec2(column, n)) * 20.0;
-    float drop = step(0.86, hash(vec2(column, floor(q.y)))) * smoothstep(0.5, 0.0, abs(fract(q.x) - 0.5)) * fract(q.y);
-    color += vec3(0.45, 0.50, 0.80) * drop * (0.22 - 0.08 * n);
+    vec2 r = vec2(p.x + uv.y * 0.15, uv.y);
+    r *= vec2(38.0 + 42.0 * n, 3.6 + 2.6 * n);
+    r.y += t * (6.0 + 2.2 * n);
+    float column = floor(r.x);
+    r.y += hash(vec2(column, n)) * 20.0;
+    float drop = step(0.84, hash(vec2(column, floor(r.y)))) * smoothstep(0.45, 0.0, abs(fract(r.x) - 0.5)) * pow(fract(r.y), 2.0);
+    color += (vec3(0.42, 0.48, 0.76) + flash * 0.5) * drop * (0.30 - 0.075 * n);
   }
 
-  float ridge = 0.08 + 0.09 * fbm(vec2(p.x * 3.0, 4.0));
-  color = mix(color, vec3(0.012, 0.010, 0.035) + vec3(0.1, 0.09, 0.2) * flash, smoothstep(ridge + 0.003, ridge, uv.y));
-  gl_FragColor = vec4(color, 1.0);
+  float ridge = 0.08 + 0.09 * fbm(vec2(p.x * 3.0, 4.0)) + 0.012 * noise(vec2(p.x * 60.0, 1.0));
+  color = mix(color, vec3(0.012, 0.010, 0.033) + vec3(0.035, 0.03, 0.08) * flash, smoothstep(ridge + 0.003, ridge - 0.001, uv.y));
+  float haze = fbm(vec2(p.x * 2.0 - t * 0.05, uv.y * 8.0));
+  color += vec3(0.09, 0.09, 0.19) * haze * smoothstep(0.24, 0.04, uv.y);
+  finish(color);
 }
 `
 
@@ -271,7 +418,14 @@ void main() {
   color += vec3(0.35, 0.85, 1.0) * smoothstep(0.012, 0.0, abs(d - 0.078)) * (0.35 + 0.65 * (1.0 - spokes)) * beat;
   color += vec3(0.75, 0.96, 1.0) * smoothstep(0.045, 0.02, d) * beat;
   color += vec3(0.20, 0.65, 0.95) * exp(-d * 9.0) * 0.45 * beat;
-  gl_FragColor = vec4(color, 1.0);
+  // Rivets along the middle of each plate, and a second, slower reflection.
+  vec2 rivet = vec2(fract(fold * 9.0) - 0.5, (uv.y - 0.245) * 9.0);
+  float bump = length(vec2(rivet.x, mod(rivet.y + 0.5, 2.115) - 0.5));
+  color *= 1.0 - 0.45 * smoothstep(0.16, 0.10, bump) * step(0.14, fold);
+  color += vec3(0.45, 0.20, 0.14) * smoothstep(0.08, 0.02, length(vec2(rivet.x + 0.03, mod(rivet.y + 0.46, 2.115) - 0.5))) * step(0.14, fold);
+  float glint = p.x - p.y * 0.35 - 0.6 - 0.35 * sin(t * 0.13);
+  color += vec3(0.30, 0.06, 0.05) * exp(-glint * glint * 9.0) * curve;
+  finish(color);
 }
 `
 
@@ -324,8 +478,13 @@ void main() {
     float panel = step(abs(bulbs.x), 3.0) * step(abs(bulbs.y), 2.0);
     color += vec3(1.0, 0.97, 0.9) * panel * smoothstep(0.45, 0.1, length(fract(bulbs) - 0.5));
     color = mix(color, vec3(0.12, 0.11, 0.12), step(abs(to.x), 0.006) * step(to.y, -0.035) * step(roof, uv.y));
+    // The glare a camera sees: a long streak and short spokes.
+    color += vec3(1.0, 0.9, 0.75) * (exp(-abs(to.y) * 160.0 - abs(to.x) * 7.0) * 0.35 + exp(-abs(to.x) * 200.0 - abs(to.y) * 14.0) * 0.25);
   }
-  gl_FragColor = vec4(color, 1.0);
+  // Haze drifting under the lights.
+  float haze = fbm(vec2(p.x * 2.4 - t * 0.04, uv.y * 4.0 + t * 0.01));
+  color += vec3(0.13, 0.10, 0.09) * haze * smoothstep(0.2, 0.55, uv.y) * smoothstep(1.0, 0.6, uv.y);
+  finish(color);
 }
 `
 

@@ -19,5 +19,10 @@ export function Backdrop({ theme, moving }: { theme: string; moving: boolean }) 
 
   useEffect(() => painter.current?.show(id, moving && !reducedMotion()), [id, moving])
 
+  // A new look fades in instead of jumping.
+  useEffect(() => {
+    if (moving && !reducedMotion()) canvas.current?.animate?.([{ opacity: 0.1 }, { opacity: 1 }], { duration: 700, easing: 'ease-out' })
+  }, [id])
+
   return <canvas ref={canvas} class="backdrop" data-scene={id} aria-hidden="true" />
 }

@@ -1,4 +1,5 @@
 /** Runs one of the scene shaders on a canvas that fills the screen. */
+import { LEVELS, settle } from './quality.ts'
 import { SCENES } from './shaders.ts'
 
 export interface Painter {
@@ -7,9 +8,8 @@ export interface Painter {
   stop(): void
 }
 
-/** Fewer pixels than the screen has: the scene is soft anyway, and the battery lasts longer. */
-const SCALE = 0.75
-const FRAME_MS = 33
+/** How many frames are timed before deciding whether the phone keeps up. */
+const SAMPLE = 40
 const NOTHING: Painter = { show() {}, stop() {} }
 
 export function startScene(canvas: HTMLCanvasElement): Painter {
@@ -53,6 +53,11 @@ export function startScene(canvas: HTMLCanvasElement): Painter {
 
   let frame = 0
   let last = 0
+  let level = 0
+  /** The time of the frame before, and the total and count of the frames being timed. */
+  let before = 0
+  let spent = 0
+  let timed = 0
   let current: keyof typeof SCENES = 'light'
   let animate = false
 
@@ -61,8 +66,10 @@ export function startScene(canvas: HTMLCanvasElement): Painter {
     // A scene that will not build leaves the plain colour in sight.
     canvas.style.visibility = ready ? '' : 'hidden'
     if (!ready) return
-    const width = Math.max(1, Math.round(canvas.clientWidth * SCALE))
-    const height = Math.max(1, Math.round(canvas.clientHeight * SCALE))
+    // Never finer than the screen itself.
+    const scale = Math.min(LEVELS[level].scale, window.devicePixelRatio || 1)
+    const width = Math.max(1, Math.round(canvas.clientWidth * scale))
+    const height = Math.max(1, Math.round(canvas.clientHeight * scale))
     if (canvas.width !== width || canvas.height !== height) {
       canvas.width = width
       canvas.height = height
@@ -79,7 +86,17 @@ export function startScene(canvas: HTMLCanvasElement): Painter {
   const still = () => draw(3)
   function tick(stamp: number) {
     frame = requestAnimationFrame(tick)
-    if (stamp - last < FRAME_MS) return
+    const gap = stamp - before
+    before = stamp
+    // A long gap means the app was in the background, not that the phone is slow.
+    if (gap > 0 && gap < 250) {
+      spent += gap
+      if (++timed === SAMPLE) {
+        level = settle(level, spent / timed)
+        spent = timed = 0
+      }
+    }
+    if (stamp - last < LEVELS[level].wait) return
     last = stamp
     draw(stamp / 1000)
   }
