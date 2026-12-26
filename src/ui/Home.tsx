@@ -10,7 +10,7 @@ import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { mascotLine } from './mascot/lines.ts'
 import { WeekChart } from './WeekChart.tsx'
 import { Icon } from './icons.tsx'
-import { Art, lessonArt, lessonHue } from './art.tsx'
+import { Art, lessonArt } from './art.tsx'
 import type { TargetLang } from '../content/types.ts'
 
 /** The first letter of each language, which stands behind the buddy. */
@@ -80,7 +80,7 @@ export function Home({ go }: { go(view: View): void }) {
         <p class="card">{tr('coming_soon_lang')}</p>
       ) : (
         <>
-          <section class="today" style={{ '--hue': next ? lessonHue(next) : 265 }}>
+          <section class="today">
             <Art name={next ? lessonArt(next) : 'trophy'} />
             <p class="today-title">
               {nextAt >= 0 ? tr('lesson_n', { n: nextAt + 1, title: course.lessons[nextAt].title }) : data ? tr('all_done') : ''}
@@ -121,7 +121,7 @@ export function Home({ go }: { go(view: View): void }) {
                   {lessons.map((lesson) => {
                     const status = lessonState(lesson.id, order, completed)
                     return (
-                      <li key={lesson.id} data-state={status} style={{ '--hue': lessonHue(lesson.id) }}>
+                      <li key={lesson.id} data-state={status}>
                         <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
                           <span class="stop" aria-hidden="true">
                             <Art name={lessonArt(lesson.id)} />

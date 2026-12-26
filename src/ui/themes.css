@@ -18,6 +18,9 @@
   --yellow: #b98220;
   --red: #c22d21;
   --glow: #6c63ff;
+  --topic: #4f46e5;
+  --topic-end: #322c9e;
+  --on-topic: #ffffff;
 }
 html[data-theme='dark'] {
   color-scheme: dark;
@@ -38,6 +41,9 @@ html[data-theme='dark'] {
   --yellow: #e2ab3a;
   --red: #ff8074;
   --glow: #6b8cff;
+  --topic: #2b4580;
+  --topic-end: #182648;
+  --on-topic: #eef1f8;
 }
 html[data-theme='sunlight'] {
   color-scheme: light;
@@ -58,6 +64,9 @@ html[data-theme='sunlight'] {
   --yellow: #c77700;
   --red: #b3261e;
   --glow: #ffb300;
+  --topic: #b04400;
+  --topic-end: #742900;
+  --on-topic: #fff8e0;
 }
 html[data-theme='ocean'] {
   color-scheme: dark;
@@ -78,6 +87,9 @@ html[data-theme='ocean'] {
   --yellow: #ffd66b;
   --red: #ff8a9a;
   --glow: #35e0e8;
+  --topic: #0a6274;
+  --topic-end: #063a52;
+  --on-topic: #e6fbff;
 }
 html[data-theme='lightning'] {
   color-scheme: dark;
@@ -98,6 +110,9 @@ html[data-theme='lightning'] {
   --yellow: #ffe14d;
   --red: #ff7ab0;
   --glow: #8f7bff;
+  --topic: #51399f;
+  --topic-end: #261a62;
+  --on-topic: #fff6b8;
 }
 html[data-theme='armour'] {
   color-scheme: dark;
@@ -118,6 +133,9 @@ html[data-theme='armour'] {
   --yellow: #6fe3ff;
   --red: #ff9c8f;
   --glow: #ffc933;
+  --topic: #a11d1d;
+  --topic-end: #650d12;
+  --on-topic: #ffe9a8;
 }
 html[data-theme='cricket'] {
   color-scheme: dark;
@@ -138,4 +156,7 @@ html[data-theme='cricket'] {
   --yellow: #f0c14b;
   --red: #ff6b6b;
   --glow: #e0a92e;
+  --topic: #b50f1c;
+  --topic-end: #5f0710;
+  --on-topic: #ffe6a3;
 }

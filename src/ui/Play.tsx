@@ -40,14 +40,14 @@ export function Play({ game, onDone }: { game?: 'echo' | 'twins'; onDone?(): voi
 
   return (
     <div class="stack">
-      <div class="game" style={{ '--hue': 205 }}>
+      <div class="game">
         <Art name="headphones" />
         <button class="big" onClick={() => setPlaying('echo')}>
           {tr('echo_title')}
         </button>
         <p>{tr('echo_help')}</p>
       </div>
-      <div class="game" style={{ '--hue': 340 }}>
+      <div class="game">
         <Art name="ear" />
         <button class="big" disabled={voice !== true || pairs.length === 0} onClick={() => setPlaying('twins')}>
           {tr('twins_title')}
@@ -55,7 +55,7 @@ export function Play({ game, onDone }: { game?: 'echo' | 'twins'; onDone?(): voi
         <p>{tr(twinsBlocked ?? 'twins_help')}</p>
       </div>
       {course.bargain && (
-        <div class="game" style={{ '--hue': 40 }}>
+        <div class="game">
           <Art name="money" />
           <button class="big" onClick={() => setPlaying('bargain')}>
             {tr('bargain_title')}

@@ -2,7 +2,7 @@ import { render, screen, waitFor } from '@testing-library/preact'
 import { describe, expect, it } from 'vitest'
 import { t } from '../src/i18n/index.ts'
 import { App } from '../src/ui/App.tsx'
-import { ART, lessonArt, lessonHue } from '../src/ui/art.tsx'
+import { ART, lessonArt } from '../src/ui/art.tsx'
 import { fixtureCourses, makeDeps } from './helpers.ts'
 
 const ids = (lang: string) =>
@@ -23,7 +23,6 @@ describe('a picture for every lesson', () => {
 
   it('still draws a lesson it does not know', () => {
     expect(ART[lessonArt('hi-b1-07')]).toBeTruthy()
-    expect(Number.isFinite(lessonHue('hi-b1-07'))).toBe(true)
   })
 })
 

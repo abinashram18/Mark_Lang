@@ -39,6 +39,7 @@ function contrast(a: string, b: string): number {
 const PAIRS = [
   ['ink', 'bg'], ['ink', 'card'], ['ink', 'chosen-bg'], ['ink', 'warn-bg'], ['ink', 'good-bg'], ['ink', 'bad-bg'],
   ['ink', 'badge-bg'], ['on-accent', 'accent'], ['accent-text', 'bg'], ['accent-text', 'card'],
+  ['on-topic', 'topic'], ['on-topic', 'topic-end'],
 ]
 
 describe('themes', () => {
@@ -48,6 +49,17 @@ describe('themes', () => {
       expect(c[text], text).toBeTruthy()
       expect(contrast(c[text], c[back]), `${text} on ${back}`).toBeGreaterThanOrEqual(4.5)
     }
+  })
+
+  it.each(['.today', '.lesson-top', '.map .stop', '.game'])('colours %s from the theme', (selector) => {
+    const layout = readFileSync('src/ui/theme.css', 'utf8')
+    const rule = layout.split('\n').find((line) => line.startsWith(`${selector} {`))
+    expect(rule, selector).toContain('var(--topic')
+    expect(rule, selector).not.toContain('--hue')
+  })
+
+  it('gives every theme its own lesson colour', () => {
+    expect(new Set(THEMES.map(({ id }) => colours(id).topic)).size).toBe(THEMES.length)
   })
 
   it('changes on the Me tab, stays chosen and goes into the backup', async () => {

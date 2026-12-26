@@ -13,7 +13,7 @@ import { TypeAnswer } from './exercises/TypeAnswer.tsx'
 import type { ExerciseResult } from './exercises/types.ts'
 import { Mascot } from './mascot/Mascot.tsx'
 import { Icon } from './icons.tsx'
-import { Art, lessonArt, lessonHue } from './art.tsx'
+import { Art, lessonArt } from './art.tsx'
 
 export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; onExit(): void; inFlow?: boolean }) {
   const { deps, settings, course, voice, tr } = useApp()
@@ -144,7 +144,7 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   const step = lesson.steps[index]
   return (
     <>
-      <header class={index > 0 ? 'lesson-top moves' : 'lesson-top'} style={{ '--hue': lessonHue(lessonId) }}>
+      <header class={index > 0 ? 'lesson-top moves' : 'lesson-top'}>
         {/* After the first step, the two ways back take the picture's place, so nothing moves down. */}
         {index > 0 ? (
           <button class="step-move" aria-label={tr('prev_step')} onClick={() => void moveTo(index - 1)}>
