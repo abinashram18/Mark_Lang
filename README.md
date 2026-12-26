@@ -19,6 +19,12 @@ Every language has **30 lessons**, about one a day for a month: 10 starter (A0),
 10 at A1 and 10 at A2. A1 and A2 cover daily life, travel, work, opinions and a
 job interview, with a minute of free speaking after every five lessons.
 
+- **Meanings everywhere:** every line to say or read shows what it means in your
+  language, in the lessons, role-plays and games. Quizzes show it after you answer.
+- **Go back:** inside a lesson, **Previous** returns one step and **Again** goes to
+  the first. A step done again gives no extra points.
+- **Start over:** **Reset lessons** on the Me tab puts the language you are learning
+  back to lesson 1. Points, streak, words and review cards stay.
 - **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
   answer, change one word, short role-plays and a self-introduction.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
@@ -29,9 +35,12 @@ job interview, with a minute of free speaking after every five lessons.
 - **3D buddies:** all eight stand in real 3D, with fur, feathers, scales or metal,
   eyes that look and blink, and lips, teeth and tongue. They keep moving and show
   their own power. The shapes are built in code, so they are stylised, not photos.
-- **Lips follow the words:** mouth shapes come from the letters of each line. They
-  glide from one sound to the next, close fully on m, b and p, and round early for
-  u and o. The jaw moves too, and the word being said lights up.
+- **Lips follow the words:** the app works out how each line is said and shapes the
+  mouth to it. Silent letters in English, German and French are not mouthed, Hindi
+  drops the sounds its speakers drop, and the mouth stays open between words. The
+  lips close fully on m, b and p and round early for u and o. The jaw moves too, and
+  the word being said lights up. It is a good estimate from the spelling, not a
+  recording of a real mouth.
 - **Lip timing:** phones do not report each sound, so timing is a good guess. The
   app remembers how fast each voice talks. If the lips are early or late on your
   phone, move the **Lip timing** slider on the Me tab and tap **Try the lips**.
@@ -40,11 +49,12 @@ job interview, with a minute of free speaking after every five lessons.
 - **Tap the buddy:** a sound, its power, and hello in the language you are learning.
 - **Slow or old phones:** the 3D is drawn less often when drawing is slow. A phone
   that cannot show 3D gets flat drawings.
-- **Living themes:** each look is a moving scene: morning sky, night with an aurora,
-  golden fields, real-looking water with light on the sand, a storm, brushed
-  red-and-gold metal, and a floodlit cricket ground. Pick one on the Me tab. The
-  scenes are drawn by the phone's graphics chip, so there are no videos to download.
-  Turn off **movement** to freeze them and save battery.
+- **Living themes:** each look is a moving scene: sunlit clouds and birds, a moon,
+  Milky Way and aurora, wind over golden fields, water with fish and kelp, a storm
+  with forked lightning, brushed red-and-gold metal, and a floodlit cricket ground.
+  Pick one on the Me tab. The scenes are drawn by the phone's graphics chip, so there
+  are no videos to download. A slow phone draws them less finely. Turn off
+  **movement** to freeze them and save battery.
 - **A tidy home:** today's lesson first, then your lesson path (locked levels stay
   folded), then practice sorted into Speak, Listen and read, and Words and culture.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply
