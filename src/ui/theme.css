@@ -100,6 +100,8 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 99px; }
 .checkline { display: flex; align-items: center; gap: 0.6rem; min-height: 48px; }
 .reply { text-align: right; }
 .choice-native { font-size: 1.2rem; }
+.steps { display: flex; gap: 0.5rem; margin: 0 0 0.5rem; }
+.steps button { flex: 1; min-height: 2.75rem; margin: 0; font-size: 0.95rem; }
 .stack button .meaning { display: block; font-size: 0.95rem; font-weight: 500; }
 .turn .meaning { display: block; font-size: 0.9rem; opacity: 0.85; }
 .recordings { list-style: none; margin: 0; padding: 0; }

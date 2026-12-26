@@ -21,6 +21,7 @@ export function Me({ go }: { go(view: View): void }) {
   const { deps, settings, tr, update } = app
   const [message, setMessage] = useState<StringKey | null>(null)
   const [version, setVersion] = useState(0)
+  const [reset, setReset] = useState<'ask' | 'done' | null>(null)
   const recordings = useLoad(() => deps.store.getRecordings(settings.target), [settings.target, version])
 
   function addToCalendar() {
@@ -43,6 +44,13 @@ export function Me({ go }: { go(view: View): void }) {
     const json = await exportBackup(deps.store, now)
     const sent = await deps.share(`mozhi-backup-${localDate(now)}.txt`, new Blob([json], { type: 'text/plain' }))
     if (sent === false) await update({ lastBackupAt: before })
+  }
+
+  /** Back to the first lesson of this language. Points, streak, words and review cards stay. */
+  async function resetLessons() {
+    const progress = await deps.store.getCourse(settings.target)
+    await deps.store.saveCourse({ ...progress, completed: [], testsPassed: [], resume: null })
+    setReset('done')
   }
 
   async function restore(input: HTMLInputElement) {
@@ -133,6 +141,30 @@ export function Me({ go }: { go(view: View): void }) {
           <Icon name="speaker" />
           {tr('lip_try')}
         </button>
+      </div>
+
+      <h2>{tr('lessons_title')}</h2>
+      <div class="card">
+        <p class="small">{tr('reset_help', { lang: tr(`lang_${settings.target}`) })}</p>
+        {reset === 'ask' ? (
+          <>
+            <p role="alert">
+              <strong>{tr('reset_confirm', { lang: tr(`lang_${settings.target}`) })}</strong>
+            </p>
+            <button class="big" onClick={() => void resetLessons()}>
+              {tr('reset_yes')}
+            </button>
+            <button class="plain" onClick={() => setReset(null)}>
+              {tr('reset_no')}
+            </button>
+          </>
+        ) : (
+          <button class="plain" onClick={() => setReset('ask')}>
+            <Icon name="review" />
+            {tr('reset_lessons')}
+          </button>
+        )}
+        {reset === 'done' && <p role="status">{tr('reset_done')}</p>}
       </div>
 
       <h2>{tr('reminder')}</h2>

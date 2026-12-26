@@ -22,11 +22,15 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
   const [earned, setEarned] = useState(0)
   const [badges, setBadges] = useState<string[]>([])
   const saving = useRef(false)
+  /** Steps before this one are already counted: doing one again gives no new points or cards. */
+  const reached = useRef(0)
 
   useEffect(() => {
     if (!lesson) return
     void deps.store.getCourse(settings.target).then(({ resume }) => {
-      setIndex(resume?.lessonId === lessonId ? Math.min(resume.step, lesson.steps.length - 1) : 0)
+      const here = resume?.lessonId === lessonId ? resume : null
+      reached.current = here ? (here.reached ?? here.step) : 0
+      setIndex(here ? Math.min(here.step, lesson.steps.length - 1) : 0)
     })
   }, [lessonId])
 
@@ -42,14 +46,21 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
     const now = deps.now()
     const today = localDate(now)
     const progress = await store.getCourse(lang)
+    // Replaying a finished lesson must not move the place in the current one.
+    const replay = progress.completed.includes(lessonId)
+    if (stepIndex < reached.current) {
+      // A step done again is practice: only the speaking time is new.
+      if (!replay) await store.saveCourse({ ...progress, resume: { lessonId, step: stepIndex + 1, reached: reached.current } })
+      if (result.speakingSeconds > 0) await store.addSpeaking(today, result.speakingSeconds)
+      return
+    }
+    reached.current = stepIndex + 1
     const last = stepIndex + 1 >= total
     const first = last && !progress.completed.includes(lessonId)
     const completed = first ? [...progress.completed, lessonId] : progress.completed
 
     // The position is saved first: if the app is closed during saving, a step is
     // never done twice, so points and cards cannot double.
-    // Replaying a finished lesson must not move the place in the current one.
-    const replay = progress.completed.includes(lessonId)
     const resume = replay ? progress.resume : last ? null : { lessonId, step: stepIndex + 1 }
     await store.saveCourse({ ...progress, completed, resume })
 
@@ -83,15 +94,33 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
     setEarned((n) => n + profile.points - before.points)
   }
 
+  /** Back to an earlier step, and remember it in case the app is closed here. */
+  async function moveTo(step: number) {
+    if (saving.current) return
+    saving.current = true
+    try {
+      const progress = await deps.store.getCourse(settings.target)
+      if (!progress.completed.includes(lessonId))
+        await deps.store.saveCourse({ ...progress, resume: { lessonId, step, reached: reached.current } })
+      show(step)
+    } finally {
+      saving.current = false
+    }
+  }
+
+  function show(step: number) {
+    setIndex(step)
+    // A new step starts at its top.
+    const sheet = document.querySelector('.sheet')
+    if (sheet) sheet.scrollTop = 0
+  }
+
   async function finishStep(result: ExerciseResult) {
     if (saving.current) return
     saving.current = true
     try {
       await save(result, index!)
-      setIndex(index! + 1)
-      // A new step starts at its top.
-      const sheet = document.querySelector('.sheet')
-      if (sheet) sheet.scrollTop = 0
+      show(index! + 1)
     } finally {
       saving.current = false
     }
@@ -123,6 +152,18 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
         </div>
         <progress value={index} max={total} />
       </header>
+      {index > 0 && (
+        <nav class="steps" aria-label={tr('step_moves')}>
+          <button class="plain" onClick={() => void moveTo(index - 1)}>
+            <Icon name="left" />
+            {tr('prev_step')}
+          </button>
+          <button class="plain" onClick={() => void moveTo(0)}>
+            <Icon name="review" />
+            {tr('restart_lesson')}
+          </button>
+        </nav>
+      )}
       {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
       <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
       {/* The words to say come first; the story and the grammar wait below. */}

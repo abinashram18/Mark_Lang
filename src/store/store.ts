@@ -66,7 +66,8 @@ export interface CourseProgress {
   lang: TargetLang
   completed: string[]
   testsPassed: Level[]
-  resume: { lessonId: string; step: number } | null
+  /** `step` is where the learner is; `reached` is how far the steps have already been counted. */
+  resume: { lessonId: string; step: number; reached?: number } | null
   /** Letter groups whose quiz was passed. */
   scripts?: string[]
 }
