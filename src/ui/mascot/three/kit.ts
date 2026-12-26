@@ -206,7 +206,7 @@ interface MouthLook {
 }
 
 /** Lips, teeth, tongue and the dark inside, all built from two curves. */
-export function mouth({ y: centre, size, face, lip, thick = 1, teeth = true }: MouthLook) {
+export function mouth({ y: centre, size: base, face, lip, thick = 1, teeth = true }: MouthLook) {
   lip.side = DoubleSide
   const flat = (color: string, roughness: number) => new MeshStandardMaterial({ color, roughness, side: DoubleSide })
   const upperLip = sheet(AROUND, lip)
@@ -219,8 +219,9 @@ export function mouth({ y: centre, size, face, lip, thick = 1, teeth = true }: M
   group.name = 'mouth'
   group.add(cavity.mesh, tongueSheet.mesh, upperTeeth.mesh, lowerTeeth.mesh, upperLip.mesh, lowerLip.mesh)
 
-  /** `smile` lifts the corners when nothing is being said. */
-  function set({ open, wide, press, bite, tongue }: Lips, smile: number) {
+  /** `smile` lifts the corners when nothing is being said. `grow` makes a bigger mouth for close-ups. */
+  function set({ open, wide, press, bite, tongue }: Lips, smile: number, grow = 1) {
+    const size = base * grow
     const rounded = Math.max(0, -wide)
     const half = 0.23 * size * (1 + 0.24 * Math.max(0, wide)) * (1 - 0.4 * rounded)
     const gap = 0.27 * size * open * (1 - press) * (1 - 0.12 * rounded)

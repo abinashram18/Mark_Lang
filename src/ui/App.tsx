@@ -32,6 +32,7 @@ import { Travel } from './Travel.tsx'
 import { Words } from './Words.tsx'
 import { LanguagePickers } from './parts.tsx'
 import { applyTheme } from './themes.ts'
+import { Backdrop } from './scenes/Backdrop.tsx'
 import { Icon } from './icons.tsx'
 
 export type View =
@@ -158,6 +159,7 @@ export function App({ deps }: { deps: Deps }) {
 
   return (
     <AppContext.Provider value={state}>
+      <Backdrop theme={settings.theme} moving={settings.motion} />
       {here ? <Screen view={view} go={setView} /> : <LoadFailed onRetry={() => setAttempt(attempt + 1)} />}
     </AppContext.Provider>
   )
@@ -177,18 +179,17 @@ function LoadFailed({ onRetry }: { onRetry(): void }) {
   )
 }
 
+/** Screens where the learner listens and speaks: the buddy's face stays big above them. */
+const LEARNING: ReadonlySet<View['name']> = new Set([
+  'lesson', 'today', 'review', 'shadow', 'loop', 'stories', 'swap', 'sayings', 'phrases', 'words',
+  'listening', 'letters', 'travel', 'cousins', 'life', 'pass',
+])
+
 function Screen({ view, go }: { view: View; go(view: View): void }) {
   const { tr } = useApp()
-  return (
-    <>
-      <main class={view.name !== 'home' ? 'with-buddy' : undefined}>
-        {view.name !== 'home' && (
-          <button class="back" onClick={() => go({ name: 'home' })}>
-            <span aria-hidden="true">← </span>
-            {tr('back')}
-          </button>
-        )}
-        {view.name === 'home' ? (
+  const learning = LEARNING.has(view.name)
+  const screen =
+    view.name === 'home' ? (
           <Home go={go} />
         ) : view.name === 'lesson' ? (
           <LessonPlayer key={view.id} lessonId={view.id} onExit={() => go({ name: 'home' })} />
@@ -236,9 +237,26 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Play />
         ) : view.name === 'journal' ? (
           <Journal />
-        ) : null}
+        ) : null
+  return (
+    <>
+      <main key={learning ? view.name : 'page'} class={learning ? 'learning' : view.name !== 'home' ? 'with-buddy' : undefined}>
+        {view.name !== 'home' && (
+          <button class="back" onClick={() => go({ name: 'home' })}>
+            <span aria-hidden="true">← </span>
+            {tr('back')}
+          </button>
+        )}
+        {learning ? (
+          <>
+            <Companion screen={view.name} face />
+            <div class="sheet">{screen}</div>
+          </>
+        ) : (
+          screen
+        )}
       </main>
-      {view.name !== 'home' && <Companion screen={view.name} />}
+      {view.name !== 'home' && !learning && <Companion screen={view.name} />}
       <nav class="tabs">
         {TABS.map(([name, label, icon]) => (
           <button key={name} aria-current={view.name === name ? 'page' : undefined} onClick={() => go({ name })}>

@@ -28,8 +28,12 @@ export interface Model {
   root: Group
   /** Turns to look around. */
   head: Group
+  /** Everything below the head. */
+  body: Group
   eyes: Eye[]
-  mouth(lips: Lips, smile: number): void
+  /** The ball the face is built on, for a close-up. */
+  skull: Ball
+  mouth(lips: Lips, smile: number, grow?: number): void
   /** Its own movement: wings, tail, cape. `charge` rises and falls while the power is used. */
   move(time: number, charge: number): void
   /** The colour of its power. */
@@ -38,7 +42,7 @@ export interface Model {
 
 interface Built {
   eyes: Eye[]
-  mouth(lips: Lips, smile: number): void
+  mouth(lips: Lips, smile: number, grow?: number): void
   move?(time: number, charge: number): void
   anchor: Anchor
   aura: string
@@ -621,6 +625,8 @@ export function buildModel(id: MascotId, badges: string[]): Model {
   return {
     root,
     head,
+    body,
+    skull: made.anchor.head,
     eyes: made.eyes,
     mouth: made.mouth,
     aura: made.aura,

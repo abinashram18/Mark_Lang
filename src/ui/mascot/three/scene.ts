@@ -4,6 +4,7 @@
  */
 import {
   AdditiveBlending,
+  Box3,
   BufferAttribute,
   BufferGeometry,
   DirectionalLight,
@@ -36,6 +37,9 @@ export interface Listening {
   act: Act | null
   moving: boolean
 }
+
+/** The whole friend, or just its head filling the picture. */
+export type Framing = 'full' | 'head'
 
 export interface Stage {
   power(): void
@@ -75,8 +79,21 @@ function viewer(aspect: number) {
   return camera
 }
 
+/** A close-up: from just under the chin to the top of the ears, horns or antennae. */
+function portrait(aspect: number, { head, skull: { x, y, z, ry, rz } }: Model) {
+  const camera = new PerspectiveCamera(20, aspect, 0.1, 40)
+  const bottom = y - ry * 1.14
+  const top = Math.min(y + ry * 2.1, Math.max(y + ry * 1.2, new Box3().setFromObject(head).max.y + 0.05))
+  const middle = (top + bottom) / 2
+  const distance = (top - bottom) / 2 / Math.tan((10 * Math.PI) / 180)
+  camera.position.set(x, middle + distance * 0.04, z + rz + distance)
+  camera.lookAt(x, middle, z)
+  return camera
+}
+
 /** Standing still and facing forwards. Friends are shared, so every picture starts here. */
-function upright({ root, head }: Model) {
+function upright({ root, head, body }: Model) {
+  body.visible = true
   root.position.set(0, 0, 0)
   root.rotation.set(0, 0, 0)
   root.scale.setScalar(1)
@@ -88,7 +105,7 @@ function upright({ root, head }: Model) {
 /** One still picture of a friend, for the progress card. */
 export function snapshot(who: { id: MascotId; badges: string[] }): HTMLCanvasElement {
   const { renderer } = studio()
-  const { model, scene, rings, swarm } = setFor(who)
+  const { model, scene, ground, rings, swarm } = setFor(who)
   const width = 840
   const height = 966
   upright(model)
@@ -100,6 +117,7 @@ export function snapshot(who: { id: MascotId; badges: string[] }): HTMLCanvasEle
   }
   for (const ring of rings) ring.visible = false
   swarm.visible = false
+  ground.visible = true
   const source = renderer.domElement
   if (source.width < width || source.height < height) renderer.setSize(Math.max(source.width, width), Math.max(source.height, height), false)
   renderer.setViewport(0, 0, width, height)
@@ -146,7 +164,8 @@ function buildSet(who: { id: MascotId; badges: string[] }) {
   key.position.set(2, 2.5, 3.2)
   const rim = new DirectionalLight(model.aura, 2.6)
   rim.position.set(-2.6, 1.2, -2)
-  scene.add(new HemisphereLight('#dfe8ff', '#2a2036', 0.55), key, rim, floor(), model.root)
+  const ground = floor()
+  scene.add(new HemisphereLight('#dfe8ff', '#2a2036', 0.55), key, rim, ground, model.root)
 
   // The power: two rings of light and a swarm of sparks in the friend's own colour.
   const glowing = { color: model.aura, transparent: true, blending: AdditiveBlending, depthWrite: false }
@@ -163,7 +182,7 @@ function buildSet(who: { id: MascotId; badges: string[] }) {
   const swarm = new Points(sparkGeometry, sparkMaterial)
   swarm.visible = false
   scene.add(swarm)
-  return { model, scene, rings, sparks, sparkGeometry, sparkMaterial, swarm }
+  return { model, scene, ground, rings, sparks, sparkGeometry, sparkMaterial, swarm }
 }
 
 function drop({ scene }: ReturnType<typeof buildSet>): void {
@@ -196,12 +215,18 @@ function setFor(who: { id: MascotId; badges: string[] }) {
   return made
 }
 
-export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badges: string[] }, listen: () => Listening): Stage {
+export function createStage(
+  canvas: HTMLCanvasElement,
+  who: { id: MascotId; badges: string[] },
+  listen: () => Listening,
+  framing: Framing = 'full',
+): Stage {
   const { renderer } = studio()
   const paint = canvas.getContext('2d')!
-  const { model, scene, rings, sparks, sparkGeometry, sparkMaterial, swarm } = setFor(who)
+  const { model, scene, ground, rings, sparks, sparkGeometry, sparkMaterial, swarm } = setFor(who)
 
-  const camera = viewer(1 / 1.15)
+  const close = framing === 'head'
+  const camera = close ? (upright(model), portrait(1.1, model)) : viewer(1 / 1.15)
 
   let frame = 0
   let last = 0
@@ -224,7 +249,7 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
   function draw(stamp: number) {
     frame = requestAnimationFrame(draw)
     const heard = listen()
-    const { wait, ratio } = pace(cost, window.devicePixelRatio || 1, heard.speaking)
+    const { wait, ratio } = pace(cost, window.devicePixelRatio || 1, heard.speaking, close)
     if (!seen || stamp - last < wait) return
     const dt = Math.min(0.1, (stamp - last) / 1000)
     last = stamp
@@ -252,7 +277,8 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
     if (act !== lastAct) {
       lastAct = act
       actFrom = clock
-      if (act === 'power') powerFrom = clock
+      // Close up, sparks would cross the lips, so only a tap calls up the power there.
+      if (act === 'power' && !close) powerFrom = clock
     }
     const t = moving ? clock : 0
     const p = moving ? Math.min(1, (clock - actFrom) / POWER_SECONDS) : 0
@@ -261,13 +287,15 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
 
     const { root, head, eyes } = model
     upright(model)
-    root.position.y = Math.sin(t * 1.8) * 0.025
-    root.rotation.y = Math.sin(t * 0.55) * 0.16
-    head.rotation.set(Math.sin(t * 0.8) * 0.03, Math.sin(t * 0.43) * 0.08, Math.sin(t * 0.33) * 0.03)
+    // Close up, the friend faces the learner and moves only a little, so the lips are easy to read.
+    const sway = close ? 0.3 : 1
+    root.position.y = Math.sin(t * 1.8) * 0.025 * sway
+    root.rotation.y = Math.sin(t * 0.55) * 0.16 * sway
+    head.rotation.set(Math.sin(t * 0.8) * 0.03 * sway, Math.sin(t * 0.43) * 0.08 * sway, Math.sin(t * 0.33) * 0.03 * sway)
 
     if (mood === 'sulk' || mood === 'sleep') head.rotation.x += 0.2
     if (mood === 'think') head.rotation.z += 0.2
-    if (mood === 'cheer') root.position.y += Math.abs(Math.sin(t * 4)) * 0.12
+    if (mood === 'cheer') root.position.y += Math.abs(Math.sin(t * 4)) * 0.12 * sway
     if (speaking && moving) {
       // The jaw drops and the face stretches with it, keeping the top of the head still.
       const jaw = now.open * (1 - now.press)
@@ -275,10 +303,13 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
       head.position.y = -jaw * 0.04
       head.rotation.x += jaw * 0.05 - 0.015
     }
-    if (moving) perform(model, act, t, p)
+    // Jumps and spins would carry the head out of a close-up.
+    if (moving && !close) perform(model, act, t, p)
 
-    model.mouth(now, mood === 'sulk' ? -0.02 : mood === 'cheer' ? 0.05 : speaking ? 0.006 : 0.024)
+    model.mouth(now, mood === 'sulk' ? -0.02 : mood === 'cheer' ? 0.05 : speaking ? 0.006 : 0.024, close ? 1.32 : 1)
     model.move(t, charge)
+    model.body.visible = !close
+    ground.visible = !close
 
     if (moving && clock > gazeAt) {
       gazeAt = clock + 1.2 + Math.random() * 2.4
@@ -297,7 +328,7 @@ export function createStage(canvas: HTMLCanvasElement, who: { id: MascotId; badg
 
     rings.forEach((ring, i) => {
       const at = power * 1.4 - i * 0.3
-      ring.visible = power < 1 && at > 0 && at < 1
+      ring.visible = !close && power < 1 && at > 0 && at < 1
       ring.scale.setScalar(0.45 + at * 0.85)
       ring.position.y = -1.3 + at * 2
       ring.rotation.x = Math.PI / 2 - 0.25

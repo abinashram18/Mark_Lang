@@ -52,6 +52,7 @@ export function Home({ go }: { go(view: View): void }) {
   const completed = data?.progress.completed ?? []
   const next = order.find((id) => !completed.includes(id))
   const nextAt = next ? order.indexOf(next) : -1
+  const levels = [...new Set(course?.lessons.map((l) => l.level))]
   const speaking = speakingTotals(data?.speaking ?? {}, today)
 
   return (
@@ -99,11 +100,6 @@ export function Home({ go }: { go(view: View): void }) {
               {tr('points', { n: data?.profile.points ?? 0 })}
             </span>
           </div>
-          <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
-
-          {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
-          {data && <WeekChart log={data.speaking} today={today} />}
-
           {app.voice === false && (
             <div class="card warn">
               <strong>{tr('no_voice_title', { lang: tr(`lang_${settings.target}`) })}</strong>
@@ -111,6 +107,135 @@ export function Home({ go }: { go(view: View): void }) {
               <VoiceHelp />
             </div>
           )}
+          <h2>{tr('map_title')}</h2>
+          {levels.map((level) => {
+            const lessons = course.lessons.filter((l) => l.level === level)
+            // A level with nothing to open yet stays folded, so the path ahead is not a long grey list.
+            const locked = lessons.every((l) => lessonState(l.id, order, completed) === 'locked')
+            return (
+              <details key={level} class="level" data-level={level} open={!locked}>
+                <summary>
+                  <h3>{tr('level_heading', { level })}</h3>
+                </summary>
+                <ol class="map">
+                  {lessons.map((lesson) => {
+                    const status = lessonState(lesson.id, order, completed)
+                    return (
+                      <li key={lesson.id} data-state={status} style={{ '--hue': lessonHue(lesson.id) }}>
+                        <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
+                          <span class="stop" aria-hidden="true">
+                            <Art name={lessonArt(lesson.id)} />
+                            <span class="mark">
+                              {status === 'locked' ? <Icon name="lock" /> : status === 'done' ? <Icon name="check" /> : order.indexOf(lesson.id) + 1}
+                            </span>
+                          </span>
+                          <span class="title">{lesson.title}</span>
+                          <span class="state">{tr(`stop_${status}`)}</span>
+                        </button>
+                      </li>
+                    )
+                  })}
+                </ol>
+              </details>
+            )
+          })}
+
+          <button class="plain" onClick={() => go({ name: 'exam' })}>
+            <Art name="gradcap" />
+            {tr('exam_room')}
+          </button>
+
+          <h2>{tr('more_practice')}</h2>
+          <h3 class="group">{tr('group_speak')}</h3>
+          <div class="tiles">
+            <button onClick={() => go({ name: 'shadow' })}>
+              <Art name="mic" />
+              {tr('shadow')}
+            </button>
+            <button onClick={() => go({ name: 'swap' })}>
+              <Art name="swap" />
+              {tr('swap')}
+            </button>
+            <button onClick={() => go({ name: 'stories' })}>
+              <Art name="theater" />
+              {tr('stories')}
+            </button>
+            <button onClick={() => go({ name: 'sayings' })}>
+              <Art name="tongue" />
+              {tr('sayings')}
+            </button>
+            <button onClick={() => go({ name: 'travel' })}>
+              <Art name="bus" />
+              {tr('travel')}
+            </button>
+            {course.lessons.some((l) => l.steps.some((s) => s.type === 'roleplay')) && (
+              <button onClick={() => go({ name: 'pass' })}>
+                <Art name="mobile" />
+                {tr('pass_phone')}
+              </button>
+            )}
+            {course.life && (
+              <button onClick={() => go({ name: 'life' })}>
+                <Art name="idcard" />
+                {tr('my_life')}
+              </button>
+            )}
+          </div>
+          <h3 class="group">{tr('group_listen')}</h3>
+          <div class="tiles">
+            <button onClick={() => go({ name: 'loop' })}>
+              <Art name="headphones" />
+              {tr('loop')}
+            </button>
+            {course.dialogues.length > 0 && (
+              <button onClick={() => go({ name: 'listening' })}>
+                <Art name="ear" />
+                {tr('listening')}
+              </button>
+            )}
+            {course.script && (
+              <button onClick={() => go({ name: 'letters' })}>
+                <span class="art glyph-art" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
+                {tr('letters')}
+              </button>
+            )}
+            {course.cousins.length > 0 && (
+              <button onClick={() => go({ name: 'cousins' })}>
+                <Art name="link" />
+                {tr('cousins')}
+              </button>
+            )}
+          </div>
+          <h3 class="group">{tr('group_words')}</h3>
+          <div class="tiles">
+            <button onClick={() => go({ name: 'words' })}>
+              <Art name="memo" />
+              {tr('my_words')}
+            </button>
+            {course.phrases.length > 0 && (
+              <button onClick={() => go({ name: 'phrases' })}>
+                <Art name="sos" />
+                {tr('need_now')}
+              </button>
+            )}
+            <button onClick={() => go({ name: 'photos' })}>
+              <Art name="camera" />
+              {tr('photos')}
+            </button>
+            {course.culture.length > 0 && (
+              <button onClick={() => go({ name: 'culture' })}>
+                <Art name="globe" />
+                {tr('culture')}
+              </button>
+            )}
+          </div>
+
+          <h2>{tr('your_progress')}</h2>
+          <p class="small">{tr('speaking', { today: minutes(speaking.today), week: minutes(speaking.week) })}</p>
+
+          {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
+          {data && <WeekChart log={data.speaking} today={today} />}
+
           {data && (completed.length > 0 || data.profile.points > 0) && backupIsOld(settings.lastBackupAt, deps.now()) && (
             <div class="card warn banner">
               <span>{tr('backup_reminder')}</span>
@@ -126,113 +251,6 @@ export function Home({ go }: { go(view: View): void }) {
           )}
           <Compare />
           {data && <Mission profile={data.profile} completed={completed} />}
-
-          <h2>{tr('more_practice')}</h2>
-          <div class="tiles">
-            <button onClick={() => go({ name: 'travel' })}>
-              <Art name="bus" />
-              {tr('travel')}
-            </button>
-            <button onClick={() => go({ name: 'stories' })}>
-              <Art name="theater" />
-              {tr('stories')}
-            </button>
-            <button onClick={() => go({ name: 'swap' })}>
-              <Art name="swap" />
-              {tr('swap')}
-            </button>
-            <button onClick={() => go({ name: 'sayings' })}>
-              <Art name="tongue" />
-              {tr('sayings')}
-            </button>
-            <button onClick={() => go({ name: 'photos' })}>
-              <Art name="camera" />
-              {tr('photos')}
-            </button>
-            <button onClick={() => go({ name: 'shadow' })}>
-              <Art name="mic" />
-              {tr('shadow')}
-            </button>
-            <button onClick={() => go({ name: 'loop' })}>
-              <Art name="headphones" />
-              {tr('loop')}
-            </button>
-            {course.cousins.length > 0 && (
-              <button onClick={() => go({ name: 'cousins' })}>
-                <Art name="link" />
-                {tr('cousins')}
-              </button>
-            )}
-            {course.life && (
-              <button onClick={() => go({ name: 'life' })}>
-                <Art name="idcard" />
-                {tr('my_life')}
-              </button>
-            )}
-            {course.lessons.some((l) => l.steps.some((s) => s.type === 'roleplay')) && (
-              <button onClick={() => go({ name: 'pass' })}>
-                <Art name="mobile" />
-                {tr('pass_phone')}
-              </button>
-            )}
-            {course.script && (
-              <button onClick={() => go({ name: 'letters' })}>
-                <span class="art glyph-art" aria-hidden="true" data-letter={FIRST_LETTER[settings.target]} />
-                {tr('letters')}
-              </button>
-            )}
-            {course.dialogues.length > 0 && (
-              <button onClick={() => go({ name: 'listening' })}>
-                <Art name="ear" />
-                {tr('listening')}
-              </button>
-            )}
-            {course.phrases.length > 0 && (
-              <button onClick={() => go({ name: 'phrases' })}>
-                <Art name="sos" />
-                {tr('need_now')}
-              </button>
-            )}
-            <button onClick={() => go({ name: 'words' })}>
-              <Art name="memo" />
-              {tr('my_words')}
-            </button>
-            {course.culture.length > 0 && (
-              <button onClick={() => go({ name: 'culture' })}>
-                <Art name="globe" />
-                {tr('culture')}
-              </button>
-            )}
-          </div>
-
-          <h2>{tr('map_title')}</h2>
-          <ol class="map">
-            {course.lessons.map((lesson, i) => {
-              const status = lessonState(lesson.id, order, completed)
-              return [
-                lesson.level !== course.lessons[i - 1]?.level && (
-                  <li key={lesson.level} class="level" data-level={lesson.level}>
-                    <h3>{tr('level_heading', { level: lesson.level })}</h3>
-                  </li>
-                ),
-                <li key={lesson.id} data-state={status} style={{ '--hue': lessonHue(lesson.id) }}>
-                  <button disabled={status === 'locked'} onClick={() => go({ name: 'lesson', id: lesson.id })}>
-                    <span class="stop" aria-hidden="true">
-                      <Art name={lessonArt(lesson.id)} />
-                      <span class="mark">{status === 'locked' ? <Icon name="lock" /> : status === 'done' ? <Icon name="check" /> : i + 1}</span>
-                    </span>
-                    <span class="title">{lesson.title}</span>
-                    <span class="state">{tr(`stop_${status}`)}</span>
-                  </button>
-                </li>,
-              ]
-            })}
-          </ol>
-
-          <button class="plain" onClick={() => go({ name: 'exam' })}>
-            <Art name="gradcap" />
-            {tr('exam_room')}
-          </button>
         </>
       )}
     </>

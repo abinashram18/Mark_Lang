@@ -20,4 +20,9 @@ describe('how often the 3D buddy is drawn', () => {
     expect(pace(20, 3, true).wait).toBeLessThanOrEqual(34)
     expect(pace(20, 3, false).wait).toBeGreaterThanOrEqual(90)
   })
+
+  it('is sharper for the big head on a learning screen', () => {
+    expect(pace(5, 3, false, true).ratio).toBe(2.5)
+    expect(pace(60, 3, false, true).ratio).toBe(1.5)
+  })
 })

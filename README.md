@@ -24,6 +24,8 @@ job interview, with a minute of free speaking after every five lessons.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
+- **A big face while you learn:** on lessons and practice screens the buddy's head
+  fills the top half, so you can read the lips. The words to say sit right below.
 - **3D buddies:** all eight stand in real 3D, with fur, feathers, scales or metal,
   eyes that look and blink, and lips, teeth and tongue. They keep moving and show
   their own power. The shapes are built in code, so they are stylised, not photos.
@@ -38,8 +40,13 @@ job interview, with a minute of free speaking after every five lessons.
 - **Tap the buddy:** a sound, its power, and hello in the language you are learning.
 - **Slow or old phones:** the 3D is drawn less often when drawing is slow. A phone
   that cannot show 3D gets flat drawings.
-- **Themes:** daylight, dark, sunlight, glowing water, lightning, red and gold
-  armour, and red and black cricket. Pick one on the Me tab.
+- **Living themes:** each look is a moving scene: morning sky, night with an aurora,
+  golden fields, real-looking water with light on the sand, a storm, brushed
+  red-and-gold metal, and a floodlit cricket ground. Pick one on the Me tab. The
+  scenes are drawn by the phone's graphics chip, so there are no videos to download.
+  Turn off **movement** to freeze them and save battery.
+- **A tidy home:** today's lesson first, then your lesson path (locked levels stay
+  folded), then practice sorted into Speak, Listen and read, and Words and culture.
 - **Stories:** a tea shop and an auto ride. You pick each reply, and the reply
   changes how the story ends.
 - **Swap a word:** one sentence shape, thirty words. Say it, then check.

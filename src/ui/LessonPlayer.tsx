@@ -89,6 +89,9 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
     try {
       await save(result, index!)
       setIndex(index! + 1)
+      // A new step starts at its top.
+      const sheet = document.querySelector('.sheet')
+      if (sheet) sheet.scrollTop = 0
     } finally {
       saving.current = false
     }
@@ -120,10 +123,12 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
         </div>
         <progress value={index} max={total} />
       </header>
-      {index === 0 && <p class="card">{lesson.story}</p>}
       {voice === false && <p class="card warn">{tr('no_voice_notice')}</p>}
+      <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
+      {/* The words to say come first; the story and the grammar wait below. */}
+      {index === 0 && <p class="card">{lesson.story}</p>}
       {lesson.tip && (
-        <details key={lessonId} class="card tip" open={index === 0}>
+        <details key={lessonId} class="card tip">
           <summary>
             <Icon name="bulb" />
             {tr('grammar_tip')}
@@ -131,7 +136,6 @@ export function LessonPlayer({ lessonId, onExit, inFlow }: { lessonId: string; o
           <p>{lesson.tip}</p>
         </details>
       )}
-      <Exercise key={step.id} step={step} lesson={lesson} onDone={(r) => void finishStep(r)} />
     </>
   )
 }

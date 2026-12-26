@@ -147,7 +147,7 @@ export function MascotArt(props: { id: MascotId; mood: Mood; badges: string[]; l
 }
 
 /** Today's friend, or the one the learner chose. `burst` counts the taps that call up its power. */
-export function Mascot({ mood, badges, burst = 0 }: { mood: Mood; badges: string[]; burst?: number }) {
+export function Mascot({ mood, badges, burst = 0, face: close = false }: { mood: Mood; badges: string[]; burst?: number; face?: boolean }) {
   const { deps, settings, tr, talk } = useApp()
   const id = chosenMascot(settings.mascot, localDate(deps.now()))
   const { shape } = useMouth(talk, settings.motion)
@@ -175,6 +175,7 @@ export function Mascot({ mood, badges, burst = 0 }: { mood: Mood; badges: string
       moving={moving}
       burst={burst}
       talk={talk}
+      face={close}
       fallback={<MascotArt id={id} mood={face} badges={badges} label={label} shape={shape} act={now} />}
     />
   )
@@ -195,7 +196,7 @@ export const HELLO: Record<TargetLang, string> = {
 export const helloLine = (lang: TargetLang) => ({ id: 'buddy-hello', native: HELLO[lang], roman: '', register: 'neutral' as const, pron: '', meaning: '', verified: false, accept: [] })
 
 /** A buddy that answers a tap: a sound, its power, and a greeting. */
-export function TapBuddy({ mood, badges }: { mood: Mood; badges: string[] }) {
+export function TapBuddy({ mood, badges, face }: { mood: Mood; badges: string[]; face?: boolean }) {
   const { settings, course, speak, tr } = useApp()
   const [burst, setBurst] = useState(0)
 
@@ -208,7 +209,7 @@ export function TapBuddy({ mood, badges }: { mood: Mood; badges: string[] }) {
 
   return (
     <button class="buddy-tap" aria-label={tr('buddy_tap')} onClick={tap}>
-      <Mascot mood={mood} badges={badges} burst={burst} />
+      <Mascot mood={mood} badges={badges} burst={burst} face={face} />
     </button>
   )
 }

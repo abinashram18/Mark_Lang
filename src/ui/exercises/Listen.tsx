@@ -27,8 +27,12 @@ export function Listen({ step, lesson, onDone }: ExerciseProps<'listen'>) {
         </button>
       ) : (
         <div class="row">
-          <button onClick={() => rate(true)}>{tr('rate_good')}</button>
-          <button onClick={() => rate(false)}>{tr('rate_again')}</button>
+          <button class="rate-good" onClick={() => rate(true)}>
+            {tr('rate_good')}
+          </button>
+          <button class="rate-again" onClick={() => rate(false)}>
+            {tr('rate_again')}
+          </button>
         </div>
       )}
     </>
