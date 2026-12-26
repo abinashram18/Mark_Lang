@@ -240,6 +240,8 @@ export function createStage(
   let pictures = 0
   const gaze = { x: 0, y: 0 }
   const now: Lips = { ...LIPS.rest }
+  /** A jaw is heavier than a lip, so it follows a little behind. */
+  let jaw = 0
 
   // Nothing is drawn while the buddy is scrolled out of sight, to save the battery.
   let seen = true
@@ -261,6 +263,7 @@ export function createStage(
     const follow = moving ? 1 - Math.exp(-dt * 55) : 1
     const goal = !speaking ? LIPS.rest : moving ? target : LIPS.a
     for (const part of Object.keys(now) as (keyof Lips)[]) now[part] += (goal[part] - now[part]) * follow
+    jaw += (now.open * (1 - now.press) - jaw) * (moving ? 1 - Math.exp(-dt * 20) : 1)
 
     const width = Math.round(canvas.clientWidth * ratio)
     const height = Math.round(canvas.clientHeight * ratio)
@@ -298,7 +301,6 @@ export function createStage(
     if (mood === 'cheer') root.position.y += Math.abs(Math.sin(t * 4)) * 0.12 * sway
     if (speaking && moving) {
       // The jaw drops and the face stretches with it, keeping the top of the head still.
-      const jaw = now.open * (1 - now.press)
       head.scale.set(1 - jaw * 0.018, 1 + jaw * 0.045, 1)
       head.position.y = -jaw * 0.04
       head.rotation.x += jaw * 0.05 - 0.015

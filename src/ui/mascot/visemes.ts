@@ -1,7 +1,10 @@
 /**
  * Which mouth shape each sound needs, read straight from the written line.
  * The five Indic scripts share one layout in Unicode, so one table reads them all.
+ * English, German and French are first turned into sounds (see `spelling.ts`).
  */
+import { respell, type Spelled } from './spelling.ts'
+
 export type Viseme = 'rest' | 'a' | 'aa' | 'i' | 'u' | 'e' | 'o' | 'mbp' | 'fv' | 'tongue' | 'back' | 'sh' | 'narrow' | 'r'
 
 /** How the mouth is held. `wide` goes from -1 (rounded) to 1 (spread). */
@@ -36,11 +39,15 @@ export interface SoundAt {
   viseme: Viseme
   /** Length, where a short vowel is 1. */
   units: number
+  /** How far the mouth opens for it, 1 if not set. Later syllables are said more softly. */
+  force?: number
 }
 
 export interface Plan {
   sounds: SoundAt[]
   total: number
+  /** Where each written word begins, in units. */
+  starts: number[]
 }
 
 const SHORT = 1
@@ -79,15 +86,34 @@ function indicConsonant(offset: number): Viseme {
   if (offset === 0x30 || offset === 0x31) return 'r'
   if (offset <= 0x34) return 'tongue'
   if (offset === 0x35) return 'fv'
-  if (offset <= 0x38) return 'sh'
+  if (offset <= 0x37) return 'sh'
+  if (offset === 0x38) return 'narrow'
   return 'back'
 }
 
-const INHERENT = 0x10000
+const VOWELS = new Set<Viseme>(['a', 'aa', 'i', 'u', 'e', 'o'])
+const isVowel = (sound?: SoundAt) => sound !== undefined && VOWELS.has(sound.viseme)
+
+/**
+ * Hindi drops many of the short "a" sounds its letters carry: the last one in a word, and one
+ * between two syllables, so सकता is said "sak-taa" and not "sa-ka-taa".
+ */
+function dropSilent(sounds: (SoundAt & { inherent?: boolean })[]): SoundAt[] {
+  const out = [...sounds]
+  if (out.length > 2 && out.at(-1)!.inherent) out.pop()
+  for (let i = out.length - 3; i >= 2; i--) {
+    const between = !isVowel(out[i - 1]) && isVowel(out[i - 2]) && !isVowel(out[i + 1]) && isVowel(out[i + 2])
+    if (out[i].inherent && between) out.splice(i, 1)
+  }
+  return out
+}
+
+/** Tamil's stop consonants: after one of these, a last "u" is only half said. */
+const HARD = new Set([0x0b95, 0x0b9a, 0x0b9f, 0x0ba4, 0x0baa, 0x0bb1])
 
 /** One word written in an Indic script. */
 function indicWord(word: string): SoundAt[] {
-  const out: (SoundAt & { inherent?: number })[] = []
+  const out: (SoundAt & { inherent?: boolean })[] = []
   const codes = [...word].map((c) => c.codePointAt(0)!)
   const devanagari = codes.some((c) => c >= 0x900 && c < 0x980)
   codes.forEach((code, i) => {
@@ -102,7 +128,9 @@ function indicWord(word: string): SoundAt[] {
       const next = codes[i + (dotted ? 2 : 1)]
       const nextOffset = next === undefined ? -1 : next & 0x7f
       // A consonant carries its own short "a" unless a vowel sign or a killer mark follows.
-      if (!(nextOffset >= 0x3e && nextOffset <= 0x4d) && nextOffset !== 0x57) out.push({ ...at('a', SHORT), inherent: INHERENT })
+      if (!(nextOffset >= 0x3e && nextOffset <= 0x4d) && nextOffset !== 0x57) out.push({ ...at('a', SHORT), inherent: true })
+    } else if (code === 0x0bc1 && i === codes.length - 1 && HARD.has(codes[i - 1])) {
+      out.push(at('narrow', 0.7))
     } else if (INDIC_VOWELS[offset]) {
       out.push(...INDIC_VOWELS[offset]())
     } else if (offset === 0x01 || offset === 0x02) {
@@ -111,69 +139,78 @@ function indicWord(word: string): SoundAt[] {
       out.push(at(labial ? 'mbp' : 'back', CONSONANT))
     }
   })
-  // Hindi leaves out the "a" after the last consonant.
-  if (devanagari && out.length > 2 && out.at(-1)!.inherent) out.pop()
-  return out.map(({ viseme, units }) => at(viseme, units))
+  return (devanagari ? dropSilent(out) : out).map(({ viseme, units }) => at(viseme, units))
 }
 
-const PAIRS: [string, SoundAt[]][] = [
-  ['sch', [at('sh', CONSONANT)]],
-  ['th', [at('tongue', CONSONANT)]],
-  ['sh', [at('sh', CONSONANT)]],
-  ['ch', [at('sh', CONSONANT)]],
-  ['ph', [at('fv', CONSONANT)]],
-  ['oo', [at('u', LONG)]],
-  ['ou', [at('u', LONG)]],
-  ['ee', [at('i', LONG)]],
-  ['ea', [at('i', LONG)]],
-  ['ie', [at('i', LONG)]],
-  ['ei', [at('a', SHORT), at('i', 0.8)]],
-  ['ai', [at('e', LONG)]],
-  ['au', [at('o', LONG)]],
-]
-
+/** What each letter of a respelled word looks like on the lips. */
 const LETTERS: Record<string, Viseme> = {
-  a: 'a', e: 'e', i: 'i', o: 'o', u: 'u', y: 'narrow', w: 'u', m: 'mbp', b: 'mbp', p: 'mbp', f: 'fv', v: 'fv',
-  t: 'tongue', d: 'tongue', n: 'tongue', l: 'tongue', r: 'r', s: 'narrow', z: 'narrow', x: 'back', c: 'back',
-  k: 'back', g: 'back', q: 'back', h: 'back', j: 'sh',
+  a: 'a', A: 'aa', e: 'e', E: 'e', i: 'i', I: 'i', o: 'o', O: 'o', u: 'u', U: 'u', y: 'narrow', w: 'u', m: 'mbp',
+  b: 'mbp', p: 'mbp', f: 'fv', v: 'fv', t: 'tongue', T: 'tongue', d: 'tongue', n: 'tongue', l: 'tongue', r: 'r',
+  s: 'narrow', z: 'narrow', S: 'sh', x: 'back', c: 'back', k: 'back', g: 'back', q: 'back', h: 'back', j: 'sh',
 }
 
-/** One word in English letters (also German and French). Spelling is only a guide here. */
-function latinWord(word: string): SoundAt[] {
-  const plain = word.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ß/g, 's')
+/** One word in English letters (also German and French). */
+function latinWord(word: string, lang: Spelled): SoundAt[] {
+  const said = respell(word, lang).normalize('NFD').replace(/\p{M}/gu, '')
   const out: SoundAt[] = []
-  for (let i = 0; i < plain.length; ) {
-    const pair = PAIRS.find(([text]) => plain.startsWith(text, i))
-    if (pair) {
-      out.push(...pair[1])
-      i += pair[0].length
-      continue
-    }
-    const viseme = LETTERS[plain[i]]
-    const vowel = 'aeiou'.includes(plain[i])
+  for (let i = 0; i < said.length; i++) {
+    const viseme = LETTERS[said[i]]
     // A second copy of the same letter only holds the sound longer.
-    if (viseme && plain[i] !== plain[i - 1]) out.push(at(viseme, vowel ? SHORT : viseme === 'mbp' ? 0.8 : CONSONANT))
-    i++
+    if (!viseme || said[i] === said[i - 1]) continue
+    const glide = (said[i] === 'i' || said[i] === 'u') && /[aeo]/.test(said[i - 1] ?? '')
+    const units = VOWELS.has(viseme) && said[i] !== 'w'
+      ? glide ? 0.8 : said[i] === said[i].toUpperCase() ? LONG : SHORT
+      : viseme === 'mbp' ? 0.8 : CONSONANT
+    out.push(at(viseme, units))
   }
   return out
 }
 
-/** The mouth shapes of a whole line, in order, with a short rest between words. */
-export function speechPlan(text: string): Plan {
+/** The first vowel of a word is said with more force than the rest. */
+function stress(sounds: SoundAt[]): SoundAt[] {
+  const first = sounds.findIndex(isVowel)
+  return sounds.map((sound, i) => (i > first && isVowel(sound) ? { ...sound, force: 0.82 } : sound))
+}
+
+const PUNCTUATION = /([.,!?;:।॥…-]+)/
+/** The last vowel before a pause is drawn out. */
+const HELD = 1.35
+
+/**
+ * The mouth shapes of a whole line, in order. People do not shut their mouths between words,
+ * so there is a rest only where the line has a pause. `tag` is the language, like "de-DE".
+ */
+export function speechPlan(text: string, tag = 'en'): Plan {
+  const lang: Spelled = tag.startsWith('de') ? 'de' : tag.startsWith('fr') ? 'fr' : 'en'
   const sounds: SoundAt[] = []
-  for (const piece of text.split(/(\s+|[.,!?;:।॥…-]+)/)) {
-    if (!piece) continue
-    if (/^[\s.,!?;:।॥…-]+$/.test(piece)) {
-      const units = /[.,!?;:।॥…]/.test(piece) ? 1.6 : 0.5
-      const last = sounds.at(-1)
-      if (last?.viseme === 'rest') last.units = Math.max(last.units, units)
-      else if (last) sounds.push(at('rest', units))
-      continue
+  const starts: number[] = []
+  const sum = () => sounds.reduce((total, s) => total + s.units, 0)
+  /** Draws out the last vowel before a pause or the end. */
+  const hold = () => {
+    for (let i = sounds.length - 1; i >= 0 && sounds[i].viseme !== 'rest'; i--) {
+      if (isVowel(sounds[i])) return void (sounds[i] = { ...sounds[i], units: sounds[i].units * HELD })
     }
-    sounds.push(...(/[\u0900-\u0d7f]/.test(piece) ? indicWord(piece) : latinWord(piece)))
+  }
+  for (const word of text.split(/\s+/)) {
+    if (!word) continue
+    starts.push(sum())
+    for (const piece of word.split(PUNCTUATION)) {
+      if (!piece) continue
+      if (/^[.,!?;:।॥…-]+$/.test(piece)) {
+        const units = /[.,!?;:।॥…]/.test(piece) ? 1.6 : 0
+        const last = sounds.at(-1)
+        if (units && last && last.viseme !== 'rest') {
+          hold()
+          sounds.push(at('rest', units))
+        }
+        continue
+      }
+      sounds.push(...stress(/[\u0900-\u0d7f]/.test(piece) ? indicWord(piece) : latinWord(piece, lang)))
+    }
   }
   while (sounds.at(-1)?.viseme === 'rest') sounds.pop()
-  return { sounds, total: sounds.reduce((sum, s) => sum + s.units, 0) }
+  hold()
+  return { sounds, total: sum(), starts }
 }
 
 /** The sound being made `units` after the start; rest before the start and after the end. */
@@ -216,7 +253,8 @@ export function lipsOn(plan: Plan, units: number, unitMs: number): Lips {
   const sound = plan.sounds[index]
   const before = plan.sounds[index - 1]
   const after = plan.sounds[index + 1]
-  let shape = LIPS[sound.viseme]
+  const open = (s: SoundAt): Lips => (s.force ? { ...LIPS[s.viseme], open: LIPS[s.viseme].open * s.force } : LIPS[s.viseme])
+  let shape = open(sound)
 
   /** Where the change from one sound to the next happens: around the join, or all on one side. */
   const share = (a: SoundAt, b: SoundAt) => {
@@ -229,13 +267,13 @@ export function lipsOn(plan: Plan, units: number, unitMs: number): Lips {
   if (after) {
     const { glide, early } = share(sound, after)
     const left = (start + sound.units - units) * unitMs
-    if (left < early) shape = mix(shape, LIPS[after.viseme], (early - left) / glide)
+    if (left < early) shape = mix(shape, open(after), (early - left) / glide)
   }
   if (before) {
     const { glide, early } = share(before, sound)
     const since = (units - start) * unitMs
     const late = glide - early
-    if (since < late) shape = mix(LIPS[before.viseme], shape, (early + since) / glide)
+    if (since < late) shape = mix(open(before), shape, (early + since) / glide)
   }
 
   // Rounded lips start forming well before the sound arrives.

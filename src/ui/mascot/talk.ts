@@ -59,8 +59,6 @@ export function createTalk(clock: () => number = () => performance.now(), decode
   const usualFor = (tag: string) => speeds.get(tag) ?? memory?.get(tag) ?? USUAL_UNIT
   /** The learner's own correction: a positive number moves the lips later. */
   let shift = 0
-  /** Where each written word starts, in units. */
-  let words: number[] = []
   let level: ((seconds: number) => number) | null = null
   let heard = false
   let measured = true
@@ -84,9 +82,9 @@ export function createTalk(clock: () => number = () => performance.now(), decode
     },
     word(line, charIndex) {
       if (!now || line.native !== now.text || charIndex <= 0) return
-      const before = speechPlan(now.text.slice(0, charIndex))
-      // The rest between the words has gone by too.
-      set({ ...now, from: clock() - (before.total + 0.5) * now.unit })
+      const index = now.text.slice(0, charIndex).split(/\s+/).filter(Boolean).length
+      const start = now.plan.starts[index]
+      if (start !== undefined) set({ ...now, from: clock() - start * now.unit })
     },
   }
   const watching = new WeakSet<Speaker>()
@@ -103,7 +101,7 @@ export function createTalk(clock: () => number = () => performance.now(), decode
     wordAt(): number {
       if (!now || now.from === null) return -1
       const units = passed() / now.unit
-      return words.findLastIndex((start) => units >= start)
+      return now.plan.starts.findLastIndex((start) => units >= start)
     },
     /** The mouth at this very moment. */
     lipsAt(): Lips {
@@ -133,10 +131,8 @@ export function createTalk(clock: () => number = () => performance.now(), decode
           heard = false
           measured = true
           level = null
-          const plan = speechPlan(line.native)
+          const plan = speechPlan(line.native, tag)
           lastTag = tag
-          const written = line.native.split(/\s+/).filter(Boolean)
-          words = written.map((_, i) => speechPlan(written.slice(0, i).join(' ')).total)
           set({ text: line.native, meaning: line.meaning, turn: mine, plan, unit: usualFor(tag) / rate, from: speaker.watch ? null : clock() })
           const late = speaker.watch
             ? setTimeout(() => mine === turn && now && now.from === null && set({ ...now, from: clock() }), START_WAIT)

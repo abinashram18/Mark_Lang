@@ -6,5 +6,5 @@ export function pace(cost: number, screenRatio: number, speaking: boolean, close
   const slow = cost > 24
   // Drawing may use a fifth of the time at most, so taps and scrolling stay quick.
   // While talking the lips matter more, so it may use more than half for those few seconds.
-  return { wait: Math.max(30, cost * (speaking ? 1.6 : 5)), ratio: Math.min(close ? (slow ? 1.5 : 2.5) : slow ? 1 : 2, screenRatio) }
+  return { wait: speaking ? Math.max(16, cost * 1.6) : Math.max(30, cost * 5), ratio: Math.min(close ? (slow ? 1.5 : 2.5) : slow ? 1 : 2, screenRatio) }
 }

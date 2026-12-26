@@ -30,7 +30,7 @@ describe('the sounds in a line, read from its own script', () => {
     expect(sounds(text).slice(0, 3)).toEqual(['tongue', 'a', 'mbp'])
   })
   it('reads English letters, with th as one sound', () => {
-    expect(sounds('Thank you')).toEqual(['tongue', 'a', 'tongue', 'back', 'rest', 'narrow', 'u'])
+    expect(sounds('Thank you')).toEqual(['tongue', 'a', 'tongue', 'back', 'narrow', 'u'])
   })
   it('closes the lips for m and rounds them for u', () => {
     expect(LIPS.mbp.press).toBe(1)
@@ -77,6 +77,8 @@ describe('keeping the lips with the voice', () => {
     void talk.wrap(voice.speaker).say(line('आ ऊ'), 'hi-IN', 1)
     voice.hear().start(line('आ ऊ'))
     voice.hear().word(line('आ ऊ'), 2)
+    // A moment into the word, after the lips have travelled there.
+    now = 40
     expect(talk.lipsAt()).toEqual(LIPS.u)
   })
 
