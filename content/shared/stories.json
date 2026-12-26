@@ -1,15 +1,15 @@
 {
   "lines": {
     "hello": {
-      "ta": "வணக்கம்! என்ன வேண்டும்?",
+      "ta": "வணக்கம்! என்ன வேணும்?",
       "en": "Hello! What would you like?"
     },
     "tea_please": {
-      "ta": "ஒரு டீ கொடுங்கள்.",
+      "ta": "ஒரு டீ கொடுங்க.",
       "en": "One tea, please."
     },
     "coffee_please": {
-      "ta": "ஒரு காபி கொடுங்கள்.",
+      "ta": "ஒரு காபி கொடுங்க.",
       "en": "One coffee, please."
     },
     "sugar_q": {
@@ -21,7 +21,7 @@
       "en": "Yes, a little."
     },
     "no_sugar": {
-      "ta": "சர்க்கரை வேண்டாம்.",
+      "ta": "சர்க்கரை வேணாம்.",
       "en": "No sugar, please."
     },
     "hot": {
@@ -33,7 +33,7 @@
       "en": "Thank you."
     },
     "water_please": {
-      "ta": "கொஞ்சம் தண்ணீர் கொடுங்கள்.",
+      "ta": "கொஞ்சம் தண்ணி கொடுங்க.",
       "en": "Some water, please."
     },
     "snack_q": {
@@ -41,7 +41,7 @@
       "en": "Would you like a biscuit too?"
     },
     "yes_one": {
-      "ta": "ஆம், ஒன்று கொடுங்கள்.",
+      "ta": "ஆமா, ஒண்ணு கொடுங்க.",
       "en": "Yes, give me one."
     },
     "how_much": {
@@ -57,11 +57,11 @@
       "en": "Yes, I am new here."
     },
     "live_near": {
-      "ta": "இல்லை, பக்கத்தில்தான் இருக்கிறேன்.",
+      "ta": "இல்ல, பக்கத்துலதான் இருக்கேன்.",
       "en": "No, I live nearby."
     },
     "welcome": {
-      "ta": "வருக வருக! தினமும் வாருங்கள்.",
+      "ta": "வாங்க வாங்க! தினமும் வாங்க.",
       "en": "Welcome! Come every day."
     },
     "see_you": {
@@ -81,7 +81,7 @@
       "en": "That is too much!"
     },
     "come_again": {
-      "ta": "நன்றி, மீண்டும் வாருங்கள்.",
+      "ta": "நன்றி, மறுபடியும் வாங்க.",
       "en": "Thank you, come again."
     },
     "discount": {
@@ -113,7 +113,7 @@
       "en": "Eighty. Last price."
     },
     "no_bus": {
-      "ta": "வேண்டாம், நான் பஸ்ஸில் போகிறேன்.",
+      "ta": "வேணாம், நான் பஸ்ல போறேன்.",
       "en": "No, I will take the bus."
     },
     "sick_q": {
@@ -133,7 +133,7 @@
       "en": "Left or straight here?"
     },
     "go_left": {
-      "ta": "இடது பக்கம் திரும்புங்கள்.",
+      "ta": "இடது பக்கம் திரும்புங்க.",
       "en": "Turn left, please."
     },
     "go_straight": {
@@ -149,11 +149,11 @@
       "en": "Here you are. Thank you."
     },
     "bus_there": {
-      "ta": "சரி. பஸ் அங்கே இருக்கிறது.",
+      "ta": "சரி. பஸ் அங்க இருக்கு.",
       "en": "All right. The bus is over there."
     },
     "hold_tight": {
-      "ta": "கெட்டியாகப் பிடித்துக்கொள்ளுங்கள்!",
+      "ta": "கெட்டியா பிடிச்சுக்கோங்க!",
       "en": "Hold on tight!"
     },
     "good_day": {
@@ -161,7 +161,7 @@
       "en": "Thank you. Good day!"
     },
     "welcome_but": {
-      "ta": "பரவாயில்லை… ஆனால் என் பணம்?",
+      "ta": "பரவாயில்ல… ஆனா என் காசு?",
       "en": "You are welcome… but my money?"
     }
   },
@@ -174,7 +174,7 @@
         "en": "The tea shop"
       },
       "intro": {
-        "ta": "நீங்கள் ஒரு சின்ன டீக்கடைக்கு வருகிறீர்கள். கடைக்காரருக்குப் பேச்சு ரொம்பப் பிடிக்கும்.",
+        "ta": "நீங்க ஒரு சின்ன டீக்கடைக்கு வர்றீங்க. கடைக்காரருக்குப் பேச்சுன்னா ரொம்பப் பிடிக்கும்.",
         "en": "You walk up to a small tea shop. The owner loves to talk."
       },
       "start": "hello",
@@ -267,7 +267,7 @@
         "regular": {
           "npc": "see_you",
           "end": {
-            "ta": "பக்கத்து வீட்டுக்காரர் என்று தெரிந்துகொண்டார்.",
+            "ta": "பக்கத்து வீட்டுக்காரர்னு தெரிஞ்சுக்கிட்டாரு.",
             "en": "Now the owner knows you are a neighbour."
           }
         },
@@ -281,7 +281,7 @@
         "cheap": {
           "npc": "discount",
           "end": {
-            "ta": "பேரம் பேசி ஜெயித்தீர்கள்!",
+            "ta": "பேரம் பேசி ஜெயிச்சுட்டீங்க!",
             "en": "You won the bargain!"
           }
         }
@@ -295,7 +295,7 @@
         "en": "The auto ride"
       },
       "intro": {
-        "ta": "ஒரு ஆட்டோ உங்கள் பக்கத்தில் நிற்கிறது. ஓட்டுநர் சிரிக்கிறார்.",
+        "ta": "ஒரு ஆட்டோ உங்க பக்கத்துல வந்து நிக்குது. டிரைவர் சிரிக்கிறாரு.",
         "en": "An auto stops beside you. The driver smiles."
       },
       "start": "where",
@@ -381,14 +381,14 @@
         "bus": {
           "npc": "bus_there",
           "end": {
-            "ta": "இன்று பஸ் பயணம்.",
+            "ta": "இன்னைக்கு பஸ் பயணம்.",
             "en": "It is the bus today."
           }
         },
         "fast": {
           "npc": "hold_tight",
           "end": {
-            "ta": "விரைவாகப் போய்ச் சேர்ந்தீர்கள்!",
+            "ta": "சீக்கிரம் போய்ச் சேந்துட்டீங்க!",
             "en": "You got there in a flash!"
           }
         },
@@ -402,7 +402,7 @@
         "forgot": {
           "npc": "welcome_but",
           "end": {
-            "ta": "பணத்தை மறக்காதீர்கள்!",
+            "ta": "காசை மறக்காதீங்க!",
             "en": "Do not forget to pay!"
           }
         }

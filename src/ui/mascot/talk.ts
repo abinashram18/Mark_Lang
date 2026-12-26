@@ -10,6 +10,8 @@ export type Shape = 'closed' | 'half' | 'wide' | 'round'
 /** The line being spoken right now. `turn` tells one line from the next. */
 export interface Saying {
   text: string
+  /** What it means, for the caption; empty for the learner's own words. */
+  meaning: string
   turn: number
   plan: Plan
   /** When the sound began; null while the phone is still getting ready. */
@@ -135,7 +137,7 @@ export function createTalk(clock: () => number = () => performance.now(), decode
           lastTag = tag
           const written = line.native.split(/\s+/).filter(Boolean)
           words = written.map((_, i) => speechPlan(written.slice(0, i).join(' ')).total)
-          set({ text: line.native, turn: mine, plan, unit: usualFor(tag) / rate, from: speaker.watch ? null : clock() })
+          set({ text: line.native, meaning: line.meaning, turn: mine, plan, unit: usualFor(tag) / rate, from: speaker.watch ? null : clock() })
           const late = speaker.watch
             ? setTimeout(() => mine === turn && now && now.from === null && set({ ...now, from: clock() }), START_WAIT)
             : undefined

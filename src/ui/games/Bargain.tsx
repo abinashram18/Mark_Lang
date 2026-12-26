@@ -60,6 +60,7 @@ export function Bargain({ game, onDone }: { game: Game; onDone(): void }) {
         <p class="native" lang={settings.target}>
           {round.npc.native}
         </p>
+        <p class="meaning">{round.npc.meaning}</p>
         <button onClick={() => void say(round.npc)}>
           <Icon name="speaker" />
           {tr('play')}

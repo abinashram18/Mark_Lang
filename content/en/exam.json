@@ -8,7 +8,7 @@
     "en": "Part 1: About you (set 1)"
    },
    "how": {
-    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியங்களில் பதில் சொல்லுங்கள்.",
+    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியத்துல பதில் சொல்லுங்க.",
     "en": "Answer each question in two or three sentences."
    },
    "prepSeconds": 0,
@@ -17,7 +17,7 @@
     {
      "q": "Where is your home town?",
      "gloss": {
-      "ta": "உங்கள் சொந்த ஊர் எது?",
+      "ta": "உங்க சொந்த ஊர் எது?",
       "en": "Your home town"
      }
     },
@@ -47,7 +47,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -55,7 +55,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]
@@ -67,7 +67,7 @@
     "en": "Part 2: The cue card (set 1)"
    },
    "how": {
-    "ta": "ஒரு நிமிடம் யோசியுங்கள். பிறகு 1 முதல் 2 நிமிடம் பேசுங்கள்.",
+    "ta": "ஒரு நிமிஷம் யோசிங்க. அப்புறம் 1-ல இருந்து 2 நிமிஷம் பேசுங்க.",
     "en": "Think for one minute, then speak for one to two minutes."
    },
    "prepSeconds": 60,
@@ -76,7 +76,7 @@
     {
      "q": "Describe a place you like to visit. Say where it is, when you go there, what you do there, and why you like it.",
      "gloss": {
-      "ta": "உங்களுக்குப் பிடித்த ஓர் இடம்: எங்கே, எப்போது, என்ன செய்வீர்கள், ஏன் பிடிக்கும்?",
+      "ta": "உங்களுக்குப் பிடிச்ச ஒரு இடம்: எங்க, எப்போ, என்ன பண்ணுவீங்க, ஏன் பிடிக்கும்?",
       "en": "A place you like"
      }
     }
@@ -92,7 +92,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -100,7 +100,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]
@@ -112,7 +112,7 @@
     "en": "Part 3: Discussion (set 1)"
    },
    "how": {
-    "ta": "உங்கள் கருத்தையும் காரணத்தையும் ஓர் எடுத்துக்காட்டையும் சொல்லுங்கள்.",
+    "ta": "நீங்க என்ன நினைக்கிறீங்க, ஏன், ஒரு உதாரணம் சொல்லுங்க.",
     "en": "Give your opinion, a reason and an example."
    },
    "prepSeconds": 0,
@@ -121,14 +121,14 @@
     {
      "q": "Why do people like to visit quiet places?",
      "gloss": {
-      "ta": "அமைதியான இடங்களை மக்கள் ஏன் விரும்புகிறார்கள்?",
+      "ta": "அமைதியான இடங்கள் ஜனங்களுக்கு ஏன் பிடிக்குது?",
       "en": "Quiet places"
      }
     },
     {
      "q": "How have public places changed in your town?",
      "gloss": {
-      "ta": "உங்கள் ஊரில் பொது இடங்கள் எப்படி மாறியிருக்கின்றன?",
+      "ta": "உங்க ஊர்ல பொது இடங்கள் எப்படி மாறியிருக்கு?",
       "en": "Changes"
      }
     }
@@ -144,7 +144,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -152,7 +152,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]
@@ -164,7 +164,7 @@
     "en": "Part 1: About you (set 2)"
    },
    "how": {
-    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியங்களில் பதில் சொல்லுங்கள்.",
+    "ta": "ஒவ்வொரு கேள்விக்கும் 2-3 வாக்கியத்துல பதில் சொல்லுங்க.",
     "en": "Answer each question in two or three sentences."
    },
    "prepSeconds": 0,
@@ -180,7 +180,7 @@
     {
      "q": "How do you usually travel to work?",
      "gloss": {
-      "ta": "வேலைக்கு எப்படிப் போவீர்கள்?",
+      "ta": "வேலைக்கு எப்படிப் போவீங்க?",
       "en": "Travel"
      }
     },
@@ -203,7 +203,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -211,7 +211,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]
@@ -223,7 +223,7 @@
     "en": "Part 2: The cue card (set 2)"
    },
    "how": {
-    "ta": "ஒரு நிமிடம் யோசியுங்கள். பிறகு 1 முதல் 2 நிமிடம் பேசுங்கள்.",
+    "ta": "ஒரு நிமிஷம் யோசிங்க. அப்புறம் 1-ல இருந்து 2 நிமிஷம் பேசுங்க.",
     "en": "Think for one minute, then speak for one to two minutes."
    },
    "prepSeconds": 60,
@@ -232,7 +232,7 @@
     {
      "q": "Describe a person who helped you. Say who the person is, how you know them, how they helped, and how you felt.",
      "gloss": {
-      "ta": "உங்களுக்கு உதவிய ஒருவர்: யார், எப்படித் தெரியும், என்ன உதவி, எப்படி உணர்ந்தீர்கள்?",
+      "ta": "உங்களுக்கு ஹெல்ப் பண்ண ஒருத்தர்: யாரு, எப்படித் தெரியும், என்ன ஹெல்ப், எப்படி ஃபீல் பண்ணீங்க?",
       "en": "A person who helped you"
      }
     }
@@ -248,7 +248,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -256,7 +256,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]
@@ -268,7 +268,7 @@
     "en": "Part 3: Discussion (set 2)"
    },
    "how": {
-    "ta": "உங்கள் கருத்தையும் காரணத்தையும் ஓர் எடுத்துக்காட்டையும் சொல்லுங்கள்.",
+    "ta": "நீங்க என்ன நினைக்கிறீங்க, ஏன், ஒரு உதாரணம் சொல்லுங்க.",
     "en": "Give your opinion, a reason and an example."
    },
    "prepSeconds": 0,
@@ -284,7 +284,7 @@
     {
      "q": "Do people help each other less than before?",
      "gloss": {
-      "ta": "முன்பை விட மக்கள் குறைவாக உதவுகிறார்களா?",
+      "ta": "முன்னை விட இப்போ ஜனங்க கம்மியா ஹெல்ப் பண்றாங்களா?",
       "en": "Helping today"
      }
     }
@@ -300,7 +300,7 @@
      "en": "I used linking words like because, but, also (coherence)"
     },
     {
-     "ta": "ஒரே சொல்லைத் திரும்பத் திரும்பச் சொல்லவில்லை",
+     "ta": "ஒரே வார்த்தையைத் திரும்பத் திரும்பச் சொல்லல",
      "en": "I did not repeat the same word again and again (vocabulary)"
     },
     {
@@ -308,7 +308,7 @@
      "en": "I used past and future correctly (grammar)"
     },
     {
-     "ta": "ஒவ்வொரு சொல்லும் தெளிவாகக் கேட்கிறது (pronunciation)",
+     "ta": "ஒவ்வொரு வார்த்தையும் தெளிவா கேக்குது (pronunciation)",
      "en": "Every word can be heard clearly (pronunciation)"
     }
    ]

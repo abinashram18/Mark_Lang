@@ -147,7 +147,7 @@ describe('swap-a-word drill', () => {
     fireEvent.change(screen.getByLabelText(ta('pattern')), { target: { value: 'want' } })
     const cue = () => screen.getByTestId('cue').textContent!
     const first = cue()
-    expect(first).toMatch(/^எனக்கு .+ வேண்டும்$/)
+    expect(first).toMatch(/^எனக்கு .+ வேணும்$/)
     expect(screen.queryByTestId('answer')).toBeNull()
 
     await press(ta('show_answer'))

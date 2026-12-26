@@ -201,7 +201,6 @@ export const en = {
   swap_with: 'Change it to use',
   say_then_type: 'Say the new sentence aloud, then type it.',
   roleplay_title: 'Your turn to talk',
-  show_meaning: 'Show meaning',
   choose_reply: 'What do you say? Choose, then say it aloud.',
   try_again: 'Try another reply.',
   scene_done: 'Scene done!',

@@ -21,7 +21,7 @@
       "ta": "நான் மாணவர்",
       "en": "I am a student",
       "note": {
-        "ta": "பெண் என்றால் étudiante என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா étudiante-னு சொல்லுங்க",
         "en": "A woman says étudiante"
       }
     },
@@ -53,7 +53,7 @@
       "ta": "நான் விவசாயி",
       "en": "I am a farmer",
       "note": {
-        "ta": "பெண் என்றால் agricultrice என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா agricultrice-னு சொல்லுங்க",
         "en": "A woman says agricultrice"
       }
     },
@@ -61,14 +61,14 @@
       "native": "Je travaille dans un bureau",
       "roman": "Je travaille dans un bureau",
       "pron": "ஜு த்ரவாய் தான் ஸன் ப்யூரோ",
-      "ta": "நான் ஆபீஸில் வேலை செய்கிறேன்",
+      "ta": "நான் ஆபீஸ்ல வேலை பாக்குறேன்",
       "en": "I work in an office"
     },
     {
       "native": "J'ai un magasin",
       "roman": "J'ai un magasin",
       "pron": "ஜே ஆன் மகஸான்",
-      "ta": "எனக்கு ஒரு கடை இருக்கிறது",
+      "ta": "எனக்கு ஒரு கடை இருக்கு",
       "en": "I have a shop"
     }
   ],

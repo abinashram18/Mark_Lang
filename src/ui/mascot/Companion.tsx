@@ -13,7 +13,7 @@ export function Companion({ screen, face }: { screen: string; face?: boolean }) 
   return (
     <div class={face ? 'companion face' : 'companion'} data-talking={saying ? 'yes' : undefined}>
       {/* Drawn by CSS: the words are already on the page, so they are not repeated for screen readers. */}
-      {saying && <p class="say-bubble" data-text={saying.text} aria-hidden="true" />}
+      {saying && <p class="say-bubble" data-text={saying.text} data-meaning={saying.meaning || undefined} aria-hidden="true" />}
       <TapBuddy mood="happy" badges={profile?.badges ?? []} face={face} />
     </div>
   )

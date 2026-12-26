@@ -21,7 +21,7 @@
       "ta": "நான் மாணவர்",
       "en": "I am a student",
       "note": {
-        "ta": "பெண் என்றால் Studentin என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா Studentin-னு சொல்லுங்க",
         "en": "A woman says Studentin"
       }
     },
@@ -32,7 +32,7 @@
       "ta": "நான் ஆசிரியர்",
       "en": "I am a teacher",
       "note": {
-        "ta": "பெண் என்றால் Lehrerin என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா Lehrerin-னு சொல்லுங்க",
         "en": "A woman says Lehrerin"
       }
     },
@@ -43,7 +43,7 @@
       "ta": "நான் இன்ஜினியர்",
       "en": "I am an engineer",
       "note": {
-        "ta": "பெண் என்றால் Ingenieurin என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா Ingenieurin-னு சொல்லுங்க",
         "en": "A woman says Ingenieurin"
       }
     },
@@ -54,7 +54,7 @@
       "ta": "நான் டிரைவர்",
       "en": "I am a driver",
       "note": {
-        "ta": "பெண் என்றால் Fahrerin என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா Fahrerin-னு சொல்லுங்க",
         "en": "A woman says Fahrerin"
       }
     },
@@ -65,7 +65,7 @@
       "ta": "நான் விவசாயி",
       "en": "I am a farmer",
       "note": {
-        "ta": "பெண் என்றால் Bäuerin என்று சொல்லுங்கள்",
+        "ta": "பொண்ணுன்னா Bäuerin-னு சொல்லுங்க",
         "en": "A woman says Bäuerin"
       }
     },
@@ -73,14 +73,14 @@
       "native": "Ich arbeite im Büro",
       "roman": "Ich arbeite im Büro",
       "pron": "இஷ் ஆர்பைடெ இம் ப்யூரோ",
-      "ta": "நான் ஆபீஸில் வேலை செய்கிறேன்",
+      "ta": "நான் ஆபீஸ்ல வேலை பாக்குறேன்",
       "en": "I work in an office"
     },
     {
       "native": "Ich habe einen Laden",
       "roman": "Ich habe einen Laden",
       "pron": "இஷ் ஹாபெ ஐனென் லாடென்",
-      "ta": "எனக்கு ஒரு கடை இருக்கிறது",
+      "ta": "எனக்கு ஒரு கடை இருக்கு",
       "en": "I have a shop"
     }
   ],

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
+import type { Line } from '../../content/types.ts'
 import { countableSeconds } from '../../core/progress.ts'
 import { useApp } from '../context.ts'
 import { Record } from './Record.tsx'
@@ -10,16 +11,14 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
   const { tr, say } = useApp()
   const [nodeId, setNodeId] = useState<string | null>(step.start)
   const [results, setResults] = useState<LineResult[]>([])
-  const [said, setSaid] = useState<{ npc: string; reply: string }[]>([])
+  const [said, setSaid] = useState<{ npc: Line; reply: Line }[]>([])
   const [note, setNote] = useState<string | null>(null)
   const [comment, setComment] = useState<string | null>(null)
-  const [showMeaning, setShowMeaning] = useState(false)
   const [seconds, setSeconds] = useState(0)
   const node = step.nodes.find((n) => n.id === nodeId)
   const npc = node ? lesson.line(node.npc) : null
 
   useEffect(() => {
-    setShowMeaning(false)
     if (npc) void say(npc)
   }, [nodeId])
 
@@ -33,7 +32,7 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
     setNote(null)
     setComment(reply.note ? lesson.notes[reply.note] : null)
     setResults([...results, { lineId: line.id, correct: true }])
-    setSaid([...said, { npc: npc!.native, reply: line.native }])
+    setSaid([...said, { npc: npc!, reply: line }])
     setNodeId(reply.next)
   }
 
@@ -42,12 +41,14 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
       <h2>{tr('roleplay_title')}</h2>
       <p class="card warn">{lesson.notes[step.goal]}</p>
       {said.map((turn, i) => (
-        <div key={i} class="small">
+        <div key={i} class="small turn">
           <p>
-          <Icon name="chat" />
-          {turn.npc}
-        </p>
-          <p class="reply">{turn.reply}</p>
+            <Icon name="chat" />
+            {turn.npc.native} <span class="meaning">{turn.npc.meaning}</span>
+          </p>
+          <p class="reply">
+            {turn.reply.native} <span class="meaning">{turn.reply.meaning}</span>
+          </p>
         </div>
       ))}
       {comment && (
@@ -60,13 +61,12 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
           <div class="card">
             <p class="native">{npc.native}</p>
             <p class="pron">{npc.pron}</p>
-            {showMeaning && <p class="meaning">{npc.meaning}</p>}
+            <p class="meaning">{npc.meaning}</p>
             <div class="row">
               <button onClick={() => void say(npc)}>
                 <Icon name="speaker" />
                 {tr('play')}
               </button>
-              {!showMeaning && <button onClick={() => setShowMeaning(true)}>{tr('show_meaning')}</button>}
             </div>
           </div>
           {note !== null && (
@@ -82,7 +82,8 @@ export function RolePlay({ step, lesson, onDone }: ExerciseProps<'roleplay'>) {
               const line = lesson.line(reply.line)
               return (
                 <button key={reply.line} onClick={() => choose(reply)}>
-                  <span class="choice-native">{line.native}</span> <span class="small">{line.pron}</span>
+                  <span class="choice-native">{line.native}</span> <span class="small">{line.pron}</span>{' '}
+                  <span class="meaning">{line.meaning}</span>
                 </button>
               )
             })}
