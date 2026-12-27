@@ -12,6 +12,7 @@ import { LanguagePickers, VoiceHelp } from './parts.tsx'
 import { Recordings } from './Recordings.tsx'
 import { THEMES } from './themes.ts'
 import { Voices } from './Voices.tsx'
+import { VoiceKeep } from './VoiceKeep.tsx'
 import { Icon } from './icons.tsx'
 
 const extension = (type: string) => (type.includes('mp4') ? 'm4a' : 'webm')
@@ -201,6 +202,7 @@ export function Me({ go }: { go(view: View): void }) {
       </div>
 
       <Voices />
+      <VoiceKeep />
 
       <button class="plain" onClick={() => go({ name: 'journal' })}>
         {tr('journal')}

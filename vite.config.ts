@@ -24,7 +24,8 @@ export default defineConfig({
         ],
         shortcuts: SHORTCUTS.map(({ name, url }) => ({ name, url, icons: [{ src: 'icons/mozhi-192.png', sizes: '192x192' }] })),
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,json,woff2,webp,webm,m4a,ogg}'] },
+      // The voice files are many, so they are not downloaded at install: the app keeps each one after use.
+      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,json,woff2,webp,webm,m4a,ogg}'], globIgnores: ['voice/**/*.m4a'] },
     }),
   ],
   test: { environment: 'jsdom', include: ['tests/**/*.test.{ts,tsx}'], setupFiles: ['tests/setup.ts'] },

@@ -3,6 +3,7 @@ import { decodeSound } from './audio/decode.ts'
 import { voiceSpeeds } from './audio/speeds.ts'
 import { createRecorder } from './audio/recorder.ts'
 import { createSpeaker } from './audio/speaker.ts'
+import { createBuiltIn } from './audio/builtin.ts'
 import { ensureCourse, loadCourse } from './content/load.ts'
 import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
@@ -19,6 +20,7 @@ const root = document.getElementById('app')!
 // Ask the phone not to clear the learner's progress when it runs short of space.
 void navigator.storage?.persist?.().catch(() => {})
 const updates = watchForUpdates()
+const voice = createBuiltIn()
 const install = watchForInstall()
 // An icon shortcut is used once: a later reload comes back to wherever the learner is.
 const start = shortcutFrom(location.search)
@@ -31,7 +33,8 @@ Promise.all([openStore(), createSrs()]).then(
         deps={{
           store,
           srs,
-          speaker: createSpeaker(),
+          speaker: createSpeaker(undefined, voice),
+          voice,
           recorder: createRecorder(),
           now: () => new Date(),
           random: Math.random,

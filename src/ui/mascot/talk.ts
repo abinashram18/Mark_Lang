@@ -73,6 +73,16 @@ export function createTalk(clock: () => number = () => performance.now(), decode
     start(line, sound) {
       if (!now || line.native !== now.text) return
       heard = true
+      // A file that comes with the app is only known now, so its loudness is read now.
+      if (sound?.file && decode) {
+        const mine = turn
+        void decode(sound.file).then(
+          (samples) => {
+            if (mine === turn) level = loudness(samples)
+          },
+          () => {},
+        )
+      }
       const seconds = sound?.seconds
       if (seconds && Number.isFinite(seconds) && now.plan.total > 0) {
         // A recording has a known length, so the line is spread over exactly that.

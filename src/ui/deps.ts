@@ -1,3 +1,4 @@
+import type { BuiltInVoice } from '../audio/builtin.ts'
 import type { SpeedMemory } from './mascot/talk.ts'
 import type { Recorder } from '../audio/recorder.ts'
 import type { Speaker } from '../audio/speaker.ts'
@@ -17,6 +18,8 @@ export interface Deps {
   recorder: Recorder
   /** Reads a recording's samples for the rhythm check; absent when the phone cannot. */
   decode?(source: Blob | string): Promise<Sound>
+  /** The sound files that come with the app, when it runs in a browser. */
+  voice?: BuiltInVoice
   /** Keeps how fast each voice talks, so the lips are right from the first word next time. */
   speeds?: SpeedMemory
   now(): Date

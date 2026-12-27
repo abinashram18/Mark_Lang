@@ -8,6 +8,7 @@ import { BODIES } from './bodies.tsx'
 import { POWERS } from './powers.tsx'
 import { Buddy3D } from './three/Buddy3D.tsx'
 import { reducedMotion, useMouth, type Shape } from './talk.ts'
+import { HELLO } from '../../audio/hello.ts'
 
 export type Mood = 'happy' | 'cheer' | 'think' | 'sulk' | 'sleep'
 
@@ -179,18 +180,6 @@ export function Mascot({ mood, badges, burst = 0, face: close = false }: { mood:
       fallback={<MascotArt id={id} mood={face} badges={badges} label={label} shape={shape} act={now} />}
     />
   )
-}
-
-/** What the buddy says when tapped, in the language being learnt: hello and thank you. */
-export const HELLO: Record<TargetLang, string> = {
-  hi: 'नमस्ते! धन्यवाद!',
-  en: 'Hello! Thank you!',
-  ta: 'வணக்கம்! நன்றி!',
-  ml: 'നമസ്കാരം! നന്ദി!',
-  te: 'నమస్కారం! ధన్యవాదాలు!',
-  kn: 'ನಮಸ್ಕಾರ! ಧನ್ಯವಾದ!',
-  de: 'Hallo! Danke!',
-  fr: 'Bonjour ! Merci !',
 }
 
 export const helloLine = (lang: TargetLang) => ({ id: 'buddy-hello', native: HELLO[lang], roman: '', register: 'neutral' as const, pron: '', meaning: '', verified: false, accept: [] })
