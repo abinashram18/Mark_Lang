@@ -82,6 +82,7 @@ test('a friend’s voice can be loaded and compared with, all on the phone', asy
 })
 
 test('the app plays its own recorded voice, also with the network off', async ({ page, context }) => {
+  test.setTimeout(180_000) // The last step saves about a thousand files.
   // Note every sound that is played to its end, and every time the phone voice is used instead.
   await page.addInitScript(() => {
     const heard: string[] = []

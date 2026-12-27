@@ -234,6 +234,8 @@ test('a recording that a phone call cuts off can still be stopped', async ({ pag
   await page.goto('./')
   await button(page, lesson(1).title).click()
   await button(page, ta('record')).click()
+  // A busy machine can take a while to hand over the microphone.
+  await page.waitForFunction(() => (window as any).microphone)
   await page.waitForTimeout(500)
   // The phone takes the microphone away, so the browser ends the recording by itself.
   await page.evaluate(() => (window as any).microphone.getTracks().forEach((t: MediaStreamTrack) => t.stop()))

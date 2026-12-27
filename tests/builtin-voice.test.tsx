@@ -95,6 +95,23 @@ describe('the sound files that come with the app', () => {
     expect(await voice.file('नमस्ते', 'hi-IN')).toBe('blob:sound')
   })
 
+  it('fetches several files at once when keeping a language, but not all of them', async () => {
+    const sentences = Array.from({ length: 30 }, (_, i) => `line ${i}`)
+    const web = server(sentences)
+    let open = 0
+    let most = 0
+    const get = (async (url: string) => {
+      most = Math.max(most, ++open)
+      await new Promise((done) => setTimeout(done, 2))
+      open--
+      return web.get(url)
+    }) as typeof fetch
+    const phone = phoneCache()
+    expect(await createBuiltIn({ get, caches: phone.storage, address }).keep('hi-IN', () => {})).toBe(0)
+    expect(phone.kept.size).toBe(30)
+    expect(most).toBe(6)
+  })
+
   it('keeps a whole language on the phone and says how many failed', async () => {
     const web = server(['एक', 'दो', 'तीन'])
     const get = (async (url: string) => (url.includes(voiceKey('दो')) ? new Response('', { status: 500 }) : web.get(url))) as typeof fetch

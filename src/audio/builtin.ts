@@ -86,10 +86,16 @@ export function createBuiltIn({
       const lang = language(tag)
       const list = await listOf(lang)
       let missed = 0
-      for (const [at, key] of list.keys.entries()) {
-        if (!(await fetched(path(lang, key, list)))) missed++
-        progress(at + 1, list.keys.length)
+      let done = 0
+      let next = 0
+      // A few at a time: much quicker than one by one, and still gentle on a slow connection.
+      const worker = async () => {
+        while (next < list.keys.length) {
+          if (!(await fetched(path(lang, list.keys[next++], list)))) missed++
+          progress(++done, list.keys.length)
+        }
       }
+      await Promise.all(Array.from({ length: 6 }, worker))
       return missed
     },
   }
