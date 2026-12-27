@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-03",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ta-c1-03-01",
+   "native": "இப்பத்து பசங்களுக்கு நம்ம வழக்கத்து மேல அக்கறையே இல்ல, இல்லையா?",
+   "roman": "ippatthu pasanggalukku namma vazhakkatthu mela akkaraiye illa, illaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-02",
+   "native": "அப்படிச் சொல்ல மாட்டேன்; நிறைய பேருக்கு அக்கறை இருக்கு, அவங்க பாணியில",
+   "roman": "appadis solla maatten; niraiya perukku akkarai irukku, avangga paaniyila",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-03",
+   "native": "அப்போ ஏன் இவ்வளவு சின்னதா கல்யாணம் கேக்கறாங்க?",
+   "roman": "appo en ivvalavu sinnadhaa kalyaanam kekkaraangga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-04",
+   "native": "நீளமா நடத்தினா குடும்பம் கடன்ல மாட்டறதாலா இருக்கலாம்",
+   "roman": "neelamaa nadatthinaa kudumbam kadanla maattaradhaalaa irukkalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-05",
+   "native": "நம்ம வழி தப்புன்னு சொல்றியா?",
+   "roman": "namma vazhi thappunnu solriyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-06",
+   "native": "இல்லவே இல்ல; அது அந்தக் காலத்துக்குச் சரி, சிலது இப்பவும் சரி",
+   "roman": "illave illa; adhu andhag kaalatthukkus sari, siladhu ippavum sari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-07",
+   "native": "ஒரு வழக்கம் பழசுங்கறதால மட்டும் இல்ல, பயன்படறதாலயும் நிலைக்குது",
+   "roman": "oru vazhakkam pazhasunggaradhaala mattum illa, payanbadaradhaalayum nilaikkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-08",
+   "native": "இல்லன்னா சந்திக்கவே மாட்டாதவங்களைத் திருவிழாக்கள் ஒண்ணு சேக்குது",
+   "roman": "illannaa sandhikkave maattaadhavanggalaidh thiruvizhaakkal onnu sekkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-09",
+   "native": "விட வேண்டியது மனுஷங்களை அவமானப்படுத்தற, ஒதுக்கற விஷயங்கள்",
+   "roman": "vida vendiyadhu manushanggalai avamaanappadutthara, odhukkara vishayanggal",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-10",
+   "native": "ஒவ்வொரு தலைமுறையும் எதையோ மாத்துது, அப்புறம் அதையே பாரம்பரியம்னு காப்பாத்துது",
+   "roman": "ovvoru thalaimuraiyum edhaiyo maatthudhu, appuram adhaiye paarambariyamnu kaappaatthudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-03-02",
+   "wrong": [
+    "ta-c1-03-04",
+    "ta-c1-03-06",
+    "ta-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-03-04",
+   "extra": [
+    "ஒரு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-03-08",
+   "wrong": [
+    "ta-c1-03-07",
+    "ta-c1-03-09",
+    "ta-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-03-07",
+   "extra": [
+    "இல்லன்னா"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-03-01",
+     "replies": [
+      {
+       "line": "ta-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-03-03",
+     "replies": [
+      {
+       "line": "ta-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-03-05",
+     "replies": [
+      {
+       "line": "ta-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-03-07",
+    "ta-c1-03-08",
+    "ta-c1-03-09",
+    "ta-c1-03-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-02",
+ "lang": "te",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "te-c1-02-01",
+   "native": "యంత్రాలు మన ఉద్యోగాలు లాక్కుంటాయని మీకు భయం లేదా?",
+   "roman": "yantraalu mana udyogaalu laakkuntaayani meeku bhayam ledaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-02",
+   "native": "కొన్ని ఉద్యోగాలు తప్పకుండా పోతాయి, కానీ కొత్తవి వచ్చే అవకాశం ఉంది",
+   "roman": "konni udyogaalu tappakundaa potaayi, kaani kottavi vachche avakaasham undi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-03",
+   "native": "మీ ఉద్యోగం భద్రంగా ఉన్నప్పుడు అలా చెప్పడం తేలిక",
+   "roman": "mi udyogam bhadrangaa unnappudu alaa cheppadam telika",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-04",
+   "native": "నిజమే; ఈ మార్పు అందరినీ ఒకేలా దెబ్బతీయదు",
+   "roman": "nijame; i maarpu andarini okelaa debbateeyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-05",
+   "native": "మరి యాభై ఏళ్ళ మనిషి ఏం చేయాలి?",
+   "roman": "mari yaabhai ella manishi em cheyaali?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-06",
+   "native": "వారికి సలహా మాత్రమే కాదు, జీతంతో నేర్చుకునే సమయం కావాలి",
+   "roman": "vaariki salahaa maatrame kaadu, jeetanto nerchukune samayam kaavaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-07",
+   "native": "ముఖ్యమైనది ఏంటంటే, మనుషులు ఒక పని నుంచి మరొక పనికి ఎంత త్వరగా మారగలరు",
+   "roman": "mukhyamainadi entante, manushulu oka pani nunchi maroka paniki enta tvaragaa maaragalaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-08",
+   "native": "కొత్త పనిముట్ల భయం తరచూ నష్టం కంటే పెద్దదని చరిత్ర చెబుతోంది",
+   "roman": "kotta panimutla bhayam tarachoo nashtam kante peddadani charitra chebutondi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-09",
+   "native": "అయినా సరే, ఈసారి మార్పు మునుపటి కంటే వేగంగా ఉండవచ్చు",
+   "roman": "ayinaa sare, eesaari maarpu munupati kante vegangaa undavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-10",
+   "native": "పనిముట్లతో పోరాడే బదులు లాభం ఎవరికి దక్కాలో మనం నిర్ణయించాలి",
+   "roman": "panimutlato poraade badulu laabham evariki dakkaalo manam nirnayinchaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-02-02",
+   "wrong": [
+    "te-c1-02-04",
+    "te-c1-02-06",
+    "te-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-02-04",
+   "extra": [
+    "ముఖ్యమైనది"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-02-08",
+   "wrong": [
+    "te-c1-02-07",
+    "te-c1-02-09",
+    "te-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-02-07",
+   "extra": [
+    "కొత్త"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-02-01",
+     "replies": [
+      {
+       "line": "te-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-02-03",
+     "replies": [
+      {
+       "line": "te-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-02-05",
+     "replies": [
+      {
+       "line": "te-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-02-07",
+    "te-c1-02-08",
+    "te-c1-02-09",
+    "te-c1-02-10"
+   ]
+  }
+ ]
+}

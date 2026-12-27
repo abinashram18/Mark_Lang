@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-06",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ml-b2-06-01",
+   "native": "നഗരത്തിലേക്കു മാറാമെന്ന് ആലോചിക്കുന്നു. നീ എന്തു പറയുന്നു?",
+   "roman": "nagaraththilekku maaraamennu aalochikkunnu. ni enthu parayunnu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-02",
+   "native": "അവിടെ ജോലി കൂടുതലാണ്, പക്ഷേ ചെലവും കൂടുതലാണ്",
+   "roman": "avite joli kootuthalaanu, pakshe chelavum kootuthalaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-03",
+   "native": "ഈ ശാന്തമായ ജീവിതം മടുത്തു",
+   "roman": "i shaanthamaaya jeevitham matuththu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-04",
+   "native": "കൈവിട്ടു പോയാൽ ആ ശാന്തത ഓർമ്മ വരും",
+   "roman": "kaivittu poyaal aa shaanthatha ormma varum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-05",
+   "native": "പക്ഷേ അവിടെ ആശുപത്രികളും കോളേജുകളും നല്ലതാണ്",
+   "roman": "pakshe avite aashupathrikalum kolejukalum nallathaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-06",
+   "native": "അത് ശരിയാണ്, അതെല്ലാം വളരെ പ്രധാനമാണ്",
+   "roman": "athu shariyaanu, athellaam valare pradhaanamaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-07",
+   "native": "ഗ്രാമത്തിൽ എല്ലാവർക്കും എല്ലാവരെയും അറിയാം, എന്നാൽ നഗരത്തിൽ അയൽക്കാർ പോലും അപരിചിതരാണ്",
+   "roman": "graamaththil ellaavarkkum ellaavareyum ariyaam, ennaal nagaraththil ayalkkaar polum aparichitharaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-08",
+   "native": "ഇവിടെ വായു ശുദ്ധമാണ്, യാത്രയ്ക്ക് സമയം കുറച്ചു മതി",
+   "roman": "ivite vaayu shuddhamaanu, yaathraykku samayam kurachchu mathi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-09",
+   "native": "നഗരത്തിൽ എത്ര സമ്പാദിച്ചാലും അത്രയും ചെലവാകും",
+   "roman": "nagaraththil ethra sampaadichchaalum athrayum chelavaakum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-06-10",
+   "native": "തീരുമാനിക്കും മുമ്പ് ഒരു വർഷം പരീക്ഷിച്ചു നോക്കിക്കൂടേ?",
+   "roman": "theerumaanikkum mumpu oru varsham pareekshichchu nokkikkoote?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-06-02",
+   "wrong": [
+    "ml-b2-06-04",
+    "ml-b2-06-06",
+    "ml-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-06-04",
+   "extra": [
+    "ഗ്രാമത്തിൽ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-06-08",
+   "wrong": [
+    "ml-b2-06-07",
+    "ml-b2-06-09",
+    "ml-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-06-07",
+   "extra": [
+    "ഇവിടെ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-06-01",
+     "replies": [
+      {
+       "line": "ml-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-06-03",
+     "replies": [
+      {
+       "line": "ml-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-06-05",
+     "replies": [
+      {
+       "line": "ml-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-06-07",
+    "ml-b2-06-08",
+    "ml-b2-06-09",
+    "ml-b2-06-10"
+   ]
+  }
+ ]
+}

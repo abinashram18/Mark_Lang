@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-09",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ta-c1-09-01",
+   "native": "ஃபோனே மொழிபெயர்க்கும்போது எதுக்கு மொழி கத்துக்கணும்?",
+   "roman": "hbone mozhibeyarkkumbodhu edhukku mozhi katthukkanum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-02",
+   "native": "ஃபோன் வார்த்தையைக் கடத்தும், ஆனா உங்களுக்காக நண்பர்களை உருவாக்காது",
+   "roman": "hbon vaartthaiyaig kadatthum, aanaa unggalukkaaga nanbargalai uruvaakkaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-03",
+   "native": "என் வயசுல ஆரம்பிக்கறது ரொம்ப லேட் இல்லையா?",
+   "roman": "en vayasula aarambikkaradhu romba led illaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-04",
+   "native": "பெரியவங்க உச்சரிப்பை மெதுவாக் கத்துக்கலாம், ஆனா இலக்கணம் சீக்கிரம் புரியும்",
+   "roman": "periyavangga uchcharippai medhuvaag katthukkalaam, aanaa ilakkanam seekkiram puriyum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-05",
+   "native": "நீங்க எப்படிச் சமாளிச்சீங்க?",
+   "roman": "neengga eppadis samaalichcheengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-06",
+   "native": "தினமும் கொஞ்சம் பேசினேன், தப்புக்குப் பயப்படல",
+   "roman": "thinamum konjjam pesinen, thappukkub payappadala",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-07",
+   "native": "எவ்வளவு பேசறீங்களோ, அவ்வளவு மனசுல மொழிபெயர்க்கறது குறையும்",
+   "roman": "evvalavu pesareenggalo, avvalavu manasula mozhibeyarkkaradhu kuraiyum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-08",
+   "native": "இன்னொரு மொழி மூலமாத்தான் நம்ம மொழியோட பழக்கங்களைக் கவனிக்கிறோம்",
+   "roman": "innoru mozhi moolamaatthaan namma mozhiyoda pazhakkanggalaig kavanikkirom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-09",
+   "native": "முதல் தடவை ஒரு அந்நியர் என் ஜோக்குக்குச் சிரிச்சப்போ, இது வீண் போகலன்னு தெரிஞ்சுது",
+   "roman": "mudhal thadavai oru anniyar en jokkukkus sirichchappo, idhu veen pogalannu therinjjudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-09-10",
+   "native": "ரெடி ஆகற வரைக்கும் காத்திருக்காதீங்க; இன்னைக்கே ஒரு வாக்கியத்துல ஆரம்பிங்க",
+   "roman": "redi aagara varaikkum kaatthirukkaadheengga; innaikke oru vaakkiyatthula aarambingga",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-09-02",
+   "wrong": [
+    "ta-c1-09-04",
+    "ta-c1-09-06",
+    "ta-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-09-04",
+   "extra": [
+    "எவ்வளவு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-09-08",
+   "wrong": [
+    "ta-c1-09-07",
+    "ta-c1-09-09",
+    "ta-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-09-07",
+   "extra": [
+    "இன்னொரு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-09-01",
+     "replies": [
+      {
+       "line": "ta-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-09-03",
+     "replies": [
+      {
+       "line": "ta-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-09-05",
+     "replies": [
+      {
+       "line": "ta-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-09-07",
+    "ta-c1-09-08",
+    "ta-c1-09-09",
+    "ta-c1-09-10"
+   ]
+  }
+ ]
+}

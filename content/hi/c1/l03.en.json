@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-03",
+ "title": "Old ways and new ways",
+ "story": "Your grandmother and your cousin disagree about how to hold a wedding.",
+ "tip": "Adding weight: not only, but also\nन सिर्फ़ … बल्कि … भी",
+ "notes": {
+  "rp_goal": "Speak for both generations with respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Which tradition should be kept and which should change? Give one of each and explain why.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-03-01",
+   "pron": "AAJ-kal ke BACH-chon ko ha-MAA-re ri-VAA-jon ki PAR-vaah hi nahin, hai na?",
+   "meaning": "Young people no longer care about our customs, do they?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-02",
+   "pron": "main AI-saa nahin ka-HOON-gaa; BA-hu-ton ko PAR-vaah hai, par AP-ne dhang se",
+   "meaning": "I would not say that; many care, but in their own way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-03",
+   "pron": "to UN-hen IT-ni CHHO-ti SHAA-di kyon CHAA-hi-e?",
+   "meaning": "Then why do they want such a short wedding?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-04",
+   "pron": "SHAA-yad IS-li-e ki LAM-bi SHAA-di PA-ri-vaar ko qarz mein daal DE-ti hai",
+   "meaning": "Perhaps because a long one leaves the family in debt",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-05",
+   "pron": "to kya tum KAH-te ho ki ha-MAA-re ta-REE-qe GHA-lat the?",
+   "meaning": "Are you saying our ways were wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-06",
+   "pron": "BIL-kul nahin; ve AP-ne SA-may ke LAA-yaq the, aur kuchh aaj bhi hain",
+   "meaning": "Not at all; they suited their time, and some still suit ours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-07",
+   "pron": "KO-i RI-vaaj na sirf pu-RAA-naa HO-ne se, BAL-ki kaam kaa HO-ne se bhi TIK-taa hai",
+   "meaning": "A custom survives not only because it is old but also because it is useful",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-08",
+   "pron": "TYO-haar un LO-gon ko saath LAA-te hain jo VAR-naa KA-bhi na MIL-te",
+   "meaning": "Festivals bring people together who would otherwise never meet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-09",
+   "pron": "jo CHHOD-naa CHAA-hi-e voh hai har voh baat jo KI-si ko NEE-chaa di-KHAA-e yaa BAA-har RA-khe",
+   "meaning": "What we should drop is anything that shames or excludes people",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-10",
+   "pron": "har PEE-dhi kuchh BA-dal-ti hai, aur phir U-si ko PA-ram-praa KAH-kar ba-CHAA-ti hai",
+   "meaning": "Every generation changes something, and then defends it as tradition",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-08",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "hi-b2-08-01",
+   "native": "ग्राहकों को वापस लाने का किसी के पास कोई विचार है?",
+   "roman": "graahkon ko vaapas laane kaa kisi ke paas koi vichaar hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-02",
+   "native": "मैं शनिवार रविवार को मुफ़्त होम डिलीवरी का सुझाव देना चाहता हूँ",
+   "roman": "main shanivaar ravivaar ko muft hom dileevri kaa sujhaav denaa chaahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-03",
+   "native": "क्या इसमें ख़र्च बहुत नहीं होगा?",
+   "roman": "kya ismen kharch bahut nahin hogaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-04",
+   "native": "अगर हर ऑर्डर की एक कम से कम रक़म रखें, तो नहीं",
+   "roman": "agar har ordar ki ek kam se kam raqam rakhen, to nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-05",
+   "native": "हमें कैसे पता चलेगा कि यह काम कर रहा है?",
+   "roman": "hamen kaise pataa chalegaa ki yeh kaam kar rahaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-06",
+   "native": "हम एक महीना आज़माकर बिक्री की तुलना कर सकते हैं",
+   "roman": "ham ek maheenaa aazmaakar bikri ki tulnaa kar sakte hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-07",
+   "native": "ग्राहकों के जाने की मुख्य वजह यह है कि उनके पास आने का समय नहीं",
+   "roman": "graahkon ke jaane ki mukhya vajah yeh hai ki unke paas aane kaa samay nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-08",
+   "native": "थोड़े में, हम दुकान को उनके दरवाज़े तक ले जाते हैं",
+   "roman": "thode mein, ham dukaan ko unke darvaaze tak le jaate hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-09",
+   "native": "जोखिम है, पर कुछ न करना उससे बड़ा जोखिम है",
+   "roman": "jokhim hai, par kuchh na karnaa usse badaa jokhim hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-10",
+   "native": "आप मंज़ूरी दें तो मैं यह प्रयोग सँभालने को तैयार हूँ",
+   "roman": "aap manzoori den to main yeh prayog sambhaalne ko taiyaar hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-08-02",
+   "wrong": [
+    "hi-b2-08-04",
+    "hi-b2-08-06",
+    "hi-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-08-04",
+   "extra": [
+    "ग्राहकों"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-08-08",
+   "wrong": [
+    "hi-b2-08-07",
+    "hi-b2-08-09",
+    "hi-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-08-07",
+   "extra": [
+    "थोड़े"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-08-01",
+     "replies": [
+      {
+       "line": "hi-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-08-03",
+     "replies": [
+      {
+       "line": "hi-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-08-05",
+     "replies": [
+      {
+       "line": "hi-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-08-07",
+    "hi-b2-08-08",
+    "hi-b2-08-09",
+    "hi-b2-08-10"
+   ]
+  }
+ ]
+}

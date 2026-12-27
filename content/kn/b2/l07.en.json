@@ -1,0 +1,76 @@
+{
+ "id": "kn-b2-07",
+ "title": "Saving water",
+ "story": "The tanker has not come again, and the residents are meeting.",
+ "tip": "What is done to things: is wasted, should be saved\nವ್ಯರ್ಥವಾಗುತ್ತದೆ; ಉಳಿಸಬೇಕು",
+ "notes": {
+  "rp_goal": "Describe the problem and propose what should be done.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a problem in your area's environment: the cause, the effect and two solutions.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "kn-b2-07-01",
+   "pron": "PRA-ti BE-si-ge-yal-li NA-ma-ge NEE-ri-na KO-ra-te YAA-ke?",
+   "meaning": "Why are we short of water every summer?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-02",
+   "pron": "TUM-baa NEE-ru vyar-tha-VAA-gut-ta-de, SAN-gra-hi-su-vu-du BA-ha-la KA-di-me",
+   "meaning": "A lot of water is wasted, and very little is stored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-03",
+   "pron": "A-du sar-KAA-ra-da KE-la-sa AL-la-vaa?",
+   "meaning": "Surely that is the government's job",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-04",
+   "pron": "SVAL-pa MAT-ti-ge, AA-da-re PRA-ti MA-ne-yal-loo TUM-baa MAA-da-ba-hu-du",
+   "meaning": "Partly, but much can be done in every home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-05",
+   "pron": "HAA-gaa-da-re MO-da-lu E-nu MAA-da-be-ku?",
+   "meaning": "What should we do first, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-06",
+   "pron": "SO-ru-va PAI-pu-ga-lan-nu TAK-sha-na sa-ri-pa-di-sa-BE-ku",
+   "meaning": "Leaking pipes should be repaired at once",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-07",
+   "pron": "MAA-li-ge-ya ma-le-NEE-ran-nu SAN-gra-hi-si TO-tak-ke BA-la-sa-ba-hu-du",
+   "meaning": "Rainwater can be collected from the roof and used in the garden",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-08",
+   "pron": "HAT-ti-ra-da KE-re VAR-sha-ga-lin-da KA-sa-din-da TUM-bi-de",
+   "meaning": "The lake near us has been filled with rubbish for years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-09",
+   "pron": "EE-ga-le E-noo MAA-da-did-da-re BAA-vi-ga-lu bat-ti-HO-gut-ta-ve",
+   "meaning": "Unless we act now, the wells will run dry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-10",
+   "pron": "SAA-vi-raa-ru JA-na MAA-di-daa-ga CHIK-ka ba-da-LAA-va-ne-yoo DOD-da-du",
+   "meaning": "Small changes matter when thousands of people make them",
+   "status": "ai_draft"
+  }
+ ]
+}

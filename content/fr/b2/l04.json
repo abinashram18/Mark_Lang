@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-04",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "fr-b2-04-01",
+   "native": "On m'a débité deux fois pour la même commande",
+   "roman": "On m'a débité deux fois pour la même commande",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-02",
+   "native": "Je suis vraiment désolé. Laissez-moi vérifier votre compte",
+   "roman": "Je suis vraiment désolé. Laissez-moi vérifier votre compte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-03",
+   "native": "C'est la deuxième fois que ça arrive",
+   "roman": "C'est la deuxième fois que ça arrive",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-04",
+   "native": "Je comprends votre mécontentement. L'erreur vient de chez nous",
+   "roman": "Je comprends votre mécontentement. L'erreur vient de chez nous",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-05",
+   "native": "Alors quand est-ce que je serai remboursé ?",
+   "roman": "Alors quand est-ce que je serai remboursé ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-06",
+   "native": "La somme devrait vous parvenir sous cinq jours ouvrés",
+   "roman": "La somme devrait vous parvenir sous cinq jours ouvrés",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-07",
+   "native": "Ce que je peux faire, c'est vous envoyer une confirmation aujourd'hui",
+   "roman": "Ce que je peux faire, c'est vous envoyer une confirmation aujourd'hui",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-08",
+   "native": "Si l'argent n'est pas arrivé lundi, appelez ce numéro",
+   "roman": "Si l'argent n'est pas arrivé lundi, appelez ce numéro",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-09",
+   "native": "J'ai noté la réclamation pour que cela ne se reproduise pas",
+   "roman": "J'ai noté la réclamation pour que cela ne se reproduise pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-04-10",
+   "native": "Puis-je faire autre chose pour vous ?",
+   "roman": "Puis-je faire autre chose pour vous ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-04-02",
+   "wrong": [
+    "fr-b2-04-04",
+    "fr-b2-04-06",
+    "fr-b2-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-04-04",
+   "extra": [
+    "Ce"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-04-08",
+   "wrong": [
+    "fr-b2-04-07",
+    "fr-b2-04-09",
+    "fr-b2-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-04-07",
+   "extra": [
+    "Si"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-04-01",
+     "replies": [
+      {
+       "line": "fr-b2-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-04-03",
+     "replies": [
+      {
+       "line": "fr-b2-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-04-05",
+     "replies": [
+      {
+       "line": "fr-b2-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-04-07",
+    "fr-b2-04-08",
+    "fr-b2-04-09",
+    "fr-b2-04-10"
+   ]
+  }
+ ]
+}

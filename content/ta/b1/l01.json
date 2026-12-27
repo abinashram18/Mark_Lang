@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-01",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ta-b1-01-01",
+   "native": "வார இறுதி எப்படி இருந்துச்சு?",
+   "roman": "vaara irudhi eppadi irundhuchchu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-02",
+   "native": "சூப்பரா இருந்துச்சு. நான் ஊருக்குப் போனேன்",
+   "roman": "soopparaa irundhuchchu. naan oorukkub ponen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-03",
+   "native": "யார் கூட போனீங்க?",
+   "roman": "yaar kooda poneengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-04",
+   "native": "அப்பா அம்மா கூட போனேன்",
+   "roman": "appaa ammaa kooda ponen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-05",
+   "native": "அங்க என்ன செஞ்சீங்க?",
+   "roman": "angga enna senjjeengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-06",
+   "native": "சொந்தக்காரங்களைப் பாத்தோம், சேர்ந்து சாப்டோம்",
+   "roman": "sondhakkaaranggalaib paatthom, serndhu saabdom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-07",
+   "native": "முதல்ல பாட்டியைப் பாத்தோம், அப்புறம் கோயிலுக்கு நடந்து போனோம்",
+   "roman": "mudhalla paattiyaib paatthom, appuram koyilukku nadandhu ponom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-08",
+   "native": "சாப்டுட்டு இருக்கும்போது திடீர்னு மழை பெய்ய ஆரம்பிச்சுது",
+   "roman": "saabduttu irukkumbodhu thideernu mazhai peyya aarambichchudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-09",
+   "native": "எல்லாரும் உள்ள ஓடினோம், நிறைய சிரிச்சோம்",
+   "roman": "ellaarum ulla odinom, niraiya sirichchom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-10",
+   "native": "கடைசியில லேட்டா வீட்டுக்கு வந்தோம், களைப்பு ஆனா சந்தோஷம்",
+   "roman": "kadaisiyila lettaa veettukku vandhom, kalaippu aanaa sandhosham",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-01-02",
+   "wrong": [
+    "ta-b1-01-04",
+    "ta-b1-01-06",
+    "ta-b1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-01-04",
+   "extra": [
+    "முதல்ல"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-01-08",
+   "wrong": [
+    "ta-b1-01-07",
+    "ta-b1-01-09",
+    "ta-b1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-01-07",
+   "extra": [
+    "சாப்டுட்டு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-01-01",
+     "replies": [
+      {
+       "line": "ta-b1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-01-03",
+     "replies": [
+      {
+       "line": "ta-b1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-01-05",
+     "replies": [
+      {
+       "line": "ta-b1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-01-07",
+    "ta-b1-01-08",
+    "ta-b1-01-09",
+    "ta-b1-01-10"
+   ]
+  }
+ ]
+}

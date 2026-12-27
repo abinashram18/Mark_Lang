@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-02",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ml-c1-02-01",
+   "native": "യന്ത്രങ്ങൾ നമ്മുടെ ജോലി കൊണ്ടുപോകുമെന്ന് പേടിയില്ലേ?",
+   "roman": "yanthrangngal nammute joli kontupokumennu petiyille?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-02",
+   "native": "ചില ജോലികൾ തീർച്ചയായും പോകും, പക്ഷേ പുതിയവ വരാൻ സാധ്യതയുണ്ട്",
+   "roman": "chila jolikal theerchchayaayum pokum, pakshe puthiyava varaan saadhyathayuntu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-03",
+   "native": "സ്വന്തം ജോലി ഭദ്രമാകുമ്പോൾ അങ്ങനെ പറയാൻ എളുപ്പമാണ്",
+   "roman": "svantham joli bhadramaakumpol angngane parayaan eluppamaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-04",
+   "native": "ശരിയാണ്; ഈ മാറ്റം എല്ലാവരെയും ഒരുപോലെ ബാധിക്കില്ല",
+   "roman": "shariyaanu; i maarram ellaavareyum orupole baadhikkilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-05",
+   "native": "അപ്പോൾ അമ്പതു വയസ്സുള്ള ഒരാൾ എന്തു ചെയ്യണം?",
+   "roman": "appol ampathu vayassulla oraal enthu cheyyanam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-06",
+   "native": "അവർക്ക് ഉപദേശം മാത്രമല്ല, ശമ്പളത്തോടെ പഠിക്കാനുള്ള സമയമാണ് വേണ്ടത്",
+   "roman": "avarkku upadesham maathramalla, shampalaththote pathikkaanulla samayamaanu ventathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-07",
+   "native": "പ്രധാനം എന്തെന്നാൽ, ആളുകൾക്ക് ഒരു ജോലിയിൽ നിന്ന് മറ്റൊന്നിലേക്ക് എത്ര വേഗം മാറാം എന്നതാണ്",
+   "roman": "pradhaanam enthennaal, aalukalkku oru joliyil ninnu marronnilekku ethra vegam maaraam ennathaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-08",
+   "native": "പുതിയ ഉപകരണങ്ങളോടുള്ള പേടി പലപ്പോഴും ദോഷത്തേക്കാൾ വലുതാണെന്ന് ചരിത്രം കാണിക്കുന്നു",
+   "roman": "puthiya upakaranangngalotulla peti palappozhum doshaththekkaal valuthaanennu charithram kaanikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-09",
+   "native": "എന്നിരുന്നാലും, ഇത്തവണ മാറ്റം മുമ്പത്തേക്കാൾ വേഗത്തിലായേക്കാം",
+   "roman": "ennirunnaalum, iththavana maarram mumpaththekkaal vegaththilaayekkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-02-10",
+   "native": "ഉപകരണങ്ങളോട് പൊരുതുന്നതിനു പകരം നേട്ടം ആർക്ക് കിട്ടണമെന്ന് നമ്മൾ തീരുമാനിക്കണം",
+   "roman": "upakaranangngalotu poruthunnathinu pakaram nettam aarkku kittanamennu nammal theerumaanikkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-02-02",
+   "wrong": [
+    "ml-c1-02-04",
+    "ml-c1-02-06",
+    "ml-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-02-04",
+   "extra": [
+    "പ്രധാനം"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-02-08",
+   "wrong": [
+    "ml-c1-02-07",
+    "ml-c1-02-09",
+    "ml-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-02-07",
+   "extra": [
+    "പുതിയ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-02-01",
+     "replies": [
+      {
+       "line": "ml-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-02-03",
+     "replies": [
+      {
+       "line": "ml-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-02-05",
+     "replies": [
+      {
+       "line": "ml-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-02-07",
+    "ml-c1-02-08",
+    "ml-c1-02-09",
+    "ml-c1-02-10"
+   ]
+  }
+ ]
+}

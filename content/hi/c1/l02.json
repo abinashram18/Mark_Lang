@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-02",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "hi-c1-02-01",
+   "native": "क्या आपको डर नहीं कि मशीनें हमारी नौकरियाँ ले लेंगी?",
+   "roman": "kya aapko dar nahin ki masheenen hamaari naukriyaan le lengi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-02",
+   "native": "कुछ नौकरियाँ ज़रूर ख़त्म होंगी, पर नई आने की संभावना है",
+   "roman": "kuchh naukriyaan zaroor khatm hongi, par nai aane ki sambhaavnaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-03",
+   "native": "जब अपनी नौकरी सुरक्षित हो, तो यह कहना आसान है",
+   "roman": "jab apni naukri surakshit ho, to yeh kahnaa aasaan hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-04",
+   "native": "बात सही है; यह बदलाव सबको बराबर चोट नहीं पहुँचाएगा",
+   "roman": "baat sahi hai; yeh badlaav sabko baraabar chot nahin pahunchaaegaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-05",
+   "native": "तो पचास साल का आदमी क्या करे?",
+   "roman": "to pachaas saal kaa aadmi kya kare?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-06",
+   "native": "उन्हें सिर्फ़ सलाह नहीं, वेतन के साथ सीखने का समय चाहिए",
+   "roman": "unhen sirf salaah nahin, vetan ke saath seekhne kaa samay chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-07",
+   "native": "असली बात यह है कि लोग एक काम से दूसरे काम में कितनी जल्दी जा सकते हैं",
+   "roman": "asli baat yeh hai ki log ek kaam se doosre kaam mein kitni jaldi jaa sakte hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-08",
+   "native": "इतिहास बताता है कि नए औज़ारों का डर अक्सर नुक़सान से बड़ा होता है",
+   "roman": "itihaas bataataa hai ki nae auzaaron kaa dar aksar nuqsaan se badaa hotaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-09",
+   "native": "फिर भी, इस बार बदलाव पहले से तेज़ हो सकता है",
+   "roman": "phir bhi, is baar badlaav pahle se tez ho saktaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-10",
+   "native": "औज़ारों से लड़ने के बजाय हमें तय करना चाहिए कि फ़ायदा किसे मिले",
+   "roman": "auzaaron se ladne ke bajaay hamen tay karnaa chaahie ki faaydaa kise mile",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-02-02",
+   "wrong": [
+    "hi-c1-02-04",
+    "hi-c1-02-06",
+    "hi-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-02-04",
+   "extra": [
+    "असली"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-02-08",
+   "wrong": [
+    "hi-c1-02-07",
+    "hi-c1-02-09",
+    "hi-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-02-07",
+   "extra": [
+    "इतिहास"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-02-01",
+     "replies": [
+      {
+       "line": "hi-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-02-03",
+     "replies": [
+      {
+       "line": "hi-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-02-05",
+     "replies": [
+      {
+       "line": "hi-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-02-07",
+    "hi-c1-02-08",
+    "hi-c1-02-09",
+    "hi-c1-02-10"
+   ]
+  }
+ ]
+}

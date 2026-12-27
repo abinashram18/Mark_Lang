@@ -1,0 +1,76 @@
+{
+ "id": "te-c1-02",
+ "title": "Machines and our work",
+ "story": "Your uncle's office has brought in new software, and two desks are empty.",
+ "tip": "Saying how sure you are: it is likely that, what matters is\n… అవకాశం ఉంది; ముఖ్యమైనది ఏంటంటే …",
+ "notes": {
+  "rp_goal": "Talk about causes and likely effects with care.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Will technology take away more jobs than it creates? Say what is certain and what is only likely.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "te-c1-02-01",
+   "pron": "yan-TRAA-lu MA-na u-DYO-gaa-lu LAAK-kun-taa-ya-ni MEE-ku BHA-yam LE-daa?",
+   "meaning": "Are you not worried that machines will take our jobs?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-02",
+   "pron": "KON-ni u-DYO-gaa-lu TAP-pa-kun-daa PO-taa-yi, KAA-ni KOT-ta-vi VACH-che a-va-KAA-sham UN-di",
+   "meaning": "Some jobs will certainly disappear, but new ones are likely to appear",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-03",
+   "pron": "mi u-DYO-gam BHA-dran-gaa UN-nap-pu-du A-laa CHEP-pa-dam TE-li-ka",
+   "meaning": "That is easy to say when your own job is safe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-04",
+   "pron": "NI-ja-me; i MAAR-pu AN-da-ri-ni o-KE-laa deb-ba-TEE-ya-du",
+   "meaning": "Fair enough; the change will not hurt everyone equally",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-05",
+   "pron": "MA-ri YAA-bhai EL-la MA-ni-shi em CHE-yaa-li?",
+   "meaning": "What should a person of fifty do, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-06",
+   "pron": "VAA-ri-ki SA-la-haa MAA-tra-me KAA-du, JEE-tan-to NER-chu-ku-ne SA-ma-yam KAA-vaa-li",
+   "meaning": "They need paid time to learn, not just advice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-07",
+   "pron": "mu-khya-MAI-na-di EN-tan-te, MA-nu-shu-lu O-ka PA-ni NUN-chi MA-ro-ka PA-ni-ki EN-ta TVA-ra-gaa MAA-ra-ga-la-ru",
+   "meaning": "What matters is how quickly people can move from one kind of work to another",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-08",
+   "pron": "KOT-ta PA-ni-mut-la BHA-yam TA-ra-choo NASH-tam KAN-te PED-da-da-ni CHA-ri-tra che-bu-TON-di",
+   "meaning": "History suggests that fear of new tools is often greater than the harm",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-09",
+   "pron": "A-yi-naa SA-re, EE-saa-ri MAAR-pu MU-nu-pa-ti KAN-te VE-gan-gaa UN-da-vach-chu",
+   "meaning": "Even so, this time the change may be faster than before",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-02-10",
+   "pron": "PA-ni-mut-la-to PO-raa-de BA-du-lu LAA-bham E-va-ri-ki dak-KAA-lo MA-nam nir-na-yin-CHAA-li",
+   "meaning": "Rather than fighting the tools, we should decide who shares the gain",
+   "status": "ai_draft"
+  }
+ ]
+}

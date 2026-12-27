@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-09",
+ "lang": "en",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "en-c1-09-01",
+   "native": "Why learn a language when my phone can translate?",
+   "roman": "Why learn a language when my phone can translate?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-02",
+   "native": "A phone can pass on words, but it cannot make friends for you",
+   "roman": "A phone can pass on words, but it cannot make friends for you",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-03",
+   "native": "Is it not too late to start at my age?",
+   "roman": "Is it not too late to start at my age?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-04",
+   "native": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "roman": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-05",
+   "native": "How did you manage it yourself?",
+   "roman": "How did you manage it yourself?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-06",
+   "native": "I spoke a little every day and was not afraid of mistakes",
+   "roman": "I spoke a little every day and was not afraid of mistakes",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-07",
+   "native": "The more you speak, the less you translate in your head",
+   "roman": "The more you speak, the less you translate in your head",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-08",
+   "native": "It is through another language that we notice the habits of our own",
+   "roman": "It is through another language that we notice the habits of our own",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-09",
+   "native": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "roman": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-09-10",
+   "native": "So do not wait to be ready; begin with one sentence today",
+   "roman": "So do not wait to be ready; begin with one sentence today",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-09-02",
+   "wrong": [
+    "en-c1-09-04",
+    "en-c1-09-06",
+    "en-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-09-04",
+   "extra": [
+    "more"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-09-08",
+   "wrong": [
+    "en-c1-09-07",
+    "en-c1-09-09",
+    "en-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-09-07",
+   "extra": [
+    "It"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-09-01",
+     "replies": [
+      {
+       "line": "en-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-09-03",
+     "replies": [
+      {
+       "line": "en-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-09-05",
+     "replies": [
+      {
+       "line": "en-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-09-07",
+    "en-c1-09-08",
+    "en-c1-09-09",
+    "en-c1-09-10"
+   ]
+  }
+ ]
+}

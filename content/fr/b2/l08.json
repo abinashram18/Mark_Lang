@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-08",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "fr-b2-08-01",
+   "native": "Quelqu'un a une idée pour faire revenir nos clients ?",
+   "roman": "Quelqu'un a une idée pour faire revenir nos clients ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-02",
+   "native": "Je voudrais proposer la livraison gratuite le week-end",
+   "roman": "Je voudrais proposer la livraison gratuite le week-end",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-03",
+   "native": "Est-ce que cela ne nous coûterait pas trop cher ?",
+   "roman": "Est-ce que cela ne nous coûterait pas trop cher ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-04",
+   "native": "Pas si nous fixons un montant minimum par commande",
+   "roman": "Pas si nous fixons un montant minimum par commande",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-05",
+   "native": "Comment saurons-nous si ça marche ?",
+   "roman": "Comment saurons-nous si ça marche ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-06",
+   "native": "Nous pourrions essayer un mois et comparer les ventes",
+   "roman": "Nous pourrions essayer un mois et comparer les ventes",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-07",
+   "native": "La raison principale, c'est que les clients n'ont pas le temps de venir",
+   "roman": "La raison principale, c'est que les clients n'ont pas le temps de venir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-08",
+   "native": "En bref, nous apportons le magasin à leur porte",
+   "roman": "En bref, nous apportons le magasin à leur porte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-09",
+   "native": "Il y a un risque, mais ne rien faire en est un plus grand",
+   "roman": "Il y a un risque, mais ne rien faire en est un plus grand",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-10",
+   "native": "Si vous êtes d'accord, je suis prêt à diriger l'essai",
+   "roman": "Si vous êtes d'accord, je suis prêt à diriger l'essai",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-08-02",
+   "wrong": [
+    "fr-b2-08-04",
+    "fr-b2-08-06",
+    "fr-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-08-04",
+   "extra": [
+    "La"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-08-08",
+   "wrong": [
+    "fr-b2-08-07",
+    "fr-b2-08-09",
+    "fr-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-08-07",
+   "extra": [
+    "En"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-08-01",
+     "replies": [
+      {
+       "line": "fr-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-08-03",
+     "replies": [
+      {
+       "line": "fr-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-08-05",
+     "replies": [
+      {
+       "line": "fr-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-08-07",
+    "fr-b2-08-08",
+    "fr-b2-08-09",
+    "fr-b2-08-10"
+   ]
+  }
+ ]
+}

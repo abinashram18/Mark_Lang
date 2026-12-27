@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-08",
+ "title": "A hard choice",
+ "story": "A friend asks whether you were right to refuse that job abroad.",
+ "tip": "Looking back: had I, I would have\nWäre ich …, hätte ich …",
+ "notes": {
+  "rp_goal": "Look back honestly and say what you learned.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a hard decision: the choices, what you gave up, and what you would do today.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-08-01",
+   "pron": "buh-ROY-uhn zee MANKH-mahl, dee SHTE-luh AP-guh-laynt tsoo HAH-buhn?",
+   "meaning": "Do you ever regret turning down that job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-02",
+   "pron": "hin unt VEE-der, op-VOHL ikh dee en-CHAI-dung I-mer nokh RIKH-tikh FIN-duh",
+   "meaning": "Now and then, though I still think it was the right choice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-03",
+   "pron": "vas hat zee zoh shvayr guh-MAKHT?",
+   "meaning": "What made it so difficult?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-04",
+   "pron": "das guh-HALT vahr OWS-guh-tsaikh-nuht, ah-ber mai-nuh EL-tern BROWKH-tuhn mikh in der NEH-uh",
+   "meaning": "The salary was excellent, but my parents needed me close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-05",
+   "pron": "VEWR-duhn zee HOY-tuh guh-NOW-zoh en-CHAI-duhn?",
+   "meaning": "Would you decide the same way today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-06",
+   "pron": "vahr-SHAI-nlikh, ah-ber ikh VEWR-duh um mayr buh-DENGK-tsait BI-tuhn",
+   "meaning": "Probably, but I would ask for more time to think",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-07",
+   "pron": "VEH-ruh ikh guh-GA-nguhn, he-tuh ikh mayr fer-DEENT, ah-ber dee-zuh YAH-ruh fer-PAST",
+   "meaning": "Had I gone, I would have earned more, but I would have missed those years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-08",
+   "pron": "ikh hah-buh AP-guh-voh-guhn, vas man SHPEH-ter nakh-HOH-luhn kan unt vas nikht",
+   "meaning": "I weighed what I could get back later against what I could not",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-09",
+   "pron": "gelt kan man VEE-der fer-DEE-nuhn, guh-MAIN-zah-muh tsait nikht",
+   "meaning": "Money can be earned again; time with people cannot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-10",
+   "pron": "guh-LERNT hah-buh ikh, in ROO-uh tsoo en-CHAI-duhn unt dan nikht mayr tsoo-REWK-tsoo-bli-kuhn",
+   "meaning": "What I learned is to decide with a calm head and then stop looking back",
+   "status": "ai_draft"
+  }
+ ]
+}

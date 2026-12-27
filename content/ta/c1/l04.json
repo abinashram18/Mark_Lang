@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-04",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ta-c1-04-01",
+   "native": "இது அடுத்த வாரம் வெளிய வரணும். யாருக்காவது ஆட்சேபம்?",
+   "roman": "idhu aduttha vaaram veliya varanum. yaarukkaavadhu aadsebam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-02",
+   "native": "வேகம் ஏன் முக்கியம்னு புரியுது; ஆனாலும் எனக்கு ஒரு பெரிய கவலை இருக்கு",
+   "roman": "vegam en mukkiyamnu puriyudhu; aanaalum enakku oru periya kavalai irukku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-03",
+   "native": "இன்னும் தள்ளிப் போட்டுட்டே இருக்க முடியாது",
+   "roman": "innum thallib pottutte irukka mudiyaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-04",
+   "native": "ஒத்துக்கறேன், அதனாலதான் முதல்ல ஒரு சின்னப் பகுதியை வெளியிடலாம்னு சொல்றேன்",
+   "roman": "otthukkaren, adhanaaladhaan mudhalla oru sinnab pagudhiyai veliyidalaamnu solren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-05",
+   "native": "நமக்கு முன்னாடி போட்டிக் கம்பெனி வந்துட்டா?",
+   "roman": "namakku munnaadi pottig kambeni vandhuttaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-06",
+   "native": "உடைஞ்ச பொருளை விட லேட்டான பொருளை கஸ்டமர் ஈசியா மன்னிப்பாங்க",
+   "roman": "udainjja porulai vida lettaana porulai kasdamar eesiyaa mannippaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-07",
+   "native": "போன தடவை அவசரப்பட்டதுல, சரி பண்ண ரெண்டு மாசம் ஆச்சு",
+   "roman": "pona thadavai avasarappattadhula, sari panna rendu maasam aachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-08",
+   "native": "நான் தப்பா இருக்கலாம், ஆனா டெஸ்ட் ரிசல்ட் எனக்கு நம்பிக்கை கொடுக்கல",
+   "roman": "naan thappaa irukkalaam, aanaa tesd risald enakku nambikkai kodukkala",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-09",
+   "native": "வெளியிடறதுக்கு முன்னாடி எது கண்டிப்பா வேலை செய்யணும்னு முடிவு பண்ணலாமா?",
+   "roman": "veliyidaradhukku munnaadi edhu kandippaa velai seyyanumnu mudivu pannalaamaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-04-10",
+   "native": "நீங்க என்ன முடிவு எடுத்தாலும், அதை வெற்றியாக்க முழுசா உழைப்பேன்",
+   "roman": "neengga enna mudivu edutthaalum, adhai vetriyaakka muzhusaa uzhaippen",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-04-02",
+   "wrong": [
+    "ta-c1-04-04",
+    "ta-c1-04-06",
+    "ta-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-04-04",
+   "extra": [
+    "போன"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-04-08",
+   "wrong": [
+    "ta-c1-04-07",
+    "ta-c1-04-09",
+    "ta-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-04-07",
+   "extra": [
+    "நான்"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-04-01",
+     "replies": [
+      {
+       "line": "ta-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-04-03",
+     "replies": [
+      {
+       "line": "ta-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-04-05",
+     "replies": [
+      {
+       "line": "ta-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-04-07",
+    "ta-c1-04-08",
+    "ta-c1-04-09",
+    "ta-c1-04-10"
+   ]
+  }
+ ]
+}

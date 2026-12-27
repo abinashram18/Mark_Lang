@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-02",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ta-c1-02-01",
+   "native": "மெஷின்கள் நம்ம வேலையை எடுத்துக்கும்னு கவலை இல்லையா?",
+   "roman": "meshingal namma velaiyai edutthukkumnu kavalai illaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-02",
+   "native": "சில வேலைகள் நிச்சயமா போகும், ஆனா புது வேலைகள் வரலாம்",
+   "roman": "sila velaigal nichchayamaa pogum, aanaa pudhu velaigal varalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-03",
+   "native": "உங்க வேலை பத்திரமா இருக்கும்போது அப்படிச் சொல்றது ஈசி",
+   "roman": "ungga velai patthiramaa irukkumbodhu appadis solradhu eesi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-04",
+   "native": "நியாயம்தான்; இந்த மாற்றம் எல்லாரையும் ஒரே மாதிரி பாதிக்காது",
+   "roman": "niyaayamdhaan; indha maatram ellaaraiyum ore maadhiri paadhikkaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-05",
+   "native": "அப்போ அம்பது வயசு ஆள் என்ன பண்ணணும்?",
+   "roman": "appo ambadhu vayasu aal enna pannanum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-06",
+   "native": "அவங்களுக்கு வெறும் அறிவுரை இல்ல, சம்பளத்தோட கத்துக்கற நேரம் வேணும்",
+   "roman": "avanggalukku verum arivurai illa, sambalatthoda katthukkara neram venum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-07",
+   "native": "ஒரு வகை வேலையில இருந்து இன்னொண்ணுக்கு எவ்வளவு சீக்கிரம் மாற முடியும்ங்கறதுதான் முக்கியம்",
+   "roman": "oru vagai velaiyila irundhu innonnukku evvalavu seekkiram maara mudiyumnggaradhudhaan mukkiyam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-08",
+   "native": "புதுக் கருவிகள் மேல இருக்கற பயம் பாதிப்பை விடப் பெருசா இருக்கும்னு வரலாறு காட்டுது",
+   "roman": "pudhug karuvigal mela irukkara payam paadhippai vidab perusaa irukkumnu varalaaru kaattudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-09",
+   "native": "இருந்தாலும், இந்தத் தடவை மாற்றம் முன்னைவிட வேகமா இருக்கலாம்",
+   "roman": "irundhaalum, indhadh thadavai maatram munnaivida vegamaa irukkalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-02-10",
+   "native": "கருவிகளோட சண்டை போடறதை விட, லாபம் யாருக்குப் போகணும்னு முடிவு பண்ணணும்",
+   "roman": "karuvigaloda sandai podaradhai vida, laabam yaarukkub poganumnu mudivu pannanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-02-02",
+   "wrong": [
+    "ta-c1-02-04",
+    "ta-c1-02-06",
+    "ta-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-02-04",
+   "extra": [
+    "ஒரு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-02-08",
+   "wrong": [
+    "ta-c1-02-07",
+    "ta-c1-02-09",
+    "ta-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-02-07",
+   "extra": [
+    "புதுக்"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-02-01",
+     "replies": [
+      {
+       "line": "ta-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-02-03",
+     "replies": [
+      {
+       "line": "ta-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-02-05",
+     "replies": [
+      {
+       "line": "ta-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-02-07",
+    "ta-c1-02-08",
+    "ta-c1-02-09",
+    "ta-c1-02-10"
+   ]
+  }
+ ]
+}

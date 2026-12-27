@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-05",
+ "title": "Calling the house owner",
+ "story": "Water has been leaking in the bathroom since last night.",
+ "tip": "Since when: since, for\n… ಇಂದ …; ನಿನ್ನೆಯಿಂದ",
+ "notes": {
+  "rp_goal": "Explain the problem and fix a time for repair.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a problem at home: since when, how bad it is and when someone can come.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-05-01",
+   "pron": "HA-lo, E-naa-da-roo TON-da-re-yaa?",
+   "meaning": "Hello, is anything wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-02",
+   "pron": "BAA-troom PAI-pi-nin-da NEE-ru SO-rut-ti-de",
+   "meaning": "Water is leaking from the bathroom pipe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-03",
+   "pron": "YAA-vaa-gi-nin-da SO-rut-ti-de?",
+   "meaning": "Since when has it been leaking?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-04",
+   "pron": "NIN-ne RAA-tri-yin-da, EE-ga IN-noo JAAS-ti AA-gut-ti-de",
+   "meaning": "Since last night, and it is getting worse",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-05",
+   "pron": "NAA-le SAN-je OB-ba-ran-nu ka-li-sut-TE-ne",
+   "meaning": "I can send a man tomorrow evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-06",
+   "pron": "A-da-ra BA-da-lu I-vat-tu BE-lig-ge-ye BA-ra-lu AA-gut-ta-daa?",
+   "meaning": "Could he come this morning instead?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-07",
+   "pron": "KE-la-ge BA-ket it-tid-DE-ne, AA-da-re BE-ga TUM-but-ti-de",
+   "meaning": "I have put a bucket under it, but it fills up fast",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-08",
+   "pron": "BE-ga SA-ri MAA-da-did-da-re GO-de HAA-laa-gut-ta-de",
+   "meaning": "If it is not repaired soon, the wall will be damaged",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-09",
+   "pron": "NAA-nu E-ra-du GAN-te-ya-va-re-ge MA-ne-yal-li i-rut-TE-ne",
+   "meaning": "I will be at home until two o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-10",
+   "pron": "A-va-ru HO-ra-du-va MUN-che NA-na-ge phon MAA-da-lu HE-li",
+   "meaning": "Please call me before he starts",
+   "status": "ai_draft"
+  }
+ ]
+}

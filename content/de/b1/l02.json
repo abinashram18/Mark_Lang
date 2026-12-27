@@ -1,0 +1,263 @@
+{
+ "id": "de-b1-02",
+ "lang": "de",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "de-b1-02-01",
+   "native": "Wie ist deine Stadt?",
+   "roman": "Wie ist deine Stadt?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-02",
+   "native": "Sie ist klein, aber sehr lebendig",
+   "roman": "Sie ist klein, aber sehr lebendig",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-03",
+   "native": "Was gefällt dir dort am besten?",
+   "roman": "Was gefällt dir dort am besten?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Was gefaellt dir dort am besten?"
+   ]
+  },
+  {
+   "id": "de-b1-02-04",
+   "native": "Ich mag die Leute, weil sich alle gegenseitig helfen",
+   "roman": "Ich mag die Leute, weil sich alle gegenseitig helfen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-05",
+   "native": "Gibt es etwas, das dir nicht gefällt?",
+   "roman": "Gibt es etwas, das dir nicht gefällt?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Gibt es etwas, das dir nicht gefaellt?"
+   ]
+  },
+  {
+   "id": "de-b1-02-06",
+   "native": "Die Straßen sind schlecht, besonders in der Regenzeit",
+   "roman": "Die Straßen sind schlecht, besonders in der Regenzeit",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Die Strassen sind schlecht, besonders in der Regenzeit"
+   ]
+  },
+  {
+   "id": "de-b1-02-07",
+   "native": "Es gibt einen großen See, an dem die Leute abends spazieren gehen",
+   "roman": "Es gibt einen großen See, an dem die Leute abends spazieren gehen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Es gibt einen grossen See, an dem die Leute abends spazieren gehen"
+   ]
+  },
+  {
+   "id": "de-b1-02-08",
+   "native": "Das Essen dort ist billiger und leckerer als in der Stadt",
+   "roman": "Das Essen dort ist billiger und leckerer als in der Stadt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-09",
+   "native": "Ich bin für die Arbeit weggezogen, deshalb vermisse ich sie sehr",
+   "roman": "Ich bin für die Arbeit weggezogen, deshalb vermisse ich sie sehr",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich bin fuer die Arbeit weggezogen, deshalb vermisse ich sie sehr"
+   ]
+  },
+  {
+   "id": "de-b1-02-10",
+   "native": "Wenn du kommst, zeige ich dir alles",
+   "roman": "Wenn du kommst, zeige ich dir alles",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b1-02-02",
+   "wrong": [
+    "de-b1-02-04",
+    "de-b1-02-06",
+    "de-b1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b1-02-04",
+   "extra": [
+    "Es"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b1-02-08",
+   "wrong": [
+    "de-b1-02-07",
+    "de-b1-02-09",
+    "de-b1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b1-02-07",
+   "extra": [
+    "Das"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b1-02-01",
+     "replies": [
+      {
+       "line": "de-b1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b1-02-03",
+     "replies": [
+      {
+       "line": "de-b1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b1-02-05",
+     "replies": [
+      {
+       "line": "de-b1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b1-02-07",
+    "de-b1-02-08",
+    "de-b1-02-09",
+    "de-b1-02-10"
+   ]
+  }
+ ]
+}

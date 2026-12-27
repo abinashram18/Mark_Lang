@@ -1,0 +1,251 @@
+{
+ "id": "de-b1-05",
+ "lang": "de",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "de-b1-05-01",
+   "native": "Hallo, stimmt etwas nicht?",
+   "roman": "Hallo, stimmt etwas nicht?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-02",
+   "native": "Aus dem Rohr im Bad tropft Wasser",
+   "roman": "Aus dem Rohr im Bad tropft Wasser",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-03",
+   "native": "Seit wann tropft es?",
+   "roman": "Seit wann tropft es?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-04",
+   "native": "Seit gestern Abend, und es wird schlimmer",
+   "roman": "Seit gestern Abend, und es wird schlimmer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-05",
+   "native": "Ich kann morgen Abend jemanden schicken",
+   "roman": "Ich kann morgen Abend jemanden schicken",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-06",
+   "native": "Könnte er stattdessen heute Vormittag kommen?",
+   "roman": "Könnte er stattdessen heute Vormittag kommen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Koennte er stattdessen heute Vormittag kommen?"
+   ]
+  },
+  {
+   "id": "de-b1-05-07",
+   "native": "Ich habe einen Eimer daruntergestellt, aber er ist schnell voll",
+   "roman": "Ich habe einen Eimer daruntergestellt, aber er ist schnell voll",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-08",
+   "native": "Wenn es nicht bald repariert wird, geht die Wand kaputt",
+   "roman": "Wenn es nicht bald repariert wird, geht die Wand kaputt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-09",
+   "native": "Ich bin bis zwei Uhr zu Hause",
+   "roman": "Ich bin bis zwei Uhr zu Hause",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-10",
+   "native": "Bitte sagen Sie ihm, er soll mich vorher anrufen",
+   "roman": "Bitte sagen Sie ihm, er soll mich vorher anrufen",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b1-05-02",
+   "wrong": [
+    "de-b1-05-04",
+    "de-b1-05-06",
+    "de-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b1-05-04",
+   "extra": [
+    "Ich"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b1-05-08",
+   "wrong": [
+    "de-b1-05-07",
+    "de-b1-05-09",
+    "de-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b1-05-07",
+   "extra": [
+    "Wenn"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b1-05-01",
+     "replies": [
+      {
+       "line": "de-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b1-05-03",
+     "replies": [
+      {
+       "line": "de-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b1-05-05",
+     "replies": [
+      {
+       "line": "de-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b1-05-07",
+    "de-b1-05-08",
+    "de-b1-05-09",
+    "de-b1-05-10"
+   ]
+  }
+ ]
+}

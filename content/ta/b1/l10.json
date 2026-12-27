@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-10",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "ta-b1-10-01",
+   "native": "கவலையா இருக்கீங்க. என்ன ஆச்சு?",
+   "roman": "kavalaiyaa irukkeengga. enna aachchu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-02",
+   "native": "பெங்களூர் ட்ரெயினைத் தவற விட்டுட்டேன்",
+   "roman": "penggaloor treyinaidh thavara vittutten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-03",
+   "native": "எப்படி ஆச்சு?",
+   "roman": "eppadi aachchu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-04",
+   "native": "நான் ஸ்டேஷன் வர்றதுக்குள்ள அது போயிருந்துச்சு",
+   "roman": "naan sdeshan varradhukkulla adhu poyirundhuchchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-05",
+   "native": "இன்னைக்கு வேற ட்ரெயின் இருக்கா?",
+   "roman": "innaikku vera treyin irukkaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-06",
+   "native": "இல்லை, அதனால நைட் பஸ்ல போகணும்",
+   "roman": "illai, adhanaala naid pasla poganum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-07",
+   "native": "மழையால ட்ராஃபிக் பயங்கரமா இருந்துச்சு",
+   "roman": "mazhaiyaala traahbig payanggaramaa irundhuchchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-08",
+   "native": "நாளைக்குக் காலை ஒன்பது மணிக்குள்ள அங்க இருக்கணும்",
+   "roman": "naalaikkug kaalai onbadhu manikkulla angga irukkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-09",
+   "native": "பஸ் எங்க நிக்கும்னு சொல்ல முடியுமா?",
+   "roman": "pas engga nikkumnu solla mudiyumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-10",
+   "native": "அடுத்த தடவை ஒரு மணி நேரம் முன்னாடியே கிளம்புவேன்",
+   "roman": "aduttha thadavai oru mani neram munnaadiye kilambuven",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-10-02",
+   "wrong": [
+    "ta-b1-10-04",
+    "ta-b1-10-06",
+    "ta-b1-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-10-04",
+   "extra": [
+    "மழையால"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-10-08",
+   "wrong": [
+    "ta-b1-10-07",
+    "ta-b1-10-09",
+    "ta-b1-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-10-07",
+   "extra": [
+    "நாளைக்குக்"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-10-01",
+     "replies": [
+      {
+       "line": "ta-b1-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-10-03",
+     "replies": [
+      {
+       "line": "ta-b1-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-10-05",
+     "replies": [
+      {
+       "line": "ta-b1-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-10-07",
+    "ta-b1-10-08",
+    "ta-b1-10-09",
+    "ta-b1-10-10"
+   ]
+  }
+ ]
+}

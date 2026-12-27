@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\nനിങ്ങൾ … ചെയ്യണം; … ചെയ്തു നോക്കൂ",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-06-01",
+   "pron": "KSHEE-nich-cha PO-le UN-tal-lo. su-kha-MAA-no?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-02",
+   "pron": "EE-yi-te-yaa-yi E-nik-ku SHA-rik-ku U-rak-kam KIT-tun-nil-la",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-03",
+   "pron": "EN-theng-ki-lum VI-sha-ma-mun-to?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-04",
+   "pron": "JO-li KOO-tu-tha-laa-nu, RAA-thri-yum A-thu-than-ne CHIN-thik-kum",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-05",
+   "pron": "KI-tak-ka-yil phon NOK-kun-na-thu NIRTH-tha-nam",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-06",
+   "pron": "NING-ngal PA-ranj-nja-thu sha-ri-YAA-nu. IN-nu RAA-thri THAN-ne SHRA-mik-kaam",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-07",
+   "pron": "MUM-pu EN-num VAI-kun-ne-ram na-tak-ku-MAA-yi-run-nu, IP-pol NIRTH-thi",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-08",
+   "pron": "VAI-ki KAAP-pi KU-tich-chaal ma-nik-KOO-ru-ka-lo-lam U-rak-kam VA-ril-la",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-09",
+   "pron": "JO-li-bhaa-rath-thep-par-ri MAA-ne-ja-ro-tu san-SAA-rik-kaa-men-nu vi-CHAA-rik-kun-nu",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-10",
+   "pron": "KU-ranj-njil-leng-kil DOK-ta-re KAA-num",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

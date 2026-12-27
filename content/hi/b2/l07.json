@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-07",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "hi-b2-07-01",
+   "native": "हर गर्मी में हमें पानी की कमी क्यों होती है?",
+   "roman": "har garmi mein hamen paani ki kami kyon hoti hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-02",
+   "native": "बहुत पानी बर्बाद होता है, और बहुत कम जमा किया जाता है",
+   "roman": "bahut paani barbaad hotaa hai, aur bahut kam jamaa kiyaa jaataa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-03",
+   "native": "यह तो सरकार का काम है न?",
+   "roman": "yeh to sarkaar kaa kaam hai na?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-04",
+   "native": "कुछ हद तक, पर हर घर में बहुत कुछ किया जा सकता है",
+   "roman": "kuchh had tak, par har ghar mein bahut kuchh kiyaa jaa saktaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-05",
+   "native": "तो सबसे पहले क्या करना चाहिए?",
+   "roman": "to sabse pahle kya karnaa chaahie?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-06",
+   "native": "टपकते पाइप तुरंत ठीक किए जाने चाहिए",
+   "roman": "tapakte paaip turant theek kie jaane chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-07",
+   "native": "छत से बारिश का पानी जमा करके बग़ीचे में इस्तेमाल किया जा सकता है",
+   "roman": "chhat se baarish kaa paani jamaa karke bagheeche mein istemaal kiyaa jaa saktaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-08",
+   "native": "पास की झील बरसों से कचरे से भरी पड़ी है",
+   "roman": "paas ki jheel barson se kachre se bhari padi hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-09",
+   "native": "अगर हम अभी कुछ न करें, तो कुएँ सूख जाएँगे",
+   "roman": "agar ham abhi kuchh na karen, to kuen sookh jaaenge",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-10",
+   "native": "जब हज़ारों लोग करें, तो छोटे बदलाव भी बड़े होते हैं",
+   "roman": "jab hazaaron log karen, to chhote badlaav bhi bade hote hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-07-02",
+   "wrong": [
+    "hi-b2-07-04",
+    "hi-b2-07-06",
+    "hi-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-07-04",
+   "extra": [
+    "छत"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-07-08",
+   "wrong": [
+    "hi-b2-07-07",
+    "hi-b2-07-09",
+    "hi-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-07-07",
+   "extra": [
+    "पास"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-07-01",
+     "replies": [
+      {
+       "line": "hi-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-07-03",
+     "replies": [
+      {
+       "line": "hi-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-07-05",
+     "replies": [
+      {
+       "line": "hi-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-07-07",
+    "hi-b2-07-08",
+    "hi-b2-07-09",
+    "hi-b2-07-10"
+   ]
+  }
+ ]
+}

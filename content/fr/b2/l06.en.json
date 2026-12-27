@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-06",
+ "title": "City or village",
+ "story": "Your cousin wants to leave the village for the city.",
+ "tip": "Comparing: more than, whereas\n… plus … que …, tandis que …",
+ "notes": {
+  "rp_goal": "Compare the two and give honest advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Compare life in a city and a village: cost, work, health and friends. Which suits you?",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-06-01",
+   "pron": "zhuh pahns par-TEER ahn veel. kes-kuh tew ahn dee?",
+   "meaning": "I am thinking of moving to the city. What do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-02",
+   "pron": "eel ee a plew duh tra-VAY LA-BA, me la vee e plew sher",
+   "meaning": "There is more work there, but life is more expensive",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-03",
+   "pron": "zhahnn ay a-say duh set vee trahn-KEEL",
+   "meaning": "I am tired of this quiet life",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-04",
+   "pron": "luh kalm tuh mahn-KRA PER-TETR kahn tew loh-RA per-DEW",
+   "meaning": "You may miss the quiet once you have lost it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-05",
+   "pron": "me layz oh-pee-TOHZ ay layz ew-nee-ver-see-TAY son me-YERR LA-BA",
+   "meaning": "But the hospitals and colleges are better there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-06",
+   "pron": "se vre, ay say shohz kont boh-KOO",
+   "meaning": "That is true, and those things matter a great deal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-07",
+   "pron": "oh vee-LAZH tool-MOND suh ko-NE, tahn-dee kahn veel lay vwa-ZEN son soo-VAHN dayz en-ko-NEW",
+   "meaning": "In a village people know each other, whereas in a city neighbours are often strangers",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-08",
+   "pron": "ler e plew pewr ee-SEE, ay on pas mwen duh tahn dahn lay trahns-POR",
+   "meaning": "The air is cleaner here, and you spend less time travelling",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-09",
+   "pron": "plewz on gany ahn veel, plewz on day-PAHNS",
+   "meaning": "The more you earn in the city, the more you seem to spend",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-10",
+   "pron": "poor-kwa nuh paz ay-se-YAY ernn ahn a-vahn duh day-see-DAY?",
+   "meaning": "Why not try it for a year before you decide?",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\nMan sagt, dass … ; anscheinend",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-09-01",
+   "pron": "hast doo fon der NOY-uhn BREW-kuh guh-HERRT?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-02",
+   "pron": "man zahkt, das dee AR-bai-tuhn nahkh daym fest buh-GI-nuhn",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-03",
+   "pron": "vayr hat deer das er-TSEHLT?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-04",
+   "pron": "es shtant in der TSAI-tung, AL-zoh shaint es vahr tsoo zain",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-05",
+   "pron": "glowpst doo, das das goot fewr uns ist?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-06",
+   "pron": "es virt VAY-ni-ger fer-KAYR GAY-buhn, ah-ber ai-ni-guh LEH-duhn MEW-suhn fi-LAIKHT SHLEE-suhn",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-07",
+   "pron": "AN-shai-nuhnt hat man dayn buh-ZI-tsern ai-nuh TSAH-lung TSOO-gay-zahkt",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-08",
+   "pron": "NEE-mant vais guh-NOW, vee LA-nguh dee AR-bai-tuhn DOW-ern",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-09",
+   "pron": "ikh VEWR-duh LEE-ber owf dee o-fee-TSYE-luh MIT-tai-lung VAR-tuhn, buh-FOHR ikh meer ZOR-guhn MA-khuh",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-10",
+   "pron": "ven es un-zruh SHTRAH-suh trift, zol-tuhn veer uns guh-MAIN-zahm MEL-duhn",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}

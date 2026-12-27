@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-01",
+ "title": "Your strengths at an interview",
+ "story": "The interviewer closes your file and looks up.",
+ "tip": "Experience up to now: have been doing, for, since\nഞാൻ മൂന്നു വർഷമായി … ചെയ്യുന്നു",
+ "notes": {
+  "rp_goal": "Talk about your experience and strengths with examples.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Introduce yourself for a job: experience, one strength with an example, and why this job.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-01-01",
+   "pron": "NING-nga-lu-te PA-ri-cha-yath-thep-par-ri pa-ra-YAA-mo?",
+   "meaning": "Could you tell me about your experience?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-02",
+   "pron": "njaan MOON-nu var-sha-MAA-yi KASR-ra-mar sar-VEE-sil JO-li CHEY-yun-nu",
+   "meaning": "I have been working in customer service for three years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-03",
+   "pron": "NING-nga-lu-te ER-ra-vum VA-li-ya KA-zhi-vu en-THAA-nu?",
+   "meaning": "What would you say is your greatest strength?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-04",
+   "pron": "u-pa-BHOK-thaa-vu DE-shyap-pet-taa-lum njaan SHAAN-tha-maa-yi I-rik-kum",
+   "meaning": "I stay calm, even when a customer is angry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-05",
+   "pron": "ip-PO-zhath-the JO-li en-thi-NAA-nu VI-tun-na-thu?",
+   "meaning": "Why do you want to leave your present job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-06",
+   "pron": "KOO-tu-thal PA-thik-ka-nam, uth-tha-ra-VAA-dith-tham ER-re-tuk-ka-nam",
+   "meaning": "I want to learn more and take on responsibility",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-07",
+   "pron": "u-DAA-ha-ra-nath-thi-nu, KA-zhinj-nja VAR-sham VE-re AARK-kum par-RAATH-tha O-ru PRASH-nam njaan PA-ri-ha-rich-chu",
+   "meaning": "For example, last year I solved a problem that nobody else could",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-08",
+   "pron": "IL-la EN-nu PA-ra-yaan ma-ti-YAA-nu EN-re KU-ra-vu, PAK-she MAAR-raan NOK-kun-nun-tu",
+   "meaning": "My weakness is that I find it hard to say no, but I am working on it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-09",
+   "pron": "VA-la-raan A-va-sa-ram THA-run-na-thu-kon-tu NING-nga-lu-te KAM-pa-ni E-nik-ku ish-ta-MAA-nu",
+   "meaning": "Your company interests me because it gives people room to grow",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-10",
+   "pron": "ANJ-chu VAR-shath-thi-nul-lil O-ru CHE-ri-ya TEE-mi-ne NA-yik-ku-men-nu KA-ru-thun-nu",
+   "meaning": "In five years I see myself leading a small team",
+   "status": "ai_draft"
+  }
+ ]
+}

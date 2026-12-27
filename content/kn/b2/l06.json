@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-06",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "kn-b2-06-01",
+   "native": "ನಗರಕ್ಕೆ ಹೋಗೋಣ ಅಂದುಕೊಂಡಿದ್ದೇನೆ. ನೀನು ಏನು ಹೇಳುತ್ತೀಯ?",
+   "roman": "nagarakke hogona andukondiddene. neenu enu helutteeya?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-02",
+   "native": "ಅಲ್ಲಿ ಕೆಲಸ ಜಾಸ್ತಿ, ಆದರೆ ಜೀವನ ದುಬಾರಿ",
+   "roman": "alli kelasa jaasti, aadare jeevana dubaari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-03",
+   "native": "ಈ ಶಾಂತ ಬದುಕು ಬೇಜಾರಾಗಿದೆ",
+   "roman": "i shaanta baduku bejaaraagide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-04",
+   "native": "ಹೋದ ಮೇಲೆ ಆ ಶಾಂತಿ ನೆನಪಾಗುತ್ತದೆ",
+   "roman": "hoda mele aa shaanti nenapaaguttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-05",
+   "native": "ಆದರೆ ಅಲ್ಲಿ ಆಸ್ಪತ್ರೆ, ಕಾಲೇಜುಗಳು ಚೆನ್ನಾಗಿವೆ",
+   "roman": "aadare alli aaspatre, kaalejugalu chennaagive",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-06",
+   "native": "ಅದು ನಿಜ, ಅವೆಲ್ಲ ತುಂಬಾ ಮುಖ್ಯ",
+   "roman": "adu nija, avella tumbaa mukhya",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-07",
+   "native": "ಹಳ್ಳಿಯಲ್ಲಿ ಎಲ್ಲರಿಗೂ ಎಲ್ಲರೂ ಗೊತ್ತು, ಆದರೆ ನಗರದಲ್ಲಿ ನೆರೆಯವರೇ ಅಪರಿಚಿತರು",
+   "roman": "halliyalli ellarigoo ellaroo gottu, aadare nagaradalli nereyavare aparichitaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-08",
+   "native": "ಇಲ್ಲಿ ಗಾಳಿ ಶುದ್ಧ, ಪ್ರಯಾಣದ ಸಮಯವೂ ಕಡಿಮೆ",
+   "roman": "illi gaali shuddha, prayaanada samayavoo kadime",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-09",
+   "native": "ನಗರದಲ್ಲಿ ಎಷ್ಟು ಸಂಪಾದಿಸುತ್ತೀಯೋ ಅಷ್ಟೇ ಖರ್ಚಾಗುತ್ತದೆ",
+   "roman": "nagaradalli eshtu sampaadisutteeyo ashte kharchaaguttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-06-10",
+   "native": "ನಿರ್ಧರಿಸುವ ಮುಂಚೆ ಒಂದು ವರ್ಷ ಪ್ರಯತ್ನಿಸಿ ನೋಡಬಾರದಾ?",
+   "roman": "nirdharisuva munche ondu varsha prayatnisi nodabaaradaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-06-02",
+   "wrong": [
+    "kn-b2-06-04",
+    "kn-b2-06-06",
+    "kn-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-06-04",
+   "extra": [
+    "ಹಳ್ಳಿಯಲ್ಲಿ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-06-08",
+   "wrong": [
+    "kn-b2-06-07",
+    "kn-b2-06-09",
+    "kn-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-06-07",
+   "extra": [
+    "ಇಲ್ಲಿ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-06-01",
+     "replies": [
+      {
+       "line": "kn-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-06-03",
+     "replies": [
+      {
+       "line": "kn-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-06-05",
+     "replies": [
+      {
+       "line": "kn-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-06-07",
+    "kn-b2-06-08",
+    "kn-b2-06-09",
+    "kn-b2-06-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-05",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "hi-b2-05-01",
+   "native": "अगले महीने से किराया दो हज़ार बढ़ेगा",
+   "roman": "agle maheene se kiraayaa do hazaar badhegaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-02",
+   "native": "यह काफ़ी ज़्यादा बढ़ोतरी है। वजह पूछ सकता हूँ?",
+   "roman": "yeh kaafi zyaadaa badhotri hai vajah poochh saktaa hoon?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-03",
+   "native": "महँगाई बढ़ गई है, और दूसरे मकानों का किराया ज़्यादा है",
+   "roman": "mahangaai badh gai hai, aur doosre makaanon kaa kiraayaa zyaadaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-04",
+   "native": "समझता हूँ, पर मैंने हमेशा समय पर दिया है और घर सँभालकर रखा है",
+   "roman": "samajhtaa hoon, par mainne hameshaa samay par diyaa hai aur ghar sambhaalkar rakhaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-05",
+   "native": "तो आप क्या कहते हैं?",
+   "roman": "to aap kya kahte hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-06",
+   "native": "क्या आप अभी एक हज़ार और बाक़ी अगले साल पर विचार करेंगे?",
+   "roman": "kya aap abhi ek hazaar aur baaqi agle saal par vichaar karenge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-07",
+   "native": "नया किराएदार ढूँढने में भी समय और पैसा लगता है",
+   "roman": "nayaa kiraaedaar dhoondhne mein bhi samay aur paisaa lagtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-08",
+   "native": "दो साल का क़रार कर लें तो दोनों निश्चिंत रहेंगे, कैसा रहेगा?",
+   "roman": "do saal kaa qaraar kar len to donon nishchint rahenge, kaisaa rahegaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-09",
+   "native": "मरम्मत होती रहे तो मैं वाजिब रक़म देने को तैयार हूँ",
+   "roman": "marammat hoti rahe to main vaajib raqam dene ko taiyaar hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-10",
+   "native": "जो तय हुआ है, उसे लिख लेते हैं",
+   "roman": "jo tay huaa hai, use likh lete hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-05-02",
+   "wrong": [
+    "hi-b2-05-04",
+    "hi-b2-05-06",
+    "hi-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-05-04",
+   "extra": [
+    "नया"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-05-08",
+   "wrong": [
+    "hi-b2-05-07",
+    "hi-b2-05-09",
+    "hi-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-05-07",
+   "extra": [
+    "दो"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-05-01",
+     "replies": [
+      {
+       "line": "hi-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-05-03",
+     "replies": [
+      {
+       "line": "hi-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-05-05",
+     "replies": [
+      {
+       "line": "hi-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-05-07",
+    "hi-b2-05-08",
+    "hi-b2-05-09",
+    "hi-b2-05-10"
+   ]
+  }
+ ]
+}

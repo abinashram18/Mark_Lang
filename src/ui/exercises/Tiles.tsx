@@ -1,18 +1,17 @@
 import { useMemo, useState } from 'preact/hooks'
 import { checkAnswer } from '../../core/answer.ts'
 import { shuffle } from '../../core/shuffle.ts'
+import { wordTiles } from '../../core/tiles.ts'
 import { useApp } from '../context.ts'
 import { Dispute } from './Dispute.tsx'
 import { Feedback } from './Feedback.tsx'
 import { LineCard } from './LineCard.tsx'
 import type { ExerciseProps } from './types.ts'
 
-const words = (sentence: string) => sentence.replace(/[।॥?!.,]/g, ' ').split(/\s+/).filter(Boolean)
-
 export function Tiles({ step, lesson, onDone }: ExerciseProps<'tiles'>) {
   const { tr, deps } = useApp()
   const line = lesson.line(step.line)
-  const tiles = useMemo(() => shuffle([...words(line.native), ...step.extra], deps.random), [step])
+  const tiles = useMemo(() => shuffle([...wordTiles(line.native), ...step.extra], deps.random), [step])
   // Tiles are tracked by position, because a word can appear twice.
   const [chosen, setChosen] = useState<number[]>([])
   const [checked, setChecked] = useState(false)

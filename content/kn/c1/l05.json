@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-05",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "kn-c1-05-01",
+   "native": "ದಯವಿಟ್ಟು ವೇದಿಕೆಗೆ ಬಂದು ಎರಡು ಮಾತು ಹೇಳಿ",
+   "roman": "dayavittu vedikege bandu eradu maatu heli",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-02",
+   "native": "ಎಲ್ಲರಿಗೂ ಶುಭ ಸಂಜೆ. ಇದನ್ನು ನಾನು ನಿರೀಕ್ಷಿಸಿಯೇ ಇರಲಿಲ್ಲ",
+   "roman": "ellarigoo shubha sanje. idannu naanu nireekshisiye iralilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-03",
+   "native": "ಈ ಪ್ರಶಸ್ತಿ ಪಡೆಯುವುದು ಹೇಗನಿಸುತ್ತಿದೆ?",
+   "roman": "i prashasti padeyuvudu heganisuttide?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-04",
+   "native": "ಗೌರವ ಅನಿಸುತ್ತಿದೆ, ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಸ್ವಲ್ಪ ಆತಂಕವೂ ಇದೆ",
+   "roman": "gaurava anisuttide, nija helabekendare svalpa aatankavoo ide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-05",
+   "native": "ಯಾರನ್ನಾದರೂ ನೆನೆಯಲು ಬಯಸುತ್ತೀರಾ?",
+   "roman": "yaarannaadaroo neneyalu bayasutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-06",
+   "native": "ಒಂದೂ ದೂರು ಇಲ್ಲದೆ ತಡವರೆಗೆ ಇದ್ದ ನನ್ನ ತಂಡಕ್ಕೆ ಧನ್ಯವಾದ ಹೇಳಲು ಬಯಸುತ್ತೇನೆ",
+   "roman": "ondoo dooru illade tadavarege idda nanna tandakke dhanyavaada helalu bayasuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-07",
+   "native": "ನನ್ನ ಕುಟುಂಬದ ತಾಳ್ಮೆ ಇಲ್ಲದೆ ಈ ಕೆಲಸ ಮುಗಿಸಲು ಆಗುತ್ತಿರಲಿಲ್ಲ",
+   "roman": "nanna kutumbada taalme illade i kelasa mugisalu aaguttiralilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-08",
+   "native": "ಯಾವ ಪ್ರಶ್ನೆಯೂ ದಡ್ಡತನ ಅಲ್ಲ ಅಂತ ಇಲ್ಲಿನ ನನ್ನ ಮೊದಲ ಗುರು ತೋರಿಸಿದರು",
+   "roman": "yaava prashneyoo daddatana alla anta illina nanna modala guru torisidaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-09",
+   "native": "ಈ ಪ್ರಶಸ್ತಿಯ ಮೇಲೆ ನನ್ನ ಹೆಸರಿದೆ, ಆದರೆ ಇದು ನಮ್ಮೆಲ್ಲರದು",
+   "roman": "i prashastiya mele nanna hesaride, aadare idu nammellaradu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-10",
+   "native": "ಮುಂಬರುವ ವರ್ಷ ನಮಗೆ ಸಂಭ್ರಮಿಸಲು ಇನ್ನೂ ಹಲವು ಕಾರಣ ಕೊಡಲಿ",
+   "roman": "mumbaruva varsha namage sambhramisalu innoo halavu kaarana kodali",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-05-02",
+   "wrong": [
+    "kn-c1-05-04",
+    "kn-c1-05-06",
+    "kn-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-05-04",
+   "extra": [
+    "ನನ್ನ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-05-08",
+   "wrong": [
+    "kn-c1-05-07",
+    "kn-c1-05-09",
+    "kn-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-05-07",
+   "extra": [
+    "ಯಾವ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-05-01",
+     "replies": [
+      {
+       "line": "kn-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-05-03",
+     "replies": [
+      {
+       "line": "kn-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-05-05",
+     "replies": [
+      {
+       "line": "kn-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-05-07",
+    "kn-c1-05-08",
+    "kn-c1-05-09",
+    "kn-c1-05-10"
+   ]
+  }
+ ]
+}

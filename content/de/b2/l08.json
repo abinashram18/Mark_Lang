@@ -1,0 +1,266 @@
+{
+ "id": "de-b2-08",
+ "lang": "de",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "de-b2-08-01",
+   "native": "Hat jemand eine Idee, wie wir unsere Kunden zurückgewinnen?",
+   "roman": "Hat jemand eine Idee, wie wir unsere Kunden zurückgewinnen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Hat jemand eine Idee, wie wir unsere Kunden zurueckgewinnen?"
+   ]
+  },
+  {
+   "id": "de-b2-08-02",
+   "native": "Ich möchte eine kostenlose Lieferung am Wochenende vorschlagen",
+   "roman": "Ich möchte eine kostenlose Lieferung am Wochenende vorschlagen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich moechte eine kostenlose Lieferung am Wochenende vorschlagen"
+   ]
+  },
+  {
+   "id": "de-b2-08-03",
+   "native": "Würde uns das nicht zu viel kosten?",
+   "roman": "Würde uns das nicht zu viel kosten?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wuerde uns das nicht zu viel kosten?"
+   ]
+  },
+  {
+   "id": "de-b2-08-04",
+   "native": "Nicht, wenn wir einen Mindestbestellwert festlegen",
+   "roman": "Nicht, wenn wir einen Mindestbestellwert festlegen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-05",
+   "native": "Woher wissen wir, ob es funktioniert?",
+   "roman": "Woher wissen wir, ob es funktioniert?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-06",
+   "native": "Wir könnten es einen Monat testen und die Umsätze vergleichen",
+   "roman": "Wir könnten es einen Monat testen und die Umsätze vergleichen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wir koennten es einen Monat testen und die Umsaetze vergleichen"
+   ]
+  },
+  {
+   "id": "de-b2-08-07",
+   "native": "Der Hauptgrund ist, dass die Kunden keine Zeit haben, vorbeizukommen",
+   "roman": "Der Hauptgrund ist, dass die Kunden keine Zeit haben, vorbeizukommen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-08",
+   "native": "Kurz gesagt, wir bringen den Laden an ihre Tür",
+   "roman": "Kurz gesagt, wir bringen den Laden an ihre Tür",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Kurz gesagt, wir bringen den Laden an ihre Tuer"
+   ]
+  },
+  {
+   "id": "de-b2-08-09",
+   "native": "Es gibt ein Risiko, aber nichts zu tun ist ein größeres",
+   "roman": "Es gibt ein Risiko, aber nichts zu tun ist ein größeres",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Es gibt ein Risiko, aber nichts zu tun ist ein groesseres"
+   ]
+  },
+  {
+   "id": "de-b2-08-10",
+   "native": "Wenn Sie einverstanden sind, leite ich gern den Versuch",
+   "roman": "Wenn Sie einverstanden sind, leite ich gern den Versuch",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-08-02",
+   "wrong": [
+    "de-b2-08-04",
+    "de-b2-08-06",
+    "de-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-08-04",
+   "extra": [
+    "Der"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-08-08",
+   "wrong": [
+    "de-b2-08-07",
+    "de-b2-08-09",
+    "de-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-08-07",
+   "extra": [
+    "Kurz"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-08-01",
+     "replies": [
+      {
+       "line": "de-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-08-03",
+     "replies": [
+      {
+       "line": "de-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-08-05",
+     "replies": [
+      {
+       "line": "de-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-08-07",
+    "de-b2-08-08",
+    "de-b2-08-09",
+    "de-b2-08-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-10",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "en-b2-10-01",
+   "native": "I am going to leave college and start a shop",
+   "roman": "I am going to leave college and start a shop",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-02",
+   "native": "If I were you, I would not leave before finishing",
+   "roman": "If I were you, I would not leave before finishing",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-03",
+   "native": "But the chance will not wait for me",
+   "roman": "But the chance will not wait for me",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-04",
+   "native": "Could you not start small, on weekends?",
+   "roman": "Could you not start small, on weekends?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-05",
+   "native": "What would you do with my savings?",
+   "roman": "What would you do with my savings?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-06",
+   "native": "I would keep half of it for emergencies",
+   "roman": "I would keep half of it for emergencies",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-07",
+   "native": "If I had known this at your age, I would have saved myself much trouble",
+   "roman": "If I had known this at your age, I would have saved myself much trouble",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-08",
+   "native": "Talk to someone who has already run such a shop",
+   "roman": "Talk to someone who has already run such a shop",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-09",
+   "native": "It is your decision, and I will support you either way",
+   "roman": "It is your decision, and I will support you either way",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-10-10",
+   "native": "Just make sure you have a plan if it fails",
+   "roman": "Just make sure you have a plan if it fails",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-10-02",
+   "wrong": [
+    "en-b2-10-04",
+    "en-b2-10-06",
+    "en-b2-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-10-04",
+   "extra": [
+    "If"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-10-08",
+   "wrong": [
+    "en-b2-10-07",
+    "en-b2-10-09",
+    "en-b2-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-10-07",
+   "extra": [
+    "Talk"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-10-01",
+     "replies": [
+      {
+       "line": "en-b2-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-10-03",
+     "replies": [
+      {
+       "line": "en-b2-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-10-05",
+     "replies": [
+      {
+       "line": "en-b2-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-10-07",
+    "en-b2-10-08",
+    "en-b2-10-09",
+    "en-b2-10-10"
+   ]
+  }
+ ]
+}

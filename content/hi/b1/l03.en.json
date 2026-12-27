@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\n… गया है; मुझे … चाहिए",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-03-01",
+   "pron": "ji, ba-TAA-i-e, kya MA-dad KA-roon?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-02",
+   "pron": "MAIN-ne doh din PAH-le yeh MIK-si YA-hin se kha-REE-di thi",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-03",
+   "pron": "IS-men kya DIK-kat hai?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-04",
+   "pron": "yeh band ho GA-i hai CHAA-loo hi nahin HO-ti",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-05",
+   "pron": "AAP-ke paas bil hai?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-06",
+   "pron": "ji, yeh RA-haa bil aur VAA-ran-ti kaard",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-07",
+   "pron": "MU-jhe NA-i MIK-si CHAA-hi-e, yaa PAI-se VAA-pas",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-08",
+   "pron": "MAIN-ne I-se sirf doh baar cha-LAA-yaa, aur ba-TAA-e HU-e ta-REE-qe se",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-09",
+   "pron": "main SA-majh-taa hoon ki AAP-ki GHAL-ti nahin hai, par main I-se CHA-laa nahin SAK-taa",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-03-10",
+   "pron": "kya aap A-bhi jaanch SAK-te hain? main RUK-taa hoon",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

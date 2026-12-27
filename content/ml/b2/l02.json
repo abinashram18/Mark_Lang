@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-02",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ml-b2-02-01",
+   "native": "വീട്ടിലിരുന്നുള്ള ജോലിയെപ്പറ്റി എന്തു തോന്നുന്നു?",
+   "roman": "veettilirunnulla joliyepparri enthu thonnunnu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-02",
+   "native": "എന്റെ അഭിപ്രായത്തിൽ ഒരുപാട് സമയം ലാഭിക്കാം",
+   "roman": "enre abhipraayaththil orupaatu samayam laabhikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-03",
+   "native": "പക്ഷേ ആളുകൾ വീട്ടിൽ ശരിക്കും ജോലി ചെയ്യുമോ?",
+   "roman": "pakshe aalukal veettil sharikkum joli cheyyumo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-04",
+   "native": "ഫലം നോക്കി ജോലി അളന്നാൽ മിക്കവരും ചെയ്യും",
+   "roman": "phalam nokki joli alannaal mikkavarum cheyyum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-05",
+   "native": "സഹപ്രവർത്തകരെ മിസ്സ് ചെയ്യില്ലേ?",
+   "roman": "sahapravarththakare missu cheyyille?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-06",
+   "native": "ചെയ്യും, അതുകൊണ്ടാണ് രണ്ടു ദിവസം ഓഫീസിൽ പോകുന്നതാണ് നല്ലത്",
+   "roman": "cheyyum, athukontaanu rantu divasam opheesil pokunnathaanu nallathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-07",
+   "native": "ഒരു വശത്ത് ട്രാഫിക് ഒഴിവാക്കാം, കുടുംബത്തോടൊപ്പം സമയം കിട്ടും",
+   "roman": "oru vashaththu traaphiku ozhivaakkaam, kutumbaththotoppam samayam kittum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-08",
+   "native": "മറുവശത്ത് ഒറ്റപ്പെടൽ തോന്നാം, ജോലി ഒരിക്കലും തീരില്ല",
+   "roman": "maruvashaththu orrappetal thonnaam, joli orikkalum theerilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-09",
+   "native": "ശാന്തമായ ഒരിടം ഉണ്ടോ എന്നതും പ്രധാനമാണ്",
+   "roman": "shaanthamaaya oritam unto ennathum pradhaanamaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-10",
+   "native": "എല്ലാം നോക്കിയാൽ രണ്ടും ചേർന്നതാണ് ഞാൻ തിരഞ്ഞെടുക്കുക",
+   "roman": "ellaam nokkiyaal rantum chernnathaanu njaan thiranjnjetukkuka",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-02-02",
+   "wrong": [
+    "ml-b2-02-04",
+    "ml-b2-02-06",
+    "ml-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-02-04",
+   "extra": [
+    "ഒരു"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-02-08",
+   "wrong": [
+    "ml-b2-02-07",
+    "ml-b2-02-09",
+    "ml-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-02-07",
+   "extra": [
+    "മറുവശത്ത്"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-02-01",
+     "replies": [
+      {
+       "line": "ml-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-02-03",
+     "replies": [
+      {
+       "line": "ml-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-02-05",
+     "replies": [
+      {
+       "line": "ml-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-02-07",
+    "ml-b2-02-08",
+    "ml-b2-02-09",
+    "ml-b2-02-10"
+   ]
+  }
+ ]
+}

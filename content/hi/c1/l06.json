@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-06",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "hi-c1-06-01",
+   "native": "सेहत तो हर किसी का अपना मामला है",
+   "roman": "sehat to har kisi kaa apnaa maamlaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-02",
+   "native": "कुछ हद तक ही, क्योंकि हमारा माहौल हमारी पसंद को गढ़ता है",
+   "roman": "kuchh had tak hi, kyonki hamaaraa maahaul hamaari pasand ko gadhtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-03",
+   "native": "तो क्या आप मीठे पेय पर कर लगाएँगे?",
+   "roman": "to kya aap meethe pey par kar lagaaenge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-04",
+   "native": "लगा सकता हूँ, बशर्ते पैसा पार्कों और साफ़ पानी पर ख़र्च हो",
+   "roman": "lagaa saktaa hoon, basharte paisaa paarkon aur saaf paani par kharch ho",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-05",
+   "native": "क्या यह ग़रीबों को सज़ा देना नहीं होगा?",
+   "roman": "kya yeh ghareebon ko sazaa denaa nahin hogaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-06",
+   "native": "हो सकता है, जब तक साथ साथ पौष्टिक खाना सस्ता न हो",
+   "roman": "ho saktaa hai, jab tak saath saath paushtik khaanaa sastaa na ho",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-07",
+   "native": "लोगों को दोष देने के बजाय हमें सेहतमंद विकल्प को आसान बनाना चाहिए",
+   "roman": "logon ko dosh dene ke bajaay hamen sehatmand vikalp ko aasaan banaanaa chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-08",
+   "native": "एक सुरक्षित पैदल रास्ता सौ पोस्टरों से ज़्यादा भला कर सकता है",
+   "roman": "ek surakshit paidal raastaa sau postaron se zyaadaa bhalaa kar saktaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-09",
+   "native": "इलाज के मुक़ाबले बचाव बहुत सस्ता है, फिर भी उसे बहुत कम पैसा मिलता है",
+   "roman": "ilaaj ke muqaable bachaav bahut sastaa hai, phir bhi use bahut kam paisaa miltaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-10",
+   "native": "नतीजे आने में बरसों लगेंगे, इसीलिए हमें अभी शुरू करना चाहिए",
+   "roman": "nateeje aane mein barson lagenge, iseelie hamen abhi shuroo karnaa chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-06-02",
+   "wrong": [
+    "hi-c1-06-04",
+    "hi-c1-06-06",
+    "hi-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-06-04",
+   "extra": [
+    "लोगों"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-06-08",
+   "wrong": [
+    "hi-c1-06-07",
+    "hi-c1-06-09",
+    "hi-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-06-07",
+   "extra": [
+    "एक"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-06-01",
+     "replies": [
+      {
+       "line": "hi-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-06-03",
+     "replies": [
+      {
+       "line": "hi-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-06-05",
+     "replies": [
+      {
+       "line": "hi-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-06-07",
+    "hi-c1-06-08",
+    "hi-c1-06-09",
+    "hi-c1-06-10"
+   ]
+  }
+ ]
+}

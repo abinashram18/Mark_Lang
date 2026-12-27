@@ -1,0 +1,76 @@
+{
+ "id": "kn-b2-04",
+ "title": "A support call",
+ "story": "A customer has been charged twice and is not happy.",
+ "tip": "Offering a solution: let me, what I can do is\nನಾನು … ನೋಡುತ್ತೇನೆ; ನಾನು … ಮಾಡಬಲ್ಲೆ",
+ "notes": {
+  "rp_goal": "Calm the customer, explain the cause and offer a fix.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a problem to a customer: what happened, why, what you will do and by when.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "kn-b2-04-01",
+   "pron": "ON-de AAR-da-ri-ge NAN-nin-da E-ra-du SA-la HA-na te-ge-du-kon-did-DEE-ri",
+   "meaning": "I have been charged twice for the same order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-02",
+   "pron": "TUM-baa KSHA-mi-si. NIM-ma KHAA-te NO-dut-te-ne",
+   "meaning": "I am very sorry. Let me check your account",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-03",
+   "pron": "HEE-gaa-gut-ti-ru-vu-du I-du E-ra-da-ne SA-la",
+   "meaning": "This is the second time it has happened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-04",
+   "pron": "NI-ma-ge BE-sa-ra YAA-ke AN-ta AR-tha AA-gut-ta-de. TAP-pu NAM-ma KA-de-ya-de",
+   "meaning": "I understand why you are upset. It was a fault on our side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-05",
+   "pron": "HAA-gaa-da-re NAN-na HA-na YAA-vaa-ga VAA-pas BA-rut-ta-de?",
+   "meaning": "So when will I get my money back?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-06",
+   "pron": "AI-du KE-la-sa-da DI-na-do-la-ge NI-ma-ge TA-lu-put-ta-de",
+   "meaning": "It should reach you within five working days",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-07",
+   "pron": "I-vat-te NI-ma-ge dri-DHEE-ka-ra-na san-DE-sha KA-li-sa-bal-le",
+   "meaning": "What I can do is send you a confirmation message today",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-08",
+   "pron": "SO-ma-vaa-ra-do-la-ge HA-na BA-ra-did-da-re i NAM-ba-ri-ge phon MAA-di",
+   "meaning": "If the money has not arrived by Monday, please call this number",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-09",
+   "pron": "MAT-te AA-ga-di-ra-li AN-ta DOO-ru DAA-kha-li-sid-de-ne",
+   "meaning": "I have noted the complaint so that it does not happen again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-10",
+   "pron": "in-NE-naa-da-roo sa-HAA-ya BE-kaa?",
+   "meaning": "Is there anything else I can help you with?",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "fr-b1-10",
+ "title": "The missed train",
+ "story": "The train has gone and your interview is tomorrow morning.",
+ "ending": "B1 is done. You can now tell what happened and why.",
+ "tip": "What happened before: had already\nQuand …, … était déjà … (plus-que-parfait)",
+ "notes": {
+  "rp_goal": "Explain what happened and find another way.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell about a journey that went wrong and how you solved it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-10-01",
+   "pron": "tew a ler en-KYE. kes kee se pa-SAY?",
+   "meaning": "You look worried. What has happened?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-02",
+   "pron": "zhay ra-TAY mon tren poor bahn-ga-LOR",
+   "meaning": "I have missed my train to Bangalore",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-03",
+   "pron": "ko-mahn es a-ree-VAY?",
+   "meaning": "How did that happen?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-04",
+   "pron": "kahn zhuh sew-eez a-ree-VAY a la gar, eel ay-TE day-ZHA par-TEE",
+   "meaning": "When I reached the station, it had already left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-05",
+   "pron": "eel ee a ernn ohtr tren oh-zhoor-dew-EE?",
+   "meaning": "Is there another train today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-06",
+   "pron": "non, a-lor zhuh dwa prahndr luh bews duh new-EE",
+   "meaning": "No, so I will have to take the night bus",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-07",
+   "pron": "la seer-kew-la-SYON ay-TE te-REEBL a kohz duh la plew-EE",
+   "meaning": "The traffic was terrible because of the rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-08",
+   "pron": "zhuh dwaz ee etr duh-MEN a-vahn nerv err",
+   "meaning": "I have to be there by nine tomorrow morning",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-09",
+   "pron": "poo-RYAY-voo muh deer oo sa-RET lay bews?",
+   "meaning": "Could you tell me where the buses stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-10-10",
+   "pron": "la proh-SHEN fwa zhuh par-tee-RAY ewn err plew toh",
+   "meaning": "Next time I will leave one hour earlier",
+   "status": "ai_draft"
+  }
+ ]
+}

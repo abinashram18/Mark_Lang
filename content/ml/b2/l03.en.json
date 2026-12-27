@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-03",
+ "title": "Phones and children",
+ "story": "At a family dinner, a child will not put the phone down.",
+ "tip": "What will happen if: if, will\n…ആണെങ്കിൽ …",
+ "notes": {
+  "rp_goal": "Argue your view and answer a worry.",
+  "not_asked": "That does not answer the question.",
+  "talk": "At what age should a child have a phone? Say what could happen if rules are too loose or too strict.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-03-01",
+   "pron": "KUT-ti-kalk-ku svan-tha-MAA-yi phon VE-no?",
+   "meaning": "Should children have their own phones?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-02",
+   "pron": "PRAA-ya-vum u-pa-YO-gik-kun-na REE-thi-yum A-nu-sa-rich-chi-rik-kum EN-nu THON-nun-nu",
+   "meaning": "I think it depends on their age and how they use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-03",
+   "pron": "PAK-she A-va-ru-te KLAAS-sil el-LAA-vark-kum UN-tu",
+   "meaning": "But everyone in their class has one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-04",
+   "pron": "un-TAA-kaam, PAK-she A-thu-kon-tu A-thu A-vark-ku nal-la-THAA-nen-nil-la",
+   "meaning": "That may be so, but it does not mean it is good for them",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-05",
+   "pron": "al-LAA-the A-va-re ENG-nga-ne BAN-dhap-pe-tum?",
+   "meaning": "How else will you reach them?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-06",
+   "pron": "VEET-ti-lek-ku VI-lik-kaan SAA-dhaa-ra-na phon MA-thi",
+   "meaning": "A simple phone is enough for calling home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-07",
+   "pron": "KUT-ti-kal RAA-thri VAI-ki skreen NOK-ki-yaal SHA-rik-ku U-rang-ngil-la",
+   "meaning": "If children use screens late at night, they will not sleep properly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-08",
+   "pron": "phon POORN-na-maa-yi VI-lak-ki-yaal A-var O-lich-chu u-pa-YO-gik-kum",
+   "meaning": "If we ban phones completely, they will use them in secret",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-09",
+   "pron": "MAA-thaa-pi-thaak-kal KALP-pik-kun-na-thi-nu PA-ka-ram MAA-thri-ka-yaa-ka-nam",
+   "meaning": "Parents need to set an example, instead of only giving orders",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-10",
+   "pron": "EN-num va-zhak-ki-tun-na-thi-NEK-kaal vyak-tha-MAA-ya KU-rach-chu ni-ya-mang-nga-LAA-nu NAL-la-thu",
+   "meaning": "A few clear rules work better than constant arguments",
+   "status": "ai_draft"
+  }
+ ]
+}

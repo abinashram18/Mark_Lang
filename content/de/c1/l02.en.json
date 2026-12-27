@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-02",
+ "title": "Machines and our work",
+ "story": "Your uncle's office has brought in new software, and two desks are empty.",
+ "tip": "Saying how sure you are: it is likely that, what matters is\nEs ist wahrscheinlich, dass … ; Entscheidend ist …",
+ "notes": {
+  "rp_goal": "Talk about causes and likely effects with care.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Will technology take away more jobs than it creates? Say what is certain and what is only likely.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-02-01",
+   "pron": "hah-buhn zee KAI-nuh angst, das ma-SHEE-nuhn uns dee AR-bait VEG-nay-muhn?",
+   "meaning": "Are you not worried that machines will take our jobs?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-02",
+   "pron": "MAN-khuh buh-ROO-fuh ver-duhn ZI-kher fersh-VIN-duhn, ah-ber NOY-uh DEWRF-tuhn ench-TAY-uhn",
+   "meaning": "Some jobs will certainly disappear, but new ones are likely to appear",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-03",
+   "pron": "das zahkt zikh laikht, ven dee AI-guh-nuh SHTE-luh ZI-kher ist",
+   "meaning": "That is easy to say when your own job is safe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-04",
+   "pron": "dah hah-buhn zee rekht; der VAN-duhl trift nikht A-luh glaikh",
+   "meaning": "Fair enough; the change will not hurt everyone equally",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-05",
+   "pron": "vas zol den YAY-mant mit FEWNF-tsikh MA-khuhn?",
+   "meaning": "What should a person of fifty do, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-06",
+   "pron": "ZOL-khuh MEN-shuhn BROW-khuhn buh-TSAHL-tuh tsait tsum LER-nuhn, nikht noor RA-chleh-guh",
+   "meaning": "They need paid time to learn, not just advice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-07",
+   "pron": "en-CHAI-duhnt ist, vee shnel man fon ai-ner TEH-tikh-kait tsoor AN-duh-ruhn VEK-suhln kan",
+   "meaning": "What matters is how quickly people can move from one kind of work to another",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-08",
+   "pron": "dee guh-SHIKH-tuh tsaikt, das dee angst for NOY-uhn VERK-tsoy-guhn oft GRER-ser ist als der SHAH-duhn",
+   "meaning": "History suggests that fear of new tools is often greater than the harm",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-09",
+   "pron": "TROTS-daym KERN-tuh der VAN-duhl DEES-mahl SHNE-ler fe-RLOW-fuhn als FREW-er",
+   "meaning": "Even so, this time the change may be faster than before",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-10",
+   "pron": "shtat gay-guhn dee TEKH-nik tsoo KEM-pfuhn, zol-tuhn veer en-CHAI-duhn, vayr fom guh-VIN proh-fee-TEERT",
+   "meaning": "Rather than fighting the tools, we should decide who shares the gain",
+   "status": "ai_draft"
+  }
+ ]
+}

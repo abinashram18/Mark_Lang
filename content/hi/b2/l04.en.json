@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-04",
+ "title": "A support call",
+ "story": "A customer has been charged twice and is not happy.",
+ "tip": "Offering a solution: let me, what I can do is\nमैं … देखता हूँ; मैं … कर सकता हूँ",
+ "notes": {
+  "rp_goal": "Calm the customer, explain the cause and offer a fix.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a problem to a customer: what happened, why, what you will do and by when.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-04-01",
+   "pron": "ek hi OR-dar ke PAI-se MUJH-se doh baar kat GA-e hain",
+   "meaning": "I have been charged twice for the same order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-02",
+   "pron": "BA-hut MAA-fi CHAAH-taa hoon main AAP-kaa KHAA-taa DEKH-taa hoon",
+   "meaning": "I am very sorry. Let me check your account",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-03",
+   "pron": "AI-saa DOO-sri baar HU-aa hai",
+   "meaning": "This is the second time it has happened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-04",
+   "pron": "AAP-ki NAA-raaz-gi SA-majh-taa hoon GHAL-ti ha-MAA-ri TA-raf se thi",
+   "meaning": "I understand why you are upset. It was a fault on our side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-05",
+   "pron": "to ME-re PAI-se kab VAA-pas AA-en-ge?",
+   "meaning": "So when will I get my money back?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-06",
+   "pron": "paanch KAAM-kaa-ji DI-non ke AN-dar aap tak PA-hunch JAA-ne CHAA-hi-e",
+   "meaning": "It should reach you within five working days",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-07",
+   "pron": "main aaj hi AAP-ko PUSH-ti kaa SAN-desh bhej SAK-taa hoon",
+   "meaning": "What I can do is send you a confirmation message today",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-08",
+   "pron": "A-gar SOM-vaar tak PAI-se na AA-en, to is NAM-bar par fon KEE-ji-e",
+   "meaning": "If the money has not arrived by Monday, please call this number",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-09",
+   "pron": "MAIN-ne shi-KAA-yat darj kar li hai TAA-ki DO-baa-raa AI-saa na ho",
+   "meaning": "I have noted the complaint so that it does not happen again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-04-10",
+   "pron": "kya main aur KO-i MA-dad kar SAK-taa hoon?",
+   "meaning": "Is there anything else I can help you with?",
+   "status": "ai_draft"
+  }
+ ]
+}

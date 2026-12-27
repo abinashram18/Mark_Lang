@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-05",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "hi-c1-05-01",
+   "native": "कृपया आइए और दो शब्द कहिए",
+   "roman": "kripyaa aaie aur do shabd kahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-02",
+   "native": "सबको शुभ संध्या। मुझे इसकी बिलकुल उम्मीद नहीं थी",
+   "roman": "sabko shubh sandhyaa mujhe iski bilkul ummeed nahin thi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-03",
+   "native": "यह पुरस्कार पाकर कैसा लग रहा है?",
+   "roman": "yeh puraskaar paakar kaisaa lag rahaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-04",
+   "native": "सम्मानित महसूस कर रहा हूँ, और सच कहूँ तो थोड़ा घबराया हुआ भी",
+   "roman": "sammaanit mahsoos kar rahaa hoon, aur sach kahoon to thodaa ghabraayaa huaa bhi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-05",
+   "native": "क्या आप किसी का नाम लेना चाहेंगे?",
+   "roman": "kya aap kisi kaa naam lenaa chaahenge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-06",
+   "native": "मैं अपनी टीम का धन्यवाद करना चाहता हूँ, जो बिना एक शिकायत के देर तक रुकी",
+   "roman": "main apni teem kaa dhanyavaad karnaa chaahtaa hoon, jo binaa ek shikaayat ke der tak ruki",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-07",
+   "native": "मेरे परिवार के सब्र के बिना मैं यह काम पूरा नहीं कर पाता",
+   "roman": "mere parivaar ke sabra ke binaa main yeh kaam pooraa nahin kar paataa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-08",
+   "native": "यहाँ मेरे पहले गुरु ने मुझे सिखाया कि कोई सवाल बेवक़ूफ़ी भरा नहीं होता",
+   "roman": "yahaan mere pahle guru ne mujhe sikhaayaa ki koi savaal bevqoofi bharaa nahin hotaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-09",
+   "native": "इस पुरस्कार पर मेरा नाम है, पर यह हम सबका है",
+   "roman": "is puraskaar par meraa naam hai, par yeh ham sabkaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-10",
+   "native": "आने वाला साल हमें जश्न के और बहुत से मौक़े दे",
+   "roman": "aane vaalaa saal hamen jashn ke aur bahut se mauqe de",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-05-02",
+   "wrong": [
+    "hi-c1-05-04",
+    "hi-c1-05-06",
+    "hi-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-05-04",
+   "extra": [
+    "मेरे"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-05-08",
+   "wrong": [
+    "hi-c1-05-07",
+    "hi-c1-05-09",
+    "hi-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-05-07",
+   "extra": [
+    "यहाँ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-05-01",
+     "replies": [
+      {
+       "line": "hi-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-05-03",
+     "replies": [
+      {
+       "line": "hi-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-05-05",
+     "replies": [
+      {
+       "line": "hi-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-05-07",
+    "hi-c1-05-08",
+    "hi-c1-05-09",
+    "hi-c1-05-10"
+   ]
+  }
+ ]
+}

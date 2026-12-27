@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-07",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "en-b2-07-01",
+   "native": "Why are we short of water every summer?",
+   "roman": "Why are we short of water every summer?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-02",
+   "native": "A lot of water is wasted, and very little is stored",
+   "roman": "A lot of water is wasted, and very little is stored",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-03",
+   "native": "Surely that is the government's job",
+   "roman": "Surely that is the government's job",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-04",
+   "native": "Partly, but much can be done in every home",
+   "roman": "Partly, but much can be done in every home",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-05",
+   "native": "What should we do first, then?",
+   "roman": "What should we do first, then?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-06",
+   "native": "Leaking pipes should be repaired at once",
+   "roman": "Leaking pipes should be repaired at once",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-07",
+   "native": "Rainwater can be collected from the roof and used in the garden",
+   "roman": "Rainwater can be collected from the roof and used in the garden",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-08",
+   "native": "The lake near us has been filled with rubbish for years",
+   "roman": "The lake near us has been filled with rubbish for years",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-09",
+   "native": "Unless we act now, the wells will run dry",
+   "roman": "Unless we act now, the wells will run dry",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-07-10",
+   "native": "Small changes matter when thousands of people make them",
+   "roman": "Small changes matter when thousands of people make them",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-07-02",
+   "wrong": [
+    "en-b2-07-04",
+    "en-b2-07-06",
+    "en-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-07-04",
+   "extra": [
+    "Rainwater"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-07-08",
+   "wrong": [
+    "en-b2-07-07",
+    "en-b2-07-09",
+    "en-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-07-07",
+   "extra": [
+    "lake"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-07-01",
+     "replies": [
+      {
+       "line": "en-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-07-03",
+     "replies": [
+      {
+       "line": "en-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-07-05",
+     "replies": [
+      {
+       "line": "en-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-07-07",
+    "en-b2-07-08",
+    "en-b2-07-09",
+    "en-b2-07-10"
+   ]
+  }
+ ]
+}

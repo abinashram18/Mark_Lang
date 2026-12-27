@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nपहले …, फिर …, आख़िर में …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-01-01",
+   "pron": "VEE-kend KAI-saa RA-haa?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-02",
+   "pron": "BA-hut BA-dhi-yaa main AP-ne gaanv GA-yaa thaa",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-03",
+   "pron": "KIS-ke saath GA-e the?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-04",
+   "pron": "MAM-mi PAA-paa ke saath GA-yaa thaa",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-05",
+   "pron": "vahaan kya KI-yaa?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-06",
+   "pron": "ham rish-TE-daa-ron se MI-le aur saath mein KHAA-naa KHAA-yaa",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-07",
+   "pron": "PAH-le ham DAA-di se MI-le, phir PAI-dal MAN-dir GA-e",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-08",
+   "pron": "ham KHAA-naa khaa RA-he the ki a-CHAA-nak BAA-rish HO-ne LA-gi",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-09",
+   "pron": "sab AN-dar BHAA-ge, aur ham BA-hut HAN-se",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-01-10",
+   "pron": "AA-khir mein ham der se ghar LAU-te, THA-ke HU-e par khush",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

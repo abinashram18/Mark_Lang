@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-04",
+ "title": "A support call",
+ "story": "A customer has been charged twice and is not happy.",
+ "tip": "Offering a solution: let me, what I can do is\nഞാൻ … നോക്കാം; എനിക്ക് … ചെയ്യാം",
+ "notes": {
+  "rp_goal": "Calm the customer, explain the cause and offer a fix.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a problem to a customer: what happened, why, what you will do and by when.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-04-01",
+   "pron": "O-re OR-da-ri-nu EN-re PA-nam RAN-tu THA-va-na E-tuth-thu",
+   "meaning": "I have been charged twice for the same order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-02",
+   "pron": "VA-la-re KSHA-mik-ka-nam. NING-nga-lu-te ak-KAUN-tu NOK-kaam",
+   "meaning": "I am very sorry. Let me check your account",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-03",
+   "pron": "ING-nga-ne SAM-bha-vik-kun-na-thu I-thu RAN-taam tha-va-na-YAA-nu",
+   "meaning": "This is the second time it has happened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-04",
+   "pron": "NING-nga-lu-te VI-sha-mam ma-nas-si-LAA-kum. THER-ru NJANG-nga-lu-te BHAA-gath-thaa-nu",
+   "meaning": "I understand why you are upset. It was a fault on our side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-05",
+   "pron": "AP-pol EN-re PA-nam EN-nu THI-ri-ke KIT-tum?",
+   "meaning": "So when will I get my money back?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-06",
+   "pron": "ANJ-chu PRA-vrith-thi DI-va-sath-thi-nul-lil KIT-ta-nam",
+   "meaning": "It should reach you within five working days",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-07",
+   "pron": "IN-nu-than-ne NING-ngalk-ku O-ru sthi-REE-ka-ra-na san-DE-sham A-yak-kaam",
+   "meaning": "What I can do is send you a confirmation message today",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-08",
+   "pron": "thing-ka-LAAZH-chayk-kul-lil PA-nam VAN-nil-leng-kil i NAM-pa-ril VI-lik-ka-nam",
+   "meaning": "If the money has not arrived by Monday, please call this number",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-09",
+   "pron": "VEEN-tum un-TAA-kaa-thi-rik-kaan pa-RAA-thi RE-khap-pe-tuth-thi-yit-tun-tu",
+   "meaning": "I have noted the complaint so that it does not happen again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-10",
+   "pron": "VE-re EN-theng-ki-lum sa-HAA-yam VE-no?",
+   "meaning": "Is there anything else I can help you with?",
+   "status": "ai_draft"
+  }
+ ]
+}

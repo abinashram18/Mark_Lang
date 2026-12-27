@@ -1,0 +1,254 @@
+{
+ "id": "de-b2-07",
+ "lang": "de",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "de-b2-07-01",
+   "native": "Warum haben wir jeden Sommer zu wenig Wasser?",
+   "roman": "Warum haben wir jeden Sommer zu wenig Wasser?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-02",
+   "native": "Viel Wasser wird verschwendet, und sehr wenig wird gespeichert",
+   "roman": "Viel Wasser wird verschwendet, und sehr wenig wird gespeichert",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-03",
+   "native": "Das ist doch Aufgabe der Regierung",
+   "roman": "Das ist doch Aufgabe der Regierung",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-04",
+   "native": "Zum Teil, aber in jedem Haushalt kann viel getan werden",
+   "roman": "Zum Teil, aber in jedem Haushalt kann viel getan werden",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-05",
+   "native": "Was sollten wir also zuerst tun?",
+   "roman": "Was sollten wir also zuerst tun?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-06",
+   "native": "Undichte Rohre sollten sofort repariert werden",
+   "roman": "Undichte Rohre sollten sofort repariert werden",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-07",
+   "native": "Regenwasser kann vom Dach gesammelt und im Garten benutzt werden",
+   "roman": "Regenwasser kann vom Dach gesammelt und im Garten benutzt werden",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-08",
+   "native": "Der See in der Nähe ist seit Jahren voller Müll",
+   "roman": "Der See in der Nähe ist seit Jahren voller Müll",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Der See in der Naehe ist seit Jahren voller Muell"
+   ]
+  },
+  {
+   "id": "de-b2-07-09",
+   "native": "Wenn wir jetzt nicht handeln, werden die Brunnen austrocknen",
+   "roman": "Wenn wir jetzt nicht handeln, werden die Brunnen austrocknen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-07-10",
+   "native": "Kleine Änderungen zählen, wenn Tausende sie machen",
+   "roman": "Kleine Änderungen zählen, wenn Tausende sie machen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Kleine Aenderungen zaehlen, wenn Tausende sie machen"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-07-02",
+   "wrong": [
+    "de-b2-07-04",
+    "de-b2-07-06",
+    "de-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-07-04",
+   "extra": [
+    "Regenwasser"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-07-08",
+   "wrong": [
+    "de-b2-07-07",
+    "de-b2-07-09",
+    "de-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-07-07",
+   "extra": [
+    "Der"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-07-01",
+     "replies": [
+      {
+       "line": "de-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-07-03",
+     "replies": [
+      {
+       "line": "de-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-07-05",
+     "replies": [
+      {
+       "line": "de-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-07-07",
+    "de-b2-07-08",
+    "de-b2-07-09",
+    "de-b2-07-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nमैं … का धन्यवाद करना चाहता हूँ; … के बिना मैं … नहीं कर पाता",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-05-01",
+   "pron": "KRI-pyaa AA-i-e aur doh shabd KA-hi-e",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-02",
+   "pron": "SAB-ko shubh SAN-dhyaa MU-jhe IS-ki BIL-kul UM-meed nahin thi",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-03",
+   "pron": "yeh PU-ras-kaar PAA-kar KAI-saa lag RA-haa hai?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-04",
+   "pron": "sam-MAA-nit MAH-soos kar RA-haa hoon, aur sach KA-hoon to THO-daa gha-BRAA-yaa HU-aa bhi",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-05",
+   "pron": "kya aap KI-si kaa naam LE-naa CHAA-hen-ge?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-06",
+   "pron": "main AP-ni teem kaa DHAN-ya-vaad KAR-naa CHAAH-taa hoon, jo BI-naa ek shi-KAA-yat ke der tak RU-ki",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-07",
+   "pron": "ME-re PA-ri-vaar ke SA-bra ke BI-naa main yeh kaam POO-raa nahin kar PAA-taa",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-08",
+   "pron": "yahaan ME-re PAH-le GU-ru ne MU-jhe si-KHAA-yaa ki KO-i SA-vaal BEV-qoo-fi BHA-raa nahin HO-taa",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-09",
+   "pron": "is PU-ras-kaar par ME-raa naam hai, par yeh ham SAB-kaa hai",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-05-10",
+   "pron": "AA-ne VAA-laa saal HA-men jashn ke aur BA-hut se MAU-qe de",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

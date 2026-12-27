@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-01",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ml-c1-01-01",
+   "native": "ഉന്നത വിദ്യാഭ്യാസം സൗജന്യമാകണം എന്ന് നിങ്ങൾ വിശ്വസിക്കുന്നുണ്ടോ?",
+   "roman": "unnatha vidyaabhyaasam saujanyamaakanam ennu ningngal vishvasikkunnunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-02",
+   "native": "വലിയൊരളവിൽ ഉണ്ട്, ചെലവ് അവഗണിക്കാൻ പറ്റില്ലെങ്കിലും",
+   "roman": "valiyoralavil untu, chelavu avaganikkaan parrillengkilum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-03",
+   "native": "മറ്റൊരാളുടെ ബിരുദത്തിന് ഒരു തൊഴിലാളി എന്തിന് പണം കൊടുക്കണം?",
+   "roman": "marroraalute birudaththinu oru thozhilaali enthinu panam kotukkanam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-04",
+   "native": "കാരണം ഡോക്ടർമാരും അധ്യാപകരും എഞ്ചിനീയർമാരും സമൂഹത്തിനാകെ ഗുണം ചെയ്യുന്നു",
+   "roman": "kaaranam doktarmaarum adhyaapakarum enjchineeyarmaarum samoohaththinaake gunam cheyyunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-05",
+   "native": "അപ്പോൾ പണം എവിടുന്ന് വരും?",
+   "roman": "appol panam evitunnu varum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-06",
+   "native": "പിന്നീട് നന്നായി സമ്പാദിക്കുന്നവർ അതിൽ കുറച്ച് തിരികെ നൽകാമായിരിക്കും",
+   "roman": "pinneetu nannaayi sampaadikkunnavar athil kurachchu thirike nalkaamaayirikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-07",
+   "native": "പാവപ്പെട്ട വീടുകളിലെ മിടുക്കരായ കുട്ടികളാണ് പലപ്പോഴും ആദ്യം പഠിത്തം നിർത്തുന്നത്",
+   "roman": "paavappetta veetukalile mitukkaraaya kuttikalaanu palappozhum aadyam pathiththam nirththunnathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-08",
+   "native": "നിലവാരം മോശമാണെങ്കിൽ സൗജന്യ വിദ്യാഭ്യാസം കൊണ്ട് വലിയ പ്രയോജനമില്ല",
+   "roman": "nilavaaram moshamaanengkil saujanya vidyaabhyaasam kontu valiya prayojanamilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-09",
+   "native": "എന്റെ കയ്യിലായിരുന്നെങ്കിൽ ഞാൻ ആദ്യം സ്കൂളുകൾക്ക് പണം ചെലവാക്കിയേനേ",
+   "roman": "enre kayyilaayirunnengkil njaan aadyam skoolukalkku panam chelavaakkiyene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-01-10",
+   "native": "ചുരുക്കത്തിൽ, പണം കൊടുക്കണോ എന്നല്ല, ആര് എപ്പോൾ കൊടുക്കണം എന്നാണ് ചോദ്യം",
+   "roman": "churukkaththil, panam kotukkano ennalla, aaru eppol kotukkanam ennaanu chodyam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-01-02",
+   "wrong": [
+    "ml-c1-01-04",
+    "ml-c1-01-06",
+    "ml-c1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-01-04",
+   "extra": [
+    "പാവപ്പെട്ട"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-01-08",
+   "wrong": [
+    "ml-c1-01-07",
+    "ml-c1-01-09",
+    "ml-c1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-01-07",
+   "extra": [
+    "നിലവാരം"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-01-01",
+     "replies": [
+      {
+       "line": "ml-c1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-01-03",
+     "replies": [
+      {
+       "line": "ml-c1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-01-05",
+     "replies": [
+      {
+       "line": "ml-c1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-01-07",
+    "ml-c1-01-08",
+    "ml-c1-01-09",
+    "ml-c1-01-10"
+   ]
+  }
+ ]
+}

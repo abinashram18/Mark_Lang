@@ -1,0 +1,263 @@
+{
+ "id": "de-c1-09",
+ "lang": "de",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "de-c1-09-01",
+   "native": "Wozu eine Sprache lernen, wenn mein Handy übersetzen kann?",
+   "roman": "Wozu eine Sprache lernen, wenn mein Handy übersetzen kann?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wozu eine Sprache lernen, wenn mein Handy uebersetzen kann?"
+   ]
+  },
+  {
+   "id": "de-c1-09-02",
+   "native": "Ein Handy gibt Wörter weiter, aber Freunde findet es nicht für Sie",
+   "roman": "Ein Handy gibt Wörter weiter, aber Freunde findet es nicht für Sie",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ein Handy gibt Woerter weiter, aber Freunde findet es nicht fuer Sie"
+   ]
+  },
+  {
+   "id": "de-c1-09-03",
+   "native": "Ist es in meinem Alter nicht zu spät dafür?",
+   "roman": "Ist es in meinem Alter nicht zu spät dafür?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ist es in meinem Alter nicht zu spaet dafuer?"
+   ]
+  },
+  {
+   "id": "de-c1-09-04",
+   "native": "Erwachsene lernen den Akzent vielleicht langsam, verstehen die Grammatik aber schnell",
+   "roman": "Erwachsene lernen den Akzent vielleicht langsam, verstehen die Grammatik aber schnell",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-05",
+   "native": "Wie haben Sie das selbst geschafft?",
+   "roman": "Wie haben Sie das selbst geschafft?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-06",
+   "native": "Ich habe jeden Tag ein wenig gesprochen und keine Angst vor Fehlern gehabt",
+   "roman": "Ich habe jeden Tag ein wenig gesprochen und keine Angst vor Fehlern gehabt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-07",
+   "native": "Je mehr man spricht, desto weniger übersetzt man im Kopf",
+   "roman": "Je mehr man spricht, desto weniger übersetzt man im Kopf",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Je mehr man spricht, desto weniger uebersetzt man im Kopf"
+   ]
+  },
+  {
+   "id": "de-c1-09-08",
+   "native": "Erst durch eine andere Sprache merkt man die Gewohnheiten der eigenen",
+   "roman": "Erst durch eine andere Sprache merkt man die Gewohnheiten der eigenen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-09",
+   "native": "Als zum ersten Mal ein Fremder über meinen Witz lachte, wusste ich, dass es sich lohnt",
+   "roman": "Als zum ersten Mal ein Fremder über meinen Witz lachte, wusste ich, dass es sich lohnt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Als zum ersten Mal ein Fremder ueber meinen Witz lachte, wusste ich, dass es sich lohnt"
+   ]
+  },
+  {
+   "id": "de-c1-09-10",
+   "native": "Warten Sie also nicht, bis Sie bereit sind; beginnen Sie heute mit einem Satz",
+   "roman": "Warten Sie also nicht, bis Sie bereit sind; beginnen Sie heute mit einem Satz",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-09-02",
+   "wrong": [
+    "de-c1-09-04",
+    "de-c1-09-06",
+    "de-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-09-04",
+   "extra": [
+    "Je"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-09-08",
+   "wrong": [
+    "de-c1-09-07",
+    "de-c1-09-09",
+    "de-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-09-07",
+   "extra": [
+    "Erst"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-09-01",
+     "replies": [
+      {
+       "line": "de-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-09-03",
+     "replies": [
+      {
+       "line": "de-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-09-05",
+     "replies": [
+      {
+       "line": "de-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-09-07",
+    "de-c1-09-08",
+    "de-c1-09-09",
+    "de-c1-09-10"
+   ]
+  }
+ ]
+}

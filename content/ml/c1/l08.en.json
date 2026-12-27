@@ -1,0 +1,76 @@
+{
+ "id": "ml-c1-08",
+ "title": "A hard choice",
+ "story": "A friend asks whether you were right to refuse that job abroad.",
+ "tip": "Looking back: had I, I would have\nഞാൻ … ആയിരുന്നെങ്കിൽ … ആയേനേ",
+ "notes": {
+  "rp_goal": "Look back honestly and say what you learned.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a hard decision: the choices, what you gave up, and what you would do today.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ml-c1-08-01",
+   "pron": "aa JO-li VEN-ten-nu VECH-cha-thil ep-PO-zheng-ki-lum KHE-dik-kaa-run-to?",
+   "meaning": "Do you ever regret turning down that job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-02",
+   "pron": "I-tayk-kok-ke, ENG-ki-lum A-thu sha-ri-YAA-ya THEE-ru-maa-na-maa-yi-run-nu en-NAA-nu ip-PO-zhum THON-nun-na-thu",
+   "meaning": "Now and then, though I still think it was the right choice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-03",
+   "pron": "A-thu I-thra pra-YAA-sa-maak-ki-ya-thu en-THAA-nu?",
+   "meaning": "What made it so difficult?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-04",
+   "pron": "SHAM-pa-lam VA-la-re nal-la-THAA-yi-run-nu, PAK-she ach-chha-nam-ma-MAARK-ku njaan A-tuth-thu VE-na-maa-yi-run-nu",
+   "meaning": "The salary was excellent, but my parents needed me close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-05",
+   "pron": "IN-num A-the THEE-ru-maa-nam E-tuk-ku-mo?",
+   "meaning": "Would you decide the same way today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-06",
+   "pron": "mik-ka-VAA-rum, PAK-she AA-lo-chik-kaan KOO-tu-thal SA-ma-yam CHO-dik-kum",
+   "meaning": "Probably, but I would ask for more time to think",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-07",
+   "pron": "njaan PO-yi-run-neng-kil KOO-tu-thal sam-PAA-dich-che-ne, PAK-she aa VAR-shang-ngal nash-ta-MAA-ye-ne",
+   "meaning": "Had I gone, I would have earned more, but I would have missed those years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-08",
+   "pron": "pin-NEE-tu THI-rich-chu KIT-tun-na-thum kit-TAATH-tha-thum njaan THOOK-ki NOK-ki",
+   "meaning": "I weighed what I could get back later against what I could not",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-09",
+   "pron": "PA-nam VEEN-tum un-TAAK-kaam; pri-yap-pet-ta-va-RO-top-pa-mul-la SA-ma-yam THI-rich-chu VA-ril-la",
+   "meaning": "Money can be earned again; time with people cannot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-10",
+   "pron": "SHAAN-tha-maa-yi THEE-ru-maa-nich-chu, PIN-ne THI-rinj-nju NOK-ka-ru-thu EN-nu njaan PA-thich-chu",
+   "meaning": "What I learned is to decide with a calm head and then stop looking back",
+   "status": "ai_draft"
+  }
+ ]
+}

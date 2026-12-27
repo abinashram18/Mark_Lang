@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-10",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "hi-b2-10-01",
+   "native": "मैं कॉलेज छोड़कर दुकान खोलने वाला हूँ",
+   "roman": "main kolej chhodkar dukaan kholne vaalaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-02",
+   "native": "अगर मैं तुम्हारी जगह होता, तो पढ़ाई पूरी किए बिना न छोड़ता",
+   "roman": "agar main tumhaari jagah hotaa, to padhaai poori kie binaa na chhodtaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-03",
+   "native": "पर मौक़ा मेरा इंतज़ार नहीं करेगा",
+   "roman": "par mauqaa meraa intzaar nahin karegaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-04",
+   "native": "क्या तुम सप्ताहांत में छोटे से शुरू नहीं कर सकते?",
+   "roman": "kya tum saptaahaant mein chhote se shuroo nahin kar sakte?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-05",
+   "native": "आप मेरी बचत का क्या करते?",
+   "roman": "aap meri bachat kaa kya karte?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-06",
+   "native": "मैं आधा हिस्सा मुसीबत के लिए रख लेता",
+   "roman": "main aadhaa hissaa museebat ke lie rakh letaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-07",
+   "native": "तुम्हारी उम्र में यह पता होता, तो मैं बहुत परेशानी से बच जाता",
+   "roman": "tumhaari umra mein yeh pataa hotaa, to main bahut pareshaani se bach jaataa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-08",
+   "native": "किसी ऐसे से बात करो जो ऐसी दुकान चला चुका हो",
+   "roman": "kisi aise se baat karo jo aisi dukaan chalaa chukaa ho",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-09",
+   "native": "फ़ैसला तुम्हारा है, और मैं हर हाल में साथ दूँगा",
+   "roman": "faislaa tumhaaraa hai, aur main har haal mein saath doongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-10-10",
+   "native": "बस यह तय कर लो कि नाकाम हुए तो क्या करोगे",
+   "roman": "bas yeh tay kar lo ki naakaam hue to kya karoge",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-10-02",
+   "wrong": [
+    "hi-b2-10-04",
+    "hi-b2-10-06",
+    "hi-b2-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-10-04",
+   "extra": [
+    "तुम्हारी"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-10-08",
+   "wrong": [
+    "hi-b2-10-07",
+    "hi-b2-10-09",
+    "hi-b2-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-10-07",
+   "extra": [
+    "किसी"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-10-01",
+     "replies": [
+      {
+       "line": "hi-b2-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-10-03",
+     "replies": [
+      {
+       "line": "hi-b2-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-10-05",
+     "replies": [
+      {
+       "line": "hi-b2-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-10-07",
+    "hi-b2-10-08",
+    "hi-b2-10-09",
+    "hi-b2-10-10"
+   ]
+  }
+ ]
+}

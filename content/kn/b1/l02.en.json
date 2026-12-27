@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-02",
+ "title": "Why I like my town",
+ "story": "A visitor asks about the place you come from. Make them want to see it.",
+ "tip": "Giving reasons: because, so\n… ಯಾಕೆಂದರೆ …; ಅದಕ್ಕೆ …",
+ "notes": {
+  "rp_goal": "Describe your town and give reasons.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe your town: what is good, what is not, and why you like it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-02-01",
+   "pron": "NIM-ma OO-ru HE-gi-de?",
+   "meaning": "What is your town like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-02",
+   "pron": "CHIK-ka OO-ru, AA-da-re TUM-baa GA-la-ga-la I-rut-ta-de",
+   "meaning": "It is small, but very lively",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-03",
+   "pron": "AL-li NI-ma-ge HECH-chu ish-ta-VAA-gu-vu-du E-nu?",
+   "meaning": "What do you like most about it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-04",
+   "pron": "JA-na-ru ISH-ta, YAA-ken-da-re EL-la-roo OB-ba-ri-gob-ba-ru sa-HAA-ya MAA-dut-taa-re",
+   "meaning": "I like the people, because everyone helps each other",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-05",
+   "pron": "ish-ta-VAA-gad-du E-naa-da-roo I-de-yaa?",
+   "meaning": "Is there anything you do not like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-06",
+   "pron": "RAS-te-ga-lu SA-ri-yil-la, A-da-ral-loo ma-le-GAA-la-dal-li",
+   "meaning": "The roads are bad, especially in the rainy season",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-07",
+   "pron": "AL-li ON-du DOD-da KE-re I-de, SAN-je JA-na AL-li na-de-yut-TAA-re",
+   "meaning": "There is a big lake where people walk in the evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-08",
+   "pron": "AL-li-na OO-ta NA-ga-rak-kin-ta AG-ga, RU-chi-yoo JAAS-ti",
+   "meaning": "The food there is cheaper and tastier than in the city",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-09",
+   "pron": "ke-la-sak-KAA-gi HO-ra-ge BAN-de, A-dak-ke TUM-baa ne-na-PAA-gut-ta-de",
+   "meaning": "I moved away for work, so I miss it a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-02-10",
+   "pron": "NEE-vu BAN-da-re NAA-nu EL-laa sut-TAA-di-si TO-ri-sut-te-ne",
+   "meaning": "If you come, I will show you around",
+   "status": "ai_draft"
+  }
+ ]
+}

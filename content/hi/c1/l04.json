@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-04",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "hi-c1-04-01",
+   "native": "मैं चाहता हूँ कि यह अगले हफ़्ते जारी हो। कोई आपत्ति?",
+   "roman": "main chaahtaa hoon ki yeh agle hafte jaari ho koi aapatti?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-02",
+   "native": "मैं समझता हूँ कि जल्दी क्यों ज़रूरी है; फिर भी मेरी एक गंभीर चिंता है",
+   "roman": "main samajhtaa hoon ki jaldi kyon zaroori hai; phir bhi meri ek gambheer chintaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-03",
+   "native": "हम इसे बार बार टाल नहीं सकते",
+   "roman": "ham ise baar baar taal nahin sakte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-04",
+   "native": "मैं सहमत हूँ, इसीलिए मेरा सुझाव है कि पहले एक छोटा हिस्सा जारी करें",
+   "roman": "main sahmat hoon, iseelie meraa sujhaav hai ki pahle ek chhotaa hissaa jaari karen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-05",
+   "native": "और अगर प्रतियोगी हमसे पहले पहुँच गया तो?",
+   "roman": "aur agar pratiyogi hamse pahle pahunch gayaa to?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-06",
+   "native": "ग्राहक ख़राब चीज़ के मुक़ाबले देर से आई चीज़ को आसानी से माफ़ करते हैं",
+   "roman": "graahak kharaab cheez ke muqaable der se aai cheez ko aasaani se maaf karte hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-07",
+   "native": "पिछली बार जल्दबाज़ी की थी, तो नुक़सान ठीक करने में दो महीने लगे",
+   "roman": "pichhli baar jaldabaazi ki thi, to nuqsaan theek karne mein do maheene lage",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-08",
+   "native": "हो सकता है मैं ग़लत हूँ, पर जाँच के नतीजे मुझे भरोसा नहीं देते",
+   "roman": "ho saktaa hai main ghalat hoon, par jaanch ke nateeje mujhe bharosaa nahin dete",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-09",
+   "native": "क्या हम तय कर लें कि जारी करने से पहले क्या हर हाल में चलना चाहिए?",
+   "roman": "kya ham tay kar len ki jaari karne se pahle kya har haal mein chalnaa chaahie?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-10",
+   "native": "आप जो भी तय करें, उसे सफल बनाने में मैं पूरी कोशिश करूँगा",
+   "roman": "aap jo bhi tay karen, use saphal banaane mein main poori koshish karoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-04-02",
+   "wrong": [
+    "hi-c1-04-04",
+    "hi-c1-04-06",
+    "hi-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-04-04",
+   "extra": [
+    "पिछली"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-04-08",
+   "wrong": [
+    "hi-c1-04-07",
+    "hi-c1-04-09",
+    "hi-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-04-07",
+   "extra": [
+    "हो"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-04-01",
+     "replies": [
+      {
+       "line": "hi-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-04-03",
+     "replies": [
+      {
+       "line": "hi-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-04-05",
+     "replies": [
+      {
+       "line": "hi-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-04-07",
+    "hi-c1-04-08",
+    "hi-c1-04-09",
+    "hi-c1-04-10"
+   ]
+  }
+ ]
+}

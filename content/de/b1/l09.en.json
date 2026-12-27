@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-09",
+ "title": "Asking for help at work",
+ "story": "The report is due today and one part is beyond you.",
+ "tip": "Asking for and offering help: can you, shall I\nKönntest du … ? Soll ich … ?",
+ "notes": {
+  "rp_goal": "Ask a colleague for help and agree on a time.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a piece of work you do, where it gets hard and whom you ask.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-09-01",
+   "pron": "bist doo buh-SHEF-tikht? browkhst doo ET-vahs?",
+   "meaning": "Are you busy? Do you need something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-02",
+   "pron": "KERN-tuhn zee meer bai dee-zuhm buh-RIKHT HEL-fuhn?",
+   "meaning": "Could you help me with this report?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-03",
+   "pron": "voh KO-muhn zee nikht VAI-ter?",
+   "meaning": "Which part are you stuck on?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-04",
+   "pron": "ikh fersh-TAY-uh nikht, vee man dee-zuh ta-BE-luh makht",
+   "meaning": "I do not understand how to make this table",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-05",
+   "pron": "ikh kan es ee-nuhn nahkh daym E-suhn TSAI-guhn. ist das in ORD-nung?",
+   "meaning": "I can show you after lunch. Is that all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-06",
+   "pron": "zayr goot. bis dah-HIN MA-khuh ikh dayn rest FER-tikh",
+   "meaning": "That is perfect. I will finish the rest before then",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-07",
+   "pron": "ikh hah-buh dee TSAH-luhn guh-ZA-muhlt, ah-ber dee ZU-muh shtimt nikht",
+   "meaning": "I have collected the numbers, but the total does not match",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-08",
+   "pron": "der shef browkht een for fewnf oor",
+   "meaning": "The manager wants it before five o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-09",
+   "pron": "NEKHS-tuhs mahl FRAH-guh ikh FREW-er unt nikht in LETS-ter mee-NOO-tuh",
+   "meaning": "Next time I will ask earlier, not at the last minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-09-10",
+   "pron": "DANG-kuh. ikh SHUL-duh ee-nuhn ai-nuh TA-suh tay",
+   "meaning": "Thank you. I owe you a cup of tea",
+   "status": "ai_draft"
+  }
+ ]
+}

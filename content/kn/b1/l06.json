@@ -1,0 +1,248 @@
+{
+ "id": "kn-b1-06",
+ "lang": "kn",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "kn-b1-06-01",
+   "native": "ಸುಸ್ತಾಗಿ ಕಾಣುತ್ತಿದ್ದೀರಿ. ಆರಾಮಾಗಿದ್ದೀರಾ?",
+   "roman": "sustaagi kaanuttiddeeri. aaraamaagiddeeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-02",
+   "native": "ಇತ್ತೀಚೆಗೆ ನನಗೆ ಸರಿಯಾಗಿ ನಿದ್ದೆ ಬರುತ್ತಿಲ್ಲ",
+   "roman": "itteechege nanage sariyaagi nidde baruttilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-03",
+   "native": "ಏನಾದರೂ ಚಿಂತೆಯಾ?",
+   "roman": "enaadaroo chinteyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-04",
+   "native": "ಕೆಲಸ ಜಾಸ್ತಿ ಇದೆ, ರಾತ್ರಿಯೂ ಅದೇ ಯೋಚನೆ",
+   "roman": "kelasa jaasti ide, raatriyoo ade yochane",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-05",
+   "native": "ಹಾಸಿಗೆಯಲ್ಲಿ ಫೋನ್ ನೋಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು",
+   "roman": "haasigeyalli phon noduvudannu nillisabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-06",
+   "native": "ನೀವು ಹೇಳುವುದು ಸರಿ. ಇವತ್ತು ರಾತ್ರಿಯೇ ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ",
+   "roman": "neevu heluvudu sari. ivattu raatriye prayatnisuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-07",
+   "native": "ಮೊದಲು ದಿನಾ ಸಂಜೆ ನಡೆಯುತ್ತಿದ್ದೆ, ಈಗ ಬಿಟ್ಟುಬಿಟ್ಟಿದ್ದೇನೆ",
+   "roman": "modalu dinaa sanje nadeyuttidde, eega bittubittiddene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-08",
+   "native": "ತಡವಾಗಿ ಕಾಫಿ ಕುಡಿದರೆ ಗಂಟೆಗಟ್ಟಲೆ ನಿದ್ದೆ ಬರುವುದಿಲ್ಲ",
+   "roman": "tadavaagi kaaphi kudidare gantegattale nidde baruvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-09",
+   "native": "ಕೆಲಸದ ಹೊರೆ ಬಗ್ಗೆ ಮ್ಯಾನೇಜರ್ ಜೊತೆ ಮಾತಾಡೋಣ ಅಂದುಕೊಂಡಿದ್ದೇನೆ",
+   "roman": "kelasada hore bagge myaanejar jote maataadona andukondiddene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-06-10",
+   "native": "ಕಡಿಮೆ ಆಗದಿದ್ದರೆ ಡಾಕ್ಟರನ್ನು ನೋಡುತ್ತೇನೆ",
+   "roman": "kadime aagadiddare daaktarannu noduttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b1-06-02",
+   "wrong": [
+    "kn-b1-06-04",
+    "kn-b1-06-06",
+    "kn-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b1-06-04",
+   "extra": [
+    "ಮೊದಲು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b1-06-08",
+   "wrong": [
+    "kn-b1-06-07",
+    "kn-b1-06-09",
+    "kn-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b1-06-07",
+   "extra": [
+    "ತಡವಾಗಿ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b1-06-01",
+     "replies": [
+      {
+       "line": "kn-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b1-06-03",
+     "replies": [
+      {
+       "line": "kn-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b1-06-05",
+     "replies": [
+      {
+       "line": "kn-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b1-06-07",
+    "kn-b1-06-08",
+    "kn-b1-06-09",
+    "kn-b1-06-10"
+   ]
+  }
+ ]
+}

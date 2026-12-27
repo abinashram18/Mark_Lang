@@ -32,21 +32,23 @@ describe('levels', () => {
     expect(screen.queryByRole('button', { name: /meaning A1-/ })).toBeNull()
   })
 
-  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const)('has a month of lessons for %s', (lang) => {
+  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const)('has lessons from A0 up to C1 for %s', (lang) => {
     for (const base of ['ta', 'en'] as const) {
       if (base === lang) continue
       const course = loadCourse(lang, base)
       if (!course) continue
-      expect(course.lessons.map((l) => l.level)).toEqual(['A0', 'A1', 'A2'].flatMap((level) => Array(10).fill(level)))
+      expect(course.lessons.map((l) => l.level)).toEqual(['A0', 'A1', 'A2', 'B1', 'B2', 'C1'].flatMap((level) => Array(10).fill(level)))
       for (const lesson of course.lessons.filter((l) => l.level !== 'A0')) {
-        expect(lesson.lineIds, lesson.id).toHaveLength(12)
+        // The advanced levels have fewer, longer sentences than the starter ones.
+        expect(lesson.lineIds, lesson.id).toHaveLength(lesson.level.startsWith('A') ? 12 : 10)
         expect(lesson.steps.some((s) => s.type === 'roleplay'), lesson.id).toBe(true)
       }
-      // Every block of five ends with a minute of free speaking.
+      // At A1 and A2 every block of five ends with free speaking; from B1 every lesson does.
       const talks = course.lessons.filter((l) => l.level !== 'A0' && l.steps.some((s) => s.type === 'talk'))
-      expect(talks.map((l) => l.id)).toEqual(['a1-05', 'a1-10', 'a2-05', 'a2-10'].map((id) => `${lang}-${id}`))
+      const advanced = ['b1', 'b2', 'c1'].flatMap((level) => Array.from({ length: 10 }, (_, i) => `${level}-${String(i + 1).padStart(2, '0')}`))
+      expect(talks.map((l) => l.id)).toEqual(['a1-05', 'a1-10', 'a2-05', 'a2-10', ...advanced].map((id) => `${lang}-${id}`))
       // No two lessons of one course share a title.
-      expect(new Set(course.lessons.map((l) => l.title)).size).toBe(30)
+      expect(new Set(course.lessons.map((l) => l.title)).size).toBe(60)
     }
   })
 })

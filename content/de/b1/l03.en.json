@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\nEr hat …; ich hätte gern …",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-03-01",
+   "pron": "yah, vee kan ikh ee-nuhn HEL-fuhn?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-02",
+   "pron": "ikh hah-buh dee-zuhn MIK-ser for tsvai TAH-guhn heer guh-KOWFT",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-03",
+   "pron": "vas ist das proh-BLAYM dah-MIT?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-04",
+   "pron": "er fungk-tsyoh-NEERT nikht mayr. er lest zikh nikht AIN-shal-tuhn",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-05",
+   "pron": "hah-buhn zee dayn KA-suhn-tse-tuhl?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-06",
+   "pron": "yah, heer zint der KA-suhn-tse-tuhl unt dee GAH-ran-tee-kar-tuh",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-07",
+   "pron": "ikh he-tuh gern ai-nuhn NOY-uhn oh-der main gelt tsoo-REWK",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-08",
+   "pron": "ikh hah-buh een noor TSVAI-mahl buh-NUTST, unt tsvahr nahkh A-nlai-tung",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-09",
+   "pron": "ikh vais, das es nikht ee-ruh shult ist, ah-ber ikh kan een nikht buh-NU-tsuhn",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-03-10",
+   "pron": "KERN-tuhn zee een yetst PREW-fuhn, veh-ruhnt ikh VAR-tuh?",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

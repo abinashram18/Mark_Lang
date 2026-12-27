@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-05",
+ "title": "Calling the house owner",
+ "story": "Water has been leaking in the bathroom since last night.",
+ "tip": "Since when: since, for\nseit + Dativ: seit gestern, seit zwei Tagen",
+ "notes": {
+  "rp_goal": "Explain the problem and fix a time for repair.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a problem at home: since when, how bad it is and when someone can come.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-05-01",
+   "pron": "HA-loh, shtimt ET-vahs nikht?",
+   "meaning": "Hello, is anything wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-02",
+   "pron": "ows daym rohr im baht tropft VA-ser",
+   "meaning": "Water is leaking from the bathroom pipe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-03",
+   "pron": "zait van tropft es?",
+   "meaning": "Since when has it been leaking?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-04",
+   "pron": "zait GES-tern AH-buhnt, unt es virt SHLI-mer",
+   "meaning": "Since last night, and it is getting worse",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-05",
+   "pron": "ikh kan MOR-guhn AH-buhnt YAY-man-duhn SHI-kuhn",
+   "meaning": "I can send a man tomorrow evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-06",
+   "pron": "KERN-tuh er SHTAT-de-suhn HOY-tuh FOHR-mi-tahk KO-muhn?",
+   "meaning": "Could he come this morning instead?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-07",
+   "pron": "ikh hah-buh ai-nuhn AI-mer dah-RUN-ter-guhsh-telt, ah-ber er ist shnel fol",
+   "meaning": "I have put a bucket under it, but it fills up fast",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-08",
+   "pron": "ven es nikht balt ray-pa-REERT virt, gayt dee vant KAH-put",
+   "meaning": "If it is not repaired soon, the wall will be damaged",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-09",
+   "pron": "ikh bin bis tsvai oor tsoo HOW-zuh",
+   "meaning": "I will be at home until two o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-05-10",
+   "pron": "BI-tuh ZAH-guhn zee eem, er zol mikh fohr-HAYR A-nroo-fuhn",
+   "meaning": "Please call me before he starts",
+   "status": "ai_draft"
+  }
+ ]
+}

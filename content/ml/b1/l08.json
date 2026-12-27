@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-08",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "ml-b1-08-01",
+   "native": "ഈയിടെ നല്ല സിനിമ വല്ലതും കണ്ടോ?",
+   "roman": "eeyite nalla sinima vallathum kanto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-02",
+   "native": "കണ്ടു, കഴിഞ്ഞ ആഴ്ച ഒരു നല്ല കുടുംബ സിനിമ",
+   "roman": "kantu, kazhinjnja aazhcha oru nalla kutumba sinima",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-03",
+   "native": "അത് എന്തിനെപ്പറ്റിയാണ്?",
+   "roman": "athu enthinepparriyaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-04",
+   "native": "മകൾക്കു വേണ്ടി പാചകം പഠിക്കുന്ന ഒരു അച്ഛനെപ്പറ്റി",
+   "roman": "makalkku venti paachakam pathikkunna oru achchhanepparri",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-05",
+   "native": "സങ്കടമുള്ള കഥയാണോ?",
+   "roman": "sangkatamulla kathayaano?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-06",
+   "native": "ചില ഭാഗങ്ങൾ സങ്കടമാണ്, പക്ഷേ അവസാനം സന്തോഷം",
+   "roman": "chila bhaagangngal sangkatamaanu, pakshe avasaanam santhosham",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-07",
+   "native": "അഭിനയമാണ് ഏറ്റവും നന്നായത് എന്ന് തോന്നുന്നു",
+   "roman": "abhinayamaanu erravum nannaayathu ennu thonnunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-08",
+   "native": "സിനിമ കുറച്ചു നീണ്ടതാണെങ്കിലും പാട്ടുകൾ നന്നായിരുന്നു",
+   "roman": "sinima kurachchu neentathaanengkilum paattukal nannaayirunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-09",
+   "native": "വീട്ടുകാരുടെ കൂടെ കാണേണ്ട സിനിമയാണ്",
+   "roman": "veettukaarute koote kaanenta sinimayaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-10",
+   "native": "കണ്ടിട്ട് എങ്ങനെയുണ്ടെന്ന് പറയണം",
+   "roman": "kantittu engnganeyuntennu parayanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-08-02",
+   "wrong": [
+    "ml-b1-08-04",
+    "ml-b1-08-06",
+    "ml-b1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-08-04",
+   "extra": [
+    "അഭിനയമാണ്"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-08-08",
+   "wrong": [
+    "ml-b1-08-07",
+    "ml-b1-08-09",
+    "ml-b1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-08-07",
+   "extra": [
+    "സിനിമ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-08-01",
+     "replies": [
+      {
+       "line": "ml-b1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-08-03",
+     "replies": [
+      {
+       "line": "ml-b1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-08-05",
+     "replies": [
+      {
+       "line": "ml-b1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-08-07",
+    "ml-b1-08-08",
+    "ml-b1-08-09",
+    "ml-b1-08-10"
+   ]
+  }
+ ]
+}

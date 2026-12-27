@@ -1,0 +1,248 @@
+{
+ "id": "hi-b1-05",
+ "lang": "hi",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "hi-b1-05-01",
+   "native": "हैलो, कोई परेशानी है?",
+   "roman": "hailo, koi pareshaani hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-02",
+   "native": "बाथरूम के पाइप से पानी टपक रहा है",
+   "roman": "baathroom ke paaip se paani tapak rahaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-03",
+   "native": "कब से टपक रहा है?",
+   "roman": "kab se tapak rahaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-04",
+   "native": "कल रात से, और अब ज़्यादा हो रहा है",
+   "roman": "kal raat se, aur ab zyaadaa ho rahaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-05",
+   "native": "मैं कल शाम को आदमी भेज सकता हूँ",
+   "roman": "main kal shaam ko aadmi bhej saktaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-06",
+   "native": "क्या वह आज सुबह ही आ सकता है?",
+   "roman": "kya voh aaj subah hi aa saktaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-07",
+   "native": "मैंने नीचे बाल्टी रखी है, पर वह जल्दी भर जाती है",
+   "roman": "mainne neeche baalti rakhi hai, par voh jaldi bhar jaati hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-08",
+   "native": "जल्दी ठीक न हुआ तो दीवार ख़राब हो जाएगी",
+   "roman": "jaldi theek na huaa to deevaar kharaab ho jaaegi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-09",
+   "native": "मैं दो बजे तक घर पर रहूँगा",
+   "roman": "main do baje tak ghar par rahoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-10",
+   "native": "आने से पहले उनसे फ़ोन करने को कहिए",
+   "roman": "aane se pahle unse fon karne ko kahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b1-05-02",
+   "wrong": [
+    "hi-b1-05-04",
+    "hi-b1-05-06",
+    "hi-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b1-05-04",
+   "extra": [
+    "मैंने"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b1-05-08",
+   "wrong": [
+    "hi-b1-05-07",
+    "hi-b1-05-09",
+    "hi-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b1-05-07",
+   "extra": [
+    "ठीक"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b1-05-01",
+     "replies": [
+      {
+       "line": "hi-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b1-05-03",
+     "replies": [
+      {
+       "line": "hi-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b1-05-05",
+     "replies": [
+      {
+       "line": "hi-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b1-05-07",
+    "hi-b1-05-08",
+    "hi-b1-05-09",
+    "hi-b1-05-10"
+   ]
+  }
+ ]
+}

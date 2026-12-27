@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-06",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "fr-c1-06-01",
+   "native": "La santé, c'est l'affaire de chacun, non ?",
+   "roman": "La santé, c'est l'affaire de chacun, non ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-02",
+   "native": "En partie seulement, car notre environnement oriente nos choix",
+   "roman": "En partie seulement, car notre environnement oriente nos choix",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-03",
+   "native": "Vous taxeriez donc les boissons sucrées ?",
+   "roman": "Vous taxeriez donc les boissons sucrées ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-04",
+   "native": "Pourquoi pas, pourvu que l'argent serve aux parcs et à l'eau potable",
+   "roman": "Pourquoi pas, pourvu que l'argent serve aux parcs et à l'eau potable",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-05",
+   "native": "N'est-ce pas punir les pauvres ?",
+   "roman": "N'est-ce pas punir les pauvres ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-06",
+   "native": "Cela pourrait l'être, à moins que les aliments sains deviennent moins chers en même temps",
+   "roman": "Cela pourrait l'être, à moins que les aliments sains deviennent moins chers en même temps",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-07",
+   "native": "Au lieu d'accuser les gens, nous devrions rendre le bon choix facile",
+   "roman": "Au lieu d'accuser les gens, nous devrions rendre le bon choix facile",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-08",
+   "native": "Un trottoir sûr peut faire plus de bien que cent affiches",
+   "roman": "Un trottoir sûr peut faire plus de bien que cent affiches",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-09",
+   "native": "Prévenir coûte bien moins cher que soigner, et pourtant on y consacre bien moins d'argent",
+   "roman": "Prévenir coûte bien moins cher que soigner, et pourtant on y consacre bien moins d'argent",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-10",
+   "native": "Les résultats prendront des années, et c'est justement pourquoi il faut commencer maintenant",
+   "roman": "Les résultats prendront des années, et c'est justement pourquoi il faut commencer maintenant",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-06-02",
+   "wrong": [
+    "fr-c1-06-04",
+    "fr-c1-06-06",
+    "fr-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-06-04",
+   "extra": [
+    "Au"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-06-08",
+   "wrong": [
+    "fr-c1-06-07",
+    "fr-c1-06-09",
+    "fr-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-06-07",
+   "extra": [
+    "Un"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-06-01",
+     "replies": [
+      {
+       "line": "fr-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-06-03",
+     "replies": [
+      {
+       "line": "fr-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-06-05",
+     "replies": [
+      {
+       "line": "fr-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-06-07",
+    "fr-c1-06-08",
+    "fr-c1-06-09",
+    "fr-c1-06-10"
+   ]
+  }
+ ]
+}

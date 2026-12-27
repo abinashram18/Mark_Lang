@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-05",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "fr-b1-05-01",
+   "native": "Allô, il y a un problème ?",
+   "roman": "Allô, il y a un problème ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-02",
+   "native": "De l'eau fuit du tuyau de la salle de bains",
+   "roman": "De l'eau fuit du tuyau de la salle de bains",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-03",
+   "native": "Depuis quand est-ce que ça fuit ?",
+   "roman": "Depuis quand est-ce que ça fuit ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-04",
+   "native": "Depuis hier soir, et ça empire",
+   "roman": "Depuis hier soir, et ça empire",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-05",
+   "native": "Je peux envoyer quelqu'un demain soir",
+   "roman": "Je peux envoyer quelqu'un demain soir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-06",
+   "native": "Est-ce qu'il pourrait venir plutôt ce matin ?",
+   "roman": "Est-ce qu'il pourrait venir plutôt ce matin ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-07",
+   "native": "J'ai mis un seau dessous, mais il se remplit vite",
+   "roman": "J'ai mis un seau dessous, mais il se remplit vite",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-08",
+   "native": "Si ce n'est pas réparé bientôt, le mur va s'abîmer",
+   "roman": "Si ce n'est pas réparé bientôt, le mur va s'abîmer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-09",
+   "native": "Je serai à la maison jusqu'à quatorze heures",
+   "roman": "Je serai à la maison jusqu'à quatorze heures",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-10",
+   "native": "Dites-lui de m'appeler avant de partir, s'il vous plaît",
+   "roman": "Dites-lui de m'appeler avant de partir, s'il vous plaît",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-05-02",
+   "wrong": [
+    "fr-b1-05-04",
+    "fr-b1-05-06",
+    "fr-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-05-04",
+   "extra": [
+    "J'ai"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-05-08",
+   "wrong": [
+    "fr-b1-05-07",
+    "fr-b1-05-09",
+    "fr-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-05-07",
+   "extra": [
+    "Si"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-05-01",
+     "replies": [
+      {
+       "line": "fr-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-05-03",
+     "replies": [
+      {
+       "line": "fr-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-05-05",
+     "replies": [
+      {
+       "line": "fr-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-05-07",
+    "fr-b1-05-08",
+    "fr-b1-05-09",
+    "fr-b1-05-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "fr-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nJe tiens à remercier … ; Sans …, je n'aurais pas pu …",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "fr-c1-05-01",
+   "pron": "vuh-NAY donk deer kel-kuh moh",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-02",
+   "pron": "bon-SWAR a toos. zhuh nuh mee a-tahn-DEZ ab-soh-lew-MAHN pa",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-03",
+   "pron": "kes-kuh suh-la voo fe duh ruh-suh-VWAR suh pree?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-04",
+   "pron": "zhuh sew-ee oh-noh-RAY ay, poor etr o-NET, ern per ay-MEW",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-05",
+   "pron": "ee a-teel kel-kern kuh voo voo-LAY see-TAY?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-06",
+   "pron": "zhuh tyenz a ruh-mer-SYAY monn ay-KEEP, kee e res-TAY tar sahn suh plendr ewn serl fwa",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-07",
+   "pron": "sahn la pa-SYAHNS duh ma fa-MEEY, zhuh noh-RE pa pew fee-NEER suh tra-VAY",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-08",
+   "pron": "mon pruh-MYAY metr ee-SEE ma mon-TRAY koh-KEWN kes-TYON ne bet",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-09",
+   "pron": "suh pree port mon non, mez eel nooz a-par-TYENT a toos",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-10",
+   "pron": "kuh la-NAY a vuh-NEER noo don ahn-kor byen day re-ZON duh fe-TAY",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

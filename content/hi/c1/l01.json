@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-01",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "hi-c1-01-01",
+   "native": "क्या आप मानते हैं कि उच्च शिक्षा मुफ़्त होनी चाहिए?",
+   "roman": "kya aap maante hain ki uchch shikshaa muft honi chaahie?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-02",
+   "native": "काफ़ी हद तक हाँ, हालाँकि ख़र्च को अनदेखा नहीं किया जा सकता",
+   "roman": "kaafi had tak haan, haalaanki kharch ko andekhaa nahin kiyaa jaa saktaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-03",
+   "native": "किसी और की डिग्री के पैसे एक मज़दूर क्यों दे?",
+   "roman": "kisi aur ki digri ke paise ek mazdoor kyon de?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-04",
+   "native": "क्योंकि डॉक्टर, शिक्षक और इंजीनियर से पूरे समाज को फ़ायदा होता है",
+   "roman": "kyonki doktar, shikshak aur injeeniyar se poore samaaj ko faaydaa hotaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-05",
+   "native": "और पैसा आएगा कहाँ से?",
+   "roman": "aur paisaa aaegaa kahaan se?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-06",
+   "native": "शायद जो बाद में अच्छा कमाएँ, वे उसका कुछ हिस्सा लौटा सकें",
+   "roman": "shaayad jo baad mein achchhaa kamaaen, ve uskaa kuchh hissaa lautaa saken",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-07",
+   "native": "अक्सर ग़रीब घरों के सबसे तेज़ छात्र ही पहले पढ़ाई छोड़ते हैं",
+   "roman": "aksar ghareeb gharon ke sabse tez chhaatra hi pahle padhaai chhodte hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-08",
+   "native": "अगर गुणवत्ता ख़राब हो, तो मुफ़्त शिक्षा का ख़ास फ़ायदा नहीं",
+   "roman": "agar gunvattaa kharaab ho, to muft shikshaa kaa khaas faaydaa nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-09",
+   "native": "अगर मेरे बस में होता, तो मैं पहले स्कूलों पर ख़र्च करता",
+   "roman": "agar mere bas mein hotaa, to main pahle skoolon par kharch kartaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-01-10",
+   "native": "कुल मिलाकर सवाल यह नहीं कि पैसे दें या नहीं, बल्कि यह कि कौन और कब दे",
+   "roman": "kul milaakar savaal yeh nahin ki paise den yaa nahin, balki yeh ki kaun aur kab de",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-01-02",
+   "wrong": [
+    "hi-c1-01-04",
+    "hi-c1-01-06",
+    "hi-c1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-01-04",
+   "extra": [
+    "अक्सर"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-01-08",
+   "wrong": [
+    "hi-c1-01-07",
+    "hi-c1-01-09",
+    "hi-c1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-01-07",
+   "extra": [
+    "अगर"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-01-01",
+     "replies": [
+      {
+       "line": "hi-c1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-01-03",
+     "replies": [
+      {
+       "line": "hi-c1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-01-05",
+     "replies": [
+      {
+       "line": "hi-c1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-01-07",
+    "hi-c1-01-08",
+    "hi-c1-01-09",
+    "hi-c1-01-10"
+   ]
+  }
+ ]
+}

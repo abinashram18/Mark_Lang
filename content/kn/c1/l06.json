@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-06",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "kn-c1-06-01",
+   "native": "ಆರೋಗ್ಯ ಅವರವರ ಸ್ವಂತ ವಿಷಯ ಅಲ್ಲವಾ",
+   "roman": "aarogya avaravara svanta vishaya allavaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-02",
+   "native": "ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ ಮಾತ್ರ, ಯಾಕೆಂದರೆ ಸುತ್ತಲಿನ ಪರಿಸರ ನಮ್ಮ ಆಯ್ಕೆಯನ್ನು ರೂಪಿಸುತ್ತದೆ",
+   "roman": "svalpa mattige maatra, yaakendare suttalina parisara namma aaykeyannu roopisuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-03",
+   "native": "ಹಾಗಾದರೆ ಸಿಹಿ ಪಾನೀಯಗಳ ಮೇಲೆ ತೆರಿಗೆ ಹಾಕುತ್ತೀರಾ?",
+   "roman": "haagaadare sihi paaneeyagala mele terige haakutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-04",
+   "native": "ಹಾಕಬಹುದು, ಆ ಹಣ ಉದ್ಯಾನ ಮತ್ತು ಶುದ್ಧ ನೀರಿಗೆ ಖರ್ಚಾದರೆ",
+   "roman": "haakabahudu, aa hana udyaana mattu shuddha neerige kharchaadare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-05",
+   "native": "ಅದು ಬಡವರಿಗೆ ಶಿಕ್ಷೆ ಕೊಟ್ಟಂತೆ ಅಲ್ಲವಾ?",
+   "roman": "adu badavarige shikshe kottante allavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-06",
+   "native": "ಅದೇ ಸಮಯದಲ್ಲಿ ಪೌಷ್ಟಿಕ ಆಹಾರ ಅಗ್ಗವಾಗದಿದ್ದರೆ ಹಾಗಾಗಬಹುದು",
+   "roman": "ade samayadalli paushtika aahaara aggavaagadiddare haagaagabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-07",
+   "native": "ಜನರನ್ನು ದೂರುವ ಬದಲು ನಾವು ಆರೋಗ್ಯಕರ ಆಯ್ಕೆಯನ್ನು ಸುಲಭ ಮಾಡಬೇಕು",
+   "roman": "janarannu dooruva badalu naavu aarogyakara aaykeyannu sulabha maadabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-08",
+   "native": "ನೂರು ಪೋಸ್ಟರ್‌ಗಿಂತ ಒಂದು ಸುರಕ್ಷಿತ ಕಾಲುದಾರಿ ಹೆಚ್ಚು ಒಳಿತು ಮಾಡಬಹುದು",
+   "roman": "nooru postarginta ondu surakshita kaaludaari hechchu olitu maadabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-09",
+   "native": "ಚಿಕಿತ್ಸೆಗಿಂತ ತಡೆಗಟ್ಟುವುದು ತುಂಬಾ ಅಗ್ಗ, ಆದರೂ ಅದಕ್ಕೆ ತುಂಬಾ ಕಡಿಮೆ ಹಣ ಸಿಗುತ್ತದೆ",
+   "roman": "chikitseginta tadegattuvudu tumbaa agga, aadaroo adakke tumbaa kadime hana siguttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-06-10",
+   "native": "ಫಲ ಸಿಗಲು ವರ್ಷಗಳೇ ಬೇಕು, ಅದಕ್ಕೇ ಈಗಲೇ ಶುರು ಮಾಡಬೇಕು",
+   "roman": "phala sigalu varshagale beku, adakke eegale shuru maadabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-06-02",
+   "wrong": [
+    "kn-c1-06-04",
+    "kn-c1-06-06",
+    "kn-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-06-04",
+   "extra": [
+    "ಜನರನ್ನು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-06-08",
+   "wrong": [
+    "kn-c1-06-07",
+    "kn-c1-06-09",
+    "kn-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-06-07",
+   "extra": [
+    "ನೂರು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-06-01",
+     "replies": [
+      {
+       "line": "kn-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-06-03",
+     "replies": [
+      {
+       "line": "kn-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-06-05",
+     "replies": [
+      {
+       "line": "kn-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-06-07",
+    "kn-c1-06-08",
+    "kn-c1-06-09",
+    "kn-c1-06-10"
+   ]
+  }
+ ]
+}

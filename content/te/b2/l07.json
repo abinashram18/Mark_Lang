@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-07",
+ "lang": "te",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "te-b2-07-01",
+   "native": "ప్రతి వేసవిలో మనకు నీటి కొరత ఎందుకు?",
+   "roman": "prati vesavilo manaku neeti korata enduku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-02",
+   "native": "చాలా నీరు వృథా అవుతోంది, నిల్వ చేసేది చాలా తక్కువ",
+   "roman": "chaalaa neeru vrithaa avutondi, nilva chesedi chaalaa takkuva",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-03",
+   "native": "అది ప్రభుత్వం పని కదా?",
+   "roman": "adi prabhutvam pani kadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-04",
+   "native": "కొంతవరకు, కానీ ప్రతి ఇంట్లో చాలా చేయవచ్చు",
+   "roman": "kontavaraku, kaani prati intlo chaalaa cheyavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-05",
+   "native": "మరి ముందు ఏం చేయాలి?",
+   "roman": "mari mundu em cheyaali?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-06",
+   "native": "కారుతున్న పైపులను వెంటనే బాగు చేయాలి",
+   "roman": "kaarutunna paipulanu ventane baagu cheyaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-07",
+   "native": "డాబా మీద పడే వాన నీటిని పట్టి తోటకు వాడవచ్చు",
+   "roman": "daabaa meeda pade vaana neetini patti totaku vaadavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-08",
+   "native": "దగ్గరలోని చెరువు ఏళ్ళుగా చెత్తతో నిండిపోయింది",
+   "roman": "daggaraloni cheruvu ellugaa chettato nindipoyindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-09",
+   "native": "ఇప్పుడే ఏమీ చేయకపోతే బావులు ఎండిపోతాయి",
+   "roman": "ippude emi cheyakapote baavulu endipotaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-10",
+   "native": "వేలమంది చేస్తే చిన్న మార్పులు కూడా పెద్దవే",
+   "roman": "velamandi cheste chinna maarpulu koodaa peddave",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-07-02",
+   "wrong": [
+    "te-b2-07-04",
+    "te-b2-07-06",
+    "te-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-07-04",
+   "extra": [
+    "డాబా"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-07-08",
+   "wrong": [
+    "te-b2-07-07",
+    "te-b2-07-09",
+    "te-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-07-07",
+   "extra": [
+    "దగ్గరలోని"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-07-01",
+     "replies": [
+      {
+       "line": "te-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-07-03",
+     "replies": [
+      {
+       "line": "te-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-07-05",
+     "replies": [
+      {
+       "line": "te-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-07-07",
+    "te-b2-07-08",
+    "te-b2-07-09",
+    "te-b2-07-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\nPourriez-vous … ? Ça vous dérangerait de … ?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-04-01",
+   "pron": "too va byenn ee-SEE?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-02",
+   "pron": "eks-kew-ZAY-MWA, me suh ne pa suh kuh zhay ko-mahn-DAY",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-03",
+   "pron": "a, kes-kuh vooz a-VYAY duh-mahn-DAY?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-04",
+   "pron": "zha-VE duh-mahn-DAY dew ree oh lay-GEWM sahnz oh-NYON",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-05",
+   "pron": "zhuh voo luh shahnzh?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-06",
+   "pron": "wee, seel voo ple, ay poo-RYAY-voo la-por-TAY veet?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-07",
+   "pron": "nooz a-tahn-DON duh-pew-ee pres-kuh ka-RAHNT mee-NEWT",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-08",
+   "pron": "zhuh nuh ver pa fer dees-TWAR, me vay-ree-FYAYZ oh-see la-dee-SYON",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-09",
+   "pron": "la der-NYER fwa say-TE bon, se poor sa kuh noo som ruhv-NEW",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-04-10",
+   "pron": "mer-SEE da-VWAR kon-PREE ay a-rahn-ZHAY suh-LA",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

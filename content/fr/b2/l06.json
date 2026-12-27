@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-06",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "fr-b2-06-01",
+   "native": "Je pense partir en ville. Qu'est-ce que tu en dis ?",
+   "roman": "Je pense partir en ville. Qu'est-ce que tu en dis ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-02",
+   "native": "Il y a plus de travail là-bas, mais la vie est plus chère",
+   "roman": "Il y a plus de travail là-bas, mais la vie est plus chère",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-03",
+   "native": "J'en ai assez de cette vie tranquille",
+   "roman": "J'en ai assez de cette vie tranquille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-04",
+   "native": "Le calme te manquera peut-être quand tu l'auras perdu",
+   "roman": "Le calme te manquera peut-être quand tu l'auras perdu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-05",
+   "native": "Mais les hôpitaux et les universités sont meilleurs là-bas",
+   "roman": "Mais les hôpitaux et les universités sont meilleurs là-bas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-06",
+   "native": "C'est vrai, et ces choses comptent beaucoup",
+   "roman": "C'est vrai, et ces choses comptent beaucoup",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-07",
+   "native": "Au village tout le monde se connaît, tandis qu'en ville les voisins sont souvent des inconnus",
+   "roman": "Au village tout le monde se connaît, tandis qu'en ville les voisins sont souvent des inconnus",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-08",
+   "native": "L'air est plus pur ici, et on passe moins de temps dans les transports",
+   "roman": "L'air est plus pur ici, et on passe moins de temps dans les transports",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-09",
+   "native": "Plus on gagne en ville, plus on dépense",
+   "roman": "Plus on gagne en ville, plus on dépense",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-06-10",
+   "native": "Pourquoi ne pas essayer un an avant de décider ?",
+   "roman": "Pourquoi ne pas essayer un an avant de décider ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-06-02",
+   "wrong": [
+    "fr-b2-06-04",
+    "fr-b2-06-06",
+    "fr-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-06-04",
+   "extra": [
+    "Au"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-06-08",
+   "wrong": [
+    "fr-b2-06-07",
+    "fr-b2-06-09",
+    "fr-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-06-07",
+   "extra": [
+    "L'air"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-06-01",
+     "replies": [
+      {
+       "line": "fr-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-06-03",
+     "replies": [
+      {
+       "line": "fr-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-06-05",
+     "replies": [
+      {
+       "line": "fr-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-06-07",
+    "fr-b2-06-08",
+    "fr-b2-06-09",
+    "fr-b2-06-10"
+   ]
+  }
+ ]
+}

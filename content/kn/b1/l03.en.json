@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\n… ಹೋಗಿದೆ; ನನಗೆ … ಬೇಕು",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-03-01",
+   "pron": "HE-li, E-nu sa-HAA-ya BE-ku?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-02",
+   "pron": "E-ra-du DI-na-da HIN-de i MIK-si-yan-nu IL-le TE-ge-du-kon-de",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-03",
+   "pron": "A-da-ral-li E-nu TON-da-re?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-04",
+   "pron": "I-du KE-la-sa NIL-li-si-de. aan AA-gu-vu-de IL-la",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-05",
+   "pron": "NIM-ma HAT-ti-ra bil I-de-yaa?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-06",
+   "pron": "I-de, IL-li-de bil MAT-tu VAA-ran-ti kaard",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-07",
+   "pron": "NA-na-ge HO-sa-du BE-ku, IL-la-ve HA-na VAA-pas KO-di",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-08",
+   "pron": "E-ra-de SA-la BA-la-si-de, HE-li-da HAA-ge-ye BA-la-si-de",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-09",
+   "pron": "NIM-ma TAP-pal-la AN-ta GOT-tu, AA-da-re NA-na-ge I-dan-nu BA-la-sa-lu AA-gut-til-la",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-03-10",
+   "pron": "NAA-nu KAA-yut-te-ne, EE-ga-le NO-dut-tee-raa?",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

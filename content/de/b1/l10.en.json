@@ -1,0 +1,77 @@
+{
+ "id": "de-b1-10",
+ "title": "The missed train",
+ "story": "The train has gone and your interview is tomorrow morning.",
+ "ending": "B1 is done. You can now tell what happened and why.",
+ "tip": "What happened before: had already\nAls …, war … schon … (Plusquamperfekt)",
+ "notes": {
+  "rp_goal": "Explain what happened and find another way.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell about a journey that went wrong and how you solved it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-10-01",
+   "pron": "doo zeest buh-ZORKT ows. vas ist pa-SEERT?",
+   "meaning": "You look worried. What has happened?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-02",
+   "pron": "ikh hah-buh mai-nuhn tsook nahkh BA-nga-loh-ruh fer-PAST",
+   "meaning": "I have missed my train to Bangalore",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-03",
+   "pron": "vee ist das pa-SEERT?",
+   "meaning": "How did that happen?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-04",
+   "pron": "als ikh am BAHN-hohf AN-kahm, vahr er shohn AP-guh-fah-ruhn",
+   "meaning": "When I reached the station, it had already left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-05",
+   "pron": "geept es HOY-tuh nokh ai-nuhn tsook?",
+   "meaning": "Is there another train today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-06",
+   "pron": "nain, des-HALP mus ikh dayn NAKHT-bus NAY-muhn",
+   "meaning": "No, so I will have to take the night bus",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-07",
+   "pron": "vay-guhn des RAY-guhns vahr der fer-KAYR fkhtbahr",
+   "meaning": "The traffic was terrible because of the rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-08",
+   "pron": "ikh mus MOR-guhn frew bis noyn oor dort zain",
+   "meaning": "I have to be there by nine tomorrow morning",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-09",
+   "pron": "ker-nuhn zee meer ZAH-guhn, voh dee BU-suh HAL-tuhn?",
+   "meaning": "Could you tell me where the buses stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-10-10",
+   "pron": "NEKHS-tuhs mahl FAH-ruh ikh ai-nuh SHTUN-duh FREW-er lohs",
+   "meaning": "Next time I will leave one hour earlier",
+   "status": "ai_draft"
+  }
+ ]
+}

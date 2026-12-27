@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-03",
+ "title": "Phones and children",
+ "story": "At a family dinner, a child will not put the phone down.",
+ "tip": "What will happen if: if, will\nअगर …, तो …",
+ "notes": {
+  "rp_goal": "Argue your view and answer a worry.",
+  "not_asked": "That does not answer the question.",
+  "talk": "At what age should a child have a phone? Say what could happen if rules are too loose or too strict.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-03-01",
+   "pron": "kya BACH-chon kaa AP-naa fon HO-naa CHAA-hi-e?",
+   "meaning": "Should children have their own phones?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-02",
+   "pron": "MU-jhe LAG-taa hai yeh UM-ra aur is-TE-maal ke ta-REE-qe par NIR-bhar hai",
+   "meaning": "I think it depends on their age and how they use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-03",
+   "pron": "par UN-ki klaas mein SAB-ke paas hai",
+   "meaning": "But everyone in their class has one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-04",
+   "pron": "ho SAK-taa hai, par IS-kaa MAT-lab yeh nahin ki voh UN-ke LI-e ACH-chhaa hai",
+   "meaning": "That may be so, but it does not mean it is good for them",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-05",
+   "pron": "nahin to aap UN-se baat KAI-se ka-REN-ge?",
+   "meaning": "How else will you reach them?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-06",
+   "pron": "ghar fon KAR-ne ke LI-e SAA-dhaa-ran fon KAA-fi hai",
+   "meaning": "A simple phone is enough for calling home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-07",
+   "pron": "A-gar BACH-che der raat tak skreen DE-khen-ge, to theek se so nahin PAA-en-ge",
+   "meaning": "If children use screens late at night, they will not sleep properly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-08",
+   "pron": "A-gar ham fon POO-ri TA-rah band kar den, to ve CHHIP-kar cha-LAA-en-ge",
+   "meaning": "If we ban phones completely, they will use them in secret",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-09",
+   "pron": "maan baap ko sirf hukm DE-ne ke BA-jaay MI-saal BAN-naa HO-gaa",
+   "meaning": "Parents need to set an example, instead of only giving orders",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-03-10",
+   "pron": "roz ki BA-has se kuchh saaf NI-yam BEH-tar kaam KAR-te hain",
+   "meaning": "A few clear rules work better than constant arguments",
+   "status": "ai_draft"
+  }
+ ]
+}

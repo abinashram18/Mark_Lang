@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-06",
+ "lang": "te",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "te-c1-06-01",
+   "native": "ఆరోగ్యం ఎవరి సొంత విషయం వారిదే కదా",
+   "roman": "aarogyam evari sonta vishayam vaaride kadaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-02",
+   "native": "కొంతవరకే, ఎందుకంటే చుట్టూ ఉన్న పరిసరాలు మన ఎంపికలను తీర్చిదిద్దుతాయి",
+   "roman": "kontavarake, endukante chuttoo unna parisaraalu mana empikalanu teerchididdutaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-03",
+   "native": "మరి తీపి పానీయాల మీద పన్ను వేస్తారా?",
+   "roman": "mari teepi paaneeyaala meeda pannu vestaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-04",
+   "native": "వేయవచ్చు, ఆ డబ్బు పార్కులకు, శుభ్రమైన నీటికి ఖర్చు చేస్తేనే",
+   "roman": "veyavachchu, aa dabbu paarkulaku, shubhramaina neetiki kharchu chestene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-05",
+   "native": "అది పేదలను శిక్షించడం కాదా?",
+   "roman": "adi pedalanu shikshinchadam kaadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-06",
+   "native": "అదే సమయంలో పోషకాహారం చౌక కాకపోతే అలా కావచ్చు",
+   "roman": "ade samayanlo poshakaahaaram chauka kaakapote alaa kaavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-07",
+   "native": "మనుషులను నిందించే బదులు ఆరోగ్యకరమైన ఎంపికను సులభం చేయాలి",
+   "roman": "manushulanu nindinche badulu aarogyakaramaina empikanu sulabham cheyaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-08",
+   "native": "వంద పోస్టర్ల కంటే ఒక సురక్షితమైన కాలిబాట ఎక్కువ మేలు చేయవచ్చు",
+   "roman": "vanda postarla kante oka surakshitamaina kaalibaata ekkuva melu cheyavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-09",
+   "native": "చికిత్స కంటే నివారణ చాలా చౌక, అయినా దానికి చాలా తక్కువ డబ్బు దక్కుతుంది",
+   "roman": "chikitsa kante nivaarana chaalaa chauka, ayinaa daaniki chaalaa takkuva dabbu dakkutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-06-10",
+   "native": "ఫలితాలు రావడానికి ఏళ్ళు పడుతుంది, అందుకే ఇప్పుడే మొదలుపెట్టాలి",
+   "roman": "phalitaalu raavadaaniki ellu padutundi, anduke ippude modalupettaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-06-02",
+   "wrong": [
+    "te-c1-06-04",
+    "te-c1-06-06",
+    "te-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-06-04",
+   "extra": [
+    "మనుషులను"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-06-08",
+   "wrong": [
+    "te-c1-06-07",
+    "te-c1-06-09",
+    "te-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-06-07",
+   "extra": [
+    "వంద"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-06-01",
+     "replies": [
+      {
+       "line": "te-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-06-03",
+     "replies": [
+      {
+       "line": "te-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-06-05",
+     "replies": [
+      {
+       "line": "te-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-06-07",
+    "te-c1-06-08",
+    "te-c1-06-09",
+    "te-c1-06-10"
+   ]
+  }
+ ]
+}

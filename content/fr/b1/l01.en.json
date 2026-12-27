@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nD'abord …, ensuite …, enfin …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-01-01",
+   "pron": "ko-mahn se pa-SAY ton WEE-KEND?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-02",
+   "pron": "say-TE sew-PER. zhuh sew-eez a-LAY dahn mon vee-LAZH",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-03",
+   "pron": "a-vek kee e-tew a-LAY?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-04",
+   "pron": "zhee sew-eez a-LAY a-vek may pa-RAHN",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-05",
+   "pron": "kes-kuh vooz a-VAY fe LA-BA?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-06",
+   "pron": "nooz a-VON vew la fa-MEEY ay mahn-ZHAY ahn-SAHNBL",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-07",
+   "pron": "da-BOR nooz a-VON vew ma GRAHN-MER, ahn-sew-EET noo somz a-LAYZ oh tahnpl a pyay",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-08",
+   "pron": "pahn-DAHN kuh noo mahn-ZHYON, eel se mee a pler-VWAR",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-09",
+   "pron": "tool-MOND a koo-REW a len-tay-RYERR, ay nooz a-VON boh-koo ree",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-01-10",
+   "pron": "ahn-FEN, noo som rahn-TRAY tar, fa-tee-GAY mez er-RER",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

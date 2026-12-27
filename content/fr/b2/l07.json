@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-07",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "fr-b2-07-01",
+   "native": "Pourquoi manquons-nous d'eau chaque été ?",
+   "roman": "Pourquoi manquons-nous d'eau chaque été ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-02",
+   "native": "Beaucoup d'eau est gaspillée, et très peu est stockée",
+   "roman": "Beaucoup d'eau est gaspillée, et très peu est stockée",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-03",
+   "native": "C'est sûrement le travail du gouvernement",
+   "roman": "C'est sûrement le travail du gouvernement",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-04",
+   "native": "En partie, mais on peut faire beaucoup dans chaque foyer",
+   "roman": "En partie, mais on peut faire beaucoup dans chaque foyer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-05",
+   "native": "Que faut-il faire d'abord, alors ?",
+   "roman": "Que faut-il faire d'abord, alors ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-06",
+   "native": "Les tuyaux qui fuient devraient être réparés tout de suite",
+   "roman": "Les tuyaux qui fuient devraient être réparés tout de suite",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-07",
+   "native": "L'eau de pluie peut être récupérée sur le toit et utilisée au jardin",
+   "roman": "L'eau de pluie peut être récupérée sur le toit et utilisée au jardin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-08",
+   "native": "Le lac près de chez nous est rempli d'ordures depuis des années",
+   "roman": "Le lac près de chez nous est rempli d'ordures depuis des années",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-09",
+   "native": "Si nous n'agissons pas maintenant, les puits seront à sec",
+   "roman": "Si nous n'agissons pas maintenant, les puits seront à sec",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-07-10",
+   "native": "De petits gestes comptent quand des milliers de personnes les font",
+   "roman": "De petits gestes comptent quand des milliers de personnes les font",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-07-02",
+   "wrong": [
+    "fr-b2-07-04",
+    "fr-b2-07-06",
+    "fr-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-07-04",
+   "extra": [
+    "L'eau"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-07-08",
+   "wrong": [
+    "fr-b2-07-07",
+    "fr-b2-07-09",
+    "fr-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-07-07",
+   "extra": [
+    "lac"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-07-01",
+     "replies": [
+      {
+       "line": "fr-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-07-03",
+     "replies": [
+      {
+       "line": "fr-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-07-05",
+     "replies": [
+      {
+       "line": "fr-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-07-07",
+    "fr-b2-07-08",
+    "fr-b2-07-09",
+    "fr-b2-07-10"
+   ]
+  }
+ ]
+}

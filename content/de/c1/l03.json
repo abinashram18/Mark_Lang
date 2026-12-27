@@ -1,0 +1,269 @@
+{
+ "id": "de-c1-03",
+ "lang": "de",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "de-c1-03-01",
+   "native": "Die jungen Leute interessieren sich nicht mehr für unsere Bräuche, oder?",
+   "roman": "Die jungen Leute interessieren sich nicht mehr für unsere Bräuche, oder?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Die jungen Leute interessieren sich nicht mehr fuer unsere Braeuche, oder?"
+   ]
+  },
+  {
+   "id": "de-c1-03-02",
+   "native": "Das würde ich nicht sagen; viele tun es, aber auf ihre Art",
+   "roman": "Das würde ich nicht sagen; viele tun es, aber auf ihre Art",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das wuerde ich nicht sagen; viele tun es, aber auf ihre Art"
+   ]
+  },
+  {
+   "id": "de-c1-03-03",
+   "native": "Warum wollen sie dann so eine kurze Hochzeit?",
+   "roman": "Warum wollen sie dann so eine kurze Hochzeit?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-04",
+   "native": "Vielleicht, weil eine lange die Familie in Schulden stürzt",
+   "roman": "Vielleicht, weil eine lange die Familie in Schulden stürzt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Vielleicht, weil eine lange die Familie in Schulden stuerzt"
+   ]
+  },
+  {
+   "id": "de-c1-03-05",
+   "native": "Willst du sagen, unsere Art war falsch?",
+   "roman": "Willst du sagen, unsere Art war falsch?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-06",
+   "native": "Keineswegs; sie passte zu ihrer Zeit, und manches passt auch heute noch",
+   "roman": "Keineswegs; sie passte zu ihrer Zeit, und manches passt auch heute noch",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-07",
+   "native": "Ein Brauch hält sich nicht nur, weil er alt ist, sondern auch, weil er nützt",
+   "roman": "Ein Brauch hält sich nicht nur, weil er alt ist, sondern auch, weil er nützt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ein Brauch haelt sich nicht nur, weil er alt ist, sondern auch, weil er nuetzt"
+   ]
+  },
+  {
+   "id": "de-c1-03-08",
+   "native": "Feste bringen Menschen zusammen, die sich sonst nie begegnen würden",
+   "roman": "Feste bringen Menschen zusammen, die sich sonst nie begegnen würden",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Feste bringen Menschen zusammen, die sich sonst nie begegnen wuerden"
+   ]
+  },
+  {
+   "id": "de-c1-03-09",
+   "native": "Abschaffen sollten wir alles, was Menschen beschämt oder ausgrenzt",
+   "roman": "Abschaffen sollten wir alles, was Menschen beschämt oder ausgrenzt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Abschaffen sollten wir alles, was Menschen beschaemt oder ausgrenzt"
+   ]
+  },
+  {
+   "id": "de-c1-03-10",
+   "native": "Jede Generation ändert etwas und verteidigt es dann als Tradition",
+   "roman": "Jede Generation ändert etwas und verteidigt es dann als Tradition",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Jede Generation aendert etwas und verteidigt es dann als Tradition"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-03-02",
+   "wrong": [
+    "de-c1-03-04",
+    "de-c1-03-06",
+    "de-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-03-04",
+   "extra": [
+    "Ein"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-03-08",
+   "wrong": [
+    "de-c1-03-07",
+    "de-c1-03-09",
+    "de-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-03-07",
+   "extra": [
+    "Feste"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-03-01",
+     "replies": [
+      {
+       "line": "de-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-03-03",
+     "replies": [
+      {
+       "line": "de-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-03-05",
+     "replies": [
+      {
+       "line": "de-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-03-07",
+    "de-c1-03-08",
+    "de-c1-03-09",
+    "de-c1-03-10"
+   ]
+  }
+ ]
+}

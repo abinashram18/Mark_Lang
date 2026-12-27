@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-09",
+ "title": "Asking for help at work",
+ "story": "The report is due today and one part is beyond you.",
+ "tip": "Asking for and offering help: can you, shall I\nPourriez-vous … ? Je peux vous … ?",
+ "notes": {
+  "rp_goal": "Ask a colleague for help and agree on a time.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a piece of work you do, where it gets hard and whom you ask.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-09-01",
+   "pron": "tew ez o-kew-PAY? eel tuh foh kel-kuh shoz?",
+   "meaning": "Are you busy? Do you need something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-02",
+   "pron": "poo-RYAY-voo me-DAY a-vek suh ra-POR?",
+   "meaning": "Could you help me with this report?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-03",
+   "pron": "sewr kel par-TEE ET-voo bloh-KAY?",
+   "meaning": "Which part are you stuck on?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-04",
+   "pron": "zhuh nuh kon-PRAHN pa ko-mahn fer suh ta-BLOH",
+   "meaning": "I do not understand how to make this table",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-05",
+   "pron": "zhuh per voo mon-TRAY a-pre luh day-zher-NAY. sa va?",
+   "meaning": "I can show you after lunch. Is that all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-06",
+   "pron": "se par-FE. zhuh fee-nee-RAY luh rest dee-SEE la",
+   "meaning": "That is perfect. I will finish the rest before then",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-07",
+   "pron": "zhay ray-ew-NEE lay sheefr, me luh toh-TAL nuh koh-res-PON pa",
+   "meaning": "I have collected the numbers, but the total does not match",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-08",
+   "pron": "luh shef luh vert a-vahn DEE-SET err",
+   "meaning": "The manager wants it before five o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-09",
+   "pron": "la proh-SHEN fwa zhuh duh-mahn-DRAY plew toh, paz a la der-NYER mee-NEWT",
+   "meaning": "Next time I will ask earlier, not at the last minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-10",
+   "pron": "mer-SEE. zhuh voo dwaz ern tay",
+   "meaning": "Thank you. I owe you a cup of tea",
+   "status": "ai_draft"
+  }
+ ]
+}

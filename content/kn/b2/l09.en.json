@@ -1,0 +1,76 @@
+{
+ "id": "kn-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\n… ಅನ್ನುತ್ತಾರೆ; … ಅಂತೆ",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "kn-b2-09-01",
+   "pron": "HO-sa PHLAI-o-var VI-sha-ya KE-li-di-raa?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-02",
+   "pron": "HAB-ba-da NAN-ta-ra KE-la-sa shu-ru-VAA-gut-ta-de an-nut-TAA-re",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-03",
+   "pron": "NI-ma-ge YAA-ru HE-li-da-ru?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-04",
+   "pron": "stha-LEE-ya PA-tri-ke-yal-li BAN-dit-tu, HAA-gaa-gi NI-ja A-ni-sut-ta-de",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-05",
+   "pron": "NA-ma-ge A-du OL-le-ya-daa, NI-ma-ge E-na-ni-sut-ta-de?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-06",
+   "pron": "TRAA-phik ka-di-me-YAA-gut-ta-de, AA-da-re KE-la-vu AN-ga-di much-cha-BE-kaa-ga-ba-hu-du",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-07",
+   "pron": "MAA-lee-ka-ri-ge HA-na ko-dut-TE-ve AN-ta HE-lid-daa-ran-te",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-08",
+   "pron": "KE-la-sa ESH-tu DI-na AA-gut-ta-de AN-ta YAA-ri-goo sa-ri-YAA-gi GOT-til-la",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-09",
+   "pron": "CHIN-te MAA-du-va MUN-che A-dhi-kri-ta PRA-ka-ta-ne-ge KAA-yu-vu-du OL-le-ya-du",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-10",
+   "pron": "NAM-ma BEE-di-ge ton-da-re-YAA-da-re EL-la-roo SE-ri DA-ni et-ta-BE-ku",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}

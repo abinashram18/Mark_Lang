@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-08",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "en-b2-08-01",
+   "native": "Does anyone have an idea to bring back our customers?",
+   "roman": "Does anyone have an idea to bring back our customers?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-02",
+   "native": "I would like to suggest free home delivery on weekends",
+   "roman": "I would like to suggest free home delivery on weekends",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-03",
+   "native": "Would that not cost us too much?",
+   "roman": "Would that not cost us too much?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-04",
+   "native": "Not if we set a minimum amount for each order",
+   "roman": "Not if we set a minimum amount for each order",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-05",
+   "native": "How would we know whether it works?",
+   "roman": "How would we know whether it works?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-06",
+   "native": "We could try it for one month and compare the sales",
+   "roman": "We could try it for one month and compare the sales",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-07",
+   "native": "The main reason customers leave is that they have no time to visit",
+   "roman": "The main reason customers leave is that they have no time to visit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-08",
+   "native": "To put it briefly, we bring the shop to their door",
+   "roman": "To put it briefly, we bring the shop to their door",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-09",
+   "native": "There is a risk, but doing nothing is a bigger one",
+   "roman": "There is a risk, but doing nothing is a bigger one",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-08-10",
+   "native": "If you agree, I am ready to lead the trial",
+   "roman": "If you agree, I am ready to lead the trial",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-08-02",
+   "wrong": [
+    "en-b2-08-04",
+    "en-b2-08-06",
+    "en-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-08-04",
+   "extra": [
+    "The"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-08-08",
+   "wrong": [
+    "en-b2-08-07",
+    "en-b2-08-09",
+    "en-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-08-07",
+   "extra": [
+    "put"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-08-01",
+     "replies": [
+      {
+       "line": "en-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-08-03",
+     "replies": [
+      {
+       "line": "en-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-08-05",
+     "replies": [
+      {
+       "line": "en-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-08-07",
+    "en-b2-08-08",
+    "en-b2-08-09",
+    "en-b2-08-10"
+   ]
+  }
+ ]
+}

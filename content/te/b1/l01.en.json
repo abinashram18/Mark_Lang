@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nమొదట …, తర్వాత …, చివరికి …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-01-01",
+   "pron": "VAA-raan-tam E-laa GA-di-chin-di?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-02",
+   "pron": "CHAA-laa BAA-gun-di. NE-nu maa OO-ri-ki vel-LAA-nu",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-03",
+   "pron": "E-va-ri-to vel-LAA-ru?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-04",
+   "pron": "am-MAA-naan-na-la-to vel-LAA-nu",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-05",
+   "pron": "AK-ka-da em CHE-shaa-ru?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-06",
+   "pron": "BAN-dhu-vu-la-nu KA-li-shaam, AN-da-ram KA-li-si BHO-ja-nam CHE-shaam",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-07",
+   "pron": "MO-da-ta NAA-nam-ma-nu CHOO-shaam, tar-VAA-ta GU-di-ki NA-di-chi VEL-laam",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-08",
+   "pron": "ME-mu TIN-too UN-da-gaa ha-THAAT-tu-gaa VAA-na mo-da-LAIN-di",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-09",
+   "pron": "AN-da-roo LO-pa-li-ki pa-ru-get-TAA-ru, CHAA-laa NAV-vu-kun-naam",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-01-10",
+   "pron": "CHI-va-ri-ki AA-la-syan-gaa IN-ti-ki VACH-chaam, A-la-si-naa san-TO-shan-gaa",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

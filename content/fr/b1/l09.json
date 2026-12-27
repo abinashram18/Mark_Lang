@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-09",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "fr-b1-09-01",
+   "native": "Tu es occupé ? Il te faut quelque chose ?",
+   "roman": "Tu es occupé ? Il te faut quelque chose ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-02",
+   "native": "Pourriez-vous m'aider avec ce rapport ?",
+   "roman": "Pourriez-vous m'aider avec ce rapport ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-03",
+   "native": "Sur quelle partie êtes-vous bloqué ?",
+   "roman": "Sur quelle partie êtes-vous bloqué ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-04",
+   "native": "Je ne comprends pas comment faire ce tableau",
+   "roman": "Je ne comprends pas comment faire ce tableau",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-05",
+   "native": "Je peux vous montrer après le déjeuner. Ça va ?",
+   "roman": "Je peux vous montrer après le déjeuner. Ça va ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-06",
+   "native": "C'est parfait. Je finirai le reste d'ici là",
+   "roman": "C'est parfait. Je finirai le reste d'ici là",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-07",
+   "native": "J'ai réuni les chiffres, mais le total ne correspond pas",
+   "roman": "J'ai réuni les chiffres, mais le total ne correspond pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-08",
+   "native": "Le chef le veut avant dix-sept heures",
+   "roman": "Le chef le veut avant dix-sept heures",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-09",
+   "native": "La prochaine fois je demanderai plus tôt, pas à la dernière minute",
+   "roman": "La prochaine fois je demanderai plus tôt, pas à la dernière minute",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-09-10",
+   "native": "Merci. Je vous dois un thé",
+   "roman": "Merci. Je vous dois un thé",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-09-02",
+   "wrong": [
+    "fr-b1-09-04",
+    "fr-b1-09-06",
+    "fr-b1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-09-04",
+   "extra": [
+    "J'ai"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-09-08",
+   "wrong": [
+    "fr-b1-09-07",
+    "fr-b1-09-09",
+    "fr-b1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-09-07",
+   "extra": [
+    "chef"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-09-01",
+     "replies": [
+      {
+       "line": "fr-b1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-09-03",
+     "replies": [
+      {
+       "line": "fr-b1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-09-05",
+     "replies": [
+      {
+       "line": "fr-b1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-09-07",
+    "fr-b1-09-08",
+    "fr-b1-09-09",
+    "fr-b1-09-10"
+   ]
+  }
+ ]
+}

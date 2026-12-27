@@ -1,0 +1,248 @@
+{
+ "id": "te-b1-06",
+ "lang": "te",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "te-b1-06-01",
+   "native": "అలసటగా కనిపిస్తున్నారు. బాగున్నారా?",
+   "roman": "alasatagaa kanipistunnaaru. baagunnaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-02",
+   "native": "ఈ మధ్య నాకు సరిగా నిద్ర పట్టడం లేదు",
+   "roman": "i madhya naaku sarigaa nidra pattadam ledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-03",
+   "native": "ఏదైనా దిగులుగా ఉందా?",
+   "roman": "edainaa digulugaa undaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-04",
+   "native": "పని ఎక్కువైంది, రాత్రి కూడా దాని గురించే ఆలోచిస్తాను",
+   "roman": "pani ekkuvaindi, raatri koodaa daani gurinche aalochistaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-05",
+   "native": "మంచం మీద ఫోన్ చూడటం మానేయాలి",
+   "roman": "mancham meeda phon choodatam maaneyaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-06",
+   "native": "మీరు చెప్పింది నిజమే. ఈ రాత్రే ప్రయత్నిస్తాను",
+   "roman": "meeru cheppindi nijame. i raatre prayatnistaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-07",
+   "native": "ఇంతకుముందు రోజూ సాయంత్రం నడిచేవాడిని, ఇప్పుడు మానేశాను",
+   "roman": "intakumundu rojoo saayantram nadichevaadini, ippudu maaneshaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-08",
+   "native": "ఆలస్యంగా కాఫీ తాగితే గంటల తరబడి నిద్ర రాదు",
+   "roman": "aalasyangaa kaaphi taagite gantala tarabadi nidra raadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-09",
+   "native": "పని భారం గురించి మేనేజర్‌తో మాట్లాడాలని అనుకుంటున్నాను",
+   "roman": "pani bhaaram gurinchi menejarto maatlaadaalani anukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-10",
+   "native": "తగ్గకపోతే డాక్టర్‌ను కలుస్తాను",
+   "roman": "taggakapote daaktarnu kalustaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b1-06-02",
+   "wrong": [
+    "te-b1-06-04",
+    "te-b1-06-06",
+    "te-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b1-06-04",
+   "extra": [
+    "ఇంతకుముందు"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b1-06-08",
+   "wrong": [
+    "te-b1-06-07",
+    "te-b1-06-09",
+    "te-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b1-06-07",
+   "extra": [
+    "ఆలస్యంగా"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b1-06-01",
+     "replies": [
+      {
+       "line": "te-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b1-06-03",
+     "replies": [
+      {
+       "line": "te-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b1-06-05",
+     "replies": [
+      {
+       "line": "te-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b1-06-07",
+    "te-b1-06-08",
+    "te-b1-06-09",
+    "te-b1-06-10"
+   ]
+  }
+ ]
+}

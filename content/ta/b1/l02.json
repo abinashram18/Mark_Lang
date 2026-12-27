@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-02",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ta-b1-02-01",
+   "native": "உங்க ஊர் எப்படி இருக்கும்?",
+   "roman": "ungga oor eppadi irukkum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-02",
+   "native": "சின்ன ஊர்தான், ஆனா ரொம்ப கலகலப்பா இருக்கும்",
+   "roman": "sinna oordhaan, aanaa romba kalagalappaa irukkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-03",
+   "native": "அதுல உங்களுக்கு ரொம்பப் பிடிச்சது என்ன?",
+   "roman": "adhula unggalukku rombab pidichchadhu enna?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-04",
+   "native": "மக்கள் பிடிக்கும், ஏன்னா எல்லாரும் ஒருத்தருக்கு ஒருத்தர் உதவுவாங்க",
+   "roman": "makkal pidikkum, ennaa ellaarum oruttharukku orutthar udhavuvaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-05",
+   "native": "பிடிக்காதது ஏதாவது இருக்கா?",
+   "roman": "pidikkaadhadhu edhaavadhu irukkaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-06",
+   "native": "ரோடு மோசம், முக்கியமா மழைக் காலத்துல",
+   "roman": "rodu mosam, mukkiyamaa mazhaig kaalatthula",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-07",
+   "native": "ஒரு பெரிய ஏரி இருக்கு, சாயங்காலம் அங்க நடப்பாங்க",
+   "roman": "oru periya eri irukku, saayanggaalam angga nadappaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-08",
+   "native": "அங்க சாப்பாடு சிட்டியை விட விலை குறைவு, ருசியும் அதிகம்",
+   "roman": "angga saappaadu sittiyai vida vilai kuraivu, rusiyum adhigam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-09",
+   "native": "வேலைக்காக வெளிய வந்துட்டேன், அதனால ரொம்ப மிஸ் பண்றேன்",
+   "roman": "velaikkaaga veliya vandhutten, adhanaala romba mis panren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-02-10",
+   "native": "நீங்க வந்தா, நான் சுத்திக் காட்டறேன்",
+   "roman": "neengga vandhaa, naan sutthig kaattaren",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-02-02",
+   "wrong": [
+    "ta-b1-02-04",
+    "ta-b1-02-06",
+    "ta-b1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-02-04",
+   "extra": [
+    "ஒரு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-02-08",
+   "wrong": [
+    "ta-b1-02-07",
+    "ta-b1-02-09",
+    "ta-b1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-02-07",
+   "extra": [
+    "சாப்பாடு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-02-01",
+     "replies": [
+      {
+       "line": "ta-b1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-02-03",
+     "replies": [
+      {
+       "line": "ta-b1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-02-05",
+     "replies": [
+      {
+       "line": "ta-b1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-02-07",
+    "ta-b1-02-08",
+    "ta-b1-02-09",
+    "ta-b1-02-10"
+   ]
+  }
+ ]
+}

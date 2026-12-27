@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-08",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ml-b2-08-01",
+   "native": "ഉപഭോക്താക്കളെ തിരികെ കൊണ്ടുവരാൻ ആർക്കെങ്കിലും ആശയമുണ്ടോ?",
+   "roman": "upabhokthaakkale thirike kontuvaraan aarkkengkilum aashayamunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-02",
+   "native": "ശനിയും ഞായറും സൗജന്യ ഹോം ഡെലിവറി നിർദ്ദേശിക്കാൻ ആഗ്രഹിക്കുന്നു",
+   "roman": "shaniyum njaayarum saujanya hom delivari nirddeshikkaan aagrahikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-03",
+   "native": "അതിന് ഒരുപാട് ചെലവാകില്ലേ?",
+   "roman": "athinu orupaatu chelavaakille?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-04",
+   "native": "ഓരോ ഓർഡറിനും ഒരു കുറഞ്ഞ തുക വെച്ചാൽ ഇല്ല",
+   "roman": "oro ordarinum oru kuranjnja thuka vechchaal illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-05",
+   "native": "അത് ഫലിക്കുന്നുണ്ടോ എന്ന് എങ്ങനെ അറിയും?",
+   "roman": "athu phalikkunnunto ennu engngane ariyum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-06",
+   "native": "ഒരു മാസം പരീക്ഷിച്ച് വിൽപ്പന താരതമ്യം ചെയ്യാം",
+   "roman": "oru maasam pareekshichchu vilppana thaarathamyam cheyyaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-07",
+   "native": "ആളുകൾ വരാത്തതിന്റെ പ്രധാന കാരണം അവർക്ക് സമയമില്ലാത്തതാണ്",
+   "roman": "aalukal varaaththathinre pradhaana kaaranam avarkku samayamillaaththathaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-08",
+   "native": "ചുരുക്കത്തിൽ, കട അവരുടെ വാതിൽക്കൽ എത്തിക്കുന്നു",
+   "roman": "churukkaththil, kata avarute vaathilkkal eththikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-09",
+   "native": "അപകടസാധ്യതയുണ്ട്, പക്ഷേ ഒന്നും ചെയ്യാത്തതാണ് വലിയ അപകടം",
+   "roman": "apakatasaadhyathayuntu, pakshe onnum cheyyaaththathaanu valiya apakatam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-08-10",
+   "native": "നിങ്ങൾ സമ്മതിച്ചാൽ ഈ പരീക്ഷണം നടത്താൻ ഞാൻ തയ്യാറാണ്",
+   "roman": "ningngal sammathichchaal i pareekshanam nataththaan njaan thayyaaraanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-08-02",
+   "wrong": [
+    "ml-b2-08-04",
+    "ml-b2-08-06",
+    "ml-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-08-04",
+   "extra": [
+    "ആളുകൾ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-08-08",
+   "wrong": [
+    "ml-b2-08-07",
+    "ml-b2-08-09",
+    "ml-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-08-07",
+   "extra": [
+    "ചുരുക്കത്തിൽ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-08-01",
+     "replies": [
+      {
+       "line": "ml-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-08-03",
+     "replies": [
+      {
+       "line": "ml-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-08-05",
+     "replies": [
+      {
+       "line": "ml-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-08-07",
+    "ml-b2-08-08",
+    "ml-b2-08-09",
+    "ml-b2-08-10"
+   ]
+  }
+ ]
+}

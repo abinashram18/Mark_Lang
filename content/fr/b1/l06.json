@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-06",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "fr-b1-06-01",
+   "native": "Tu as l'air fatigué. Ça va ?",
+   "roman": "Tu as l'air fatigué. Ça va ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-02",
+   "native": "Je dors mal en ce moment",
+   "roman": "Je dors mal en ce moment",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-03",
+   "native": "Quelque chose t'inquiète ?",
+   "roman": "Quelque chose t'inquiète ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-04",
+   "native": "J'ai trop de travail, et j'y pense la nuit",
+   "roman": "J'ai trop de travail, et j'y pense la nuit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-05",
+   "native": "Tu devrais arrêter le téléphone au lit",
+   "roman": "Tu devrais arrêter le téléphone au lit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-06",
+   "native": "Tu as raison. Je vais essayer ce soir",
+   "roman": "Tu as raison. Je vais essayer ce soir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-07",
+   "native": "Avant, je marchais tous les soirs, mais j'ai arrêté",
+   "roman": "Avant, je marchais tous les soirs, mais j'ai arrêté",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-08",
+   "native": "Quand je bois du café tard, je reste éveillé des heures",
+   "roman": "Quand je bois du café tard, je reste éveillé des heures",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-09",
+   "native": "Je pense que je vais parler de ma charge de travail à mon chef",
+   "roman": "Je pense que je vais parler de ma charge de travail à mon chef",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-10",
+   "native": "Si ça ne va pas mieux, je verrai un médecin",
+   "roman": "Si ça ne va pas mieux, je verrai un médecin",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-06-02",
+   "wrong": [
+    "fr-b1-06-04",
+    "fr-b1-06-06",
+    "fr-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-06-04",
+   "extra": [
+    "Avant"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-06-08",
+   "wrong": [
+    "fr-b1-06-07",
+    "fr-b1-06-09",
+    "fr-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-06-07",
+   "extra": [
+    "Quand"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-06-01",
+     "replies": [
+      {
+       "line": "fr-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-06-03",
+     "replies": [
+      {
+       "line": "fr-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-06-05",
+     "replies": [
+      {
+       "line": "fr-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-06-07",
+    "fr-b1-06-08",
+    "fr-b1-06-09",
+    "fr-b1-06-10"
+   ]
+  }
+ ]
+}

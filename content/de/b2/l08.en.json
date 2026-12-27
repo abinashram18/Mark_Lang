@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-08",
+ "title": "An idea at a meeting",
+ "story": "Sales are falling, and the manager asks for ideas. Nobody speaks.",
+ "tip": "Presenting: I would like to suggest, to put it briefly\nIch möchte vorschlagen, … ; Kurz gesagt, …",
+ "notes": {
+  "rp_goal": "Present an idea and deal with questions.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Present an idea in one and a half minutes: the need, your idea, the cost and the benefit.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-08-01",
+   "pron": "hat YAY-mant ai-nuh ee-DAY, vee veer un-zruh KUN-duhn tsoo-REWK-guh-vi-nuhn?",
+   "meaning": "Does anyone have an idea to bring back our customers?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-02",
+   "pron": "ikh MERKH-tuh ai-nuh KOS-tuh-nloh-zuh LEE-fuh-rung am VO-khuh-nuhn-duh FOHR-shlah-guhn",
+   "meaning": "I would like to suggest free home delivery on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-03",
+   "pron": "VEWR-duh uns das nikht tsoo feel KOS-tuhn?",
+   "meaning": "Would that not cost us too much?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-04",
+   "pron": "nikht, ven veer ai-nuhn MIN-dest-besh-tel-vayrt FES-tlay-guhn",
+   "meaning": "Not if we set a minimum amount for each order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-05",
+   "pron": "voh-HAYR VI-suhn veer, op es fungk-tsyoh-NEERT?",
+   "meaning": "How would we know whether it works?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-06",
+   "pron": "veer KERN-tuhn es ai-nuhn MOH-naht TES-tuhn unt dee UM-ze-tsuh fer-GLAI-khuhn",
+   "meaning": "We could try it for one month and compare the sales",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-07",
+   "pron": "der HOWPTG-runt ist, das dee KUN-duhn KAI-nuh tsait HAH-buhn, fohr-BAI-tsoo-ko-muhn",
+   "meaning": "The main reason customers leave is that they have no time to visit",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-08",
+   "pron": "kts guh-ZAHKT, veer BRI-nguhn dayn LAH-duhn an ee-ruh tewr",
+   "meaning": "To put it briefly, we bring the shop to their door",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-09",
+   "pron": "es geept ain REE-zee-koh, ah-ber nikhts tsoo toon ist ain GRER-suh-ruhs",
+   "meaning": "There is a risk, but doing nothing is a bigger one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-08-10",
+   "pron": "ven zee AIN-fersh-tan-duhn zint, LAI-tuh ikh gern dayn fer-ZOOKH",
+   "meaning": "If you agree, I am ready to lead the trial",
+   "status": "ai_draft"
+  }
+ ]
+}

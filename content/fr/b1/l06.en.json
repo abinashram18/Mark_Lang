@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\nTu devrais …; Pourquoi ne pas … ?",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-06-01",
+   "pron": "tew a ler fa-tee-GAY. sa va?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-02",
+   "pron": "zhuh dor mal ahn suh moh-MAHN",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-03",
+   "pron": "kel-kuh shoz ten-KYET?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-04",
+   "pron": "zhay troh duh tra-VAY, ay zhee pahns la new-EE",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-05",
+   "pron": "tew duh-VREZ a-re-TAY luh tay-lay-FON oh lee",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-06",
+   "pron": "tew a re-ZON. zhuh vez ay-se-YAY suh swar",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-07",
+   "pron": "a-VAHN, zhuh mar-SHE too lay swar, me zhay a-re-TAY",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-08",
+   "pron": "kahn zhuh bwa dew ka-FAY tar, zhuh rest ay-ve-YAY dayz err",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-09",
+   "pron": "zhuh pahns kuh zhuh ve pa-RLAY duh ma sharzh duh tra-VAY a mon shef",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-06-10",
+   "pron": "see sa nuh va pa myer, zhuh ve-RAY ern may-duh-SEN",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

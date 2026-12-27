@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-05",
+ "title": "Talking about the rent",
+ "story": "The owner wants to raise the rent. You want to stay.",
+ "tip": "Suggesting politely: would you consider, how about\nWürden Sie … in Betracht ziehen? Wie wäre es, wenn … ?",
+ "notes": {
+  "rp_goal": "Negotiate politely and reach an agreement.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Ask for something: a raise or a lower rent. Give two reasons and offer a middle way.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-05-01",
+   "pron": "ap NEKHS-tuhm MOH-naht shtaikt dee MEE-tuh um TSVAI-tow-zuhnt",
+   "meaning": "From next month the rent will go up by two thousand",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-02",
+   "pron": "das ist ai-nuh TSEE-mlikh GROH-suh er-HER-ung. darf ikh FRAH-guhn, vah-RUM?",
+   "meaning": "That is quite a big increase. May I ask why?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-03",
+   "pron": "dee PRAI-zuh zint guhsh-TEE-guhn, unt AN-duh-ruh VOH-nu-nguhn KOS-tuhn mayr",
+   "meaning": "Prices have gone up, and other houses cost more",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-04",
+   "pron": "ikh fersh-TAY-uh, ah-ber ikh hah-buh I-mer PEWNGK-tlikh guh-TSAHLT unt owf das hows guh-AKH-tuht",
+   "meaning": "I see, but I have always paid on time and looked after the house",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-05",
+   "pron": "vas SHLAH-guhn zee AL-zoh for?",
+   "meaning": "So what do you suggest?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-06",
+   "pron": "KERN-tuhn zee zikh TOW-zuhnt yetst unt dayn rest NEKHS-tuhs yahr FOHRSH-te-luhn?",
+   "meaning": "Would you consider one thousand now and the rest next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-07",
+   "pron": "ai-nuhn NOY-uhn MEE-ter tsoo FIN-duhn, KOS-tuht owkh tsait unt gelt",
+   "meaning": "Finding a new tenant takes time and costs money as well",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-08",
+   "pron": "vee VEH-ruh es mit ai-nuhm fert-RAHK fewr tsvai YAH-ruh, dah-MIT veer BAI-duh ZI-kher zint?",
+   "meaning": "How about signing for two years, so that both of us are sure?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-09",
+   "pron": "ikh TSAH-luh gern ai-nuhn FEH-ruhn buht-RAHK, ZOH-la-nguh ray-pa-ra-TOO-ruhn guh-MAKHT ver-duhn",
+   "meaning": "I am happy to pay a fair amount, as long as repairs are done",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-10",
+   "pron": "SHRAI-buhn veer owf, vas veer fe-RAIN-bart HAH-buhn",
+   "meaning": "Let us write down what we have agreed",
+   "status": "ai_draft"
+  }
+ ]
+}

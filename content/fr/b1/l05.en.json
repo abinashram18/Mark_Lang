@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-05",
+ "title": "Calling the house owner",
+ "story": "Water has been leaking in the bathroom since last night.",
+ "tip": "Since when: since, for\ndepuis + moment : depuis hier, depuis deux jours",
+ "notes": {
+  "rp_goal": "Explain the problem and fix a time for repair.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a problem at home: since when, how bad it is and when someone can come.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-05-01",
+   "pron": "a-LOH, eel ee a ern pro-BLEM?",
+   "meaning": "Hello, is anything wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-02",
+   "pron": "duh loh few-EE dew tew-ee-YOH duh la sal duh ben",
+   "meaning": "Water is leaking from the bathroom pipe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-03",
+   "pron": "duh-pew-ee kahnt es kuh sa few-EE?",
+   "meaning": "Since when has it been leaking?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-04",
+   "pron": "duh-pew-ee yer swar, ay sa ahn-PEER",
+   "meaning": "Since last night, and it is getting worse",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-05",
+   "pron": "zhuh perz ahn-vwa-YAY kel-kern duh-MEN swar",
+   "meaning": "I can send a man tomorrow evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-06",
+   "pron": "es keel poo-RE vuh-NEER plew-TOH suh ma-TEN?",
+   "meaning": "Could he come this morning instead?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-07",
+   "pron": "zhay mee ern soh duh-SOO, mez eel suh rahn-PLEE veet",
+   "meaning": "I have put a bucket under it, but it fills up fast",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-08",
+   "pron": "see suh ne pa ray-pa-RAY byen-TOH, luh mewr va sa-bee-MAY",
+   "meaning": "If it is not repaired soon, the wall will be damaged",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-09",
+   "pron": "zhuh suh-RAY a la me-ZON zhews-ka ka-TORZ err",
+   "meaning": "I will be at home until two o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-05-10",
+   "pron": "DEE-tlew-ee duh ma-PLAY a-vahn duh par-TEER, seel voo ple",
+   "meaning": "Please call me before he starts",
+   "status": "ai_draft"
+  }
+ ]
+}

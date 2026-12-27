@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-01",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ml-b2-01-01",
+   "native": "നിങ്ങളുടെ പരിചയത്തെപ്പറ്റി പറയാമോ?",
+   "roman": "ningngalute parichayaththepparri parayaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-02",
+   "native": "ഞാൻ മൂന്നു വർഷമായി കസ്റ്റമർ സർവീസിൽ ജോലി ചെയ്യുന്നു",
+   "roman": "njaan moonnu varshamaayi kasrramar sarveesil joli cheyyunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-03",
+   "native": "നിങ്ങളുടെ ഏറ്റവും വലിയ കഴിവ് എന്താണ്?",
+   "roman": "ningngalute erravum valiya kazhivu enthaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-04",
+   "native": "ഉപഭോക്താവ് ദേഷ്യപ്പെട്ടാലും ഞാൻ ശാന്തമായി ഇരിക്കും",
+   "roman": "upabhokthaavu deshyappettaalum njaan shaanthamaayi irikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-05",
+   "native": "ഇപ്പോഴത്തെ ജോലി എന്തിനാണ് വിടുന്നത്?",
+   "roman": "ippozhaththe joli enthinaanu vitunnathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-06",
+   "native": "കൂടുതൽ പഠിക്കണം, ഉത്തരവാദിത്തം ഏറ്റെടുക്കണം",
+   "roman": "kootuthal pathikkanam, uththaravaadiththam erretukkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-07",
+   "native": "ഉദാഹരണത്തിന്, കഴിഞ്ഞ വർഷം വേറെ ആർക്കും പറ്റാത്ത ഒരു പ്രശ്നം ഞാൻ പരിഹരിച്ചു",
+   "roman": "udaaharanaththinu, kazhinjnja varsham vere aarkkum parraaththa oru prashnam njaan pariharichchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-08",
+   "native": "ഇല്ല എന്നു പറയാൻ മടിയാണ് എന്റെ കുറവ്, പക്ഷേ മാറ്റാൻ നോക്കുന്നുണ്ട്",
+   "roman": "illa ennu parayaan matiyaanu enre kuravu, pakshe maarraan nokkunnuntu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-09",
+   "native": "വളരാൻ അവസരം തരുന്നതുകൊണ്ട് നിങ്ങളുടെ കമ്പനി എനിക്ക് ഇഷ്ടമാണ്",
+   "roman": "valaraan avasaram tharunnathukontu ningngalute kampani enikku ishtamaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-01-10",
+   "native": "അഞ്ചു വർഷത്തിനുള്ളിൽ ഒരു ചെറിയ ടീമിനെ നയിക്കുമെന്ന് കരുതുന്നു",
+   "roman": "anjchu varshaththinullil oru cheriya teemine nayikkumennu karuthunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-01-02",
+   "wrong": [
+    "ml-b2-01-04",
+    "ml-b2-01-06",
+    "ml-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-01-04",
+   "extra": [
+    "ഉദാഹരണത്തിന്"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-01-08",
+   "wrong": [
+    "ml-b2-01-07",
+    "ml-b2-01-09",
+    "ml-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-01-07",
+   "extra": [
+    "ഇല്ല"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-01-01",
+     "replies": [
+      {
+       "line": "ml-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-01-03",
+     "replies": [
+      {
+       "line": "ml-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-01-05",
+     "replies": [
+      {
+       "line": "ml-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-01-07",
+    "ml-b2-01-08",
+    "ml-b2-01-09",
+    "ml-b2-01-10"
+   ]
+  }
+ ]
+}

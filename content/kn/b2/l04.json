@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-04",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "kn-b2-04-01",
+   "native": "ಒಂದೇ ಆರ್ಡರಿಗೆ ನನ್ನಿಂದ ಎರಡು ಸಲ ಹಣ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಿ",
+   "roman": "onde aardarige nanninda eradu sala hana tegedukondiddeeri",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-02",
+   "native": "ತುಂಬಾ ಕ್ಷಮಿಸಿ. ನಿಮ್ಮ ಖಾತೆ ನೋಡುತ್ತೇನೆ",
+   "roman": "tumbaa kshamisi. nimma khaate noduttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-03",
+   "native": "ಹೀಗಾಗುತ್ತಿರುವುದು ಇದು ಎರಡನೇ ಸಲ",
+   "roman": "heegaaguttiruvudu idu eradane sala",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-04",
+   "native": "ನಿಮಗೆ ಬೇಸರ ಯಾಕೆ ಅಂತ ಅರ್ಥ ಆಗುತ್ತದೆ. ತಪ್ಪು ನಮ್ಮ ಕಡೆಯದೇ",
+   "roman": "nimage besara yaake anta artha aaguttade. tappu namma kadeyade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-05",
+   "native": "ಹಾಗಾದರೆ ನನ್ನ ಹಣ ಯಾವಾಗ ವಾಪಸ್ ಬರುತ್ತದೆ?",
+   "roman": "haagaadare nanna hana yaavaaga vaapas baruttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-06",
+   "native": "ಐದು ಕೆಲಸದ ದಿನದೊಳಗೆ ನಿಮಗೆ ತಲುಪುತ್ತದೆ",
+   "roman": "aidu kelasada dinadolage nimage taluputtade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-07",
+   "native": "ಇವತ್ತೇ ನಿಮಗೆ ದೃಢೀಕರಣ ಸಂದೇಶ ಕಳಿಸಬಲ್ಲೆ",
+   "roman": "ivatte nimage dridheekarana sandesha kalisaballe",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-08",
+   "native": "ಸೋಮವಾರದೊಳಗೆ ಹಣ ಬರದಿದ್ದರೆ ಈ ನಂಬರಿಗೆ ಫೋನ್ ಮಾಡಿ",
+   "roman": "somavaaradolage hana baradiddare i nambarige phon maadi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-09",
+   "native": "ಮತ್ತೆ ಆಗದಿರಲಿ ಅಂತ ದೂರು ದಾಖಲಿಸಿದ್ದೇನೆ",
+   "roman": "matte aagadirali anta dooru daakhalisiddene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-04-10",
+   "native": "ಇನ್ನೇನಾದರೂ ಸಹಾಯ ಬೇಕಾ?",
+   "roman": "innenaadaroo sahaaya bekaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-04-02",
+   "wrong": [
+    "kn-b2-04-04",
+    "kn-b2-04-06",
+    "kn-b2-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-04-04",
+   "extra": [
+    "ಇವತ್ತೇ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-04-08",
+   "wrong": [
+    "kn-b2-04-07",
+    "kn-b2-04-09",
+    "kn-b2-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-04-07",
+   "extra": [
+    "ಸೋಮವಾರದೊಳಗೆ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-04-01",
+     "replies": [
+      {
+       "line": "kn-b2-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-04-03",
+     "replies": [
+      {
+       "line": "kn-b2-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-04-05",
+     "replies": [
+      {
+       "line": "kn-b2-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-04-07",
+    "kn-b2-04-08",
+    "kn-b2-04-09",
+    "kn-b2-04-10"
+   ]
+  }
+ ]
+}

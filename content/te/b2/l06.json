@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-06",
+ "lang": "te",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "te-b2-06-01",
+   "native": "నగరానికి వెళ్ళాలని అనుకుంటున్నాను. నువ్వేమంటావు?",
+   "roman": "nagaraaniki vellaalani anukuntunnaanu. nuvvemantaavu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-02",
+   "native": "అక్కడ పని ఎక్కువ, కానీ బతుకు ఖరీదు",
+   "roman": "akkada pani ekkuva, kaani batuku khareedu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-03",
+   "native": "ఈ ప్రశాంత జీవితం విసుగు పుట్టిస్తోంది",
+   "roman": "i prashaanta jeevitam visugu puttistondi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-04",
+   "native": "పోయాక ఆ ప్రశాంతత గుర్తొస్తుంది",
+   "roman": "poyaaka aa prashaantata gurtostundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-05",
+   "native": "కానీ అక్కడ ఆస్పత్రులు, కాలేజీలు బాగుంటాయి",
+   "roman": "kaani akkada aaspatrulu, kaalejeelu baaguntaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-06",
+   "native": "నిజమే, అవి చాలా ముఖ్యం",
+   "roman": "nijame, avi chaalaa mukhyam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-07",
+   "native": "ఊళ్ళో అందరికీ అందరూ తెలుసు, నగరంలో పక్కింటివాళ్ళు కూడా తెలియదు",
+   "roman": "oollo andariki andaroo telusu, nagaranlo pakkintivaallu koodaa teliyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-08",
+   "native": "ఇక్కడ గాలి శుభ్రం, ప్రయాణ సమయం కూడా తక్కువ",
+   "roman": "ikkada gaali shubhram, prayaana samayam koodaa takkuva",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-09",
+   "native": "నగరంలో ఎంత సంపాదిస్తే అంత ఖర్చవుతుంది",
+   "roman": "nagaranlo enta sampaadiste anta kharchavutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-10",
+   "native": "నిర్ణయించే ముందు ఒక ఏడాది ప్రయత్నించి చూడొచ్చు కదా?",
+   "roman": "nirnayinche mundu oka edaadi prayatninchi choodochchu kadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-06-02",
+   "wrong": [
+    "te-b2-06-04",
+    "te-b2-06-06",
+    "te-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-06-04",
+   "extra": [
+    "ఊళ్ళో"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-06-08",
+   "wrong": [
+    "te-b2-06-07",
+    "te-b2-06-09",
+    "te-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-06-07",
+   "extra": [
+    "ఇక్కడ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-06-01",
+     "replies": [
+      {
+       "line": "te-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-06-03",
+     "replies": [
+      {
+       "line": "te-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-06-05",
+     "replies": [
+      {
+       "line": "te-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-06-07",
+    "te-b2-06-08",
+    "te-b2-06-09",
+    "te-b2-06-10"
+   ]
+  }
+ ]
+}

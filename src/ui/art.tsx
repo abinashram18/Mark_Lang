@@ -7,7 +7,10 @@ import {
   Clock, CloudSun, Coffee, Drama, Ear, Flame, Gamepad2, Gift, Globe, GraduationCap, Hand, Handshake, Headphones,
   Heart, Hotel, House, IdCard, LifeBuoy, Link, MessageSquare, MessagesSquare, Mic, NotebookPen, Phone,
   Presentation, Quote, Rocket, Scale, Search, Shirt, Siren, Smartphone, Sparkles, Stethoscope, Sunrise, Tag,
-  Keyboard, Target, Ticket, Timer, TrainFront, Trophy, UserRound, Users, Utensils, Zap, type LucideIcon,
+  Keyboard, Target, Ticket, Timer, TrainFront, Trophy, UserRound, Users, Utensils, Zap,
+  Apple, Award, ChartColumn, Compass, Cpu, Droplets, Drum, Film, Gavel, GitFork, HandHelping, Headset, History, Hourglass,
+  IndianRupee, KeyRound, Languages, Laptop, Lightbulb, MapPinned, Medal, MessageCircleWarning, MoonStar, Newspaper,
+  PackageOpen, School, Signpost, Split, TabletSmartphone, Trees, type LucideIcon,
 } from 'lucide-preact'
 
 export const ART: Record<string, LucideIcon> = {
@@ -17,6 +20,15 @@ export const ART: Record<string, LucideIcon> = {
   heart: Heart, telephone: Phone, plate: Utensils, weather: CloudSun, stethoscope: Stethoscope, sari: Shirt,
   house: House, briefcase: Briefcase, ticket: Ticket, hotel: Hotel, buoy: LifeBuoy, cricket: CircleDot, scale: Scale,
   teddy: Baby, wish: Sparkles, speech: MessageSquare, tie: Presentation, book: BookOpen,
+  // B1.
+  weekend: History, town: MapPinned, parcel: PackageOpen, complaint: MessageCircleWarning, key: KeyRound, sleep: MoonStar,
+  compass: Compass, film: Film, helping: HandHelping, hourglass: Hourglass,
+  // B2.
+  award: Award, laptop: Laptop, tablet: TabletSmartphone, headset: Headset, rupee: IndianRupee, trees: Trees,
+  water: Droplets, idea: Lightbulb, news: Newspaper, signpost: Signpost,
+  // C1.
+  college: School, chip: Cpu, drum: Drum, split: Split, medal: Medal, apple: Apple, chart: ChartColumn, fork: GitFork,
+  languages: Languages, gavel: Gavel,
   // Everything else.
   search: Search, reply: MessagesSquare, sos: Siren, trophy: Trophy, mic: Mic, swap: ArrowLeftRight, theater: Drama,
   tongue: Quote, bus: Bus, mobile: Smartphone, idcard: IdCard, headphones: Headphones, ear: Ear, link: Link,
@@ -29,6 +41,9 @@ const LESSONS: Record<string, string[]> = {
   a0: ['wave', 'name', 'money', 'tea', 'auto', 'station', 'family', 'clock', 'tag', 'handshake'],
   a1: ['sunrise', 'calendar', 'rocket', 'heart', 'telephone', 'plate', 'weather', 'stethoscope', 'sari', 'house'],
   a2: ['briefcase', 'ticket', 'hotel', 'buoy', 'cricket', 'scale', 'teddy', 'wish', 'speech', 'tie'],
+  b1: ['weekend', 'town', 'parcel', 'complaint', 'key', 'sleep', 'compass', 'film', 'helping', 'hourglass'],
+  b2: ['award', 'laptop', 'tablet', 'headset', 'rupee', 'trees', 'water', 'idea', 'news', 'signpost'],
+  c1: ['college', 'chip', 'drum', 'split', 'medal', 'apple', 'chart', 'fork', 'languages', 'gavel'],
 }
 
 const parts = (id: string) => {

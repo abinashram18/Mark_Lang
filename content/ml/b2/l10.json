@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-10",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ml-b2-10-01",
+   "native": "ഞാൻ കോളേജ് വിട്ട് ഒരു കട തുടങ്ങാൻ പോകുന്നു",
+   "roman": "njaan koleju vittu oru kata thutangngaan pokunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-02",
+   "native": "ഞാൻ നിന്റെ സ്ഥാനത്തായിരുന്നെങ്കിൽ പഠിത്തം തീർക്കാതെ വിടില്ലായിരുന്നു",
+   "roman": "njaan ninre sthaanaththaayirunnengkil pathiththam theerkkaathe vitillaayirunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-03",
+   "native": "പക്ഷേ അവസരം എനിക്കായി കാത്തുനിൽക്കില്ല",
+   "roman": "pakshe avasaram enikkaayi kaaththunilkkilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-04",
+   "native": "ശനിയും ഞായറും ചെറുതായി തുടങ്ങിക്കൂടേ?",
+   "roman": "shaniyum njaayarum cheruthaayi thutangngikkoote?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-05",
+   "native": "എന്റെ സമ്പാദ്യം കൊണ്ട് നിങ്ങളാണെങ്കിൽ എന്തു ചെയ്യും?",
+   "roman": "enre sampaadyam kontu ningngalaanengkil enthu cheyyum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-06",
+   "native": "പകുതി അത്യാവശ്യത്തിനായി ഞാൻ മാറ്റിവെക്കും",
+   "roman": "pakuthi athyaavashyaththinaayi njaan maarrivekkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-07",
+   "native": "നിന്റെ പ്രായത്തിൽ ഇത് അറിഞ്ഞിരുന്നെങ്കിൽ ഞാൻ ഒരുപാട് കഷ്ടം ഒഴിവാക്കിയേനേ",
+   "roman": "ninre praayaththil ithu arinjnjirunnengkil njaan orupaatu kashtam ozhivaakkiyene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-08",
+   "native": "ഇതുപോലൊരു കട നടത്തിയ ആരോടെങ്കിലും സംസാരിക്കൂ",
+   "roman": "ithupoloru kata nataththiya aarotengkilum sansaarikkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-09",
+   "native": "തീരുമാനം നിന്റേതാണ്, എന്തായാലും ഞാൻ കൂടെയുണ്ടാകും",
+   "roman": "theerumaanam ninrethaanu, enthaayaalum njaan kooteyuntaakum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-10",
+   "native": "തോറ്റാൽ എന്തു ചെയ്യുമെന്ന് ഒരു പ്ലാൻ ഉണ്ടാക്കി വെക്കണം",
+   "roman": "thorraal enthu cheyyumennu oru plaan untaakki vekkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-10-02",
+   "wrong": [
+    "ml-b2-10-04",
+    "ml-b2-10-06",
+    "ml-b2-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-10-04",
+   "extra": [
+    "നിന്റെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-10-08",
+   "wrong": [
+    "ml-b2-10-07",
+    "ml-b2-10-09",
+    "ml-b2-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-10-07",
+   "extra": [
+    "ഇതുപോലൊരു"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-10-01",
+     "replies": [
+      {
+       "line": "ml-b2-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-10-03",
+     "replies": [
+      {
+       "line": "ml-b2-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-10-05",
+     "replies": [
+      {
+       "line": "ml-b2-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-10-07",
+    "ml-b2-10-08",
+    "ml-b2-10-09",
+    "ml-b2-10-10"
+   ]
+  }
+ ]
+}

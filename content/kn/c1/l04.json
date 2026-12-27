@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-04",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "kn-c1-04-01",
+   "native": "ಇದು ಮುಂದಿನ ವಾರ ಬಿಡುಗಡೆಯಾಗಬೇಕು. ಯಾರಿಗಾದರೂ ಆಕ್ಷೇಪ ಇದೆಯಾ?",
+   "roman": "idu mundina vaara bidugadeyaagabeku. yaarigaadaroo aakshepa ideyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-02",
+   "native": "ವೇಗ ಯಾಕೆ ಮುಖ್ಯ ಅಂತ ಅರ್ಥ ಆಗುತ್ತದೆ; ಆದರೂ ನನಗೆ ಒಂದು ಗಂಭೀರ ಆತಂಕ ಇದೆ",
+   "roman": "vega yaake mukhya anta artha aaguttade; aadaroo nanage ondu gambheera aatanka ide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-03",
+   "native": "ಇದನ್ನು ಇನ್ನೂ ಮುಂದೂಡುತ್ತಾ ಇರಲು ಆಗುವುದಿಲ್ಲ",
+   "roman": "idannu innoo mundooduttaa iralu aaguvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-04",
+   "native": "ಒಪ್ಪುತ್ತೇನೆ, ಅದಕ್ಕೇ ಮೊದಲು ಒಂದು ಚಿಕ್ಕ ಭಾಗ ಬಿಡುಗಡೆ ಮಾಡೋಣ ಅಂತ ಸೂಚಿಸುತ್ತೇನೆ",
+   "roman": "opputtene, adakke modalu ondu chikka bhaaga bidugade maadona anta soochisuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-05",
+   "native": "ನಮಗಿಂತ ಮೊದಲೇ ಪ್ರತಿಸ್ಪರ್ಧಿ ತಂದುಬಿಟ್ಟರೆ?",
+   "roman": "namaginta modale pratispardhi tandubittare?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-06",
+   "native": "ಕೆಟ್ಟ ವಸ್ತುವಿಗಿಂತ ತಡವಾದ ವಸ್ತುವನ್ನು ಗ್ರಾಹಕರು ಸುಲಭವಾಗಿ ಕ್ಷಮಿಸುತ್ತಾರೆ",
+   "roman": "ketta vastuviginta tadavaada vastuvannu graahakaru sulabhavaagi kshamisuttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-07",
+   "native": "ಕಳೆದ ಸಲ ಅವಸರ ಮಾಡಿದಾಗ ಹಾನಿ ಸರಿಪಡಿಸಲು ಎರಡು ತಿಂಗಳು ಹಿಡಿಯಿತು",
+   "roman": "kaleda sala avasara maadidaaga haani saripadisalu eradu tingalu hidiyitu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-08",
+   "native": "ನಾನು ತಪ್ಪಿರಬಹುದು, ಆದರೆ ಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶ ನನಗೆ ನಂಬಿಕೆ ಕೊಡುತ್ತಿಲ್ಲ",
+   "roman": "naanu tappirabahudu, aadare pareeksheya phalitaansha nanage nambike koduttilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-09",
+   "native": "ಬಿಡುಗಡೆಗೆ ಮುಂಚೆ ಏನು ಕೆಲಸ ಮಾಡಲೇಬೇಕು ಅಂತ ನಿರ್ಧರಿಸೋಣವಾ?",
+   "roman": "bidugadege munche enu kelasa maadalebeku anta nirdharisonavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-04-10",
+   "native": "ನೀವು ಏನೇ ನಿರ್ಧರಿಸಿದರೂ, ಅದನ್ನು ಯಶಸ್ವಿ ಮಾಡಲು ನನ್ನ ಕೈಲಾದಷ್ಟು ಮಾಡುತ್ತೇನೆ",
+   "roman": "neevu ene nirdharisidaroo, adannu yashasvi maadalu nanna kailaadashtu maaduttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-04-02",
+   "wrong": [
+    "kn-c1-04-04",
+    "kn-c1-04-06",
+    "kn-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-04-04",
+   "extra": [
+    "ಕಳೆದ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-04-08",
+   "wrong": [
+    "kn-c1-04-07",
+    "kn-c1-04-09",
+    "kn-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-04-07",
+   "extra": [
+    "ನಾನು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-04-01",
+     "replies": [
+      {
+       "line": "kn-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-04-03",
+     "replies": [
+      {
+       "line": "kn-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-04-05",
+     "replies": [
+      {
+       "line": "kn-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-04-07",
+    "kn-c1-04-08",
+    "kn-c1-04-09",
+    "kn-c1-04-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\nEs geht um …; Ich finde, dass …",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-08-01",
+   "pron": "hast doo in LETS-ter tsait ai-nuhn GOO-tuhn film guh-ZAY-uhn?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-02",
+   "pron": "yah, LETS-tuh VO-khuh hah-buh ikh ai-nuhn SHER-nuhn fa-MEE-li-uhn-film guh-ZAY-uhn",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-03",
+   "pron": "VOH-rum gayt es dah-RIN?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-04",
+   "pron": "es gayt um ai-nuhn FAH-ter, der fewr zai-nuh TOKH-ter KO-khuhn lernt",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-05",
+   "pron": "ist es ai-nuh TROW-ri-guh guh-SHIKH-tuh?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-06",
+   "pron": "MAN-khuh STSAY-nuhn zint TROW-rikh, ah-ber das EN-duh ist shern",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-07",
+   "pron": "ikh FIN-duh, das dee SHOWSH-pee-ler das BES-tuh vah-ruhn",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-08",
+   "pron": "dee LEE-der vah-ruhn shern, op-VOHL der film ET-vahs lang vahr",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-09",
+   "pron": "doo ZOL-tuhst een mit dai-ner fa-MEE-li-uh AN-zay-uhn",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-08-10",
+   "pron": "zahk meer da-NAKH, vee doo een FIN-duhst",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

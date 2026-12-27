@@ -1,0 +1,77 @@
+{
+ "id": "ml-c1-10",
+ "title": "Leading a discussion",
+ "story": "You chair the residents' meeting, and two people are talking at once.",
+ "ending": "C1 is done. Now talk with real people, long and often.",
+ "tip": "Chairing: so far we have; let me sum up\nഇതുവരെ നമ്മൾ …; ഞാൻ ചുരുക്കി പറയാം",
+ "notes": {
+  "rp_goal": "Give everyone a turn and sum up fairly.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Sum up a discussion: the question, both views, what was agreed and what happens next.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ml-c1-10-01",
+   "pron": "KSHA-mik-ka-nam, njaan PA-ranj-nju THEERN-nit-til-la",
+   "meaning": "Excuse me, I have not finished speaking yet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-02",
+   "pron": "pa-ranj-NJO-loo, PIN-ne ma-ru-BHAA-gam KELK-kaam",
+   "meaning": "Please go ahead, and then we will hear the other side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-03",
+   "pron": "PAARK-kin-gu PRASH-nam o-ru-PAA-tu KAA-la-maa-yi A-va-ga-nik-kap-pe-tun-nu",
+   "meaning": "The parking problem has been ignored for too long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-04",
+   "pron": "ma-nas-si-LAA-yi. EN-thu MAAR-ra-maa-nu VEN-ta-then-nu pa-ra-YAA-mo?",
+   "meaning": "I understand. Could you tell us what change you would like to see?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-05",
+   "pron": "PAK-she KUT-ti-kalk-ku KA-lik-kaan aa STHA-lam VE-nam",
+   "meaning": "But children need that space to play",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-06",
+   "pron": "A-tho-ru pra-DHAA-na KAAR-ya-maa-nu, A-thu NAM-mal MA-rak-ka-ru-thu",
+   "meaning": "That is an important point, and we should not lose sight of it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-07",
+   "pron": "I-thu-va-re NAM-mal RAN-tu AA-va-shyang-ngal KET-tu, RAN-tum NYAA-ya-maa-nu",
+   "meaning": "So far we have heard two needs, and both of them are reasonable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-08",
+   "pron": "VOT-te-tup-pi-nu MUM-pu njaan CHU-ruk-ki PA-ra-yaam",
+   "meaning": "Let me sum up before we move on to the vote",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-09",
+   "pron": "GER-rin-re BHAA-gath-thu pa-REEK-sha-naa-tis-thaa-nath-thil PAARK-kin-gu A-nu-va-dik-kaan NAM-mal SAM-ma-thich-chu",
+   "meaning": "We agree that the gate side will be marked for parking on a trial basis",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-10-10",
+   "pron": "O-ru MAA-sam KA-zhinj-nju VEEN-tum KOO-taam, sha-ri-YAA-yil-leng-kil MAAR-raam",
+   "meaning": "We will meet again in a month and change it if it does not work",
+   "status": "ai_draft"
+  }
+ ]
+}

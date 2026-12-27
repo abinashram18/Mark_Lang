@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\nक्या आप … सकते हैं?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-04-01",
+   "pron": "sab theek hai na?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-02",
+   "pron": "maaf KEE-ji-e, par MAIN-ne yeh nahin man-GAA-yaa thaa",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-03",
+   "pron": "oh, AAP-ne kya man-GAA-yaa thaa?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-04",
+   "pron": "MAIN-ne BI-naa pyaaz VAA-laa vej PU-laav man-GAA-yaa thaa",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-05",
+   "pron": "kya main I-se BA-dal doon?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-06",
+   "pron": "ji haan, aur ZA-raa JAL-di laa SAK-te hain?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-07",
+   "pron": "ham LAG-bhag CHAA-lees MI-nat se INT-zaar kar RA-he hain",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-08",
+   "pron": "main JHAG-daa nahin KAR-naa CHAAH-taa, par bil bhi dekh LEE-ji-e",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-09",
+   "pron": "PICHH-li baar svaad ACH-chhaa thaa, i-SEE-li-e ham DO-baa-raa AA-e",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-04-10",
+   "pron": "SA-majh-ne aur theek KAR-ne ke LI-e DHAN-ya-vaad",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

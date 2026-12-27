@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-10",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "kn-b2-10-01",
+   "native": "ಕಾಲೇಜು ಬಿಟ್ಟು ಅಂಗಡಿ ತೆರೆಯಲಿದ್ದೇನೆ",
+   "roman": "kaaleju bittu angadi tereyaliddene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-02",
+   "native": "ನಾನು ನಿನ್ನ ಜಾಗದಲ್ಲಿದ್ದರೆ ಮುಗಿಸುವ ಮುಂಚೆ ಬಿಡುತ್ತಿರಲಿಲ್ಲ",
+   "roman": "naanu ninna jaagadalliddare mugisuva munche biduttiralilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-03",
+   "native": "ಆದರೆ ಅವಕಾಶ ನನಗಾಗಿ ಕಾಯುವುದಿಲ್ಲ",
+   "roman": "aadare avakaasha nanagaagi kaayuvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-04",
+   "native": "ಶನಿವಾರ ಭಾನುವಾರ ಚಿಕ್ಕದಾಗಿ ಶುರು ಮಾಡಲು ಆಗುವುದಿಲ್ಲವಾ?",
+   "roman": "shanivaara bhaanuvaara chikkadaagi shuru maadalu aaguvudillavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-05",
+   "native": "ನನ್ನ ಉಳಿತಾಯದಿಂದ ನೀವಾದರೆ ಏನು ಮಾಡುತ್ತೀರಿ?",
+   "roman": "nanna ulitaayadinda neevaadare enu maadutteeri?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-06",
+   "native": "ಅರ್ಧವನ್ನು ತುರ್ತಿಗೆ ಇಟ್ಟುಕೊಳ್ಳುತ್ತೇನೆ",
+   "roman": "ardhavannu turtige ittukolluttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-07",
+   "native": "ನಿನ್ನ ವಯಸ್ಸಿನಲ್ಲಿ ಇದು ಗೊತ್ತಿದ್ದರೆ ನಾನು ತುಂಬಾ ಕಷ್ಟ ತಪ್ಪಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದೆ",
+   "roman": "ninna vayassinalli idu gottiddare naanu tumbaa kashta tappisikolluttidde",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-08",
+   "native": "ಇಂಥ ಅಂಗಡಿ ನಡೆಸಿದವರ ಜೊತೆ ಮಾತಾಡು",
+   "roman": "intha angadi nadesidavara jote maataadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-09",
+   "native": "ನಿರ್ಧಾರ ನಿನ್ನದು, ಏನೇ ಆದರೂ ನಾನು ಜೊತೆಗಿರುತ್ತೇನೆ",
+   "roman": "nirdhaara ninnadu, ene aadaroo naanu jotegiruttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-10-10",
+   "native": "ಸೋತರೆ ಏನು ಮಾಡುವುದು ಅಂತ ಒಂದು ಯೋಜನೆ ಮಾತ್ರ ಇಟ್ಟುಕೋ",
+   "roman": "sotare enu maaduvudu anta ondu yojane maatra ittuko",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-10-02",
+   "wrong": [
+    "kn-b2-10-04",
+    "kn-b2-10-06",
+    "kn-b2-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-10-04",
+   "extra": [
+    "ನಿನ್ನ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-10-08",
+   "wrong": [
+    "kn-b2-10-07",
+    "kn-b2-10-09",
+    "kn-b2-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-10-07",
+   "extra": [
+    "ಇಂಥ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-10-01",
+     "replies": [
+      {
+       "line": "kn-b2-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-10-03",
+     "replies": [
+      {
+       "line": "kn-b2-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-10-05",
+     "replies": [
+      {
+       "line": "kn-b2-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-10-07",
+    "kn-b2-10-08",
+    "kn-b2-10-09",
+    "kn-b2-10-10"
+   ]
+  }
+ ]
+}

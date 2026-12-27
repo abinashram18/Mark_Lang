@@ -1,0 +1,76 @@
+{
+ "id": "ta-c1-03",
+ "title": "Old ways and new ways",
+ "story": "Your grandmother and your cousin disagree about how to hold a wedding.",
+ "tip": "Adding weight: not only, but also\n… மட்டும் இல்ல, … -உம்",
+ "notes": {
+  "rp_goal": "Speak for both generations with respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Which tradition should be kept and which should change? Give one of each and explain why.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ta-c1-03-01",
+   "pron": "IP-pat-thu PA-sang-ga-luk-ku NAM-ma VA-zhak-kat-thu ME-la ak-ka-RAI-ye IL-la, il-LAI-yaa?",
+   "meaning": "Young people no longer care about our customs, do they?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-02",
+   "pron": "AP-pa-dis SOL-la MAAT-ten; ni-RAI-ya PE-ruk-ku AK-ka-rai I-ruk-ku, A-vang-ga PAA-ni-yi-la",
+   "meaning": "I would not say that; many care, but in their own way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-03",
+   "pron": "AP-po en IV-va-la-vu SIN-na-dhaa kal-YAA-nam KEK-ka-raang-ga?",
+   "meaning": "Then why do they want such a short wedding?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-04",
+   "pron": "NEE-la-maa NA-dat-thi-naa KU-dum-bam KA-dan-la MAAT-ta-ra-dhaa-laa I-ruk-ka-laam",
+   "meaning": "Perhaps because a long one leaves the family in debt",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-05",
+   "pron": "NAM-ma VA-zhi THAP-pun-nu SOL-ri-yaa?",
+   "meaning": "Are you saying our ways were wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-06",
+   "pron": "IL-la-ve IL-la; A-dhu AN-dhag KAA-lat-thuk-kus SA-ri, SI-la-dhu IP-pa-vum SA-ri",
+   "meaning": "Not at all; they suited their time, and some still suit ours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-07",
+   "pron": "O-ru VA-zhak-kam pa-zha-sung-ga-ra-DHAA-la MAT-tum IL-la, pa-yan-ba-da-ra-DHAA-la-yum ni-LAIK-ku-dhu",
+   "meaning": "A custom survives not only because it is old but also because it is useful",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-08",
+   "pron": "IL-lan-naa SAN-dhik-ka-ve MAAT-taa-dha-vang-ga-laidh thi-ru-vi-ZHAAK-kal ON-nu SEK-ku-dhu",
+   "meaning": "Festivals bring people together who would otherwise never meet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-09",
+   "pron": "VI-da VEN-di-ya-dhu MA-nu-shang-ga-lai a-va-MAA-nap-pa-dut-tha-ra, O-dhuk-ka-ra VI-sha-yang-gal",
+   "meaning": "What we should drop is anything that shames or excludes people",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-03-10",
+   "pron": "OV-vo-ru tha-LAI-mu-rai-yum e-DHAI-yo MAAT-thu-dhu, AP-pu-ram a-DHAI-ye PAA-ram-ba-ri-yam-nu KAAP-paat-thu-dhu",
+   "meaning": "Every generation changes something, and then defends it as tradition",
+   "status": "ai_draft"
+  }
+ ]
+}

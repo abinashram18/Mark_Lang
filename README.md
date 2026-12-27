@@ -15,9 +15,21 @@ Mozhi is a playful speaking coach. You listen, you speak, and you play.
 | English | Tamil |
 | Tamil | English |
 
-Every language has **30 lessons**, about one a day for a month: 10 starter (A0),
-10 at A1 and 10 at A2. A1 and A2 cover daily life, travel, work, opinions and a
-job interview, with a minute of free speaking after every five lessons.
+Every language has **60 lessons**, about one a day for two months, ten at each
+level:
+
+| Level | What it covers |
+|---|---|
+| A0, A1, A2 | First words, daily life, travel, work and opinions |
+| B1 | Telling what happened, reasons, complaints, plans and advice |
+| B2 | Job interviews, arguing both sides, negotiating, presenting an idea |
+| C1 | Debates, policy, describing charts, a speech, leading a meeting |
+
+A1 and A2 end every five lessons with a minute of free speaking. From B1, every
+lesson ends with 90 to 150 seconds of it.
+
+The lessons give the path. They are not enough on their own to make someone
+advanced: that also takes hundreds of hours of listening and real talking.
 
 - **Meanings everywhere:** every line to say or read shows what it means in your
   language, in the lessons, role-plays and games. Quizzes show it after you answer.
@@ -27,6 +39,13 @@ job interview, with a minute of free speaking after every five lessons.
   back to lesson 1. Points, streak, words and review cards stay.
 - **Lessons:** listen and repeat, choose the meaning, build a sentence, type the
   answer, change one word, short role-plays and a self-introduction.
+- **A wrong line?** **This line is wrong** on a line card sends it to a friend or
+  to you, through the phone's share sheet.
+- **Say it faster:** one topic in 90, then 60, then 45 seconds.
+- **Hear and type:** hear a sentence from a finished lesson and write it down.
+- **I can do this:** tick what you can now do at each level, and share the picture.
+- **Shortcuts:** hold the app icon to open **How do I say**, **Show and reply** or
+  **Today**.
 - **Your buddy:** a ghost, a genie, a night bat, a sky flyer, a tiny ant, a robot
   or a little dragon. A new one every day, or keep your favourite. All are
   original drawings. Kili the parrot is still there if you want it.
@@ -44,7 +63,7 @@ job interview, with a minute of free speaking after every five lessons.
 - **Lip timing:** phones do not report each sound, so timing is a good guess. The
   app remembers how fast each voice talks. If the lips are early or late on your
   phone, move the **Lip timing** slider on the Me tab and tap **Try the lips**.
-- **An icon for every lesson:** each of the 30 lessons is a place with its own line
+- **An icon for every lesson:** each of the 60 lessons has its own line
   icon, on the lesson path and at the top of the lesson.
 - **It stays where you were:** close the app and open it again, and you are on the
   same screen, at the same lesson step, scrolled to the same place. The Home button

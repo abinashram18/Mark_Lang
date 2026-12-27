@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\n… పోయింది; నాకు … కావాలి",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-03-01",
+   "pron": "CHEP-pan-di, em SAA-yam KAA-vaa-li?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-02",
+   "pron": "REN-du RO-ju-la KRI-tam i MIK-si IK-ka-de kon-NAA-nu",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-03",
+   "pron": "DAA-ni-lo em SA-ma-sya?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-04",
+   "pron": "I-di PA-ni CHE-ya-dam AA-gi-po-yin-di. aan AV-va-dam LE-du",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-05",
+   "pron": "mi DAG-ga-ra BIL-lu UN-daa?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-06",
+   "pron": "UN-di, I-di-go BIL-lu, VAA-ran-ti KAAR-du",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-07",
+   "pron": "NAA-ku KOT-ta-di KAA-vaa-li, LE-daa DAB-bu TI-ri-gi IV-van-di",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-08",
+   "pron": "ren-du-SAAR-le VAA-daa-nu, CHEP-pi-nat-te VAA-daa-nu",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-09",
+   "pron": "mi TAP-pu KAA-da-ni TE-lu-su, KAA-ni NE-nu DEEN-ni VAA-da-le-nu",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-03-10",
+   "pron": "NE-nu AA-gu-taa-nu, IP-pu-de CHOO-da-ga-la-raa?",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

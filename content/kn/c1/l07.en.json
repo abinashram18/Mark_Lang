@@ -1,0 +1,76 @@
+{
+ "id": "kn-c1-07",
+ "title": "Describing a chart",
+ "story": "An examiner slides a chart of city travel across the table.",
+ "tip": "Trends: rose from, fell by, remained stable\n… ಇಂದ … ಕ್ಕೆ ಏರಿತು; ಇಳಿಯಿತು; ಬಹುತೇಕ ಬದಲಾಗಲಿಲ್ಲ",
+ "notes": {
+  "rp_goal": "Report the trends clearly and suggest why.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a change in numbers: the overall trend, two details, one comparison and a likely cause.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "kn-c1-07-01",
+   "pron": "i chaart E-nu TO-ri-sut-ta-de?",
+   "meaning": "What does this chart show?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-02",
+   "pron": "HAT-tu VAR-sha-ga-lal-li JA-na KE-la-sak-ke HE-ge HO-gut-tid-da-ru AN-ta TO-ri-sut-ta-de",
+   "meaning": "It shows how people travelled to work over ten years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-03",
+   "pron": "ED-du KAA-nu-va ba-da-LAA-va-ne YAA-vu-du?",
+   "meaning": "What is the most striking change?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-04",
+   "pron": "ME-tro BA-la-ke HAT-ta-rin-da NA-la-vat-tu SHE-ka-daak-ke VE-ga-vaa-gi E-ri-tu",
+   "meaning": "The use of the metro rose sharply, from ten to forty per cent",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-05",
+   "pron": "MAT-te U-li-da-vu-ga-la KA-the E-naa-yi-tu?",
+   "meaning": "And what happened to the others?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-06",
+   "pron": "bas pra-YAA-na SVAL-pa I-li-yi-tu, SAI-kal ba-hu-TE-ka ba-da-LAA-ga-lil-la",
+   "meaning": "Travel by bus fell slightly, while cycling remained almost stable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-07",
+   "pron": "ot-TAA-re i A-va-dhi-yal-li SAAR-va-ja-ni-ka SAA-ri-ge TUM-baa ja-na-pri-ya-VAA-yi-tu",
+   "meaning": "Overall, public transport became far more popular during this period",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-08",
+   "pron": "E-ra-da-ne MAAR-ga TE-re-da NAN-ta-ra A-ti DOD-da E-ri-ke BAN-tu",
+   "meaning": "The biggest jump came after the second line opened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-09",
+   "pron": "KO-ne-ge KAA-ru O-di-su-va-va-ra E-ra-da-rash-tu JA-na ME-tro HAT-ti-da-ru",
+   "meaning": "By the end, twice as many people took the metro as drove a car",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-10",
+   "pron": "E-rut-ti-ru-va PE-trol BE-le, KIK-ki-ri-da RAS-te-ga-lu I-dak-ke KAA-ra-na I-ra-ba-hu-du",
+   "meaning": "This may be explained by rising fuel prices and crowded roads",
+   "status": "ai_draft"
+  }
+ ]
+}

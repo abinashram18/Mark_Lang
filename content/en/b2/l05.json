@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-05",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "en-b2-05-01",
+   "native": "From next month the rent will go up by two thousand",
+   "roman": "From next month the rent will go up by two thousand",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-02",
+   "native": "That is quite a big increase. May I ask why?",
+   "roman": "That is quite a big increase. May I ask why?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-03",
+   "native": "Prices have gone up, and other houses cost more",
+   "roman": "Prices have gone up, and other houses cost more",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-04",
+   "native": "I see, but I have always paid on time and looked after the house",
+   "roman": "I see, but I have always paid on time and looked after the house",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-05",
+   "native": "So what do you suggest?",
+   "roman": "So what do you suggest?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-06",
+   "native": "Would you consider one thousand now and the rest next year?",
+   "roman": "Would you consider one thousand now and the rest next year?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-07",
+   "native": "Finding a new tenant takes time and costs money as well",
+   "roman": "Finding a new tenant takes time and costs money as well",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-08",
+   "native": "How about signing for two years, so that both of us are sure?",
+   "roman": "How about signing for two years, so that both of us are sure?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-09",
+   "native": "I am happy to pay a fair amount, as long as repairs are done",
+   "roman": "I am happy to pay a fair amount, as long as repairs are done",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-05-10",
+   "native": "Let us write down what we have agreed",
+   "roman": "Let us write down what we have agreed",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-05-02",
+   "wrong": [
+    "en-b2-05-04",
+    "en-b2-05-06",
+    "en-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-05-04",
+   "extra": [
+    "Finding"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-05-08",
+   "wrong": [
+    "en-b2-05-07",
+    "en-b2-05-09",
+    "en-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-05-07",
+   "extra": [
+    "How"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-05-01",
+     "replies": [
+      {
+       "line": "en-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-05-03",
+     "replies": [
+      {
+       "line": "en-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-05-05",
+     "replies": [
+      {
+       "line": "en-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-05-07",
+    "en-b2-05-08",
+    "en-b2-05-09",
+    "en-b2-05-10"
+   ]
+  }
+ ]
+}

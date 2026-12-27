@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-03",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ml-c1-03-01",
+   "native": "ഇന്നത്തെ കുട്ടികൾക്ക് നമ്മുടെ ആചാരങ്ങളോട് താൽപ്പര്യമേ ഇല്ല, അല്ലേ?",
+   "roman": "innaththe kuttikalkku nammute aachaarangngalotu thaalpparyame illa, alle?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-02",
+   "native": "ഞാൻ അങ്ങനെ പറയില്ല; പലർക്കും താൽപ്പര്യമുണ്ട്, അവരുടേതായ രീതിയിൽ",
+   "roman": "njaan angngane parayilla; palarkkum thaalpparyamuntu, avarutethaaya reethiyil",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-03",
+   "native": "പിന്നെ അവർക്ക് ഇത്ര ചെറിയ കല്യാണം എന്തിനാണ്?",
+   "roman": "pinne avarkku ithra cheriya kalyaanam enthinaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-04",
+   "native": "വലിയ കല്യാണം കുടുംബത്തെ കടത്തിലാക്കുന്നതുകൊണ്ടായിരിക്കാം",
+   "roman": "valiya kalyaanam kutumbaththe kataththilaakkunnathukontaayirikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-05",
+   "native": "അപ്പോൾ നമ്മുടെ രീതികൾ തെറ്റായിരുന്നെന്നാണോ?",
+   "roman": "appol nammute reethikal therraayirunnennaano?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-06",
+   "native": "ഒരിക്കലുമല്ല; അവ ആ കാലത്തിന് ചേർന്നതായിരുന്നു, ചിലത് ഇന്നും ചേരും",
+   "roman": "orikkalumalla; ava aa kaalaththinu chernnathaayirunnu, chilathu innum cherum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-07",
+   "native": "ഒരു ആചാരം പഴയതായതുകൊണ്ട് മാത്രമല്ല, ഉപകാരമുള്ളതുകൊണ്ട് കൂടിയാണ് നിലനിൽക്കുന്നത്",
+   "roman": "oru aachaaram pazhayathaayathukontu maathramalla, upakaaramullathukontu kootiyaanu nilanilkkunnathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-08",
+   "native": "അല്ലെങ്കിൽ ഒരിക്കലും കാണാത്തവരെ ഉത്സവങ്ങൾ ഒരുമിപ്പിക്കുന്നു",
+   "roman": "allengkil orikkalum kaanaaththavare uthsavangngal orumippikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-09",
+   "native": "ഉപേക്ഷിക്കേണ്ടത് ആളുകളെ അപമാനിക്കുകയോ ഒഴിവാക്കുകയോ ചെയ്യുന്നവയാണ്",
+   "roman": "upekshikkentathu aalukale apamaanikkukayo ozhivaakkukayo cheyyunnavayaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-03-10",
+   "native": "ഓരോ തലമുറയും എന്തെങ്കിലും മാറ്റും, പിന്നെ അതിനെ പാരമ്പര്യം എന്നു പറഞ്ഞ് സംരക്ഷിക്കും",
+   "roman": "oro thalamurayum enthengkilum maarrum, pinne athine paaramparyam ennu paranjnju sanrakshikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-03-02",
+   "wrong": [
+    "ml-c1-03-04",
+    "ml-c1-03-06",
+    "ml-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-03-04",
+   "extra": [
+    "ഒരു"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-03-08",
+   "wrong": [
+    "ml-c1-03-07",
+    "ml-c1-03-09",
+    "ml-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-03-07",
+   "extra": [
+    "അല്ലെങ്കിൽ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-03-01",
+     "replies": [
+      {
+       "line": "ml-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-03-03",
+     "replies": [
+      {
+       "line": "ml-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-03-05",
+     "replies": [
+      {
+       "line": "ml-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-03-07",
+    "ml-c1-03-08",
+    "ml-c1-03-09",
+    "ml-c1-03-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-05",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ml-b2-05-01",
+   "native": "അടുത്ത മാസം മുതൽ വാടക രണ്ടായിരം കൂടും",
+   "roman": "atuththa maasam muthal vaataka rantaayiram kootum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-02",
+   "native": "അത് വലിയ വർധനയാണ്. കാരണം ചോദിക്കാമോ?",
+   "roman": "athu valiya vardhanayaanu. kaaranam chodikkaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-03",
+   "native": "വില കൂടി, മറ്റു വീടുകൾക്ക് ഇതിലും കൂടുതലാണ്",
+   "roman": "vila kooti, marru veetukalkku ithilum kootuthalaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-04",
+   "native": "ശരിയാണ്, പക്ഷേ ഞാൻ എപ്പോഴും സമയത്ത് തന്നിട്ടുണ്ട്, വീട് നന്നായി നോക്കിയിട്ടുണ്ട്",
+   "roman": "shariyaanu, pakshe njaan eppozhum samayaththu thannittuntu, veetu nannaayi nokkiyittuntu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-05",
+   "native": "അപ്പോൾ നിങ്ങൾ എന്തു പറയുന്നു?",
+   "roman": "appol ningngal enthu parayunnu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-06",
+   "native": "ഇപ്പോൾ ആയിരം, ബാക്കി അടുത്ത വർഷം എന്ന് ആലോചിക്കാമോ?",
+   "roman": "ippol aayiram, baakki atuththa varsham ennu aalochikkaamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-07",
+   "native": "പുതിയ വാടകക്കാരനെ കണ്ടെത്താനും സമയവും പണവും വേണം",
+   "roman": "puthiya vaatakakkaarane kanteththaanum samayavum panavum venam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-08",
+   "native": "രണ്ടു വർഷത്തെ കരാർ ആയാലോ, രണ്ടുപേർക്കും ഉറപ്പാകും",
+   "roman": "rantu varshaththe karaar aayaalo, rantuperkkum urappaakum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-09",
+   "native": "അറ്റകുറ്റപ്പണി ചെയ്താൽ ന്യായമായ തുക തരാൻ തയ്യാറാണ്",
+   "roman": "arrakurrappani cheythaal nyaayamaaya thuka tharaan thayyaaraanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-05-10",
+   "native": "നമ്മൾ സമ്മതിച്ചത് എഴുതി വെക്കാം",
+   "roman": "nammal sammathichchathu ezhuthi vekkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-05-02",
+   "wrong": [
+    "ml-b2-05-04",
+    "ml-b2-05-06",
+    "ml-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-05-04",
+   "extra": [
+    "പുതിയ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-05-08",
+   "wrong": [
+    "ml-b2-05-07",
+    "ml-b2-05-09",
+    "ml-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-05-07",
+   "extra": [
+    "രണ്ടു"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-05-01",
+     "replies": [
+      {
+       "line": "ml-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-05-03",
+     "replies": [
+      {
+       "line": "ml-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-05-05",
+     "replies": [
+      {
+       "line": "ml-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-05-07",
+    "ml-b2-05-08",
+    "ml-b2-05-09",
+    "ml-b2-05-10"
+   ]
+  }
+ ]
+}

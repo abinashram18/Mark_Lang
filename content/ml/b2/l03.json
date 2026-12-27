@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-03",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ml-b2-03-01",
+   "native": "കുട്ടികൾക്ക് സ്വന്തമായി ഫോൺ വേണോ?",
+   "roman": "kuttikalkku svanthamaayi phon veno?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-02",
+   "native": "പ്രായവും ഉപയോഗിക്കുന്ന രീതിയും അനുസരിച്ചിരിക്കും എന്ന് തോന്നുന്നു",
+   "roman": "praayavum upayogikkunna reethiyum anusarichchirikkum ennu thonnunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-03",
+   "native": "പക്ഷേ അവരുടെ ക്ലാസ്സിൽ എല്ലാവർക്കും ഉണ്ട്",
+   "roman": "pakshe avarute klaassil ellaavarkkum untu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-04",
+   "native": "ഉണ്ടാകാം, പക്ഷേ അതുകൊണ്ട് അത് അവർക്ക് നല്ലതാണെന്നില്ല",
+   "roman": "untaakaam, pakshe athukontu athu avarkku nallathaanennilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-05",
+   "native": "അല്ലാതെ അവരെ എങ്ങനെ ബന്ധപ്പെടും?",
+   "roman": "allaathe avare engngane bandhappetum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-06",
+   "native": "വീട്ടിലേക്കു വിളിക്കാൻ സാധാരണ ഫോൺ മതി",
+   "roman": "veettilekku vilikkaan saadhaarana phon mathi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-07",
+   "native": "കുട്ടികൾ രാത്രി വൈകി സ്ക്രീൻ നോക്കിയാൽ ശരിക്ക് ഉറങ്ങില്ല",
+   "roman": "kuttikal raathri vaiki skreen nokkiyaal sharikku urangngilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-08",
+   "native": "ഫോൺ പൂർണ്ണമായി വിലക്കിയാൽ അവർ ഒളിച്ച് ഉപയോഗിക്കും",
+   "roman": "phon poornnamaayi vilakkiyaal avar olichchu upayogikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-09",
+   "native": "മാതാപിതാക്കൾ കൽപ്പിക്കുന്നതിനു പകരം മാതൃകയാകണം",
+   "roman": "maathaapithaakkal kalppikkunnathinu pakaram maathrikayaakanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-03-10",
+   "native": "എന്നും വഴക്കിടുന്നതിനേക്കാൾ വ്യക്തമായ കുറച്ചു നിയമങ്ങളാണ് നല്ലത്",
+   "roman": "ennum vazhakkitunnathinekkaal vyakthamaaya kurachchu niyamangngalaanu nallathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-03-02",
+   "wrong": [
+    "ml-b2-03-04",
+    "ml-b2-03-06",
+    "ml-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-03-04",
+   "extra": [
+    "കുട്ടികൾ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-03-08",
+   "wrong": [
+    "ml-b2-03-07",
+    "ml-b2-03-09",
+    "ml-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-03-07",
+   "extra": [
+    "ഫോൺ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-03-01",
+     "replies": [
+      {
+       "line": "ml-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-03-03",
+     "replies": [
+      {
+       "line": "ml-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-03-05",
+     "replies": [
+      {
+       "line": "ml-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-03-07",
+    "ml-b2-03-08",
+    "ml-b2-03-09",
+    "ml-b2-03-10"
+   ]
+  }
+ ]
+}

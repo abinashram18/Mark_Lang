@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\n… പറ്റിയാണ്; … എന്ന് തോന്നുന്നു",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-08-01",
+   "pron": "EE-yi-te NAL-la SI-ni-ma VAL-la-thum KAN-to?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-02",
+   "pron": "KAN-tu, KA-zhinj-nja AAZH-cha O-ru NAL-la KU-tum-ba SI-ni-ma",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-03",
+   "pron": "A-thu en-thi-nep-par-ri-YAA-nu?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-04",
+   "pron": "MA-kalk-ku VEN-ti PAA-cha-kam PA-thik-kun-na O-ru ACH-chha-nep-par-ri",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-05",
+   "pron": "SANG-ka-ta-mul-la ka-tha-YAA-no?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-06",
+   "pron": "CHI-la BHAA-gang-ngal sang-ka-ta-MAA-nu, PAK-she a-va-SAA-nam san-THO-sham",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-07",
+   "pron": "a-bhi-na-ya-MAA-nu ER-ra-vum nan-NAA-ya-thu EN-nu THON-nun-nu",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-08",
+   "pron": "SI-ni-ma KU-rach-chu NEEN-ta-thaa-neng-ki-lum PAAT-tu-kal nan-NAA-yi-run-nu",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-09",
+   "pron": "VEET-tu-kaa-ru-te KOO-te KAA-nen-ta si-ni-ma-YAA-nu",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-08-10",
+   "pron": "KAN-tit-tu ENG-nga-ne-yun-ten-nu PA-ra-ya-nam",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-07",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "ml-b1-07-01",
+   "native": "അടുത്ത വർഷത്തേക്ക് എന്താണ് പ്ലാൻ?",
+   "roman": "atuththa varshaththekku enthaanu plaan?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-02",
+   "native": "ജോലി ചെയ്തുകൊണ്ട് പഠിക്കാൻ പോകുന്നു",
+   "roman": "joli cheythukontu pathikkaan pokunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-03",
+   "native": "എന്താണ് പഠിക്കാൻ ആഗ്രഹം?",
+   "roman": "enthaanu pathikkaan aagraham?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-04",
+   "native": "കമ്പ്യൂട്ടർ അക്കൗണ്ട്സ് കോഴ്സ് ചെയ്യണം",
+   "roman": "kampyoottar akkauntsu kozhsu cheyyanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-05",
+   "native": "രണ്ടും ഒരുമിച്ച് കൊണ്ടുപോകാൻ ബുദ്ധിമുട്ടാകില്ലേ?",
+   "roman": "rantum orumichchu kontupokaan buddhimuttaakille?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-06",
+   "native": "ആകും, പക്ഷേ ശനിയും ഞായറും പഠിക്കാം",
+   "roman": "aakum, pakshe shaniyum njaayarum pathikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-07",
+   "native": "രണ്ടു വർഷം കഴിഞ്ഞ് നല്ല ജോലി കിട്ടുമെന്ന് പ്രതീക്ഷിക്കുന്നു",
+   "roman": "rantu varsham kazhinjnju nalla joli kittumennu pratheekshikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-08",
+   "native": "ഫീസിനായി ഇതിനകം കുറച്ചു പണം മാറ്റിവെച്ചിട്ടുണ്ട്",
+   "roman": "pheesinaayi ithinakam kurachchu panam maarrivechchittuntu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-09",
+   "native": "വീട്ടുകാർ കൂടെയുണ്ട്, അത് ധൈര്യം തരുന്നു",
+   "roman": "veettukaar kooteyuntu, athu dhairyam tharunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-07-10",
+   "native": "ഒരു തവണ തോറ്റാലും വീണ്ടും ശ്രമിക്കും",
+   "roman": "oru thavana thorraalum veentum shramikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-07-02",
+   "wrong": [
+    "ml-b1-07-04",
+    "ml-b1-07-06",
+    "ml-b1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-07-04",
+   "extra": [
+    "രണ്ടു"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-07-08",
+   "wrong": [
+    "ml-b1-07-07",
+    "ml-b1-07-09",
+    "ml-b1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-07-07",
+   "extra": [
+    "ഫീസിനായി"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-07-01",
+     "replies": [
+      {
+       "line": "ml-b1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-07-03",
+     "replies": [
+      {
+       "line": "ml-b1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-07-05",
+     "replies": [
+      {
+       "line": "ml-b1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-07-07",
+    "ml-b1-07-08",
+    "ml-b1-07-09",
+    "ml-b1-07-10"
+   ]
+  }
+ ]
+}

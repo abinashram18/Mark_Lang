@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-08",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ta-c1-08-01",
+   "native": "அந்த வேலையை மறுத்ததுக்கு எப்பவாவது வருத்தப்பட்டீங்களா?",
+   "roman": "andha velaiyai marutthadhukku eppavaavadhu varutthappatteenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-02",
+   "native": "சில நேரம், ஆனா அது சரியான முடிவுன்னுதான் இப்பவும் நினைக்கிறேன்",
+   "roman": "sila neram, aanaa adhu sariyaana mudivunnudhaan ippavum ninaikkiren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-03",
+   "native": "அது ஏன் அவ்வளவு கஷ்டமா இருந்துச்சு?",
+   "roman": "adhu en avvalavu kashdamaa irundhuchchu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-04",
+   "native": "சம்பளம் ரொம்ப நல்லா இருந்துச்சு, ஆனா அம்மா அப்பாவுக்கு நான் பக்கத்துல தேவைப்பட்டேன்",
+   "roman": "sambalam romba nallaa irundhuchchu, aanaa ammaa appaavukku naan pakkatthula thevaippatten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-05",
+   "native": "இன்னைக்கும் அதே முடிவு எடுப்பீங்களா?",
+   "roman": "innaikkum adhe mudivu eduppeenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-06",
+   "native": "அநேகமா, ஆனா யோசிக்க இன்னும் நேரம் கேப்பேன்",
+   "roman": "anegamaa, aanaa yosikka innum neram keppen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-07",
+   "native": "போயிருந்தா அதிகம் சம்பாதிச்சிருப்பேன், ஆனா அந்த வருஷங்களை இழந்திருப்பேன்",
+   "roman": "poyirundhaa adhigam sambaadhichchiruppen, aanaa andha varushanggalai izhandhiruppen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-08",
+   "native": "பின்னாடி திரும்பக் கிடைக்கறதையும் கிடைக்காததையும் எடை போட்டேன்",
+   "roman": "pinnaadi thirumbag kidaikkaradhaiyum kidaikkaadhadhaiyum edai potten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-09",
+   "native": "காசு மறுபடி சம்பாதிக்கலாம்; மனுஷங்களோட நேரம் திரும்ப வராது",
+   "roman": "kaasu marubadi sambaadhikkalaam; manushanggaloda neram thirumba varaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-08-10",
+   "native": "நிதானமா முடிவெடுத்துட்டு, அப்புறம் திரும்பிப் பாக்கறதை நிறுத்தணும்னு கத்துக்கிட்டேன்",
+   "roman": "nidhaanamaa mudivedutthuttu, appuram thirumbib paakkaradhai nirutthanumnu katthukkitten",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-08-02",
+   "wrong": [
+    "ta-c1-08-04",
+    "ta-c1-08-06",
+    "ta-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-08-04",
+   "extra": [
+    "போயிருந்தா"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-08-08",
+   "wrong": [
+    "ta-c1-08-07",
+    "ta-c1-08-09",
+    "ta-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-08-07",
+   "extra": [
+    "பின்னாடி"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-08-01",
+     "replies": [
+      {
+       "line": "ta-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-08-03",
+     "replies": [
+      {
+       "line": "ta-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-08-05",
+     "replies": [
+      {
+       "line": "ta-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-08-07",
+    "ta-c1-08-08",
+    "ta-c1-08-09",
+    "ta-c1-08-10"
+   ]
+  }
+ ]
+}

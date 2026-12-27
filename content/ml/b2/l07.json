@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-07",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ml-b2-07-01",
+   "native": "എല്ലാ വേനലിലും നമുക്ക് വെള്ളക്ഷാമം വരുന്നത് എന്തുകൊണ്ട്?",
+   "roman": "ellaa venalilum namukku vellakshaamam varunnathu enthukontu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-02",
+   "native": "ഒരുപാട് വെള്ളം പാഴാകുന്നു, വളരെ കുറച്ചേ സംഭരിക്കുന്നുള്ളൂ",
+   "roman": "orupaatu vellam paazhaakunnu, valare kurachche sambharikkunnulloo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-03",
+   "native": "അത് സർക്കാരിന്റെ പണിയല്ലേ?",
+   "roman": "athu sarkkaarinre paniyalle?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-04",
+   "native": "കുറെയൊക്കെ, പക്ഷേ ഓരോ വീട്ടിലും ഒരുപാട് ചെയ്യാം",
+   "roman": "kureyokke, pakshe oro veettilum orupaatu cheyyaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-05",
+   "native": "എന്നാൽ ആദ്യം എന്തു ചെയ്യണം?",
+   "roman": "ennaal aadyam enthu cheyyanam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-06",
+   "native": "ചോരുന്ന പൈപ്പുകൾ ഉടനെ നന്നാക്കണം",
+   "roman": "chorunna paippukal utane nannaakkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-07",
+   "native": "ടെറസിലെ മഴവെള്ളം ശേഖരിച്ച് തോട്ടത്തിൽ ഉപയോഗിക്കാം",
+   "roman": "terasile mazhavellam shekharichchu thottaththil upayogikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-08",
+   "native": "അടുത്തുള്ള കുളം വർഷങ്ങളായി ചപ്പുചവറുകൊണ്ട് നിറഞ്ഞിരിക്കുന്നു",
+   "roman": "atuththulla kulam varshangngalaayi chappuchavarukontu niranjnjirikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-09",
+   "native": "ഇപ്പോൾ ഒന്നും ചെയ്തില്ലെങ്കിൽ കിണറുകൾ വറ്റും",
+   "roman": "ippol onnum cheythillengkil kinarukal varrum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-10",
+   "native": "ആയിരക്കണക്കിന് ആളുകൾ ചെയ്താൽ ചെറിയ മാറ്റങ്ങളും വലുതാണ്",
+   "roman": "aayirakkanakkinu aalukal cheythaal cheriya maarrangngalum valuthaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-07-02",
+   "wrong": [
+    "ml-b2-07-04",
+    "ml-b2-07-06",
+    "ml-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-07-04",
+   "extra": [
+    "ടെറസിലെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-07-08",
+   "wrong": [
+    "ml-b2-07-07",
+    "ml-b2-07-09",
+    "ml-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-07-07",
+   "extra": [
+    "അടുത്തുള്ള"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-07-01",
+     "replies": [
+      {
+       "line": "ml-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-07-03",
+     "replies": [
+      {
+       "line": "ml-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-07-05",
+     "replies": [
+      {
+       "line": "ml-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-07-07",
+    "ml-b2-07-08",
+    "ml-b2-07-09",
+    "ml-b2-07-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-04",
+ "lang": "te",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "te-b2-04-01",
+   "native": "ఒకే ఆర్డర్‌కు నా దగ్గర రెండుసార్లు డబ్బు తీసుకున్నారు",
+   "roman": "oke aardarku naa daggara rendusaarlu dabbu teesukunnaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-02",
+   "native": "చాలా క్షమించండి. మీ ఖాతా చూస్తాను",
+   "roman": "chaalaa kshaminchandi. mi khaataa choostaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-03",
+   "native": "ఇలా జరగడం ఇది రెండోసారి",
+   "roman": "ilaa jaragadam idi rendosaari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-04",
+   "native": "మీకు కోపం ఎందుకో అర్థమవుతోంది. తప్పు మా వైపే",
+   "roman": "meeku kopam enduko arthamavutondi. tappu maa vaipe",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-05",
+   "native": "మరి నా డబ్బు ఎప్పుడు తిరిగి వస్తుంది?",
+   "roman": "mari naa dabbu eppudu tirigi vastundi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-06",
+   "native": "ఐదు పని దినాల్లో మీకు చేరుతుంది",
+   "roman": "aidu pani dinaallo meeku cherutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-07",
+   "native": "ఈ రోజే మీకు నిర్ధారణ సందేశం పంపగలను",
+   "roman": "i roje meeku nirdhaarana sandesham pampagalanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-08",
+   "native": "సోమవారం లోపు డబ్బు రాకపోతే ఈ నంబర్‌కు ఫోన్ చేయండి",
+   "roman": "somavaaram lopu dabbu raakapote i nambarku phon cheyandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-09",
+   "native": "మళ్ళీ జరగకుండా ఫిర్యాదు నమోదు చేశాను",
+   "roman": "malli jaragakundaa phiryaadu namodu cheshaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-10",
+   "native": "ఇంకేమైనా సాయం కావాలా?",
+   "roman": "inkemainaa saayam kaavaalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-04-02",
+   "wrong": [
+    "te-b2-04-04",
+    "te-b2-04-06",
+    "te-b2-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-04-04",
+   "extra": [
+    "ఈ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-04-08",
+   "wrong": [
+    "te-b2-04-07",
+    "te-b2-04-09",
+    "te-b2-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-04-07",
+   "extra": [
+    "సోమవారం"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-04-01",
+     "replies": [
+      {
+       "line": "te-b2-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-04-03",
+     "replies": [
+      {
+       "line": "te-b2-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-04-05",
+     "replies": [
+      {
+       "line": "te-b2-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-04-07",
+    "te-b2-04-08",
+    "te-b2-04-09",
+    "te-b2-04-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "ml-b2-10",
+ "title": "Advice to a younger friend",
+ "story": "A young friend wants to drop out and start a business.",
+ "ending": "B2 is done. You can now argue a point and stay polite.",
+ "tip": "Imagining: if I were you, I would\nഞാൻ നിന്റെ സ്ഥാനത്തായിരുന്നെങ്കിൽ …",
+ "notes": {
+  "rp_goal": "Give careful advice without pushing.",
+  "not_asked": "That does not answer the question.",
+  "talk": "A friend faces a big choice. Say what you would do in their place and why.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-10-01",
+   "pron": "njaan KO-le-ju VIT-tu O-ru KA-ta THU-tang-ngaan PO-kun-nu",
+   "meaning": "I am going to leave college and start a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-02",
+   "pron": "njaan NIN-re STHAA-nath-thaa-yi-run-neng-kil PA-thith-tham THEERK-kaa-the vi-til-LAA-yi-run-nu",
+   "meaning": "If I were you, I would not leave before finishing",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-03",
+   "pron": "PAK-she A-va-sa-ram e-nik-KAA-yi KAATH-thu-nilk-kil-la",
+   "meaning": "But the chance will not wait for me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-04",
+   "pron": "SHA-ni-yum NJAA-ya-rum che-ru-THAA-yi thu-tang-ngik-KOO-te?",
+   "meaning": "Could you not start small, on weekends?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-05",
+   "pron": "EN-re sam-PAA-dyam KON-tu ning-nga-LAA-neng-kil EN-thu CHEY-yum?",
+   "meaning": "What would you do with my savings?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-06",
+   "pron": "PA-ku-thi a-THYAA-va-shyath-thi-naa-yi njaan MAAR-ri-vek-kum",
+   "meaning": "I would keep half of it for emergencies",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-07",
+   "pron": "NIN-re PRAA-yath-thil I-thu A-rinj-nji-run-neng-kil njaan o-ru-PAA-tu KASH-tam o-zhi-VAAK-ki-ye-ne",
+   "meaning": "If I had known this at your age, I would have saved myself much trouble",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-08",
+   "pron": "i-thu-PO-lo-ru KA-ta NA-tath-thi-ya AA-ro-teng-ki-lum san-SAA-rik-koo",
+   "meaning": "Talk to someone who has already run such a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-09",
+   "pron": "THEE-ru-maa-nam nin-RE-thaa-nu, en-THAA-yaa-lum njaan KOO-te-yun-taa-kum",
+   "meaning": "It is your decision, and I will support you either way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-10-10",
+   "pron": "THOR-raal EN-thu CHEY-yu-men-nu O-ru plaan un-TAAK-ki VEK-ka-nam",
+   "meaning": "Just make sure you have a plan if it fails",
+   "status": "ai_draft"
+  }
+ ]
+}

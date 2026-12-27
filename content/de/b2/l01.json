@@ -1,0 +1,272 @@
+{
+ "id": "de-b2-01",
+ "lang": "de",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "de-b2-01-01",
+   "native": "Können Sie mir von Ihrer Erfahrung erzählen?",
+   "roman": "Können Sie mir von Ihrer Erfahrung erzählen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Koennen Sie mir von Ihrer Erfahrung erzaehlen?"
+   ]
+  },
+  {
+   "id": "de-b2-01-02",
+   "native": "Ich arbeite seit drei Jahren im Kundenservice",
+   "roman": "Ich arbeite seit drei Jahren im Kundenservice",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-01-03",
+   "native": "Was ist Ihre größte Stärke?",
+   "roman": "Was ist Ihre größte Stärke?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Was ist Ihre groesste Staerke?"
+   ]
+  },
+  {
+   "id": "de-b2-01-04",
+   "native": "Ich bleibe ruhig, auch wenn ein Kunde wütend ist",
+   "roman": "Ich bleibe ruhig, auch wenn ein Kunde wütend ist",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich bleibe ruhig, auch wenn ein Kunde wuetend ist"
+   ]
+  },
+  {
+   "id": "de-b2-01-05",
+   "native": "Warum möchten Sie Ihre jetzige Stelle verlassen?",
+   "roman": "Warum möchten Sie Ihre jetzige Stelle verlassen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Warum moechten Sie Ihre jetzige Stelle verlassen?"
+   ]
+  },
+  {
+   "id": "de-b2-01-06",
+   "native": "Ich möchte mehr lernen und Verantwortung übernehmen",
+   "roman": "Ich möchte mehr lernen und Verantwortung übernehmen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich moechte mehr lernen und Verantwortung uebernehmen"
+   ]
+  },
+  {
+   "id": "de-b2-01-07",
+   "native": "Zum Beispiel habe ich letztes Jahr ein Problem gelöst, das sonst niemand lösen konnte",
+   "roman": "Zum Beispiel habe ich letztes Jahr ein Problem gelöst, das sonst niemand lösen konnte",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Zum Beispiel habe ich letztes Jahr ein Problem geloest, das sonst niemand loesen konnte"
+   ]
+  },
+  {
+   "id": "de-b2-01-08",
+   "native": "Meine Schwäche ist, dass ich schwer Nein sagen kann, aber ich arbeite daran",
+   "roman": "Meine Schwäche ist, dass ich schwer Nein sagen kann, aber ich arbeite daran",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Meine Schwaeche ist, dass ich schwer Nein sagen kann, aber ich arbeite daran"
+   ]
+  },
+  {
+   "id": "de-b2-01-09",
+   "native": "Ihre Firma interessiert mich, weil man sich hier weiterentwickeln kann",
+   "roman": "Ihre Firma interessiert mich, weil man sich hier weiterentwickeln kann",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-01-10",
+   "native": "In fünf Jahren sehe ich mich als Leiter eines kleinen Teams",
+   "roman": "In fünf Jahren sehe ich mich als Leiter eines kleinen Teams",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "In fuenf Jahren sehe ich mich als Leiter eines kleinen Teams"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-01-02",
+   "wrong": [
+    "de-b2-01-04",
+    "de-b2-01-06",
+    "de-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-01-04",
+   "extra": [
+    "Zum"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-01-08",
+   "wrong": [
+    "de-b2-01-07",
+    "de-b2-01-09",
+    "de-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-01-07",
+   "extra": [
+    "Meine"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-01-01",
+     "replies": [
+      {
+       "line": "de-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-01-03",
+     "replies": [
+      {
+       "line": "de-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-01-05",
+     "replies": [
+      {
+       "line": "de-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-01-07",
+    "de-b2-01-08",
+    "de-b2-01-09",
+    "de-b2-01-10"
+   ]
+  }
+ ]
+}

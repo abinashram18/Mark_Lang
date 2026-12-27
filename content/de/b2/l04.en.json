@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-04",
+ "title": "A support call",
+ "story": "A customer has been charged twice and is not happy.",
+ "tip": "Offering a solution: let me, what I can do is\nLassen Sie mich … ; Ich kann Ihnen …",
+ "notes": {
+  "rp_goal": "Calm the customer, explain the cause and offer a fix.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a problem to a customer: what happened, why, what you will do and by when.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-04-01",
+   "pron": "meer vduh dee-ZEL-buh buhsh-TE-lung TSVAI-mahl buh-REKH-nuht",
+   "meaning": "I have been charged twice for the same order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-02",
+   "pron": "das toot meer zayr lait. LA-suhn zee mikh eer KON-toh PREW-fuhn",
+   "meaning": "I am very sorry. Let me check your account",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-03",
+   "pron": "das ist shohn das TSVAI-tuh mahl",
+   "meaning": "This is the second time it has happened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-04",
+   "pron": "ikh fersh-TAY-uh ee-ruhn ER-ger. der FAY-ler lahk bai uns",
+   "meaning": "I understand why you are upset. It was a fault on our side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-05",
+   "pron": "unt van buh-KO-muh ikh main gelt tsoo-REWK?",
+   "meaning": "So when will I get my money back?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-06",
+   "pron": "es zol-tuh I-ner-halp fon fewnf VERK-tah-guhn bai ee-nuhn zain",
+   "meaning": "It should reach you within five working days",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-07",
+   "pron": "ikh kan ee-nuhn HOY-tuh nokh ai-nuh buhsh-TEH-ti-gung SHI-kuhn",
+   "meaning": "What I can do is send you a confirmation message today",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-08",
+   "pron": "ven das gelt bis MOHN-tahk nikht dah ist, ROO-fuhn zee BI-tuh dee-zuh NU-mer an",
+   "meaning": "If the money has not arrived by Monday, please call this number",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-09",
+   "pron": "ikh hah-buh dee buhsh-VAYR-duh noh-TEERT, dah-MIT das nikht VEE-der pa-SEERT",
+   "meaning": "I have noted the complaint so that it does not happen again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-04-10",
+   "pron": "kan ikh zonst nokh ET-vahs fewr zee toon?",
+   "meaning": "Is there anything else I can help you with?",
+   "status": "ai_draft"
+  }
+ ]
+}

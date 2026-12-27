@@ -1,0 +1,263 @@
+{
+ "id": "de-c1-06",
+ "lang": "de",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "de-c1-06-01",
+   "native": "Die Gesundheit ist doch Privatsache",
+   "roman": "Die Gesundheit ist doch Privatsache",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-02",
+   "native": "Nur teilweise, denn unsere Umgebung prägt, wofür wir uns entscheiden",
+   "roman": "Nur teilweise, denn unsere Umgebung prägt, wofür wir uns entscheiden",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Nur teilweise, denn unsere Umgebung praegt, wofuer wir uns entscheiden"
+   ]
+  },
+  {
+   "id": "de-c1-06-03",
+   "native": "Würden Sie also süße Getränke besteuern?",
+   "roman": "Würden Sie also süße Getränke besteuern?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wuerden Sie also suesse Getraenke besteuern?"
+   ]
+  },
+  {
+   "id": "de-c1-06-04",
+   "native": "Vielleicht, sofern das Geld in Parks und sauberes Wasser fließt",
+   "roman": "Vielleicht, sofern das Geld in Parks und sauberes Wasser fließt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Vielleicht, sofern das Geld in Parks und sauberes Wasser fliesst"
+   ]
+  },
+  {
+   "id": "de-c1-06-05",
+   "native": "Trifft das nicht vor allem die Armen?",
+   "roman": "Trifft das nicht vor allem die Armen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-06",
+   "native": "Das könnte sein, wenn nicht gleichzeitig gesundes Essen billiger wird",
+   "roman": "Das könnte sein, wenn nicht gleichzeitig gesundes Essen billiger wird",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das koennte sein, wenn nicht gleichzeitig gesundes Essen billiger wird"
+   ]
+  },
+  {
+   "id": "de-c1-06-07",
+   "native": "Statt den Menschen Vorwürfe zu machen, sollten wir die gesunde Wahl leicht machen",
+   "roman": "Statt den Menschen Vorwürfe zu machen, sollten wir die gesunde Wahl leicht machen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Statt den Menschen Vorwuerfe zu machen, sollten wir die gesunde Wahl leicht machen"
+   ]
+  },
+  {
+   "id": "de-c1-06-08",
+   "native": "Ein sicherer Gehweg bewirkt vielleicht mehr als hundert Plakate",
+   "roman": "Ein sicherer Gehweg bewirkt vielleicht mehr als hundert Plakate",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-09",
+   "native": "Vorbeugen kostet weit weniger als heilen und bekommt doch viel weniger Geld",
+   "roman": "Vorbeugen kostet weit weniger als heilen und bekommt doch viel weniger Geld",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-10",
+   "native": "Ergebnisse brauchen Jahre, und gerade deshalb sollten wir jetzt anfangen",
+   "roman": "Ergebnisse brauchen Jahre, und gerade deshalb sollten wir jetzt anfangen",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-06-02",
+   "wrong": [
+    "de-c1-06-04",
+    "de-c1-06-06",
+    "de-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-06-04",
+   "extra": [
+    "Statt"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-06-08",
+   "wrong": [
+    "de-c1-06-07",
+    "de-c1-06-09",
+    "de-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-06-07",
+   "extra": [
+    "Ein"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-06-01",
+     "replies": [
+      {
+       "line": "de-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-06-03",
+     "replies": [
+      {
+       "line": "de-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-06-05",
+     "replies": [
+      {
+       "line": "de-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-06-07",
+    "de-c1-06-08",
+    "de-c1-06-09",
+    "de-c1-06-10"
+   ]
+  }
+ ]
+}

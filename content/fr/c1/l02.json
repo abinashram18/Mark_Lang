@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-02",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "fr-c1-02-01",
+   "native": "N'avez-vous pas peur que les machines prennent nos emplois ?",
+   "roman": "N'avez-vous pas peur que les machines prennent nos emplois ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-02",
+   "native": "Certains métiers vont sûrement disparaître, mais d'autres devraient apparaître",
+   "roman": "Certains métiers vont sûrement disparaître, mais d'autres devraient apparaître",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-03",
+   "native": "C'est facile à dire quand son propre poste est protégé",
+   "roman": "C'est facile à dire quand son propre poste est protégé",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-04",
+   "native": "C'est juste ; ce changement ne touchera pas tout le monde de la même façon",
+   "roman": "C'est juste ; ce changement ne touchera pas tout le monde de la même façon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-05",
+   "native": "Que doit faire alors une personne de cinquante ans ?",
+   "roman": "Que doit faire alors une personne de cinquante ans ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-06",
+   "native": "Elle a besoin de temps payé pour se former, pas seulement de conseils",
+   "roman": "Elle a besoin de temps payé pour se former, pas seulement de conseils",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-07",
+   "native": "L'essentiel, c'est la vitesse à laquelle on peut passer d'un métier à un autre",
+   "roman": "L'essentiel, c'est la vitesse à laquelle on peut passer d'un métier à un autre",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-08",
+   "native": "L'histoire montre que la peur des nouveaux outils dépasse souvent les dégâts",
+   "roman": "L'histoire montre que la peur des nouveaux outils dépasse souvent les dégâts",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-09",
+   "native": "Cela dit, cette fois le changement pourrait être plus rapide qu'avant",
+   "roman": "Cela dit, cette fois le changement pourrait être plus rapide qu'avant",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-02-10",
+   "native": "Au lieu de combattre les outils, nous devrions décider qui profite des gains",
+   "roman": "Au lieu de combattre les outils, nous devrions décider qui profite des gains",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-02-02",
+   "wrong": [
+    "fr-c1-02-04",
+    "fr-c1-02-06",
+    "fr-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-02-04",
+   "extra": [
+    "L'essentiel"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-02-08",
+   "wrong": [
+    "fr-c1-02-07",
+    "fr-c1-02-09",
+    "fr-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-02-07",
+   "extra": [
+    "L'histoire"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-02-01",
+     "replies": [
+      {
+       "line": "fr-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-02-03",
+     "replies": [
+      {
+       "line": "fr-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-02-05",
+     "replies": [
+      {
+       "line": "fr-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-02-07",
+    "fr-c1-02-08",
+    "fr-c1-02-09",
+    "fr-c1-02-10"
+   ]
+  }
+ ]
+}

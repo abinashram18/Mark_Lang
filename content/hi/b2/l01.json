@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-01",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "hi-b2-01-01",
+   "native": "अपने अनुभव के बारे में बताइए",
+   "roman": "apne anubhav ke baare mein bataaie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-02",
+   "native": "मैं तीन साल से कस्टमर सर्विस में काम कर रहा हूँ",
+   "roman": "main teen saal se kastamar sarvis mein kaam kar rahaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-03",
+   "native": "आपकी सबसे बड़ी ताक़त क्या है?",
+   "roman": "aapki sabse badi taaqat kya hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-04",
+   "native": "ग्राहक ग़ुस्से में हो तब भी मैं शांत रहता हूँ",
+   "roman": "graahak ghusse mein ho tab bhi main shaant rahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-05",
+   "native": "आप अभी की नौकरी क्यों छोड़ना चाहते हैं?",
+   "roman": "aap abhi ki naukri kyon chhodnaa chaahte hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-06",
+   "native": "मैं और सीखना और ज़िम्मेदारी लेना चाहता हूँ",
+   "roman": "main aur seekhnaa aur zimmedaari lenaa chaahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-07",
+   "native": "जैसे, पिछले साल मैंने वह समस्या सुलझाई जो और कोई नहीं सुलझा पाया था",
+   "roman": "jaise, pichhle saal mainne voh samasyaa suljhaai jo aur koi nahin suljhaa paayaa thaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-08",
+   "native": "मेरी कमज़ोरी यह है कि मुझसे मना नहीं होता, पर मैं इस पर काम कर रहा हूँ",
+   "roman": "meri kamzori yeh hai ki mujhse manaa nahin hotaa, par main is par kaam kar rahaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-09",
+   "native": "आपकी कंपनी मुझे इसलिए पसंद है कि यहाँ आगे बढ़ने का मौक़ा मिलता है",
+   "roman": "aapki kampni mujhe islie pasand hai ki yahaan aage badhne kaa mauqaa miltaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-01-10",
+   "native": "पाँच साल बाद मैं ख़ुद को एक छोटी टीम चलाते हुए देखता हूँ",
+   "roman": "paanch saal baad main khud ko ek chhoti teem chalaate hue dekhtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-01-02",
+   "wrong": [
+    "hi-b2-01-04",
+    "hi-b2-01-06",
+    "hi-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-01-04",
+   "extra": [
+    "जैसे"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-01-08",
+   "wrong": [
+    "hi-b2-01-07",
+    "hi-b2-01-09",
+    "hi-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-01-07",
+   "extra": [
+    "मेरी"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-01-01",
+     "replies": [
+      {
+       "line": "hi-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-01-03",
+     "replies": [
+      {
+       "line": "hi-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-01-05",
+     "replies": [
+      {
+       "line": "hi-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-01-07",
+    "hi-b2-01-08",
+    "hi-b2-01-09",
+    "hi-b2-01-10"
+   ]
+  }
+ ]
+}

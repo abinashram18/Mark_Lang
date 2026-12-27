@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-03",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "hi-c1-03-01",
+   "native": "आजकल के बच्चों को हमारे रिवाजों की परवाह ही नहीं, है न?",
+   "roman": "aajkal ke bachchon ko hamaare rivaajon ki parvaah hi nahin, hai na?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-02",
+   "native": "मैं ऐसा नहीं कहूँगा; बहुतों को परवाह है, पर अपने ढंग से",
+   "roman": "main aisaa nahin kahoongaa; bahuton ko parvaah hai, par apne dhang se",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-03",
+   "native": "तो उन्हें इतनी छोटी शादी क्यों चाहिए?",
+   "roman": "to unhen itni chhoti shaadi kyon chaahie?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-04",
+   "native": "शायद इसलिए कि लंबी शादी परिवार को क़र्ज़ में डाल देती है",
+   "roman": "shaayad islie ki lambi shaadi parivaar ko qarz mein daal deti hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-05",
+   "native": "तो क्या तुम कहते हो कि हमारे तरीक़े ग़लत थे?",
+   "roman": "to kya tum kahte ho ki hamaare tareeqe ghalat the?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-06",
+   "native": "बिलकुल नहीं; वे अपने समय के लायक़ थे, और कुछ आज भी हैं",
+   "roman": "bilkul nahin; ve apne samay ke laayaq the, aur kuchh aaj bhi hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-07",
+   "native": "कोई रिवाज न सिर्फ़ पुराना होने से, बल्कि काम का होने से भी टिकता है",
+   "roman": "koi rivaaj na sirf puraanaa hone se, balki kaam kaa hone se bhi tiktaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-08",
+   "native": "त्योहार उन लोगों को साथ लाते हैं जो वरना कभी न मिलते",
+   "roman": "tyohaar un logon ko saath laate hain jo varnaa kabhi na milte",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-09",
+   "native": "जो छोड़ना चाहिए वह है हर वह बात जो किसी को नीचा दिखाए या बाहर रखे",
+   "roman": "jo chhodnaa chaahie voh hai har voh baat jo kisi ko neechaa dikhaae yaa baahar rakhe",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-03-10",
+   "native": "हर पीढ़ी कुछ बदलती है, और फिर उसी को परंपरा कहकर बचाती है",
+   "roman": "har peedhi kuchh badalti hai, aur phir usi ko parampraa kahkar bachaati hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-03-02",
+   "wrong": [
+    "hi-c1-03-04",
+    "hi-c1-03-06",
+    "hi-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-03-04",
+   "extra": [
+    "कोई"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-03-08",
+   "wrong": [
+    "hi-c1-03-07",
+    "hi-c1-03-09",
+    "hi-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-03-07",
+   "extra": [
+    "त्योहार"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-03-01",
+     "replies": [
+      {
+       "line": "hi-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-03-03",
+     "replies": [
+      {
+       "line": "hi-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-03-05",
+     "replies": [
+      {
+       "line": "hi-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-03-07",
+    "hi-c1-03-08",
+    "hi-c1-03-09",
+    "hi-c1-03-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-08",
+ "lang": "te",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "te-c1-08-01",
+   "native": "ఆ ఉద్యోగం వద్దన్నందుకు ఎప్పుడైనా బాధపడతారా?",
+   "roman": "aa udyogam vaddannanduku eppudainaa baadhapadataaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-02",
+   "native": "అప్పుడప్పుడు, అయినా అది సరైన నిర్ణయమనే ఇప్పటికీ అనుకుంటాను",
+   "roman": "appudappudu, ayinaa adi saraina nirnayamane ippatiki anukuntaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-03",
+   "native": "అది ఎందుకంత కష్టమైంది?",
+   "roman": "adi endukanta kashtamaindi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-04",
+   "native": "జీతం చాలా బాగుంది, కానీ అమ్మానాన్నలకు నేను దగ్గరగా ఉండాల్సి వచ్చింది",
+   "roman": "jeetam chaalaa baagundi, kaani ammaanaannalaku nenu daggaragaa undaalsi vachchindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-05",
+   "native": "ఈ రోజు కూడా అదే నిర్ణయం తీసుకుంటారా?",
+   "roman": "i roju koodaa ade nirnayam teesukuntaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-06",
+   "native": "బహుశా, కానీ ఆలోచించడానికి ఇంకా సమయం అడుగుతాను",
+   "roman": "bahushaa, kaani aalochinchadaaniki inkaa samayam adugutaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-07",
+   "native": "నేను వెళ్ళి ఉంటే ఎక్కువ సంపాదించేవాడిని, కానీ ఆ ఏళ్ళు కోల్పోయేవాడిని",
+   "roman": "nenu velli unte ekkuva sampaadinchevaadini, kaani aa ellu kolpoyevaadini",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-08",
+   "native": "తర్వాత తిరిగి పొందగలిగేదాన్ని, పొందలేనిదాన్ని బేరీజు వేశాను",
+   "roman": "tarvaata tirigi pondagaligedaanni, pondalenidaanni bereeju veshaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-09",
+   "native": "డబ్బు మళ్ళీ సంపాదించవచ్చు; మనవాళ్ళతో సమయం తిరిగి రాదు",
+   "roman": "dabbu malli sampaadinchavachchu; manavaallato samayam tirigi raadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-08-10",
+   "native": "ప్రశాంతంగా నిర్ణయించి, తర్వాత వెనక్కి చూడడం మానాలని నేర్చుకున్నాను",
+   "roman": "prashaantangaa nirnayinchi, tarvaata venakki choodadam maanaalani nerchukunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-08-02",
+   "wrong": [
+    "te-c1-08-04",
+    "te-c1-08-06",
+    "te-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-08-04",
+   "extra": [
+    "వెళ్ళి"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-08-08",
+   "wrong": [
+    "te-c1-08-07",
+    "te-c1-08-09",
+    "te-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-08-07",
+   "extra": [
+    "తర్వాత"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-08-01",
+     "replies": [
+      {
+       "line": "te-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-08-03",
+     "replies": [
+      {
+       "line": "te-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-08-05",
+     "replies": [
+      {
+       "line": "te-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-08-07",
+    "te-c1-08-08",
+    "te-c1-08-09",
+    "te-c1-08-10"
+   ]
+  }
+ ]
+}

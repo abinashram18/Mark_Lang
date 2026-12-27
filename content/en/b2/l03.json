@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-03",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "en-b2-03-01",
+   "native": "Should children have their own phones?",
+   "roman": "Should children have their own phones?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-02",
+   "native": "I think it depends on their age and how they use it",
+   "roman": "I think it depends on their age and how they use it",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-03",
+   "native": "But everyone in their class has one",
+   "roman": "But everyone in their class has one",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-04",
+   "native": "That may be so, but it does not mean it is good for them",
+   "roman": "That may be so, but it does not mean it is good for them",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-05",
+   "native": "How else will you reach them?",
+   "roman": "How else will you reach them?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-06",
+   "native": "A simple phone is enough for calling home",
+   "roman": "A simple phone is enough for calling home",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-07",
+   "native": "If children use screens late at night, they will not sleep properly",
+   "roman": "If children use screens late at night, they will not sleep properly",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-08",
+   "native": "If we ban phones completely, they will use them in secret",
+   "roman": "If we ban phones completely, they will use them in secret",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-09",
+   "native": "Parents need to set an example, instead of only giving orders",
+   "roman": "Parents need to set an example, instead of only giving orders",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-03-10",
+   "native": "A few clear rules work better than constant arguments",
+   "roman": "A few clear rules work better than constant arguments",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-03-02",
+   "wrong": [
+    "en-b2-03-04",
+    "en-b2-03-06",
+    "en-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-03-04",
+   "extra": [
+    "If"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-03-08",
+   "wrong": [
+    "en-b2-03-07",
+    "en-b2-03-09",
+    "en-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-03-07",
+   "extra": [
+    "we"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-03-01",
+     "replies": [
+      {
+       "line": "en-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-03-03",
+     "replies": [
+      {
+       "line": "en-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-03-05",
+     "replies": [
+      {
+       "line": "en-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-03-07",
+    "en-b2-03-08",
+    "en-b2-03-09",
+    "en-b2-03-10"
+   ]
+  }
+ ]
+}

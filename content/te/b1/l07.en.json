@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-07",
+ "title": "Plans for next year",
+ "story": "An old teacher asks what you want to do with your life now.",
+ "tip": "Plans and hopes: going to, hope to\n… చేయబోతున్నాను; … అని ఆశిస్తున్నాను",
+ "notes": {
+  "rp_goal": "Talk about your plans and why they matter.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about your plan for next year and the first step you will take.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-07-01",
+   "pron": "VACH-che E-daa-di mi pra-NAA-li-ka E-mi-ti?",
+   "meaning": "What are your plans for next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-02",
+   "pron": "u-DYO-gam CHES-too-ne cha-da-va-BO-tun-naa-nu",
+   "meaning": "I am going to study while I work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-03",
+   "pron": "em cha-da-VAA-la-ni UN-di?",
+   "meaning": "What would you like to study?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-04",
+   "pron": "kam-PYOO-tar A-kaunts KOR-su CHE-yaa-la-ni UN-di",
+   "meaning": "I want to take a course in computer accounts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-05",
+   "pron": "REN-doo KA-li-pi CHOO-su-ko-va-dam KASH-tam KAA-daa?",
+   "meaning": "Will it not be hard to manage both?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-06",
+   "pron": "KASH-ta-me, KAA-ni SHA-ni AA-di-vaa-raal-lo CHA-da-va-ga-la-nu",
+   "meaning": "It will be, but I can study on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-07",
+   "pron": "ren-DEL-la tar-VAA-ta MAN-chi u-DYO-gam VAS-tun-da-ni AA-shis-tun-naa-nu",
+   "meaning": "I hope to get a better job after two years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-08",
+   "pron": "PHEE-ju KO-sam IP-pa-ti-ke KON-ta DAB-bu DAA-chaa-nu",
+   "meaning": "I have already saved some money for the fees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-09",
+   "pron": "maa int-LO-vaal-lu TO-du-gaa un-NAA-ru, A-di DHAIR-yam IS-tun-di",
+   "meaning": "My family supports me, which gives me courage",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-07-10",
+   "pron": "o-ka-SAA-ri O-di-naa MAL-li pra-yat-nis-TAA-nu",
+   "meaning": "Even if I fail once, I will try again",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-02",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ml-b1-02-01",
+   "native": "നിങ്ങളുടെ നാട് എങ്ങനെയുണ്ട്?",
+   "roman": "ningngalute naatu engnganeyuntu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-02",
+   "native": "ചെറിയ നാടാണ്, പക്ഷേ നല്ല ഉഷാറാണ്",
+   "roman": "cheriya naataanu, pakshe nalla ushaaraanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-03",
+   "native": "അവിടെ ഏറ്റവും ഇഷ്ടം എന്താണ്?",
+   "roman": "avite erravum ishtam enthaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-04",
+   "native": "ആളുകളെ ഇഷ്ടമാണ്, കാരണം എല്ലാവരും പരസ്പരം സഹായിക്കും",
+   "roman": "aalukale ishtamaanu, kaaranam ellaavarum parasparam sahaayikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-05",
+   "native": "ഇഷ്ടമില്ലാത്ത എന്തെങ്കിലും ഉണ്ടോ?",
+   "roman": "ishtamillaaththa enthengkilum unto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-06",
+   "native": "റോഡുകൾ മോശമാണ്, പ്രത്യേകിച്ച് മഴക്കാലത്ത്",
+   "roman": "rodukal moshamaanu, prathyekichchu mazhakkaalaththu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-07",
+   "native": "അവിടെ ഒരു വലിയ കായലുണ്ട്, വൈകുന്നേരം ആളുകൾ അവിടെ നടക്കും",
+   "roman": "avite oru valiya kaayaluntu, vaikunneram aalukal avite natakkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-08",
+   "native": "അവിടത്തെ ഭക്ഷണത്തിന് നഗരത്തേക്കാൾ വില കുറവും രുചി കൂടുതലുമാണ്",
+   "roman": "avitaththe bhakshanaththinu nagaraththekkaal vila kuravum ruchi kootuthalumaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-09",
+   "native": "ജോലിക്കായി പുറത്തു വന്നു, അതുകൊണ്ട് നാട് ഒരുപാട് ഓർമ്മ വരും",
+   "roman": "jolikkaayi puraththu vannu, athukontu naatu orupaatu ormma varum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-10",
+   "native": "നിങ്ങൾ വന്നാൽ ഞാൻ എല്ലാം ചുറ്റി കാണിക്കാം",
+   "roman": "ningngal vannaal njaan ellaam churri kaanikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-02-02",
+   "wrong": [
+    "ml-b1-02-04",
+    "ml-b1-02-06",
+    "ml-b1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-02-04",
+   "extra": [
+    "അവിടെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-02-08",
+   "wrong": [
+    "ml-b1-02-07",
+    "ml-b1-02-09",
+    "ml-b1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-02-07",
+   "extra": [
+    "അവിടത്തെ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-02-01",
+     "replies": [
+      {
+       "line": "ml-b1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-02-03",
+     "replies": [
+      {
+       "line": "ml-b1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-02-05",
+     "replies": [
+      {
+       "line": "ml-b1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-02-07",
+    "ml-b1-02-08",
+    "ml-b1-02-09",
+    "ml-b1-02-10"
+   ]
+  }
+ ]
+}

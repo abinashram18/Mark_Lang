@@ -1,0 +1,263 @@
+{
+ "id": "de-b2-05",
+ "lang": "de",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "de-b2-05-01",
+   "native": "Ab nächstem Monat steigt die Miete um zweitausend",
+   "roman": "Ab nächstem Monat steigt die Miete um zweitausend",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ab naechstem Monat steigt die Miete um zweitausend"
+   ]
+  },
+  {
+   "id": "de-b2-05-02",
+   "native": "Das ist eine ziemlich große Erhöhung. Darf ich fragen, warum?",
+   "roman": "Das ist eine ziemlich große Erhöhung. Darf ich fragen, warum?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das ist eine ziemlich grosse Erhoehung. Darf ich fragen, warum?"
+   ]
+  },
+  {
+   "id": "de-b2-05-03",
+   "native": "Die Preise sind gestiegen, und andere Wohnungen kosten mehr",
+   "roman": "Die Preise sind gestiegen, und andere Wohnungen kosten mehr",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-04",
+   "native": "Ich verstehe, aber ich habe immer pünktlich gezahlt und auf das Haus geachtet",
+   "roman": "Ich verstehe, aber ich habe immer pünktlich gezahlt und auf das Haus geachtet",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich verstehe, aber ich habe immer puenktlich gezahlt und auf das Haus geachtet"
+   ]
+  },
+  {
+   "id": "de-b2-05-05",
+   "native": "Was schlagen Sie also vor?",
+   "roman": "Was schlagen Sie also vor?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-06",
+   "native": "Könnten Sie sich tausend jetzt und den Rest nächstes Jahr vorstellen?",
+   "roman": "Könnten Sie sich tausend jetzt und den Rest nächstes Jahr vorstellen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Koennten Sie sich tausend jetzt und den Rest naechstes Jahr vorstellen?"
+   ]
+  },
+  {
+   "id": "de-b2-05-07",
+   "native": "Einen neuen Mieter zu finden, kostet auch Zeit und Geld",
+   "roman": "Einen neuen Mieter zu finden, kostet auch Zeit und Geld",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-08",
+   "native": "Wie wäre es mit einem Vertrag für zwei Jahre, damit wir beide sicher sind?",
+   "roman": "Wie wäre es mit einem Vertrag für zwei Jahre, damit wir beide sicher sind?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wie waere es mit einem Vertrag fuer zwei Jahre, damit wir beide sicher sind?"
+   ]
+  },
+  {
+   "id": "de-b2-05-09",
+   "native": "Ich zahle gern einen fairen Betrag, solange Reparaturen gemacht werden",
+   "roman": "Ich zahle gern einen fairen Betrag, solange Reparaturen gemacht werden",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-05-10",
+   "native": "Schreiben wir auf, was wir vereinbart haben",
+   "roman": "Schreiben wir auf, was wir vereinbart haben",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-05-02",
+   "wrong": [
+    "de-b2-05-04",
+    "de-b2-05-06",
+    "de-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-05-04",
+   "extra": [
+    "Einen"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-05-08",
+   "wrong": [
+    "de-b2-05-07",
+    "de-b2-05-09",
+    "de-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-05-07",
+   "extra": [
+    "Wie"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-05-01",
+     "replies": [
+      {
+       "line": "de-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-05-03",
+     "replies": [
+      {
+       "line": "de-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-05-05",
+     "replies": [
+      {
+       "line": "de-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-05-07",
+    "de-b2-05-08",
+    "de-b2-05-09",
+    "de-b2-05-10"
+   ]
+  }
+ ]
+}

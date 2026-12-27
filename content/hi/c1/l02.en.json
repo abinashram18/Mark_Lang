@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-02",
+ "title": "Machines and our work",
+ "story": "Your uncle's office has brought in new software, and two desks are empty.",
+ "tip": "Saying how sure you are: it is likely that, what matters is\nहो सकता है कि …; असली बात यह है कि …",
+ "notes": {
+  "rp_goal": "Talk about causes and likely effects with care.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Will technology take away more jobs than it creates? Say what is certain and what is only likely.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-02-01",
+   "pron": "kya AAP-ko dar nahin ki ma-SHEE-nen ha-MAA-ri NAU-kri-yaan le LEN-gi?",
+   "meaning": "Are you not worried that machines will take our jobs?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-02",
+   "pron": "kuchh NAU-kri-yaan ZA-roor khatm HON-gi, par NA-i AA-ne ki sam-BHAAV-naa hai",
+   "meaning": "Some jobs will certainly disappear, but new ones are likely to appear",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-03",
+   "pron": "jab AP-ni NAU-kri SU-rak-shit ho, to yeh KAH-naa AA-saan hai",
+   "meaning": "That is easy to say when your own job is safe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-04",
+   "pron": "baat SA-hi hai; yeh BAD-laav SAB-ko ba-RAA-bar chot nahin pa-hun-CHAA-e-gaa",
+   "meaning": "Fair enough; the change will not hurt everyone equally",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-05",
+   "pron": "to PA-chaas saal kaa AAD-mi kya KA-re?",
+   "meaning": "What should a person of fifty do, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-06",
+   "pron": "UN-hen sirf SA-laah nahin, VE-tan ke saath SEEKH-ne kaa SA-may CHAA-hi-e",
+   "meaning": "They need paid time to learn, not just advice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-07",
+   "pron": "AS-li baat yeh hai ki log ek kaam se DOO-sre kaam mein KIT-ni JAL-di jaa SAK-te hain",
+   "meaning": "What matters is how quickly people can move from one kind of work to another",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-08",
+   "pron": "I-ti-haas ba-TAA-taa hai ki NA-e AU-zaa-ron kaa dar AK-sar NUQ-saan se BA-daa HO-taa hai",
+   "meaning": "History suggests that fear of new tools is often greater than the harm",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-09",
+   "pron": "phir bhi, is baar BAD-laav PAH-le se tez ho SAK-taa hai",
+   "meaning": "Even so, this time the change may be faster than before",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-02-10",
+   "pron": "AU-zaa-ron se LAD-ne ke BA-jaay HA-men tay KAR-naa CHAA-hi-e ki FAAY-daa KI-se MI-le",
+   "meaning": "Rather than fighting the tools, we should decide who shares the gain",
+   "status": "ai_draft"
+  }
+ ]
+}

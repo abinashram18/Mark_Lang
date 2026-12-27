@@ -1,0 +1,77 @@
+{
+ "id": "de-b2-10",
+ "title": "Advice to a younger friend",
+ "story": "A young friend wants to drop out and start a business.",
+ "ending": "B2 is done. You can now argue a point and stay polite.",
+ "tip": "Imagining: if I were you, I would\nWenn ich du wäre, würde ich …",
+ "notes": {
+  "rp_goal": "Give careful advice without pushing.",
+  "not_asked": "That does not answer the question.",
+  "talk": "A friend faces a big choice. Say what you would do in their place and why.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-10-01",
+   "pron": "ikh ver-duh das SHTOO-dee-um APB-re-khuhn unt ai-nuhn LAH-duhn e-RERF-nuhn",
+   "meaning": "I am going to leave college and start a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-02",
+   "pron": "ven ikh doo VEH-ruh, VEWR-duh ikh nikht for daym AP-shlus OWF-her-ruhn",
+   "meaning": "If I were you, I would not leave before finishing",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-03",
+   "pron": "ah-ber dee SHAHN-suh VAR-tuht nikht owf mikh",
+   "meaning": "But the chance will not wait for me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-04",
+   "pron": "KERN-tuhst doo nikht klain AN-fa-nguhn, am VO-khuh-nuhn-duh?",
+   "meaning": "Could you not start small, on weekends?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-05",
+   "pron": "vas VEWR-duhst doo mit mai-nuhm ersh-PAR-tuhn MA-khuhn?",
+   "meaning": "What would you do with my savings?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-06",
+   "pron": "ikh VEWR-duh dee HELF-tuh fewr NOT-fe-luh buh-HAL-tuhn",
+   "meaning": "I would keep half of it for emergencies",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-07",
+   "pron": "he-tuh ikh das in dai-nuhm AL-ter guh-VUST, he-tuh ikh meer feel ER-ger ersh-PART",
+   "meaning": "If I had known this at your age, I would have saved myself much trouble",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-08",
+   "pron": "shprikh mit YAY-man-duhm, der shohn zoh ai-nuhn LAH-duhn guh-FEWRT hat",
+   "meaning": "Talk to someone who has already run such a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-09",
+   "pron": "e-sist dai-nuh en-CHAI-dung, unt ikh un-tersh-TEW-tsuh dikh owf YAY-duhn fal",
+   "meaning": "It is your decision, and I will support you either way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-10-10",
+   "pron": "hahp noor ai-nuhn plahn, fals es SHEEF-gayt",
+   "meaning": "Just make sure you have a plan if it fails",
+   "status": "ai_draft"
+  }
+ ]
+}

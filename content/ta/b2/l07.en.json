@@ -1,0 +1,76 @@
+{
+ "id": "ta-b2-07",
+ "title": "Saving water",
+ "story": "The tanker has not come again, and the residents are meeting.",
+ "tip": "What is done to things: is wasted, should be saved\nவீணாகுது; சேமிக்கப்படணும்",
+ "notes": {
+  "rp_goal": "Describe the problem and propose what should be done.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a problem in your area's environment: the cause, the effect and two solutions.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ta-b2-07-01",
+   "pron": "OV-vo-ru KO-dai-yi-lum en THAN-nib PANJ-jam?",
+   "meaning": "Why are we short of water every summer?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-02",
+   "pron": "ni-RAI-ya THAN-ni VEE-naa-gu-dhu, SET-thu VAIK-ka-ra-dhu ROM-bag KAM-mi",
+   "meaning": "A lot of water is wasted, and very little is stored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-03",
+   "pron": "A-dhu KA-var-mend VE-lai il-LAI-yaa?",
+   "meaning": "Surely that is the government's job",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-04",
+   "pron": "O-ra-la-vu, AA-naa OV-vo-ru VEED-la-yum ni-RAI-ya SEY-ya-laam",
+   "meaning": "Partly, but much can be done in every home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-05",
+   "pron": "AP-po MU-dhal-la EN-na SEY-ya-num?",
+   "meaning": "What should we do first, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-06",
+   "pron": "O-zhu-ga-ra PAIP-pel-laam U-da-ne SA-ri PAN-nap-pa-da-num",
+   "meaning": "Leaking pipes should be repaired at once",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-07",
+   "pron": "MAA-di-yi-la VI-zha-ra MA-zhaidh THAN-ni-yais SET-thu THOT-tat-thuk-kub PA-yan-ba-dut-tha-laam",
+   "meaning": "Rainwater can be collected from the roof and used in the garden",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-08",
+   "pron": "PAK-kat-thu-la I-ruk-ka-ra E-ri PA-la VA-ru-sha-maa kup-PAI-yaa-la ni-RAINJ-ji-ruk-ku",
+   "meaning": "The lake near us has been filled with rubbish for years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-09",
+   "pron": "IP-pa-ve E-dhu-vum SEY-ya-lan-naa KI-na-rel-laam VAT-thi-dum",
+   "meaning": "Unless we act now, the wells will run dry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-10",
+   "pron": "AA-yi-rak-ka-nak-kaa-na per SENJ-jaa SIN-na MAAT-ra-mum PE-ru-su",
+   "meaning": "Small changes matter when thousands of people make them",
+   "status": "ai_draft"
+  }
+ ]
+}

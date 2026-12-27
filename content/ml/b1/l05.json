@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-05",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ml-b1-05-01",
+   "native": "ഹലോ, എന്തെങ്കിലും പ്രശ്നമുണ്ടോ?",
+   "roman": "halo, enthengkilum prashnamunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-02",
+   "native": "ബാത്ത്റൂമിലെ പൈപ്പിൽനിന്ന് വെള്ളം ചോരുന്നു",
+   "roman": "baaththroomile paippilninnu vellam chorunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-03",
+   "native": "എപ്പോൾ മുതലാണ് ചോരുന്നത്?",
+   "roman": "eppol muthalaanu chorunnathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-04",
+   "native": "ഇന്നലെ രാത്രി മുതൽ, ഇപ്പോൾ കൂടി വരുന്നു",
+   "roman": "innale raathri muthal, ippol kooti varunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-05",
+   "native": "നാളെ വൈകുന്നേരം ഒരാളെ അയക്കാം",
+   "roman": "naale vaikunneram oraale ayakkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-06",
+   "native": "അതിനു പകരം ഇന്ന് രാവിലെ തന്നെ വരാൻ പറ്റുമോ?",
+   "roman": "athinu pakaram innu raavile thanne varaan parrumo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-07",
+   "native": "താഴെ ബക്കറ്റ് വെച്ചിട്ടുണ്ട്, പക്ഷേ വേഗം നിറയുന്നു",
+   "roman": "thaazhe bakkarru vechchittuntu, pakshe vegam nirayunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-08",
+   "native": "വേഗം ശരിയാക്കിയില്ലെങ്കിൽ ചുമര് കേടാകും",
+   "roman": "vegam shariyaakkiyillengkil chumaru ketaakum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-09",
+   "native": "ഞാൻ രണ്ടു മണി വരെ വീട്ടിലുണ്ടാകും",
+   "roman": "njaan rantu mani vare veettiluntaakum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-05-10",
+   "native": "അദ്ദേഹം ഇറങ്ങുന്നതിനു മുമ്പ് എന്നെ വിളിക്കാൻ പറയണം",
+   "roman": "addeham irangngunnathinu mumpu enne vilikkaan parayanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-05-02",
+   "wrong": [
+    "ml-b1-05-04",
+    "ml-b1-05-06",
+    "ml-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-05-04",
+   "extra": [
+    "താഴെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-05-08",
+   "wrong": [
+    "ml-b1-05-07",
+    "ml-b1-05-09",
+    "ml-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-05-07",
+   "extra": [
+    "ശരിയാക്കിയില്ലെങ്കിൽ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-05-01",
+     "replies": [
+      {
+       "line": "ml-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-05-03",
+     "replies": [
+      {
+       "line": "ml-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-05-05",
+     "replies": [
+      {
+       "line": "ml-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-05-07",
+    "ml-b1-05-08",
+    "ml-b1-05-09",
+    "ml-b1-05-10"
+   ]
+  }
+ ]
+}

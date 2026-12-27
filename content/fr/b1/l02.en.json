@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-02",
+ "title": "Why I like my town",
+ "story": "A visitor asks about the place you come from. Make them want to see it.",
+ "tip": "Giving reasons: because, so\n… parce que …; … alors …",
+ "notes": {
+  "rp_goal": "Describe your town and give reasons.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe your town: what is good, what is not, and why you like it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-02-01",
+   "pron": "ko-mahn e ta veel?",
+   "meaning": "What is your town like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-02",
+   "pron": "el e puh-TEET, me trez a-nee-MAY",
+   "meaning": "It is small, but very lively",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-03",
+   "pron": "kes-kuh tew pray-FER LA-BA?",
+   "meaning": "What do you like most about it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-04",
+   "pron": "zhem lay zhahn, pars-kuh tool-MOND sahn-TRED",
+   "meaning": "I like the people, because everyone helps each other",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-05",
+   "pron": "eel ee a kel-kuh shoz kuh tew nem pa?",
+   "meaning": "Is there anything you do not like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-06",
+   "pron": "lay root son moh-VEZ, sewr-TOO pahn-DAHN la se-ZON day plew-EE",
+   "meaning": "The roads are bad, especially in the rainy season",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-07",
+   "pron": "eel ee a ern grahn lak oo lay zhahn suh proh-MEN luh swar",
+   "meaning": "There is a big lake where people walk in the evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-08",
+   "pron": "la noo-ree-TEWR ee e mwen sher ay me-YERR kahn veel",
+   "meaning": "The food there is cheaper and tastier than in the city",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-09",
+   "pron": "zhay day-may-na-ZHAY poor luh tra-VAY, a-lor el muh mahnk boh-KOO",
+   "meaning": "I moved away for work, so I miss it a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-10",
+   "pron": "see tew vyen, zhuh tuh fuh-RAY vee-zee-TAY",
+   "meaning": "If you come, I will show you around",
+   "status": "ai_draft"
+  }
+ ]
+}

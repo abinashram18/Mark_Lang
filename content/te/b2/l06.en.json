@@ -1,0 +1,76 @@
+{
+ "id": "te-b2-06",
+ "title": "City or village",
+ "story": "Your cousin wants to leave the village for the city.",
+ "tip": "Comparing: more than, whereas\n… కంటే … ఎక్కువ, అయితే …",
+ "notes": {
+  "rp_goal": "Compare the two and give honest advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Compare life in a city and a village: cost, work, health and friends. Which suits you?",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "te-b2-06-01",
+   "pron": "na-ga-RAA-ni-ki vel-LAA-la-ni a-nu-kun-tun-NAA-nu. nuv-VE-man-taa-vu?",
+   "meaning": "I am thinking of moving to the city. What do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-02",
+   "pron": "AK-ka-da PA-ni EK-ku-va, KAA-ni BA-tu-ku kha-REE-du",
+   "meaning": "There is more work there, but life is more expensive",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-03",
+   "pron": "i pra-SHAAN-ta JEE-vi-tam VI-su-gu put-tis-TON-di",
+   "meaning": "I am tired of this quiet life",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-04",
+   "pron": "PO-yaa-ka aa pra-SHAAN-ta-ta GUR-tos-tun-di",
+   "meaning": "You may miss the quiet once you have lost it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-05",
+   "pron": "KAA-ni AK-ka-da AAS-pa-tru-lu, KAA-le-jee-lu BAA-gun-taa-yi",
+   "meaning": "But the hospitals and colleges are better there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-06",
+   "pron": "NI-ja-me, A-vi CHAA-laa MU-khyam",
+   "meaning": "That is true, and those things matter a great deal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-07",
+   "pron": "OOL-lo AN-da-ri-ki AN-da-roo TE-lu-su, NA-ga-ran-lo pak-kin-ti-VAAL-lu KOO-daa TE-li-ya-du",
+   "meaning": "In a village people know each other, whereas in a city neighbours are often strangers",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-08",
+   "pron": "IK-ka-da GAA-li SHU-bhram, pra-YAA-na SA-ma-yam KOO-daa TAK-ku-va",
+   "meaning": "The air is cleaner here, and you spend less time travelling",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-09",
+   "pron": "NA-ga-ran-lo EN-ta sam-PAA-dis-te AN-ta KHAR-cha-vu-tun-di",
+   "meaning": "The more you earn in the city, the more you seem to spend",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-06-10",
+   "pron": "NIR-na-yin-che MUN-du O-ka E-daa-di PRA-yat-nin-chi CHOO-doch-chu KA-daa?",
+   "meaning": "Why not try it for a year before you decide?",
+   "status": "ai_draft"
+  }
+ ]
+}

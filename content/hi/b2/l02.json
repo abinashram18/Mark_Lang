@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-02",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "hi-b2-02-01",
+   "native": "घर से काम करने के बारे में आप क्या सोचते हैं?",
+   "roman": "ghar se kaam karne ke baare mein aap kya sochte hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-02",
+   "native": "मेरी राय में इससे बहुत समय बचता है",
+   "roman": "meri raay mein isse bahut samay bachtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-03",
+   "native": "पर क्या लोग घर पर सच में काम करते हैं?",
+   "roman": "par kya log ghar par sach mein kaam karte hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-04",
+   "native": "ज़्यादातर करते हैं, अगर काम नतीजों से नापा जाए",
+   "roman": "zyaadaatar karte hain, agar kaam nateejon se naapaa jaae",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-05",
+   "native": "क्या आपको साथियों की कमी नहीं खलेगी?",
+   "roman": "kya aapko saathiyon ki kami nahin khalegi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-06",
+   "native": "खलेगी, इसीलिए हफ़्ते में दो दिन दफ़्तर सबसे अच्छा रहेगा",
+   "roman": "khalegi, iseelie hafte mein do din daftar sabse achchhaa rahegaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-07",
+   "native": "एक तरफ़ ट्रैफ़िक से बचते हैं और परिवार को समय दे पाते हैं",
+   "roman": "ek taraf traifik se bachte hain aur parivaar ko samay de paate hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-08",
+   "native": "दूसरी तरफ़ अकेलापन लगता है, और काम कभी ख़त्म नहीं होता",
+   "roman": "doosri taraf akelaapan lagtaa hai, aur kaam kabhi khatm nahin hotaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-09",
+   "native": "यह इस पर भी निर्भर है कि आपके पास शांत जगह है या नहीं",
+   "roman": "yeh is par bhi nirbhar hai ki aapke paas shaant jagah hai yaa nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-10",
+   "native": "सब कुछ देखते हुए मैं दोनों का मेल चुनूँगा",
+   "roman": "sab kuchh dekhte hue main donon kaa mel chunoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-02-02",
+   "wrong": [
+    "hi-b2-02-04",
+    "hi-b2-02-06",
+    "hi-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-02-04",
+   "extra": [
+    "एक"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-02-08",
+   "wrong": [
+    "hi-b2-02-07",
+    "hi-b2-02-09",
+    "hi-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-02-07",
+   "extra": [
+    "दूसरी"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-02-01",
+     "replies": [
+      {
+       "line": "hi-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-02-03",
+     "replies": [
+      {
+       "line": "hi-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-02-05",
+     "replies": [
+      {
+       "line": "hi-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-02-07",
+    "hi-b2-02-08",
+    "hi-b2-02-09",
+    "hi-b2-02-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-07",
+ "lang": "te",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "te-c1-07-01",
+   "native": "ఈ చార్టు ఏం చూపిస్తుంది?",
+   "roman": "i chaartu em choopistundi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-02",
+   "native": "పదేళ్ళలో మనుషులు పనికి ఎలా వెళ్ళేవారో చూపిస్తుంది",
+   "roman": "padellalo manushulu paniki elaa vellevaaro choopistundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-03",
+   "native": "అన్నిటికంటే కొట్టొచ్చినట్టు కనిపించే మార్పు ఏది?",
+   "roman": "annitikante kottochchinattu kanipinche maarpu edi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-04",
+   "native": "మెట్రో వాడకం పది నుంచి నలభై శాతానికి వేగంగా పెరిగింది",
+   "roman": "metro vaadakam padi nunchi nalabhai shaataaniki vegangaa perigindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-05",
+   "native": "మరి మిగతావాటికి ఏమైంది?",
+   "roman": "mari migataavaatiki emaindi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-06",
+   "native": "బస్సు ప్రయాణం కొంచెం తగ్గింది, సైకిల్ దాదాపు మారలేదు",
+   "roman": "bassu prayaanam konchem taggindi, saikil daadaapu maaraledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-07",
+   "native": "మొత్తం మీద ఈ కాలంలో ప్రజా రవాణా చాలా ప్రజాదరణ పొందింది",
+   "roman": "mottam meeda i kaalanlo prajaa ravaanaa chaalaa prajaadarana pondindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-08",
+   "native": "రెండో లైను తెరిచాక అతి పెద్ద పెరుగుదల వచ్చింది",
+   "roman": "rendo lainu terichaaka ati pedda perugudala vachchindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-09",
+   "native": "చివరికి కారు నడిపేవారికి రెట్టింపు మంది మెట్రో ఎక్కారు",
+   "roman": "chivariki kaaru nadipevaariki rettimpu mandi metro ekkaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-07-10",
+   "native": "పెరుగుతున్న పెట్రోలు ధరలు, రద్దీ రోడ్లు దీనికి కారణం కావచ్చు",
+   "roman": "perugutunna petrolu dharalu, raddi rodlu deeniki kaaranam kaavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-07-02",
+   "wrong": [
+    "te-c1-07-04",
+    "te-c1-07-06",
+    "te-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-07-04",
+   "extra": [
+    "మొత్తం"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-07-08",
+   "wrong": [
+    "te-c1-07-07",
+    "te-c1-07-09",
+    "te-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-07-07",
+   "extra": [
+    "రెండో"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-07-01",
+     "replies": [
+      {
+       "line": "te-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-07-03",
+     "replies": [
+      {
+       "line": "te-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-07-05",
+     "replies": [
+      {
+       "line": "te-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-07-07",
+    "te-c1-07-08",
+    "te-c1-07-09",
+    "te-c1-07-10"
+   ]
+  }
+ ]
+}

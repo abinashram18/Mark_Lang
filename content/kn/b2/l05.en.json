@@ -1,0 +1,76 @@
+{
+ "id": "kn-b2-05",
+ "title": "Talking about the rent",
+ "story": "The owner wants to raise the rent. You want to stay.",
+ "tip": "Suggesting politely: would you consider, how about\n… ಯೋಚಿಸುತ್ತೀರಾ? … ಹೇಗಿರುತ್ತದೆ?",
+ "notes": {
+  "rp_goal": "Negotiate politely and reach an agreement.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Ask for something: a raise or a lower rent. Give two reasons and offer a middle way.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "kn-b2-05-01",
+   "pron": "MUN-di-na TIN-ga-lin-da BAA-di-ge E-ra-du SAA-vi-ra HECH-chut-ta-de",
+   "meaning": "From next month the rent will go up by two thousand",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-02",
+   "pron": "A-du TUM-baa JAAS-ti E-ri-ke. YAA-ke AN-ta KE-la-ba-hu-daa?",
+   "meaning": "That is quite a big increase. May I ask why?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-03",
+   "pron": "BE-le-ga-lu E-ri-ve, BE-re MA-ne-ga-li-ge IN-noo JAAS-ti",
+   "meaning": "Prices have gone up, and other houses cost more",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-04",
+   "pron": "AR-tha AA-yi-tu, AA-da-re NAA-nu YAA-vaa-ga-loo SA-ma-yak-ke kot-tid-DE-ne, MA-ne chen-NAA-gi NO-di-kon-did-de-ne",
+   "meaning": "I see, but I have always paid on time and looked after the house",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-05",
+   "pron": "HAA-gaa-da-re NEE-vu E-nu HE-lut-tee-ri?",
+   "meaning": "So what do you suggest?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-06",
+   "pron": "EE-ga ON-du SAA-vi-ra, U-li-dad-du MUN-di-na VAR-sha AN-ta YO-chi-sut-tee-raa?",
+   "meaning": "Would you consider one thousand now and the rest next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-07",
+   "pron": "HO-sa BAA-di-ge-daa-ra-ran-nu HU-du-ka-lu KOO-da SA-ma-ya MAT-tu HA-na BE-ku",
+   "meaning": "Finding a new tenant takes time and costs money as well",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-08",
+   "pron": "E-ra-du VAR-sha-da OP-pan-da MAA-di-da-re IB-ba-ri-goo NEM-ma-di, HE-gi-rut-ta-de?",
+   "meaning": "How about signing for two years, so that both of us are sure?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-09",
+   "pron": "DU-ras-ti MAA-di-si-da-re NYAA-ya-vaa-da MOT-ta KO-da-lu SID-dha",
+   "meaning": "I am happy to pay a fair amount, as long as repairs are done",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-10",
+   "pron": "NAA-vu OP-pid-dan-nu ba-re-di-DO-na",
+   "meaning": "Let us write down what we have agreed",
+   "status": "ai_draft"
+  }
+ ]
+}

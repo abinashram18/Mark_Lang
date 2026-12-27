@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-05",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "fr-b2-05-01",
+   "native": "À partir du mois prochain, le loyer augmente de deux mille",
+   "roman": "À partir du mois prochain, le loyer augmente de deux mille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-02",
+   "native": "C'est une grosse augmentation. Puis-je demander pourquoi ?",
+   "roman": "C'est une grosse augmentation. Puis-je demander pourquoi ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-03",
+   "native": "Les prix ont monté, et les autres logements coûtent plus cher",
+   "roman": "Les prix ont monté, et les autres logements coûtent plus cher",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-04",
+   "native": "Je comprends, mais j'ai toujours payé à temps et pris soin de la maison",
+   "roman": "Je comprends, mais j'ai toujours payé à temps et pris soin de la maison",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-05",
+   "native": "Alors que proposez-vous ?",
+   "roman": "Alors que proposez-vous ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-06",
+   "native": "Accepteriez-vous mille maintenant et le reste l'année prochaine ?",
+   "roman": "Accepteriez-vous mille maintenant et le reste l'année prochaine ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-07",
+   "native": "Trouver un nouveau locataire prend aussi du temps et coûte de l'argent",
+   "roman": "Trouver un nouveau locataire prend aussi du temps et coûte de l'argent",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-08",
+   "native": "Et si on signait pour deux ans, pour être tranquilles tous les deux ?",
+   "roman": "Et si on signait pour deux ans, pour être tranquilles tous les deux ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-09",
+   "native": "Je veux bien payer un prix juste, si les réparations sont faites",
+   "roman": "Je veux bien payer un prix juste, si les réparations sont faites",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-10",
+   "native": "Mettons par écrit ce que nous avons décidé",
+   "roman": "Mettons par écrit ce que nous avons décidé",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-05-02",
+   "wrong": [
+    "fr-b2-05-04",
+    "fr-b2-05-06",
+    "fr-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-05-04",
+   "extra": [
+    "Trouver"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-05-08",
+   "wrong": [
+    "fr-b2-05-07",
+    "fr-b2-05-09",
+    "fr-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-05-07",
+   "extra": [
+    "si"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-05-01",
+     "replies": [
+      {
+       "line": "fr-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-05-03",
+     "replies": [
+      {
+       "line": "fr-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-05-05",
+     "replies": [
+      {
+       "line": "fr-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-05-07",
+    "fr-b2-05-08",
+    "fr-b2-05-09",
+    "fr-b2-05-10"
+   ]
+  }
+ ]
+}

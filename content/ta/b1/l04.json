@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-04",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ta-b1-04-01",
+   "native": "எல்லாம் சரியா இருக்கா?",
+   "roman": "ellaam sariyaa irukkaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-02",
+   "native": "மன்னிக்கணும், நான் ஆர்டர் பண்ணது இது இல்லை",
+   "roman": "mannikkanum, naan aardar pannadhu idhu illai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-03",
+   "native": "ஓ, நீங்க என்ன கேட்டீங்க?",
+   "roman": "o, neengga enna ketteengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-04",
+   "native": "வெங்காயம் இல்லாத வெஜ் ரைஸ் கேட்டேன்",
+   "roman": "venggaayam illaadha vej rais ketten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-05",
+   "native": "உங்களுக்கு மாத்திக் கொடுக்கட்டுமா?",
+   "roman": "unggalukku maatthig kodukkattumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-06",
+   "native": "ஆமா, கொஞ்சம் சீக்கிரம் கொண்டு வர முடியுமா?",
+   "roman": "aamaa, konjjam seekkiram kondu vara mudiyumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-07",
+   "native": "கிட்டத்தட்ட நாப்பது நிமிஷமா வெயிட் பண்றோம்",
+   "roman": "kittatthatta naappadhu nimishamaa veyid panrom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-08",
+   "native": "பிரச்சனை பண்ண விரும்பல, ஆனா பில்லையும் செக் பண்ணுங்க",
+   "roman": "pirachchanai panna virumbala, aanaa pillaiyum seg pannungga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-09",
+   "native": "போன தடவை ருசி நல்லா இருந்துச்சு, அதனாலதான் மறுபடி வந்தோம்",
+   "roman": "pona thadavai rusi nallaa irundhuchchu, adhanaaladhaan marubadi vandhom",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-04-10",
+   "native": "புரிஞ்சுகிட்டு சரி பண்ணதுக்கு நன்றி",
+   "roman": "purinjjugittu sari pannadhukku nandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-04-02",
+   "wrong": [
+    "ta-b1-04-04",
+    "ta-b1-04-06",
+    "ta-b1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-04-04",
+   "extra": [
+    "கிட்டத்தட்ட"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-04-08",
+   "wrong": [
+    "ta-b1-04-07",
+    "ta-b1-04-09",
+    "ta-b1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-04-07",
+   "extra": [
+    "பிரச்சனை"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-04-01",
+     "replies": [
+      {
+       "line": "ta-b1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-04-03",
+     "replies": [
+      {
+       "line": "ta-b1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-04-05",
+     "replies": [
+      {
+       "line": "ta-b1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-04-07",
+    "ta-b1-04-08",
+    "ta-b1-04-09",
+    "ta-b1-04-10"
+   ]
+  }
+ ]
+}

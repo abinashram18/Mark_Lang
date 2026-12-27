@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\nDu solltest …; Probier doch mal …",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-06-01",
+   "pron": "doo zeest MEW-duh ows. gayt es deer goot?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-02",
+   "pron": "ikh SHLAH-fuh in LETS-ter tsait nikht goot",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-03",
+   "pron": "makhst doo deer ZOR-guhn?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-04",
+   "pron": "ikh hah-buh tsoo feel AR-bait, unt nakhts DENG-kuh ikh dah-RAN",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-05",
+   "pron": "doo ZOL-tuhst im bet nikht mayr owfs HEN-dee SHOW-uhn",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-06",
+   "pron": "doo hast rekht. ikh proh-BEE-ruh das HOY-tuh AH-buhnt",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-07",
+   "pron": "FREW-er bin ikh YAY-duhn AH-buhnt shpa-TSEE-ruhn guh-GA-nguhn, ah-ber yetst nikht mayr",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-08",
+   "pron": "ven ikh shpeht KA-fay TRING-kuh, LEE-guh ikh SHTUN-duh-nlang vakh",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-09",
+   "pron": "ikh GLOW-buh, ikh SHPRE-khuh mit mai-nuhm shef ew-ber dee FEE-luh AR-bait",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-10",
+   "pron": "ven es nikht BE-ser virt, GAY-uh ikh tsum artst",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

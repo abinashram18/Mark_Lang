@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-03",
+ "title": "Phones and children",
+ "story": "At a family dinner, a child will not put the phone down.",
+ "tip": "What will happen if: if, will\nWenn … , (Verb) … : Wenn sie spät fernsehen, schlafen sie schlecht",
+ "notes": {
+  "rp_goal": "Argue your view and answer a worry.",
+  "not_asked": "That does not answer the question.",
+  "talk": "At what age should a child have a phone? Say what could happen if rules are too loose or too strict.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-03-01",
+   "pron": "zol-tuhn KIN-der ain AI-guh-nuhs HEN-dee HAH-buhn?",
+   "meaning": "Should children have their own phones?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-02",
+   "pron": "ikh DENG-kuh, das hengt fom AL-ter unt fom guhb-ROWKH ap",
+   "meaning": "I think it depends on their age and how they use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-03",
+   "pron": "ah-ber in ee-rer KLA-suh hat YAY-der ains",
+   "meaning": "But everyone in their class has one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-04",
+   "pron": "das mahk zain, ah-ber das haist nikht, das es goot fewr zee ist",
+   "meaning": "That may be so, but it does not mean it is good for them",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-05",
+   "pron": "vee vo-luhn zee zee zonst e-RRAI-khuhn?",
+   "meaning": "How else will you reach them?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-06",
+   "pron": "um tsoo HOW-zuh AN-tsoo-roo-fuhn, raikht ain AIN-fa-khuhs tay-lay-FOHN",
+   "meaning": "A simple phone is enough for calling home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-07",
+   "pron": "ven KIN-der shpeht AH-buhnts owf BIL-chir-muh SHOW-uhn, SHLAH-fuhn zee nikht RIKH-tikh",
+   "meaning": "If children use screens late at night, they will not sleep properly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-08",
+   "pron": "ven veer HAN-dews gants fer-BEE-tuhn, buh-NU-tsuhn zee zee HAI-mlikh",
+   "meaning": "If we ban phones completely, they will use them in secret",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-09",
+   "pron": "EL-tern MEW-suhn ain FOHR-bilt zain, shtat noor buh-FAY-luh tsoo GAY-buhn",
+   "meaning": "Parents need to set an example, instead of only giving orders",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-10",
+   "pron": "ain pahr KLAH-ruh RAY-guhln HEL-fuhn mayr als SHTEN-di-ger shtrait",
+   "meaning": "A few clear rules work better than constant arguments",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-07",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "hi-c1-07-01",
+   "native": "यह चार्ट क्या दिखाता है?",
+   "roman": "yeh chaart kya dikhaataa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-02",
+   "native": "यह दिखाता है कि दस साल में लोग काम पर कैसे जाते थे",
+   "roman": "yeh dikhaataa hai ki das saal mein log kaam par kaise jaate the",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-03",
+   "native": "सबसे ध्यान खींचने वाला बदलाव क्या है?",
+   "roman": "sabse dhyaan kheenchne vaalaa badlaav kya hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-04",
+   "native": "मेट्रो का इस्तेमाल तेज़ी से दस से बढ़कर चालीस प्रतिशत हो गया",
+   "roman": "metro kaa istemaal tezi se das se badhkar chaalees pratishat ho gayaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-05",
+   "native": "और बाक़ी साधनों का क्या हुआ?",
+   "roman": "aur baaqi saadhnon kaa kya huaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-06",
+   "native": "बस का सफ़र थोड़ा घटा, जबकि साइकिल लगभग वही रही",
+   "roman": "bas kaa safar thodaa ghataa, jabki saaikil lagbhag vahi rahi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-07",
+   "native": "कुल मिलाकर इस दौरान सार्वजनिक परिवहन बहुत लोकप्रिय हो गया",
+   "roman": "kul milaakar is dauraan saarvajnik parivhan bahut lokapriy ho gayaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-08",
+   "native": "सबसे बड़ी छलाँग दूसरी लाइन खुलने के बाद आई",
+   "roman": "sabse badi chhalaang doosri laain khulne ke baad aai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-09",
+   "native": "आख़िर तक कार चलाने वालों से दोगुने लोग मेट्रो से जाने लगे",
+   "roman": "aakhir tak kaar chalaane vaalon se dogune log metro se jaane lage",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-10",
+   "native": "इसकी वजह पेट्रोल के बढ़ते दाम और भीड़ भरी सड़कें हो सकती हैं",
+   "roman": "iski vajah petrol ke badhte daam aur bheed bhari sadken ho sakti hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-07-02",
+   "wrong": [
+    "hi-c1-07-04",
+    "hi-c1-07-06",
+    "hi-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-07-04",
+   "extra": [
+    "कुल"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-07-08",
+   "wrong": [
+    "hi-c1-07-07",
+    "hi-c1-07-09",
+    "hi-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-07-07",
+   "extra": [
+    "सबसे"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-07-01",
+     "replies": [
+      {
+       "line": "hi-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-07-03",
+     "replies": [
+      {
+       "line": "hi-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-07-05",
+     "replies": [
+      {
+       "line": "hi-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-07-07",
+    "hi-c1-07-08",
+    "hi-c1-07-09",
+    "hi-c1-07-10"
+   ]
+  }
+ ]
+}

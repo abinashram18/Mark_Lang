@@ -1,0 +1,257 @@
+{
+ "id": "de-b2-06",
+ "lang": "de",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "de-b2-06-01",
+   "native": "Ich überlege, in die Stadt zu ziehen. Was meinst du?",
+   "roman": "Ich überlege, in die Stadt zu ziehen. Was meinst du?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich ueberlege, in die Stadt zu ziehen. Was meinst du?"
+   ]
+  },
+  {
+   "id": "de-b2-06-02",
+   "native": "Dort gibt es mehr Arbeit, aber das Leben ist teurer",
+   "roman": "Dort gibt es mehr Arbeit, aber das Leben ist teurer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-03",
+   "native": "Ich habe dieses ruhige Leben satt",
+   "roman": "Ich habe dieses ruhige Leben satt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-04",
+   "native": "Vielleicht vermisst du die Ruhe, wenn du sie verloren hast",
+   "roman": "Vielleicht vermisst du die Ruhe, wenn du sie verloren hast",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-05",
+   "native": "Aber die Krankenhäuser und Hochschulen sind dort besser",
+   "roman": "Aber die Krankenhäuser und Hochschulen sind dort besser",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Aber die Krankenhaeuser und Hochschulen sind dort besser"
+   ]
+  },
+  {
+   "id": "de-b2-06-06",
+   "native": "Das stimmt, und diese Dinge sind sehr wichtig",
+   "roman": "Das stimmt, und diese Dinge sind sehr wichtig",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-07",
+   "native": "Im Dorf kennt man sich, während in der Stadt die Nachbarn oft Fremde sind",
+   "roman": "Im Dorf kennt man sich, während in der Stadt die Nachbarn oft Fremde sind",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Im Dorf kennt man sich, waehrend in der Stadt die Nachbarn oft Fremde sind"
+   ]
+  },
+  {
+   "id": "de-b2-06-08",
+   "native": "Die Luft ist hier sauberer, und man ist weniger unterwegs",
+   "roman": "Die Luft ist hier sauberer, und man ist weniger unterwegs",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-09",
+   "native": "Je mehr man in der Stadt verdient, desto mehr gibt man aus",
+   "roman": "Je mehr man in der Stadt verdient, desto mehr gibt man aus",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-10",
+   "native": "Warum probierst du es nicht ein Jahr lang, bevor du entscheidest?",
+   "roman": "Warum probierst du es nicht ein Jahr lang, bevor du entscheidest?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-06-02",
+   "wrong": [
+    "de-b2-06-04",
+    "de-b2-06-06",
+    "de-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-06-04",
+   "extra": [
+    "Im"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-06-08",
+   "wrong": [
+    "de-b2-06-07",
+    "de-b2-06-09",
+    "de-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-06-07",
+   "extra": [
+    "Luft"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-06-01",
+     "replies": [
+      {
+       "line": "de-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-06-03",
+     "replies": [
+      {
+       "line": "de-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-06-05",
+     "replies": [
+      {
+       "line": "de-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-06-07",
+    "de-b2-06-08",
+    "de-b2-06-09",
+    "de-b2-06-10"
+   ]
+  }
+ ]
+}

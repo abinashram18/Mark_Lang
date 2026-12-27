@@ -1,0 +1,77 @@
+{
+ "id": "ta-b2-10",
+ "title": "Advice to a younger friend",
+ "story": "A young friend wants to drop out and start a business.",
+ "ending": "B2 is done. You can now argue a point and stay polite.",
+ "tip": "Imagining: if I were you, I would\nநான் உங்க இடத்துல இருந்தா … பண்ணுவேன்",
+ "notes": {
+  "rp_goal": "Give careful advice without pushing.",
+  "not_asked": "That does not answer the question.",
+  "talk": "A friend faces a big choice. Say what you would do in their place and why.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ta-b2-10-01",
+   "pron": "KAA-le-jai VIT-tut-tu O-ru KA-dai AA-ram-bik-kab PO-ren",
+   "meaning": "I am going to leave college and start a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-02",
+   "pron": "naan un I-dat-thu-la I-run-dhaa, MU-dik-ka-ra-dhuk-ku mun-NAA-di VI-da MAAT-ten",
+   "meaning": "If I were you, I would not leave before finishing",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-03",
+   "pron": "AA-naa VAAYP-pu e-nak-KAA-gag KAAT-thi-ruk-kaa-dhe",
+   "meaning": "But the chance will not wait for me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-04",
+   "pron": "SA-ni NJAA-yi-ru-la SIN-na-dhaa AA-ram-bik-ka mu-di-YAA-dhaa?",
+   "meaning": "Could you not start small, on weekends?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-05",
+   "pron": "en SE-mip-pai NEENG-ga EN-na pan-nu-VEENG-ga?",
+   "meaning": "What would you do with my savings?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-06",
+   "pron": "PAA-dhi-yai A-va-sa-rat-thuk-kun-nu VACH-chup-pen",
+   "meaning": "I would keep half of it for emergencies",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-07",
+   "pron": "un VA-ya-su-la I-dhu THE-rinj-ji-run-dhaa, naan ni-RAI-ya KASH-dat-thaidh THA-virt-thi-rup-pen",
+   "meaning": "If I had known this at your age, I would have saved myself much trouble",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-08",
+   "pron": "I-dhe MAA-dhi-ri KA-dai NA-dat-thi-na-var YAAR-git-ta-yaa-va-dhu PE-su",
+   "meaning": "Talk to someone who has already run such a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-09",
+   "pron": "MU-di-vu un-nu-DAI-ya-dhu, e-dhu-VAA-naa-lum naan thu-NAI-yaa I-rup-pen",
+   "meaning": "It is your decision, and I will support you either way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-10-10",
+   "pron": "THOT-thaa EN-na PAN-ra-dhun-nu O-ru PI-laan MAT-tum VACH-chuk-ko",
+   "meaning": "Just make sure you have a plan if it fails",
+   "status": "ai_draft"
+  }
+ ]
+}

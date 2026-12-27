@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-08",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "kn-b2-08-01",
+   "native": "ಗ್ರಾಹಕರನ್ನು ವಾಪಸ್ ತರಲು ಯಾರಿಗಾದರೂ ಉಪಾಯ ಇದೆಯಾ?",
+   "roman": "graahakarannu vaapas taralu yaarigaadaroo upaaya ideyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-02",
+   "native": "ಶನಿವಾರ ಭಾನುವಾರ ಉಚಿತ ಹೋಮ್ ಡೆಲಿವರಿ ಕೊಡೋಣ ಅಂತ ಸಲಹೆ ನೀಡಲು ಬಯಸುತ್ತೇನೆ",
+   "roman": "shanivaara bhaanuvaara uchita hom delivari kodona anta salahe needalu bayasuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-03",
+   "native": "ಅದಕ್ಕೆ ತುಂಬಾ ಖರ್ಚಾಗುವುದಿಲ್ಲವಾ?",
+   "roman": "adakke tumbaa kharchaaguvudillavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-04",
+   "native": "ಪ್ರತಿ ಆರ್ಡರಿಗೆ ಕನಿಷ್ಠ ಮೊತ್ತ ಇಟ್ಟರೆ ಆಗುವುದಿಲ್ಲ",
+   "roman": "prati aardarige kanishtha motta ittare aaguvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-05",
+   "native": "ಅದು ಕೆಲಸ ಮಾಡುತ್ತದೆ ಅಂತ ಹೇಗೆ ಗೊತ್ತಾಗುತ್ತದೆ?",
+   "roman": "adu kelasa maaduttade anta hege gottaaguttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-06",
+   "native": "ಒಂದು ತಿಂಗಳು ಪ್ರಯತ್ನಿಸಿ ಮಾರಾಟ ಹೋಲಿಸಬಹುದು",
+   "roman": "ondu tingalu prayatnisi maaraata holisabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-07",
+   "native": "ಗ್ರಾಹಕರು ಹೋಗಲು ಮುಖ್ಯ ಕಾರಣ ಅವರಿಗೆ ಬರಲು ಸಮಯ ಇಲ್ಲದಿರುವುದು",
+   "roman": "graahakaru hogalu mukhya kaarana avarige baralu samaya illadiruvudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-08",
+   "native": "ಸಂಕ್ಷಿಪ್ತವಾಗಿ, ಅಂಗಡಿಯನ್ನೇ ಅವರ ಮನೆ ಬಾಗಿಲಿಗೆ ಒಯ್ಯುತ್ತೇವೆ",
+   "roman": "sankshiptavaagi, angadiyanne avara mane baagilige oyyutteve",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-09",
+   "native": "ಅಪಾಯ ಇದೆ, ಆದರೆ ಏನೂ ಮಾಡದಿರುವುದು ಇನ್ನೂ ದೊಡ್ಡ ಅಪಾಯ",
+   "roman": "apaaya ide, aadare enoo maadadiruvudu innoo dodda apaaya",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-08-10",
+   "native": "ನೀವು ಒಪ್ಪಿದರೆ ಈ ಪ್ರಯೋಗವನ್ನು ನಾನೇ ನಡೆಸಲು ಸಿದ್ಧ",
+   "roman": "neevu oppidare i prayogavannu naane nadesalu siddha",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-08-02",
+   "wrong": [
+    "kn-b2-08-04",
+    "kn-b2-08-06",
+    "kn-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-08-04",
+   "extra": [
+    "ಗ್ರಾಹಕರು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-08-08",
+   "wrong": [
+    "kn-b2-08-07",
+    "kn-b2-08-09",
+    "kn-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-08-07",
+   "extra": [
+    "ಸಂಕ್ಷಿಪ್ತವಾಗಿ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-08-01",
+     "replies": [
+      {
+       "line": "kn-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-08-03",
+     "replies": [
+      {
+       "line": "kn-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-08-05",
+     "replies": [
+      {
+       "line": "kn-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-08-07",
+    "kn-b2-08-08",
+    "kn-b2-08-09",
+    "kn-b2-08-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "id": "de-c1-04",
+ "lang": "de",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "de-c1-04-01",
+   "native": "Das soll nächste Woche erscheinen. Irgendwelche Einwände?",
+   "roman": "Das soll nächste Woche erscheinen. Irgendwelche Einwände?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das soll naechste Woche erscheinen. Irgendwelche Einwaende?"
+   ]
+  },
+  {
+   "id": "de-c1-04-02",
+   "native": "Ich verstehe, warum es eilt; allerdings habe ich ein ernstes Bedenken",
+   "roman": "Ich verstehe, warum es eilt; allerdings habe ich ein ernstes Bedenken",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-04-03",
+   "native": "Wir können es nicht immer weiter verschieben",
+   "roman": "Wir können es nicht immer weiter verschieben",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wir koennen es nicht immer weiter verschieben"
+   ]
+  },
+  {
+   "id": "de-c1-04-04",
+   "native": "Einverstanden, deshalb schlage ich vor, zuerst einen kleineren Teil zu veröffentlichen",
+   "roman": "Einverstanden, deshalb schlage ich vor, zuerst einen kleineren Teil zu veröffentlichen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Einverstanden, deshalb schlage ich vor, zuerst einen kleineren Teil zu veroeffentlichen"
+   ]
+  },
+  {
+   "id": "de-c1-04-05",
+   "native": "Und wenn die Konkurrenz uns zuvorkommt?",
+   "roman": "Und wenn die Konkurrenz uns zuvorkommt?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-04-06",
+   "native": "Kunden verzeihen ein spätes Produkt eher als ein fehlerhaftes",
+   "roman": "Kunden verzeihen ein spätes Produkt eher als ein fehlerhaftes",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Kunden verzeihen ein spaetes Produkt eher als ein fehlerhaftes"
+   ]
+  },
+  {
+   "id": "de-c1-04-07",
+   "native": "Als wir das letzte Mal gehetzt haben, mussten wir zwei Monate lang nachbessern",
+   "roman": "Als wir das letzte Mal gehetzt haben, mussten wir zwei Monate lang nachbessern",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-04-08",
+   "native": "Ich kann mich irren, aber die Testergebnisse überzeugen mich nicht",
+   "roman": "Ich kann mich irren, aber die Testergebnisse überzeugen mich nicht",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich kann mich irren, aber die Testergebnisse ueberzeugen mich nicht"
+   ]
+  },
+  {
+   "id": "de-c1-04-09",
+   "native": "Können wir uns einigen, was vor der Veröffentlichung funktionieren muss?",
+   "roman": "Können wir uns einigen, was vor der Veröffentlichung funktionieren muss?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Koennen wir uns einigen, was vor der Veroeffentlichung funktionieren muss?"
+   ]
+  },
+  {
+   "id": "de-c1-04-10",
+   "native": "Wie auch immer Sie entscheiden, ich werde mein Bestes für den Erfolg geben",
+   "roman": "Wie auch immer Sie entscheiden, ich werde mein Bestes für den Erfolg geben",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wie auch immer Sie entscheiden, ich werde mein Bestes fuer den Erfolg geben"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-04-02",
+   "wrong": [
+    "de-c1-04-04",
+    "de-c1-04-06",
+    "de-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-04-04",
+   "extra": [
+    "Als"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-04-08",
+   "wrong": [
+    "de-c1-04-07",
+    "de-c1-04-09",
+    "de-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-04-07",
+   "extra": [
+    "Ich"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-04-01",
+     "replies": [
+      {
+       "line": "de-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-04-03",
+     "replies": [
+      {
+       "line": "de-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-04-05",
+     "replies": [
+      {
+       "line": "de-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-04-07",
+    "de-c1-04-08",
+    "de-c1-04-09",
+    "de-c1-04-10"
+   ]
+  }
+ ]
+}

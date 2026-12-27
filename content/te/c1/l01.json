@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-01",
+ "lang": "te",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "te-c1-01-01",
+   "native": "ఉన్నత విద్య ఉచితంగా ఉండాలని మీరు నమ్ముతారా?",
+   "roman": "unnata vidya uchitangaa undaalani meeru nammutaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-02",
+   "native": "చాలావరకు అవును, అయినప్పటికీ ఖర్చును పట్టించుకోకుండా ఉండలేం",
+   "roman": "chaalaavaraku avunu, ayinappatiki kharchunu pattinchukokundaa undalem",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-03",
+   "native": "వేరొకరి డిగ్రీకి ఒక కార్మికుడు ఎందుకు డబ్బు కట్టాలి?",
+   "roman": "verokari digreeki oka kaarmikudu enduku dabbu kattaali?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-04",
+   "native": "ఎందుకంటే డాక్టర్లు, టీచర్లు, ఇంజనీర్ల వల్ల సమాజమంతా లాభపడుతుంది",
+   "roman": "endukante daaktarlu, teecharlu, injaneerla valla samaajamantaa laabhapadutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-05",
+   "native": "మరి డబ్బు ఎక్కడి నుంచి వస్తుంది?",
+   "roman": "mari dabbu ekkadi nunchi vastundi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-06",
+   "native": "తర్వాత బాగా సంపాదించేవారు అందులో కొంత తిరిగి ఇవ్వొచ్చేమో",
+   "roman": "tarvaata baagaa sampaadinchevaaru andulo konta tirigi ivvochchemo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-07",
+   "native": "పేద కుటుంబాల తెలివైన విద్యార్థులే తరచూ ముందుగా చదువు మానేస్తారు",
+   "roman": "peda kutumbaala telivaina vidyaarthule tarachoo mundugaa chaduvu maanestaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-08",
+   "native": "నాణ్యత సరిగా లేకపోతే ఉచిత విద్య వల్ల పెద్ద ఉపయోగం లేదు",
+   "roman": "naanyata sarigaa lekapote uchita vidya valla pedda upayogam ledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-09",
+   "native": "నా చేతిలో ఉంటే ముందు పాఠశాలల మీద ఖర్చు పెడతాను",
+   "roman": "naa chetilo unte mundu paathashaalala meeda kharchu pedataanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-01-10",
+   "native": "ఒక్క మాటలో, డబ్బు కట్టాలా అన్నది కాదు, ఎవరు ఎప్పుడు కట్టాలన్నదే ప్రశ్న",
+   "roman": "okka maatalo, dabbu kattaalaa annadi kaadu, evaru eppudu kattaalannade prashna",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-01-02",
+   "wrong": [
+    "te-c1-01-04",
+    "te-c1-01-06",
+    "te-c1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-01-04",
+   "extra": [
+    "పేద"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-01-08",
+   "wrong": [
+    "te-c1-01-07",
+    "te-c1-01-09",
+    "te-c1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-01-07",
+   "extra": [
+    "నాణ్యత"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-01-01",
+     "replies": [
+      {
+       "line": "te-c1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-01-03",
+     "replies": [
+      {
+       "line": "te-c1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-01-05",
+     "replies": [
+      {
+       "line": "te-c1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-01-07",
+    "te-c1-01-08",
+    "te-c1-01-09",
+    "te-c1-01-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-03",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "fr-c1-03-01",
+   "native": "Les jeunes ne s'intéressent plus à nos coutumes, n'est-ce pas ?",
+   "roman": "Les jeunes ne s'intéressent plus à nos coutumes, n'est-ce pas ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-02",
+   "native": "Je ne dirais pas cela ; beaucoup s'y intéressent, mais à leur manière",
+   "roman": "Je ne dirais pas cela ; beaucoup s'y intéressent, mais à leur manière",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-03",
+   "native": "Alors pourquoi veulent-ils un mariage si court ?",
+   "roman": "Alors pourquoi veulent-ils un mariage si court ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-04",
+   "native": "Peut-être parce qu'un long mariage endette la famille",
+   "roman": "Peut-être parce qu'un long mariage endette la famille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-05",
+   "native": "Tu veux dire que nos façons étaient mauvaises ?",
+   "roman": "Tu veux dire que nos façons étaient mauvaises ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-06",
+   "native": "Pas du tout ; elles convenaient à leur époque, et certaines conviennent encore",
+   "roman": "Pas du tout ; elles convenaient à leur époque, et certaines conviennent encore",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-07",
+   "native": "Une coutume survit non seulement parce qu'elle est ancienne mais aussi parce qu'elle est utile",
+   "roman": "Une coutume survit non seulement parce qu'elle est ancienne mais aussi parce qu'elle est utile",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-08",
+   "native": "Les fêtes réunissent des gens qui sinon ne se rencontreraient jamais",
+   "roman": "Les fêtes réunissent des gens qui sinon ne se rencontreraient jamais",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-09",
+   "native": "Ce qu'il faut abandonner, c'est tout ce qui humilie ou exclut",
+   "roman": "Ce qu'il faut abandonner, c'est tout ce qui humilie ou exclut",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-10",
+   "native": "Chaque génération change quelque chose, puis le défend comme une tradition",
+   "roman": "Chaque génération change quelque chose, puis le défend comme une tradition",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-03-02",
+   "wrong": [
+    "fr-c1-03-04",
+    "fr-c1-03-06",
+    "fr-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-03-04",
+   "extra": [
+    "Une"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-03-08",
+   "wrong": [
+    "fr-c1-03-07",
+    "fr-c1-03-09",
+    "fr-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-03-07",
+   "extra": [
+    "Les"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-03-01",
+     "replies": [
+      {
+       "line": "fr-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-03-03",
+     "replies": [
+      {
+       "line": "fr-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-03-05",
+     "replies": [
+      {
+       "line": "fr-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-03-07",
+    "fr-c1-03-08",
+    "fr-c1-03-09",
+    "fr-c1-03-10"
+   ]
+  }
+ ]
+}

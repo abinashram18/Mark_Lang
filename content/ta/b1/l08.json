@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-08",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "ta-b1-08-01",
+   "native": "சமீபத்துல நல்ல படம் ஏதாவது பாத்தீங்களா?",
+   "roman": "sameebatthula nalla padam edhaavadhu paattheenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-02",
+   "native": "ஆமா, போன வாரம் ஒரு அருமையான குடும்பப் படம் பாத்தேன்",
+   "roman": "aamaa, pona vaaram oru arumaiyaana kudumbab padam paatthen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-03",
+   "native": "எதைப் பத்தின படம்?",
+   "roman": "edhaib patthina padam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-04",
+   "native": "மகளுக்காக சமைக்கக் கத்துக்கற ஒரு அப்பாவைப் பத்தினது",
+   "roman": "magalukkaaga samaikkag katthukkara oru appaavaib patthinadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-05",
+   "native": "சோகமான கதையா?",
+   "roman": "sogamaana kadhaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-06",
+   "native": "சில இடம் சோகம், ஆனா முடிவு சந்தோஷம்",
+   "roman": "sila idam sogam, aanaa mudivu sandhosham",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-07",
+   "native": "நடிப்புதான் ரொம்ப நல்லா இருந்துச்சுன்னு நினைக்கிறேன்",
+   "roman": "nadippudhaan romba nallaa irundhuchchunnu ninaikkiren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-08",
+   "native": "பாட்டு நல்லா இருந்துச்சு, படம் கொஞ்சம் நீளமா இருந்தாலும்",
+   "roman": "paattu nallaa irundhuchchu, padam konjjam neelamaa irundhaalum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-09",
+   "native": "குடும்பத்தோட பாக்க வேண்டிய படம்",
+   "roman": "kudumbatthoda paakka vendiya padam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-10",
+   "native": "பாத்துட்டு உங்களுக்கு எப்படி இருந்துச்சுன்னு சொல்லுங்க",
+   "roman": "paatthuttu unggalukku eppadi irundhuchchunnu sollungga",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-08-02",
+   "wrong": [
+    "ta-b1-08-04",
+    "ta-b1-08-06",
+    "ta-b1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-08-04",
+   "extra": [
+    "நடிப்புதான்"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-08-08",
+   "wrong": [
+    "ta-b1-08-07",
+    "ta-b1-08-09",
+    "ta-b1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-08-07",
+   "extra": [
+    "பாட்டு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-08-01",
+     "replies": [
+      {
+       "line": "ta-b1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-08-03",
+     "replies": [
+      {
+       "line": "ta-b1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-08-05",
+     "replies": [
+      {
+       "line": "ta-b1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-08-07",
+    "ta-b1-08-08",
+    "ta-b1-08-09",
+    "ta-b1-08-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-07",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "fr-b1-07-01",
+   "native": "Quels sont tes projets pour l'année prochaine ?",
+   "roman": "Quels sont tes projets pour l'année prochaine ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-02",
+   "native": "Je vais étudier tout en travaillant",
+   "roman": "Je vais étudier tout en travaillant",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-03",
+   "native": "Qu'est-ce que tu aimerais étudier ?",
+   "roman": "Qu'est-ce que tu aimerais étudier ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-04",
+   "native": "Je veux suivre un cours de comptabilité sur ordinateur",
+   "roman": "Je veux suivre un cours de comptabilité sur ordinateur",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-05",
+   "native": "Ce ne sera pas difficile de faire les deux ?",
+   "roman": "Ce ne sera pas difficile de faire les deux ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-06",
+   "native": "Si, mais je peux étudier le week-end",
+   "roman": "Si, mais je peux étudier le week-end",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-07",
+   "native": "J'espère que j'aurai un meilleur travail dans deux ans",
+   "roman": "J'espère que j'aurai un meilleur travail dans deux ans",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-08",
+   "native": "J'ai déjà mis de l'argent de côté pour les frais",
+   "roman": "J'ai déjà mis de l'argent de côté pour les frais",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-09",
+   "native": "Ma famille me soutient, ça me donne du courage",
+   "roman": "Ma famille me soutient, ça me donne du courage",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-10",
+   "native": "Même si j'échoue une fois, je recommencerai",
+   "roman": "Même si j'échoue une fois, je recommencerai",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-07-02",
+   "wrong": [
+    "fr-b1-07-04",
+    "fr-b1-07-06",
+    "fr-b1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-07-04",
+   "extra": [
+    "J'espère"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-07-08",
+   "wrong": [
+    "fr-b1-07-07",
+    "fr-b1-07-09",
+    "fr-b1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-07-07",
+   "extra": [
+    "J'ai"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-07-01",
+     "replies": [
+      {
+       "line": "fr-b1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-07-03",
+     "replies": [
+      {
+       "line": "fr-b1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-07-05",
+     "replies": [
+      {
+       "line": "fr-b1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-07-07",
+    "fr-b1-07-08",
+    "fr-b1-07-09",
+    "fr-b1-07-10"
+   ]
+  }
+ ]
+}

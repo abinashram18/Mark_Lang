@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-05",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "kn-b2-05-01",
+   "native": "ಮುಂದಿನ ತಿಂಗಳಿಂದ ಬಾಡಿಗೆ ಎರಡು ಸಾವಿರ ಹೆಚ್ಚುತ್ತದೆ",
+   "roman": "mundina tingalinda baadige eradu saavira hechchuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-02",
+   "native": "ಅದು ತುಂಬಾ ಜಾಸ್ತಿ ಏರಿಕೆ. ಯಾಕೆ ಅಂತ ಕೇಳಬಹುದಾ?",
+   "roman": "adu tumbaa jaasti erike. yaake anta kelabahudaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-03",
+   "native": "ಬೆಲೆಗಳು ಏರಿವೆ, ಬೇರೆ ಮನೆಗಳಿಗೆ ಇನ್ನೂ ಜಾಸ್ತಿ",
+   "roman": "belegalu erive, bere manegalige innoo jaasti",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-04",
+   "native": "ಅರ್ಥ ಆಯಿತು, ಆದರೆ ನಾನು ಯಾವಾಗಲೂ ಸಮಯಕ್ಕೆ ಕೊಟ್ಟಿದ್ದೇನೆ, ಮನೆ ಚೆನ್ನಾಗಿ ನೋಡಿಕೊಂಡಿದ್ದೇನೆ",
+   "roman": "artha aayitu, aadare naanu yaavaagaloo samayakke kottiddene, mane chennaagi nodikondiddene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-05",
+   "native": "ಹಾಗಾದರೆ ನೀವು ಏನು ಹೇಳುತ್ತೀರಿ?",
+   "roman": "haagaadare neevu enu helutteeri?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-06",
+   "native": "ಈಗ ಒಂದು ಸಾವಿರ, ಉಳಿದದ್ದು ಮುಂದಿನ ವರ್ಷ ಅಂತ ಯೋಚಿಸುತ್ತೀರಾ?",
+   "roman": "eega ondu saavira, ulidaddu mundina varsha anta yochisutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-07",
+   "native": "ಹೊಸ ಬಾಡಿಗೆದಾರರನ್ನು ಹುಡುಕಲು ಕೂಡ ಸಮಯ ಮತ್ತು ಹಣ ಬೇಕು",
+   "roman": "hosa baadigedaararannu hudukalu kooda samaya mattu hana beku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-08",
+   "native": "ಎರಡು ವರ್ಷದ ಒಪ್ಪಂದ ಮಾಡಿದರೆ ಇಬ್ಬರಿಗೂ ನೆಮ್ಮದಿ, ಹೇಗಿರುತ್ತದೆ?",
+   "roman": "eradu varshada oppanda maadidare ibbarigoo nemmadi, hegiruttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-09",
+   "native": "ದುರಸ್ತಿ ಮಾಡಿಸಿದರೆ ನ್ಯಾಯವಾದ ಮೊತ್ತ ಕೊಡಲು ಸಿದ್ಧ",
+   "roman": "durasti maadisidare nyaayavaada motta kodalu siddha",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-05-10",
+   "native": "ನಾವು ಒಪ್ಪಿದ್ದನ್ನು ಬರೆದಿಡೋಣ",
+   "roman": "naavu oppiddannu baredidona",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-05-02",
+   "wrong": [
+    "kn-b2-05-04",
+    "kn-b2-05-06",
+    "kn-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-05-04",
+   "extra": [
+    "ಹೊಸ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-05-08",
+   "wrong": [
+    "kn-b2-05-07",
+    "kn-b2-05-09",
+    "kn-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-05-07",
+   "extra": [
+    "ಎರಡು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-05-01",
+     "replies": [
+      {
+       "line": "kn-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-05-03",
+     "replies": [
+      {
+       "line": "kn-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-05-05",
+     "replies": [
+      {
+       "line": "kn-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-05-07",
+    "kn-b2-05-08",
+    "kn-b2-05-09",
+    "kn-b2-05-10"
+   ]
+  }
+ ]
+}

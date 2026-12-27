@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-03",
+ "title": "Old ways and new ways",
+ "story": "Your grandmother and your cousin disagree about how to hold a wedding.",
+ "tip": "Adding weight: not only, but also\nnicht nur …, sondern auch …",
+ "notes": {
+  "rp_goal": "Speak for both generations with respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Which tradition should be kept and which should change? Give one of each and explain why.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-03-01",
+   "pron": "dee YU-nguhn LOY-tuh in-tuh-re-SEE-ruhn zikh nikht mayr fewr un-zruh BROY-khuh, OH-der?",
+   "meaning": "Young people no longer care about our customs, do they?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-02",
+   "pron": "das VEWR-duh ikh nikht ZAH-guhn; FEE-luh toon es, ah-ber owf ee-ruh ahrt",
+   "meaning": "I would not say that; many care, but in their own way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-03",
+   "pron": "vah-RUM vo-luhn zee dan zoh ai-nuh ktsuh HOHKH-tsait?",
+   "meaning": "Then why do they want such a short wedding?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-04",
+   "pron": "fi-LAIKHT, vail ai-nuh LA-nguh dee fa-MEE-li-uh in SHUL-duhn shtewrtst",
+   "meaning": "Perhaps because a long one leaves the family in debt",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-05",
+   "pron": "vilst doo ZAH-guhn, un-zruh ahrt vahr falsh?",
+   "meaning": "Are you saying our ways were wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-06",
+   "pron": "KAI-nes-vayks; zee PAS-tuh tsoo ee-rer tsait, unt MAN-khuhs past owkh HOY-tuh nokh",
+   "meaning": "Not at all; they suited their time, and some still suit ours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-07",
+   "pron": "ain browkh helt zikh nikht noor, vail er alt ist, ZON-dern owkh, vail er newtst",
+   "meaning": "A custom survives not only because it is old but also because it is useful",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-08",
+   "pron": "FES-tuh BRI-nguhn MEN-shuhn tsoo-ZA-muhn, dee zikh zonst nee buh-GAYG-nuhn VEWR-duhn",
+   "meaning": "Festivals bring people together who would otherwise never meet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-09",
+   "pron": "AP-sha-fuhn zol-tuhn veer A-luhs, vas MEN-shuhn buh-SHEMT oh-der OWSG-rentst",
+   "meaning": "What we should drop is anything that shames or excludes people",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-03-10",
+   "pron": "YAY-duh ge-nay-ra-TSYOHN EN-dert ET-vahs unt fer-TAI-dikht es dan als trah-dee-TSYOHN",
+   "meaning": "Every generation changes something, and then defends it as tradition",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-03",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "en-c1-03-01",
+   "native": "Young people no longer care about our customs, do they?",
+   "roman": "Young people no longer care about our customs, do they?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-02",
+   "native": "I would not say that; many care, but in their own way",
+   "roman": "I would not say that; many care, but in their own way",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-03",
+   "native": "Then why do they want such a short wedding?",
+   "roman": "Then why do they want such a short wedding?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-04",
+   "native": "Perhaps because a long one leaves the family in debt",
+   "roman": "Perhaps because a long one leaves the family in debt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-05",
+   "native": "Are you saying our ways were wrong?",
+   "roman": "Are you saying our ways were wrong?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-06",
+   "native": "Not at all; they suited their time, and some still suit ours",
+   "roman": "Not at all; they suited their time, and some still suit ours",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-07",
+   "native": "A custom survives not only because it is old but also because it is useful",
+   "roman": "A custom survives not only because it is old but also because it is useful",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-08",
+   "native": "Festivals bring people together who would otherwise never meet",
+   "roman": "Festivals bring people together who would otherwise never meet",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-09",
+   "native": "What we should drop is anything that shames or excludes people",
+   "roman": "What we should drop is anything that shames or excludes people",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-03-10",
+   "native": "Every generation changes something, and then defends it as tradition",
+   "roman": "Every generation changes something, and then defends it as tradition",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-03-02",
+   "wrong": [
+    "en-c1-03-04",
+    "en-c1-03-06",
+    "en-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-03-04",
+   "extra": [
+    "custom"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-03-08",
+   "wrong": [
+    "en-c1-03-07",
+    "en-c1-03-09",
+    "en-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-03-07",
+   "extra": [
+    "Festivals"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-03-01",
+     "replies": [
+      {
+       "line": "en-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-03-03",
+     "replies": [
+      {
+       "line": "en-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-03-05",
+     "replies": [
+      {
+       "line": "en-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-03-07",
+    "en-c1-03-08",
+    "en-c1-03-09",
+    "en-c1-03-10"
+   ]
+  }
+ ]
+}

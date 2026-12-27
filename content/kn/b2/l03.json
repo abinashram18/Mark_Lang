@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-03",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "kn-b2-03-01",
+   "native": "ಮಕ್ಕಳಿಗೆ ಸ್ವಂತ ಫೋನ್ ಇರಬೇಕಾ?",
+   "roman": "makkalige svanta phon irabekaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-02",
+   "native": "ವಯಸ್ಸು ಮತ್ತು ಬಳಸುವ ರೀತಿಯ ಮೇಲೆ ಅಂತ ನನಗನಿಸುತ್ತದೆ",
+   "roman": "vayassu mattu balasuva reetiya mele anta nanaganisuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-03",
+   "native": "ಆದರೆ ಅವರ ಕ್ಲಾಸಿನಲ್ಲಿ ಎಲ್ಲರ ಹತ್ತಿರ ಇದೆ",
+   "roman": "aadare avara klaasinalli ellara hattira ide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-04",
+   "native": "ಇರಬಹುದು, ಆದರೆ ಅದರಿಂದ ಅದು ಅವರಿಗೆ ಒಳ್ಳೆಯದು ಅಂತ ಆಗುವುದಿಲ್ಲ",
+   "roman": "irabahudu, aadare adarinda adu avarige olleyadu anta aaguvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-05",
+   "native": "ಇಲ್ಲದಿದ್ದರೆ ಅವರನ್ನು ಹೇಗೆ ಸಂಪರ್ಕಿಸುತ್ತೀರಿ?",
+   "roman": "illadiddare avarannu hege samparkisutteeri?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-06",
+   "native": "ಮನೆಗೆ ಫೋನ್ ಮಾಡಲು ಸಾಧಾರಣ ಫೋನ್ ಸಾಕು",
+   "roman": "manege phon maadalu saadhaarana phon saaku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-07",
+   "native": "ಮಕ್ಕಳು ರಾತ್ರಿ ತಡವಾಗಿ ಸ್ಕ್ರೀನ್ ನೋಡಿದರೆ ಸರಿಯಾಗಿ ನಿದ್ದೆ ಮಾಡುವುದಿಲ್ಲ",
+   "roman": "makkalu raatri tadavaagi skreen nodidare sariyaagi nidde maaduvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-08",
+   "native": "ಫೋನನ್ನು ಪೂರ್ತಿ ನಿಷೇಧಿಸಿದರೆ ಕದ್ದು ಬಳಸುತ್ತಾರೆ",
+   "roman": "phonannu poorti nishedhisidare kaddu balasuttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-09",
+   "native": "ಪೋಷಕರು ಆಜ್ಞೆ ಮಾಡುವ ಬದಲು ಮಾದರಿಯಾಗಬೇಕು",
+   "roman": "poshakaru aajnje maaduva badalu maadariyaagabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-03-10",
+   "native": "ದಿನಾ ಜಗಳಕ್ಕಿಂತ ಕೆಲವು ಸ್ಪಷ್ಟ ನಿಯಮಗಳು ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತವೆ",
+   "roman": "dinaa jagalakkinta kelavu spashta niyamagalu chennaagi kelasa maaduttave",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-03-02",
+   "wrong": [
+    "kn-b2-03-04",
+    "kn-b2-03-06",
+    "kn-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-03-04",
+   "extra": [
+    "ಮಕ್ಕಳು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-03-08",
+   "wrong": [
+    "kn-b2-03-07",
+    "kn-b2-03-09",
+    "kn-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-03-07",
+   "extra": [
+    "ಫೋನನ್ನು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-03-01",
+     "replies": [
+      {
+       "line": "kn-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-03-03",
+     "replies": [
+      {
+       "line": "kn-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-03-05",
+     "replies": [
+      {
+       "line": "kn-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-03-07",
+    "kn-b2-03-08",
+    "kn-b2-03-09",
+    "kn-b2-03-10"
+   ]
+  }
+ ]
+}

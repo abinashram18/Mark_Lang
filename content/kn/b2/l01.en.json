@@ -1,0 +1,76 @@
+{
+ "id": "kn-b2-01",
+ "title": "Your strengths at an interview",
+ "story": "The interviewer closes your file and looks up.",
+ "tip": "Experience up to now: have been doing, for, since\nನಾನು ಮೂರು ವರ್ಷದಿಂದ … ಮಾಡುತ್ತಿದ್ದೇನೆ",
+ "notes": {
+  "rp_goal": "Talk about your experience and strengths with examples.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Introduce yourself for a job: experience, one strength with an example, and why this job.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "kn-b2-01-01",
+   "pron": "NIM-ma A-nu-bha-va-da BAG-ge HE-li",
+   "meaning": "Could you tell me about your experience?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-02",
+   "pron": "NAA-nu MOO-ru VAR-sha-din-da KAS-ta-mar SAR-vis-nal-li KE-la-sa MAA-dut-tid-de-ne",
+   "meaning": "I have been working in customer service for three years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-03",
+   "pron": "NIM-ma DOD-da SHAK-ti E-nu?",
+   "meaning": "What would you say is your greatest strength?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-04",
+   "pron": "GRAA-ha-ka KO-pa-dal-lid-da-roo NAA-nu SHAAN-ta-vaa-gi-rut-te-ne",
+   "meaning": "I stay calm, even when a customer is angry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-05",
+   "pron": "EE-gi-na KE-la-sa YAA-ke bi-da-BE-ku?",
+   "meaning": "Why do you want to leave your present job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-06",
+   "pron": "IN-noo ka-li-ya-BE-ku, ja-VAAB-daa-ri te-ge-du-kol-la-BE-ku",
+   "meaning": "I want to learn more and take on responsibility",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-07",
+   "pron": "u-DAA-ha-ra-ne-ge, KA-le-da VAR-sha YAA-rin-da-loo AA-ga-da SA-ma-sye-yan-nu NAA-nu BA-ge-ha-ri-si-de",
+   "meaning": "For example, last year I solved a problem that nobody else could",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-08",
+   "pron": "IL-la AN-na-lu AA-ga-di-ru-vu-du NAN-na DAUR-ba-lya, AA-da-re tid-di-kol-lut-tid-DE-ne",
+   "meaning": "My weakness is that I find it hard to say no, but I am working on it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-09",
+   "pron": "BE-le-ya-lu a-va-KAA-sha KO-du-vu-da-rin-da NIM-ma KAM-pa-ni NA-na-ge ISH-ta",
+   "meaning": "Your company interests me because it gives people room to grow",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-01-10",
+   "pron": "AI-du VAR-sha-dal-li ON-du CHIK-ka TAN-da-van-nu na-de-sut-TE-ne an-du-kon-did-DE-ne",
+   "meaning": "In five years I see myself leading a small team",
+   "status": "ai_draft"
+  }
+ ]
+}

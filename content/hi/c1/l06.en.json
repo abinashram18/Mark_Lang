@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-06",
+ "title": "A healthier town",
+ "story": "The council wants ideas to stop more people falling ill.",
+ "tip": "Preferring another way: rather than, we should\n… के बजाय हमें … चाहिए",
+ "notes": {
+  "rp_goal": "Propose a policy and judge its costs.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Who is responsible for health: the person or the government? Propose one policy.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-06-01",
+   "pron": "SE-hat to har KI-si kaa AP-naa MAAM-laa hai",
+   "meaning": "Surely people's health is their own business",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-02",
+   "pron": "kuchh had tak hi, KYON-ki ha-MAA-raa MAA-haul ha-MAA-ri PA-sand ko GADH-taa hai",
+   "meaning": "Only partly, because our surroundings shape what we choose",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-03",
+   "pron": "to kya aap MEE-the pey par kar la-GAA-en-ge?",
+   "meaning": "Would you tax sweet drinks, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-04",
+   "pron": "LA-gaa SAK-taa hoon, BA-shar-te PAI-saa PAAR-kon aur saaf PAA-ni par kharch ho",
+   "meaning": "I might, provided the money is spent on parks and clean water",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-05",
+   "pron": "kya yeh gha-REE-bon ko SA-zaa DE-naa nahin HO-gaa?",
+   "meaning": "Is that not punishing the poor?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-06",
+   "pron": "ho SAK-taa hai, jab tak saath saath PAUSH-tik KHAA-naa SAS-taa na ho",
+   "meaning": "It could be, unless healthy food becomes cheaper at the same time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-07",
+   "pron": "LO-gon ko dosh DE-ne ke BA-jaay HA-men SE-hat-mand VI-kalp ko AA-saan ba-NAA-naa CHAA-hi-e",
+   "meaning": "Rather than blaming people, we should make the healthy choice the easy one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-08",
+   "pron": "ek SU-rak-shit PAI-dal RAAS-taa sau POS-ta-ron se ZYAA-daa BHA-laa kar SAK-taa hai",
+   "meaning": "A safe footpath may do more good than a hundred posters",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-09",
+   "pron": "I-laaj ke mu-QAAB-le BA-chaav BA-hut SAS-taa hai, phir bhi U-se BA-hut kam PAI-saa MIL-taa hai",
+   "meaning": "Prevention costs far less than treatment, yet it receives far less money",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-06-10",
+   "pron": "na-TEE-je AA-ne mein BAR-son la-GEN-ge, i-SEE-li-e HA-men A-bhi SHU-roo KAR-naa CHAA-hi-e",
+   "meaning": "Results will take years, which is exactly why we should start now",
+   "status": "ai_draft"
+  }
+ ]
+}

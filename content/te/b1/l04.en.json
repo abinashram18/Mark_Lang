@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\n… చేయగలరా?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-04-01",
+   "pron": "AN-ni BAA-gun-naa-yaa?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-02",
+   "pron": "KSHA-min-chan-di, NE-nu CHEP-pin-di I-di KAA-du",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-03",
+   "pron": "AY-yo, MEE-ru em a-di-GAA-ru?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-04",
+   "pron": "ul-li-PAA-ya LE-ni vej rais a-di-GAA-nu",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-05",
+   "pron": "DEEN-ni MAAR-chi iv-va-man-TAA-raa?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-06",
+   "pron": "A-vu-nu, KON-chem TVA-ra-gaa TEE-su-ku-raa-ga-la-raa?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-07",
+   "pron": "DAA-daa-pu NA-la-bhai ni-mi-SHAA-la NUN-chi E-du-ru CHOOS-tun-naam",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-08",
+   "pron": "GO-da-va pet-TAA-la-ni LE-du, KAA-ni BIL-lu KOO-daa CHOO-dan-di",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-09",
+   "pron": "PO-yi-na-saa-ri RU-chi BAA-gun-di, AN-du-ke MAL-li VACH-chaam",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-04-10",
+   "pron": "AR-tham CHE-su-ku-ni sa-ri-CHE-si-nan-du-ku dhan-ya-VAA-daa-lu",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

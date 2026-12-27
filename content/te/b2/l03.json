@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-03",
+ "lang": "te",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "te-b2-03-01",
+   "native": "పిల్లలకు సొంత ఫోన్ ఉండాలా?",
+   "roman": "pillalaku sonta phon undaalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-02",
+   "native": "వయసును, ఎలా వాడతారనేదాన్ని బట్టి అని అనుకుంటున్నాను",
+   "roman": "vayasunu, elaa vaadataaranedaanni batti ani anukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-03",
+   "native": "కానీ వాళ్ళ క్లాసులో అందరికీ ఉంది",
+   "roman": "kaani vaalla klaasulo andariki undi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-04",
+   "native": "ఉండొచ్చు, కానీ అంత మాత్రాన అది వాళ్ళకు మంచిదని కాదు",
+   "roman": "undochchu, kaani anta maatraana adi vaallaku manchidani kaadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-05",
+   "native": "లేకపోతే వాళ్ళతో ఎలా మాట్లాడతారు?",
+   "roman": "lekapote vaallato elaa maatlaadataaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-06",
+   "native": "ఇంటికి ఫోన్ చేయడానికి మామూలు ఫోన్ చాలు",
+   "roman": "intiki phon cheyadaaniki maamoolu phon chaalu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-07",
+   "native": "పిల్లలు రాత్రి ఆలస్యంగా స్క్రీన్ చూస్తే సరిగా నిద్రపోరు",
+   "roman": "pillalu raatri aalasyangaa skreen chooste sarigaa nidraporu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-08",
+   "native": "ఫోన్ పూర్తిగా నిషేధిస్తే దొంగచాటుగా వాడతారు",
+   "roman": "phon poortigaa nishedhiste dongachaatugaa vaadataaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-09",
+   "native": "తల్లిదండ్రులు ఆజ్ఞలు ఇవ్వడం కాదు, ఆదర్శంగా ఉండాలి",
+   "roman": "tallidandrulu aajnjalu ivvadam kaadu, aadarshangaa undaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-03-10",
+   "native": "రోజూ గొడవ పడడం కంటే కొన్ని స్పష్టమైన నియమాలు బాగా పని చేస్తాయి",
+   "roman": "rojoo godava padadam kante konni spashtamaina niyamaalu baagaa pani chestaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-03-02",
+   "wrong": [
+    "te-b2-03-04",
+    "te-b2-03-06",
+    "te-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-03-04",
+   "extra": [
+    "పిల్లలు"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-03-08",
+   "wrong": [
+    "te-b2-03-07",
+    "te-b2-03-09",
+    "te-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-03-07",
+   "extra": [
+    "ఫోన్"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-03-01",
+     "replies": [
+      {
+       "line": "te-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-03-03",
+     "replies": [
+      {
+       "line": "te-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-03-05",
+     "replies": [
+      {
+       "line": "te-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-03-07",
+    "te-b2-03-08",
+    "te-b2-03-09",
+    "te-b2-03-10"
+   ]
+  }
+ ]
+}

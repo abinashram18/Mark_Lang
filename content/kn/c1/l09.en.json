@@ -1,0 +1,76 @@
+{
+ "id": "kn-c1-09",
+ "title": "Why learn a language?",
+ "story": "A student says phones can translate everything, so why bother.",
+ "tip": "Building up: the more, the more; it is through\nಎಷ್ಟು … ಅಷ್ಟು …; … ಮೂಲಕವೇ …",
+ "notes": {
+  "rp_goal": "Persuade with reasons and a story of your own.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Persuade someone to learn a language: two reasons, one story and an answer to their doubt.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "kn-c1-09-01",
+   "pron": "phon a-nu-VAA-da MAA-du-vaa-ga BHAA-she YAA-ke ka-li-ya-BE-ku?",
+   "meaning": "Why learn a language when my phone can translate?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-02",
+   "pron": "phon PA-da-ga-lan-nu TA-lu-pi-sa-bal-la-du, AA-da-re ni-ma-GAA-gi SNE-hi-ta-ran-nu MAA-da-laa-ra-du",
+   "meaning": "A phone can pass on words, but it cannot make friends for you",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-03",
+   "pron": "NAN-na VA-yas-si-nal-li SHU-ru MAA-da-lu ta-da-VAA-gil-la-vaa?",
+   "meaning": "Is it not too late to start at my age?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-04",
+   "pron": "DOD-da-va-ru uch-CHAA-ra ni-DHAA-na-vaa-gi KA-li-ya-ba-hu-du, AA-da-re VYAA-ka-ra-na BE-ga AR-tha MAA-di-kol-lut-taa-re",
+   "meaning": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-05",
+   "pron": "NEE-ve A-dan-nu HE-ge SAA-dhi-si-di-ri?",
+   "meaning": "How did you manage it yourself?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-06",
+   "pron": "DI-naa SVAL-pa MAA-taa-dut-tid-de, TAP-pu-ga-li-ge HE-da-ra-lil-la",
+   "meaning": "I spoke a little every day and was not afraid of mistakes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-07",
+   "pron": "ESH-tu HECH-chu MAA-taa-dut-tee-ro ASH-tu KA-di-me MA-nas-si-nal-li a-nu-VAA-da MAA-dut-tee-ri",
+   "meaning": "The more you speak, the less you translate in your head",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-08",
+   "pron": "IN-non-du BHAA-she-ya MOO-la-ka-ve NAM-ma BHAA-she-ya ROO-dhi-ga-lan-nu ga-ma-ni-sut-TE-ve",
+   "meaning": "It is through another language that we notice the habits of our own",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-09",
+   "pron": "MO-da-la SA-la A-pa-ri-chi-ta-rob-ba-ru NAN-na JO-ki-ge nak-KAA-ga, SHRA-ma SAAR-tha-ka A-ni-si-tu",
+   "meaning": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-10",
+   "pron": "HAA-gaa-gi sid-dha-RAA-gu-va-va-re-ge KAA-ya-be-di; I-vat-te ON-du VAA-kya-din-da SHU-ru MAA-di",
+   "meaning": "So do not wait to be ready; begin with one sentence today",
+   "status": "ai_draft"
+  }
+ ]
+}

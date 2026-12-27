@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-04",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "en-c1-04-01",
+   "native": "I want this released next week. Any objections?",
+   "roman": "I want this released next week. Any objections?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-02",
+   "native": "I see why speed matters; however, I have one serious concern",
+   "roman": "I see why speed matters; however, I have one serious concern",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-03",
+   "native": "We cannot keep putting it off",
+   "roman": "We cannot keep putting it off",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-04",
+   "native": "I agree, which is why I suggest releasing a smaller part first",
+   "roman": "I agree, which is why I suggest releasing a smaller part first",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-05",
+   "native": "And if our competitor gets there before us?",
+   "roman": "And if our competitor gets there before us?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-06",
+   "native": "Customers will forgive a late product more easily than a broken one",
+   "roman": "Customers will forgive a late product more easily than a broken one",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-07",
+   "native": "The last time we rushed, we spent two months repairing the damage",
+   "roman": "The last time we rushed, we spent two months repairing the damage",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-08",
+   "native": "I may be wrong, but the test results do not give me confidence",
+   "roman": "I may be wrong, but the test results do not give me confidence",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-09",
+   "native": "Could we agree on what must work before we release?",
+   "roman": "Could we agree on what must work before we release?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-04-10",
+   "native": "Whatever you decide, I will do my best to make it succeed",
+   "roman": "Whatever you decide, I will do my best to make it succeed",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-04-02",
+   "wrong": [
+    "en-c1-04-04",
+    "en-c1-04-06",
+    "en-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-04-04",
+   "extra": [
+    "The"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-04-08",
+   "wrong": [
+    "en-c1-04-07",
+    "en-c1-04-09",
+    "en-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-04-07",
+   "extra": [
+    "I"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-04-01",
+     "replies": [
+      {
+       "line": "en-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-04-03",
+     "replies": [
+      {
+       "line": "en-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-04-05",
+     "replies": [
+      {
+       "line": "en-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-04-07",
+    "en-c1-04-08",
+    "en-c1-04-09",
+    "en-c1-04-10"
+   ]
+  }
+ ]
+}

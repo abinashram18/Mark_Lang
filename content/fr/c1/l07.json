@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-07",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "fr-c1-07-01",
+   "native": "Que montre ce graphique ?",
+   "roman": "Que montre ce graphique ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-02",
+   "native": "Il montre comment les gens allaient au travail sur dix ans",
+   "roman": "Il montre comment les gens allaient au travail sur dix ans",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-03",
+   "native": "Quel est le changement le plus frappant ?",
+   "roman": "Quel est le changement le plus frappant ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-04",
+   "native": "L'usage du métro a fortement augmenté, passant de dix à quarante pour cent",
+   "roman": "L'usage du métro a fortement augmenté, passant de dix à quarante pour cent",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-05",
+   "native": "Et les autres moyens de transport ?",
+   "roman": "Et les autres moyens de transport ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-06",
+   "native": "Le bus a légèrement reculé, tandis que le vélo est resté presque stable",
+   "roman": "Le bus a légèrement reculé, tandis que le vélo est resté presque stable",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-07",
+   "native": "Dans l'ensemble, les transports en commun sont devenus bien plus populaires",
+   "roman": "Dans l'ensemble, les transports en commun sont devenus bien plus populaires",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-08",
+   "native": "Le plus grand bond a eu lieu après l'ouverture de la deuxième ligne",
+   "roman": "Le plus grand bond a eu lieu après l'ouverture de la deuxième ligne",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-09",
+   "native": "À la fin, il y avait deux fois plus de gens dans le métro qu'en voiture",
+   "roman": "À la fin, il y avait deux fois plus de gens dans le métro qu'en voiture",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-10",
+   "native": "Cela s'explique peut-être par la hausse de l'essence et les routes encombrées",
+   "roman": "Cela s'explique peut-être par la hausse de l'essence et les routes encombrées",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-07-02",
+   "wrong": [
+    "fr-c1-07-04",
+    "fr-c1-07-06",
+    "fr-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-07-04",
+   "extra": [
+    "Dans"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-07-08",
+   "wrong": [
+    "fr-c1-07-07",
+    "fr-c1-07-09",
+    "fr-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-07-07",
+   "extra": [
+    "Le"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-07-01",
+     "replies": [
+      {
+       "line": "fr-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-07-03",
+     "replies": [
+      {
+       "line": "fr-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-07-05",
+     "replies": [
+      {
+       "line": "fr-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-07-07",
+    "fr-c1-07-08",
+    "fr-c1-07-09",
+    "fr-c1-07-10"
+   ]
+  }
+ ]
+}

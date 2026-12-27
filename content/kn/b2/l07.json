@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-07",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "kn-b2-07-01",
+   "native": "ಪ್ರತಿ ಬೇಸಿಗೆಯಲ್ಲಿ ನಮಗೆ ನೀರಿನ ಕೊರತೆ ಯಾಕೆ?",
+   "roman": "prati besigeyalli namage neerina korate yaake?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-02",
+   "native": "ತುಂಬಾ ನೀರು ವ್ಯರ್ಥವಾಗುತ್ತದೆ, ಸಂಗ್ರಹಿಸುವುದು ಬಹಳ ಕಡಿಮೆ",
+   "roman": "tumbaa neeru vyarthavaaguttade, sangrahisuvudu bahala kadime",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-03",
+   "native": "ಅದು ಸರ್ಕಾರದ ಕೆಲಸ ಅಲ್ಲವಾ?",
+   "roman": "adu sarkaarada kelasa allavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-04",
+   "native": "ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ, ಆದರೆ ಪ್ರತಿ ಮನೆಯಲ್ಲೂ ತುಂಬಾ ಮಾಡಬಹುದು",
+   "roman": "svalpa mattige, aadare prati maneyalloo tumbaa maadabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-05",
+   "native": "ಹಾಗಾದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+   "roman": "haagaadare modalu enu maadabeku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-06",
+   "native": "ಸೋರುವ ಪೈಪುಗಳನ್ನು ತಕ್ಷಣ ಸರಿಪಡಿಸಬೇಕು",
+   "roman": "soruva paipugalannu takshana saripadisabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-07",
+   "native": "ಮಾಳಿಗೆಯ ಮಳೆನೀರನ್ನು ಸಂಗ್ರಹಿಸಿ ತೋಟಕ್ಕೆ ಬಳಸಬಹುದು",
+   "roman": "maaligeya maleneerannu sangrahisi totakke balasabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-08",
+   "native": "ಹತ್ತಿರದ ಕೆರೆ ವರ್ಷಗಳಿಂದ ಕಸದಿಂದ ತುಂಬಿದೆ",
+   "roman": "hattirada kere varshagalinda kasadinda tumbide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-09",
+   "native": "ಈಗಲೇ ಏನೂ ಮಾಡದಿದ್ದರೆ ಬಾವಿಗಳು ಬತ್ತಿಹೋಗುತ್ತವೆ",
+   "roman": "eegale enoo maadadiddare baavigalu battihoguttave",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-07-10",
+   "native": "ಸಾವಿರಾರು ಜನ ಮಾಡಿದಾಗ ಚಿಕ್ಕ ಬದಲಾವಣೆಯೂ ದೊಡ್ಡದು",
+   "roman": "saaviraaru jana maadidaaga chikka badalaavaneyoo doddadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-07-02",
+   "wrong": [
+    "kn-b2-07-04",
+    "kn-b2-07-06",
+    "kn-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-07-04",
+   "extra": [
+    "ಮಾಳಿಗೆಯ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-07-08",
+   "wrong": [
+    "kn-b2-07-07",
+    "kn-b2-07-09",
+    "kn-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-07-07",
+   "extra": [
+    "ಹತ್ತಿರದ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-07-01",
+     "replies": [
+      {
+       "line": "kn-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-07-03",
+     "replies": [
+      {
+       "line": "kn-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-07-05",
+     "replies": [
+      {
+       "line": "kn-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-07-07",
+    "kn-b2-07-08",
+    "kn-b2-07-09",
+    "kn-b2-07-10"
+   ]
+  }
+ ]
+}

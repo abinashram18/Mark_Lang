@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-07",
+ "title": "Describing a chart",
+ "story": "An examiner slides a chart of city travel across the table.",
+ "tip": "Trends: rose from, fell by, remained stable\n… से बढ़कर … हुआ; घट गया; लगभग वही रहा",
+ "notes": {
+  "rp_goal": "Report the trends clearly and suggest why.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a change in numbers: the overall trend, two details, one comparison and a likely cause.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-07-01",
+   "pron": "yeh chaart kya di-KHAA-taa hai?",
+   "meaning": "What does this chart show?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-02",
+   "pron": "yeh di-KHAA-taa hai ki das saal mein log kaam par KAI-se JAA-te the",
+   "meaning": "It shows how people travelled to work over ten years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-03",
+   "pron": "SAB-se dhyaan KHEENCH-ne VAA-laa BAD-laav kya hai?",
+   "meaning": "What is the most striking change?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-04",
+   "pron": "ME-tro kaa is-TE-maal TE-zi se das se BADH-kar CHAA-lees PRA-ti-shat ho GA-yaa",
+   "meaning": "The use of the metro rose sharply, from ten to forty per cent",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-05",
+   "pron": "aur BAA-qi SAADH-non kaa kya HU-aa?",
+   "meaning": "And what happened to the others?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-06",
+   "pron": "bas kaa SA-far THO-daa GHA-taa, JAB-ki SAA-i-kil LAG-bhag VA-hi RA-hi",
+   "meaning": "Travel by bus fell slightly, while cycling remained almost stable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-07",
+   "pron": "kul mi-LAA-kar is DAU-raan SAAR-vaj-nik PA-riv-han BA-hut LO-ka-priy ho GA-yaa",
+   "meaning": "Overall, public transport became far more popular during this period",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-08",
+   "pron": "SAB-se BA-di CHHA-laang DOO-sri LAA-in KHUL-ne ke baad AA-i",
+   "meaning": "The biggest jump came after the second line opened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-09",
+   "pron": "AA-khir tak kaar cha-LAA-ne VAA-lon se DO-gu-ne log ME-tro se JAA-ne LA-ge",
+   "meaning": "By the end, twice as many people took the metro as drove a car",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-07-10",
+   "pron": "IS-ki VA-jah PE-trol ke BADH-te daam aur bheed BHA-ri SAD-ken ho SAK-ti hain",
+   "meaning": "This may be explained by rising fuel prices and crowded roads",
+   "status": "ai_draft"
+  }
+ ]
+}

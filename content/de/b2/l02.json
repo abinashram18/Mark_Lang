@@ -1,0 +1,266 @@
+{
+ "id": "de-b2-02",
+ "lang": "de",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "de-b2-02-01",
+   "native": "Was halten Sie vom Homeoffice?",
+   "roman": "Was halten Sie vom Homeoffice?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-02-02",
+   "native": "Meiner Meinung nach spart es viel Zeit",
+   "roman": "Meiner Meinung nach spart es viel Zeit",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-02-03",
+   "native": "Aber arbeiten die Leute zu Hause wirklich?",
+   "roman": "Aber arbeiten die Leute zu Hause wirklich?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-02-04",
+   "native": "Die meisten schon, wenn man die Arbeit an den Ergebnissen misst",
+   "roman": "Die meisten schon, wenn man die Arbeit an den Ergebnissen misst",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-02-05",
+   "native": "Würden Ihnen die Kollegen nicht fehlen?",
+   "roman": "Würden Ihnen die Kollegen nicht fehlen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wuerden Ihnen die Kollegen nicht fehlen?"
+   ]
+  },
+  {
+   "id": "de-b2-02-06",
+   "native": "Doch, deshalb wären zwei Tage im Büro ideal",
+   "roman": "Doch, deshalb wären zwei Tage im Büro ideal",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Doch, deshalb waeren zwei Tage im Buero ideal"
+   ]
+  },
+  {
+   "id": "de-b2-02-07",
+   "native": "Einerseits vermeidet man den Verkehr und hat Zeit für die Familie",
+   "roman": "Einerseits vermeidet man den Verkehr und hat Zeit für die Familie",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Einerseits vermeidet man den Verkehr und hat Zeit fuer die Familie"
+   ]
+  },
+  {
+   "id": "de-b2-02-08",
+   "native": "Andererseits kann man sich einsam fühlen, und die Arbeit endet nie",
+   "roman": "Andererseits kann man sich einsam fühlen, und die Arbeit endet nie",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Andererseits kann man sich einsam fuehlen, und die Arbeit endet nie"
+   ]
+  },
+  {
+   "id": "de-b2-02-09",
+   "native": "Es hängt auch davon ab, ob man einen ruhigen Platz hat",
+   "roman": "Es hängt auch davon ab, ob man einen ruhigen Platz hat",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Es haengt auch davon ab, ob man einen ruhigen Platz hat"
+   ]
+  },
+  {
+   "id": "de-b2-02-10",
+   "native": "Alles in allem würde ich eine Mischung aus beidem wählen",
+   "roman": "Alles in allem würde ich eine Mischung aus beidem wählen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Alles in allem wuerde ich eine Mischung aus beidem waehlen"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-02-02",
+   "wrong": [
+    "de-b2-02-04",
+    "de-b2-02-06",
+    "de-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-02-04",
+   "extra": [
+    "Einerseits"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-02-08",
+   "wrong": [
+    "de-b2-02-07",
+    "de-b2-02-09",
+    "de-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-02-07",
+   "extra": [
+    "Andererseits"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-02-01",
+     "replies": [
+      {
+       "line": "de-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-02-03",
+     "replies": [
+      {
+       "line": "de-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-02-05",
+     "replies": [
+      {
+       "line": "de-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-02-07",
+    "de-b2-02-08",
+    "de-b2-02-09",
+    "de-b2-02-10"
+   ]
+  }
+ ]
+}

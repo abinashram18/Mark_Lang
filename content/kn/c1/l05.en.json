@@ -1,0 +1,76 @@
+{
+ "id": "kn-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nನಾನು … ಧನ್ಯವಾದ ಹೇಳಲು ಬಯಸುತ್ತೇನೆ; … ಇಲ್ಲದೆ … ಆಗುತ್ತಿರಲಿಲ್ಲ",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "kn-c1-05-01",
+   "pron": "DA-ya-vit-tu VE-di-ke-ge BAN-du E-ra-du MAA-tu HE-li",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-02",
+   "pron": "EL-la-ri-goo SHU-bha SAN-je. I-dan-nu NAA-nu ni-REEK-shi-si-ye I-ra-lil-la",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-03",
+   "pron": "i PRA-shas-ti PA-de-yu-vu-du HE-ga-ni-sut-ti-de?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-04",
+   "pron": "GAU-ra-va A-ni-sut-ti-de, NI-ja HE-la-be-ken-da-re SVAL-pa AA-tan-ka-voo I-de",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-05",
+   "pron": "YAA-ran-naa-da-roo NE-ne-ya-lu ba-ya-sut-TEE-raa?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-06",
+   "pron": "ON-doo DOO-ru IL-la-de TA-da-va-re-ge ID-da NAN-na TAN-dak-ke dhan-ya-VAA-da HE-la-lu ba-ya-sut-TE-ne",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-07",
+   "pron": "NAN-na KU-tum-ba-da TAAL-me IL-la-de i KE-la-sa MU-gi-sa-lu AA-gut-ti-ra-lil-la",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-08",
+   "pron": "YAA-va PRASH-ne-yoo DAD-da-ta-na AL-la AN-ta IL-li-na NAN-na MO-da-la GU-ru TO-ri-si-da-ru",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-09",
+   "pron": "i PRA-shas-ti-ya ME-le NAN-na HE-sa-ri-de, AA-da-re I-du NAM-mel-la-ra-du",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-05-10",
+   "pron": "MUM-ba-ru-va VAR-sha NA-ma-ge SAM-bhra-mi-sa-lu IN-noo HA-la-vu KAA-ra-na KO-da-li",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

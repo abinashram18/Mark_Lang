@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-08",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "hi-c1-08-01",
+   "native": "क्या आपको वह नौकरी ठुकराने का कभी पछतावा होता है?",
+   "roman": "kya aapko voh naukri thukraane kaa kabhi pachhtaavaa hotaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-02",
+   "native": "कभी कभी, हालाँकि मुझे अब भी लगता है कि फ़ैसला सही था",
+   "roman": "kabhi kabhi, haalaanki mujhe ab bhi lagtaa hai ki faislaa sahi thaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-03",
+   "native": "वह इतना मुश्किल क्यों था?",
+   "roman": "voh itnaa mushkil kyon thaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-04",
+   "native": "वेतन बहुत अच्छा था, पर माँ बाप को मेरी पास में ज़रूरत थी",
+   "roman": "vetan bahut achchhaa thaa, par maan baap ko meri paas mein zaroorat thi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-05",
+   "native": "क्या आज भी आप वही फ़ैसला करेंगे?",
+   "roman": "kya aaj bhi aap vahi faislaa karenge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-06",
+   "native": "शायद, पर सोचने के लिए और समय माँगूँगा",
+   "roman": "shaayad, par sochne ke lie aur samay maangoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-07",
+   "native": "अगर मैं चला गया होता, तो ज़्यादा कमाता, पर वे साल खो देता",
+   "roman": "agar main chalaa gayaa hotaa, to zyaadaa kamaataa, par ve saal kho detaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-08",
+   "native": "मैंने तौला कि क्या बाद में वापस मिल सकता है और क्या नहीं",
+   "roman": "mainne taulaa ki kya baad mein vaapas mil saktaa hai aur kya nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-09",
+   "native": "पैसा दोबारा कमाया जा सकता है; अपनों के साथ का समय नहीं",
+   "roman": "paisaa dobaaraa kamaayaa jaa saktaa hai; apnon ke saath kaa samay nahin",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-08-10",
+   "native": "मैंने सीखा कि ठंडे दिमाग़ से फ़ैसला करो और फिर पीछे देखना छोड़ दो",
+   "roman": "mainne seekhaa ki thande dimaagh se faislaa karo aur phir peechhe dekhnaa chhod do",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-08-02",
+   "wrong": [
+    "hi-c1-08-04",
+    "hi-c1-08-06",
+    "hi-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-08-04",
+   "extra": [
+    "अगर"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-08-08",
+   "wrong": [
+    "hi-c1-08-07",
+    "hi-c1-08-09",
+    "hi-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-08-07",
+   "extra": [
+    "मैंने"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-08-01",
+     "replies": [
+      {
+       "line": "hi-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-08-03",
+     "replies": [
+      {
+       "line": "hi-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-08-05",
+     "replies": [
+      {
+       "line": "hi-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-08-07",
+    "hi-c1-08-08",
+    "hi-c1-08-09",
+    "hi-c1-08-10"
+   ]
+  }
+ ]
+}

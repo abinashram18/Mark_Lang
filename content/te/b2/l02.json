@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-02",
+ "lang": "te",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "te-b2-02-01",
+   "native": "ఇంటి నుంచి పని చేయడం గురించి మీరేమనుకుంటారు?",
+   "roman": "inti nunchi pani cheyadam gurinchi meeremanukuntaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-02",
+   "native": "నా అభిప్రాయంలో చాలా సమయం మిగులుతుంది",
+   "roman": "naa abhipraayanlo chaalaa samayam migulutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-03",
+   "native": "కానీ ఇంట్లో నిజంగా పని చేస్తారా?",
+   "roman": "kaani intlo nijangaa pani chestaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-04",
+   "native": "పనిని ఫలితాలతో కొలిస్తే చాలామంది చేస్తారు",
+   "roman": "panini phalitaalato koliste chaalaamandi chestaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-05",
+   "native": "తోటి ఉద్యోగులు గుర్తు రారా?",
+   "roman": "toti udyogulu gurtu raaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-06",
+   "native": "వస్తారు, అందుకే రెండు రోజులు ఆఫీసుకు వెళ్ళడం బాగుంటుంది",
+   "roman": "vastaaru, anduke rendu rojulu aapheesuku velladam baaguntundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-07",
+   "native": "ఒక వైపు ట్రాఫిక్ తప్పుతుంది, కుటుంబంతో సమయం దొరుకుతుంది",
+   "roman": "oka vaipu traaphik tapputundi, kutumbanto samayam dorukutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-08",
+   "native": "మరో వైపు ఒంటరిగా అనిపిస్తుంది, పని అస్సలు అయిపోదు",
+   "roman": "maro vaipu ontarigaa anipistundi, pani assalu ayipodu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-09",
+   "native": "ప్రశాంతమైన చోటు ఉందా లేదా అన్నదాని మీద కూడా ఆధారపడుతుంది",
+   "roman": "prashaantamaina chotu undaa ledaa annadaani meeda koodaa aadhaarapadutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-02-10",
+   "native": "అన్నీ చూస్తే నేను రెండూ కలిసినదాన్నే ఎంచుకుంటాను",
+   "roman": "anni chooste nenu rendoo kalisinadaanne enchukuntaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-02-02",
+   "wrong": [
+    "te-b2-02-04",
+    "te-b2-02-06",
+    "te-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-02-04",
+   "extra": [
+    "ఒక"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-02-08",
+   "wrong": [
+    "te-b2-02-07",
+    "te-b2-02-09",
+    "te-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-02-07",
+   "extra": [
+    "మరో"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-02-01",
+     "replies": [
+      {
+       "line": "te-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-02-03",
+     "replies": [
+      {
+       "line": "te-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-02-05",
+     "replies": [
+      {
+       "line": "te-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-02-07",
+    "te-b2-02-08",
+    "te-b2-02-09",
+    "te-b2-02-10"
+   ]
+  }
+ ]
+}

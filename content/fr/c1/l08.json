@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-08",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "fr-c1-08-01",
+   "native": "Regrettez-vous parfois d'avoir refusé ce poste ?",
+   "roman": "Regrettez-vous parfois d'avoir refusé ce poste ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-02",
+   "native": "De temps en temps, même si je pense encore que c'était le bon choix",
+   "roman": "De temps en temps, même si je pense encore que c'était le bon choix",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-03",
+   "native": "Qu'est-ce qui l'a rendu si difficile ?",
+   "roman": "Qu'est-ce qui l'a rendu si difficile ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-04",
+   "native": "Le salaire était excellent, mais mes parents avaient besoin de moi près d'eux",
+   "roman": "Le salaire était excellent, mais mes parents avaient besoin de moi près d'eux",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-05",
+   "native": "Prendriez-vous la même décision aujourd'hui ?",
+   "roman": "Prendriez-vous la même décision aujourd'hui ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-06",
+   "native": "Sans doute, mais je demanderais plus de temps pour réfléchir",
+   "roman": "Sans doute, mais je demanderais plus de temps pour réfléchir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-07",
+   "native": "Si j'étais parti, j'aurais gagné davantage, mais j'aurais manqué ces années",
+   "roman": "Si j'étais parti, j'aurais gagné davantage, mais j'aurais manqué ces années",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-08",
+   "native": "J'ai pesé ce qu'on peut rattraper plus tard et ce qu'on ne peut pas",
+   "roman": "J'ai pesé ce qu'on peut rattraper plus tard et ce qu'on ne peut pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-09",
+   "native": "L'argent se regagne ; le temps avec les siens, non",
+   "roman": "L'argent se regagne ; le temps avec les siens, non",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-08-10",
+   "native": "J'ai appris à décider la tête froide, puis à ne plus regarder en arrière",
+   "roman": "J'ai appris à décider la tête froide, puis à ne plus regarder en arrière",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-08-02",
+   "wrong": [
+    "fr-c1-08-04",
+    "fr-c1-08-06",
+    "fr-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-08-04",
+   "extra": [
+    "Si"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-08-08",
+   "wrong": [
+    "fr-c1-08-07",
+    "fr-c1-08-09",
+    "fr-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-08-07",
+   "extra": [
+    "J'ai"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-08-01",
+     "replies": [
+      {
+       "line": "fr-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-08-03",
+     "replies": [
+      {
+       "line": "fr-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-08-05",
+     "replies": [
+      {
+       "line": "fr-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-08-07",
+    "fr-c1-08-08",
+    "fr-c1-08-09",
+    "fr-c1-08-10"
+   ]
+  }
+ ]
+}

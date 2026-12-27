@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-02",
+ "title": "Why I like my town",
+ "story": "A visitor asks about the place you come from. Make them want to see it.",
+ "tip": "Giving reasons: because, so\n… क्योंकि …; … इसलिए …",
+ "notes": {
+  "rp_goal": "Describe your town and give reasons.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe your town: what is good, what is not, and why you like it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-02-01",
+   "pron": "AAP-kaa SHA-har KAI-saa hai?",
+   "meaning": "What is your town like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-02",
+   "pron": "CHHO-taa hai, par BA-hut RAU-nak VAA-laa hai",
+   "meaning": "It is small, but very lively",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-03",
+   "pron": "AAP-ko US-men SAB-se ZYAA-daa kya PA-sand hai?",
+   "meaning": "What do you like most about it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-04",
+   "pron": "MU-jhe log PA-sand hain, KYON-ki sab ek DOO-sre ki MA-dad KAR-te hain",
+   "meaning": "I like the people, because everyone helps each other",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-05",
+   "pron": "kya kuchh AI-saa bhi hai jo PA-sand nahin?",
+   "meaning": "Is there anything you do not like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-06",
+   "pron": "SAD-ken KHA-raab hain, KHAAS-kar BAR-saat mein",
+   "meaning": "The roads are bad, especially in the rainy season",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-07",
+   "pron": "vahaan ek BA-di jheel hai JA-haan log shaam ko TA-hal-te hain",
+   "meaning": "There is a big lake where people walk in the evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-08",
+   "pron": "vahaan kaa KHAA-naa SHA-har se SAS-taa aur SVAA-disht hai",
+   "meaning": "The food there is cheaper and tastier than in the city",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-09",
+   "pron": "main kaam ke LI-e BAA-har aa GA-yaa, IS-li-e US-ki BA-hut yaad AA-ti hai",
+   "meaning": "I moved away for work, so I miss it a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-02-10",
+   "pron": "aap AA-en-ge to main AAP-ko ghu-MAA-oon-gaa",
+   "meaning": "If you come, I will show you around",
+   "status": "ai_draft"
+  }
+ ]
+}

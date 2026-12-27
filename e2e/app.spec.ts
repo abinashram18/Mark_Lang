@@ -1,14 +1,16 @@
 import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 import type { BaseLang } from '../src/content/types.ts'
+import { wordTiles } from '../src/core/tiles.ts'
 import { t, type StringKey } from '../src/i18n/index.ts'
 
 /** The course being played: the language learned and the language of the menus. */
 let course: { lang: string; base: BaseLang } = { lang: 'hi', base: 'ta' }
 const read = (path: string) => JSON.parse(readFileSync(new URL(`../content/${course.lang}/${path}`, import.meta.url), 'utf8'))
-/** Ten lessons to a level: A0, then A1, then A2. */
+/** Ten lessons to a level, in the order the course teaches them. */
+const LEVELS = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1']
 const folder = (number: number) =>
-  `a${Math.floor((number - 1) / 10)}/l${String(((number - 1) % 10) + 1).padStart(2, '0')}`
+  `${LEVELS[Math.floor((number - 1) / 10)]}/l${String(((number - 1) % 10) + 1).padStart(2, '0')}`
 const lessonId = (number: number) => `${course.lang}-${folder(number).replace('/l', '-')}`
 const ta = (key: StringKey, vars?: Record<string, string | number>) => t('ta', key, vars)
 const ui = (key: StringKey, vars?: Record<string, string | number>) => t(course.base, key, vars)
@@ -35,7 +37,6 @@ function lesson(number: number) {
 
 const button = (page: Page, name: string) => page.getByRole('button', { name })
 const exactly = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
-const words = (sentence: string) => sentence.replace(/[।॥?!.,]/g, ' ').split(/\s+/).filter(Boolean)
 
 async function type(page: Page, answer: string) {
   await page.getByRole('textbox').fill(answer)
@@ -60,7 +61,7 @@ async function play(page: Page, number: number, options: { talk?: () => Promise<
         await exactly(page, ui('next')).click()
         break
       case 'tiles':
-        for (const word of words(line(step.line).native)) {
+        for (const word of wordTiles(line(step.line).native)) {
           await page.locator('.row:not(.card)').getByRole('button', { name: word, exact: true }).first().click()
         }
         await exactly(page, ui('check')).click()
@@ -269,13 +270,13 @@ const noMicrophone = (page: Page) =>
 
 for (const [lang, base] of COURSES) {
   test(`every ${lang} lesson can be played to the end, explained in ${base}`, async ({ page }) => {
-    test.setTimeout(900_000)
+    test.setTimeout(1_800_000)
     await noMicrophone(page)
     await page.goto('./')
     course = { lang, base }
     const total: number = read('course.json').lessons.length
     await restore(page, 10)
-    // All thirty lessons in order: ten each of A0, A1 and A2.
+    // All sixty lessons in order, from A0 to C1.
     const play1 = async (number: number) => {
       await play(page, number, {
         async talk() {

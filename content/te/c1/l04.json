@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-04",
+ "lang": "te",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "te-c1-04-01",
+   "native": "ఇది వచ్చే వారం విడుదల కావాలి. ఎవరికైనా అభ్యంతరం ఉందా?",
+   "roman": "idi vachche vaaram vidudala kaavaali. evarikainaa abhyantaram undaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-02",
+   "native": "వేగం ఎందుకు ముఖ్యమో అర్థమవుతోంది; అయినా నాకు ఒక తీవ్రమైన ఆందోళన ఉంది",
+   "roman": "vegam enduku mukhyamo arthamavutondi; ayinaa naaku oka teevramaina aandolana undi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-03",
+   "native": "దీన్ని ఇంకా వాయిదా వేస్తూ పోలేం",
+   "roman": "deenni inkaa vaayidaa vestoo polem",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-04",
+   "native": "ఒప్పుకుంటాను, అందుకే ముందు ఒక చిన్న భాగం విడుదల చేద్దామని సూచిస్తున్నాను",
+   "roman": "oppukuntaanu, anduke mundu oka chinna bhaagam vidudala cheddaamani soochistunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-05",
+   "native": "మనకంటే ముందు పోటీ కంపెనీ తెచ్చేస్తే?",
+   "roman": "manakante mundu poti kampeni techcheste?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-06",
+   "native": "పాడైన వస్తువు కంటే ఆలస్యమైన వస్తువును కస్టమర్లు సులభంగా క్షమిస్తారు",
+   "roman": "paadaina vastuvu kante aalasyamaina vastuvunu kastamarlu sulabhangaa kshamistaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-07",
+   "native": "పోయినసారి తొందరపడితే నష్టం సరిచేయడానికి రెండు నెలలు పట్టింది",
+   "roman": "poyinasaari tondarapadite nashtam saricheyadaaniki rendu nelalu pattindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-08",
+   "native": "నేను పొరబడి ఉండవచ్చు, కానీ పరీక్ష ఫలితాలు నాకు నమ్మకం ఇవ్వడం లేదు",
+   "roman": "nenu porabadi undavachchu, kaani pareeksha phalitaalu naaku nammakam ivvadam ledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-09",
+   "native": "విడుదలకు ముందు ఏది తప్పక పని చేయాలో నిర్ణయించుకుందామా?",
+   "roman": "vidudalaku mundu edi tappaka pani cheyaalo nirnayinchukundaamaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-10",
+   "native": "మీరు ఏ నిర్ణయం తీసుకున్నా, దాన్ని విజయవంతం చేయడానికి శాయశక్తులా కృషి చేస్తాను",
+   "roman": "meeru e nirnayam teesukunnaa, daanni vijayavantam cheyadaaniki shaayashaktulaa krishi chestaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-04-02",
+   "wrong": [
+    "te-c1-04-04",
+    "te-c1-04-06",
+    "te-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-04-04",
+   "extra": [
+    "పోయినసారి"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-04-08",
+   "wrong": [
+    "te-c1-04-07",
+    "te-c1-04-09",
+    "te-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-04-07",
+   "extra": [
+    "నేను"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-04-01",
+     "replies": [
+      {
+       "line": "te-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-04-03",
+     "replies": [
+      {
+       "line": "te-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-04-05",
+     "replies": [
+      {
+       "line": "te-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-04-07",
+    "te-c1-04-08",
+    "te-c1-04-09",
+    "te-c1-04-10"
+   ]
+  }
+ ]
+}

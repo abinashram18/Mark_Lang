@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-03",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "fr-b1-03-01",
+   "native": "Oui, comment puis-je vous aider ?",
+   "roman": "Oui, comment puis-je vous aider ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-02",
+   "native": "J'ai acheté ce mixeur ici il y a deux jours",
+   "roman": "J'ai acheté ce mixeur ici il y a deux jours",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-03",
+   "native": "Quel est le problème ?",
+   "roman": "Quel est le problème ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-04",
+   "native": "Il ne marche plus. Il ne s'allume pas",
+   "roman": "Il ne marche plus. Il ne s'allume pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-05",
+   "native": "Vous avez le ticket de caisse ?",
+   "roman": "Vous avez le ticket de caisse ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-06",
+   "native": "Oui, voici le ticket et la carte de garantie",
+   "roman": "Oui, voici le ticket et la carte de garantie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-07",
+   "native": "Je voudrais un neuf, ou être remboursé",
+   "roman": "Je voudrais un neuf, ou être remboursé",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-08",
+   "native": "Je ne l'ai utilisé que deux fois, en suivant le mode d'emploi",
+   "roman": "Je ne l'ai utilisé que deux fois, en suivant le mode d'emploi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-09",
+   "native": "Je sais que ce n'est pas votre faute, mais je ne peux pas l'utiliser",
+   "roman": "Je sais que ce n'est pas votre faute, mais je ne peux pas l'utiliser",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-10",
+   "native": "Pourriez-vous le vérifier maintenant pendant que j'attends ?",
+   "roman": "Pourriez-vous le vérifier maintenant pendant que j'attends ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-03-02",
+   "wrong": [
+    "fr-b1-03-04",
+    "fr-b1-03-06",
+    "fr-b1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-03-04",
+   "extra": [
+    "Je"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-03-08",
+   "wrong": [
+    "fr-b1-03-07",
+    "fr-b1-03-09",
+    "fr-b1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-03-07",
+   "extra": [
+    "ne"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-03-01",
+     "replies": [
+      {
+       "line": "fr-b1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-03-03",
+     "replies": [
+      {
+       "line": "fr-b1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-03-05",
+     "replies": [
+      {
+       "line": "fr-b1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-03-07",
+    "fr-b1-03-08",
+    "fr-b1-03-09",
+    "fr-b1-03-10"
+   ]
+  }
+ ]
+}

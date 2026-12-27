@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-05",
+ "title": "Talking about the rent",
+ "story": "The owner wants to raise the rent. You want to stay.",
+ "tip": "Suggesting politely: would you consider, how about\nAccepteriez-vous de … ? Et si on … ?",
+ "notes": {
+  "rp_goal": "Negotiate politely and reach an agreement.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Ask for something: a raise or a lower rent. Give two reasons and offer a middle way.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-05-01",
+   "pron": "a par-TEER dew mwa proh-SHEN, luh lwa-YAY ohg-MAHNT duh der meel",
+   "meaning": "From next month the rent will go up by two thousand",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-02",
+   "pron": "set ewn grohs ohg-mahn-ta-SYON. pew-EEZH duh-mahn-DAY poor-KWA?",
+   "meaning": "That is quite a big increase. May I ask why?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-03",
+   "pron": "lay pree on mon-TAY, ay layz ohtr lohzh-MAHN koot plew sher",
+   "meaning": "Prices have gone up, and other houses cost more",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-04",
+   "pron": "zhuh kon-PRAHN, me zhay too-zhoor pe-YAY a tahn ay pree swen duh la me-ZON",
+   "meaning": "I see, but I have always paid on time and looked after the house",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-05",
+   "pron": "a-lor kuh proh-poh-ZAY-VOO?",
+   "meaning": "So what do you suggest?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-06",
+   "pron": "ak-sep-tuh-RYAY-voo meel ment-NAHN ay luh rest la-NAY proh-SHEN?",
+   "meaning": "Would you consider one thousand now and the rest next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-07",
+   "pron": "troo-VAY ern noo-VOH loh-ka-TER prahnt oh-see dew tahn ay koot duh lar-ZHAHN",
+   "meaning": "Finding a new tenant takes time and costs money as well",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-08",
+   "pron": "ay see on see-NYE poor derz ahn, poor etr trahn-KEEL too lay der?",
+   "meaning": "How about signing for two years, so that both of us are sure?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-09",
+   "pron": "zhuh ver byen pe-YAY ern pree zhewst, see lay ray-pa-ra-SYON son fet",
+   "meaning": "I am happy to pay a fair amount, as long as repairs are done",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-05-10",
+   "pron": "me-TON par ay-KREE suh kuh nooz a-VON day-see-DAY",
+   "meaning": "Let us write down what we have agreed",
+   "status": "ai_draft"
+  }
+ ]
+}

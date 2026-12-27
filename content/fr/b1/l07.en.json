@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-07",
+ "title": "Plans for next year",
+ "story": "An old teacher asks what you want to do with your life now.",
+ "tip": "Plans and hopes: going to, hope to\nJe vais …; J'espère + futur",
+ "notes": {
+  "rp_goal": "Talk about your plans and why they matter.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about your plan for next year and the first step you will take.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-07-01",
+   "pron": "kel son tay proh-ZHE poor la-NAY proh-SHEN?",
+   "meaning": "What are your plans for next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-02",
+   "pron": "zhuh vez ay-tew-DYAY toot ahn tra-va-YAHN",
+   "meaning": "I am going to study while I work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-03",
+   "pron": "kes-kuh tew e-MREZ ay-tew-DYAY?",
+   "meaning": "What would you like to study?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-04",
+   "pron": "zhuh ver sew-EEVR ern koor duh kon-ta-bee-lee-TAY sewr or-dee-na-TERR",
+   "meaning": "I want to take a course in computer accounts",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-05",
+   "pron": "suh nuh suh-RA pa dee-fee-SEEL duh fer lay der?",
+   "meaning": "Will it not be hard to manage both?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-06",
+   "pron": "see, me zhuh perz ay-tew-DYAY luh WEE-KEND",
+   "meaning": "It will be, but I can study on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-07",
+   "pron": "zhes-PER kuh zhoh-RAY ern me-YERR tra-VAY dahn derz ahn",
+   "meaning": "I hope to get a better job after two years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-08",
+   "pron": "zhay day-ZHA mee duh lar-ZHAHN duh koh-TAY poor lay fre",
+   "meaning": "I have already saved some money for the fees",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-09",
+   "pron": "ma fa-MEEY muh soo-TYEN, sa muh don dew koo-RAZH",
+   "meaning": "My family supports me, which gives me courage",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-07-10",
+   "pron": "mem see zhay-SHOO ewn fwa, zhuh ruh-ko-mahn-SRAY",
+   "meaning": "Even if I fail once, I will try again",
+   "status": "ai_draft"
+  }
+ ]
+}

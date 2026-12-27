@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-10",
+ "lang": "te",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "te-b2-10-01",
+   "native": "కాలేజీ మానేసి దుకాణం పెట్టబోతున్నాను",
+   "roman": "kaaleji maanesi dukaanam pettabotunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-02",
+   "native": "నేనే నీ స్థానంలో ఉంటే చదువు పూర్తి కాకముందే మానను",
+   "roman": "nene ni sthaananlo unte chaduvu poorti kaakamunde maananu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-03",
+   "native": "కానీ అవకాశం నా కోసం ఆగదు",
+   "roman": "kaani avakaasham naa kosam aagadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-04",
+   "native": "శని ఆదివారాల్లో చిన్నగా మొదలుపెట్టలేవా?",
+   "roman": "shani aadivaaraallo chinnagaa modalupettalevaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-05",
+   "native": "నా పొదుపుతో మీరైతే ఏం చేస్తారు?",
+   "roman": "naa poduputo meeraite em chestaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-06",
+   "native": "సగం అత్యవసరానికి ఉంచుకుంటాను",
+   "roman": "sagam atyavasaraaniki unchukuntaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-07",
+   "native": "నీ వయసులో ఇది తెలిసి ఉంటే నేను చాలా కష్టాలు తప్పించుకునేవాడిని",
+   "roman": "ni vayasulo idi telisi unte nenu chaalaa kashtaalu tappinchukunevaadini",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-08",
+   "native": "ఇలాంటి దుకాణం నడిపినవారితో మాట్లాడు",
+   "roman": "ilaanti dukaanam nadipinavaarito maatlaadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-09",
+   "native": "నిర్ణయం నీదే, ఏదైనా నేను తోడుంటాను",
+   "roman": "nirnayam neede, edainaa nenu toduntaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-10-10",
+   "native": "విఫలమైతే ఏం చేయాలో ఒక ప్రణాళిక మాత్రం పెట్టుకో",
+   "roman": "viphalamaite em cheyaalo oka pranaalika maatram pettuko",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-10-02",
+   "wrong": [
+    "te-b2-10-04",
+    "te-b2-10-06",
+    "te-b2-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-10-04",
+   "extra": [
+    "నీ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-10-08",
+   "wrong": [
+    "te-b2-10-07",
+    "te-b2-10-09",
+    "te-b2-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-10-07",
+   "extra": [
+    "ఇలాంటి"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-10-01",
+     "replies": [
+      {
+       "line": "te-b2-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-10-03",
+     "replies": [
+      {
+       "line": "te-b2-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-10-05",
+     "replies": [
+      {
+       "line": "te-b2-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-10-07",
+    "te-b2-10-08",
+    "te-b2-10-09",
+    "te-b2-10-10"
+   ]
+  }
+ ]
+}

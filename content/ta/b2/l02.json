@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-02",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ta-b2-02-01",
+   "native": "வீட்ல இருந்து வேலை செய்யறதைப் பத்தி என்ன நினைக்கிறீங்க?",
+   "roman": "veedla irundhu velai seyyaradhaib patthi enna ninaikkireengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-02",
+   "native": "என் கருத்துல, நிறைய நேரம் மிச்சம் ஆகுது",
+   "roman": "en karutthula, niraiya neram michcham aagudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-03",
+   "native": "ஆனா வீட்ல உண்மையாவே வேலை செய்வாங்களா?",
+   "roman": "aanaa veedla unmaiyaave velai seyvaanggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-04",
+   "native": "வேலையை முடிவை வச்சுப் பாத்தா, பெரும்பாலும் செய்வாங்க",
+   "roman": "velaiyai mudivai vachchub paatthaa, perumbaalum seyvaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-05",
+   "native": "கூட வேலை செய்யறவங்களை மிஸ் பண்ண மாட்டீங்களா?",
+   "roman": "kooda velai seyyaravanggalai mis panna maatteenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-06",
+   "native": "பண்ணுவேன், அதனாலதான் ரெண்டு நாள் ஆபீஸ் போறது சரியா இருக்கும்",
+   "roman": "pannuven, adhanaaladhaan rendu naal aabees poradhu sariyaa irukkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-07",
+   "native": "ஒரு பக்கம், ட்ராஃபிக் இல்லை, குடும்பத்தோட நேரம் கிடைக்குது",
+   "roman": "oru pakkam, traahbig illai, kudumbatthoda neram kidaikkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-08",
+   "native": "இன்னொரு பக்கம், தனியா இருக்கற மாதிரி இருக்கும், வேலை முடியவே முடியாது",
+   "roman": "innoru pakkam, thaniyaa irukkara maadhiri irukkum, velai mudiyave mudiyaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-09",
+   "native": "அமைதியான இடம் இருக்கா இல்லையாங்கறதையும் பொறுத்தது",
+   "roman": "amaidhiyaana idam irukkaa illaiyaanggaradhaiyum porutthadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-02-10",
+   "native": "எல்லாத்தையும் பாத்தா, ரெண்டும் கலந்ததைத்தான் தேர்ந்தெடுப்பேன்",
+   "roman": "ellaatthaiyum paatthaa, rendum kalandhadhaitthaan therndheduppen",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-02-02",
+   "wrong": [
+    "ta-b2-02-04",
+    "ta-b2-02-06",
+    "ta-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-02-04",
+   "extra": [
+    "ஒரு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-02-08",
+   "wrong": [
+    "ta-b2-02-07",
+    "ta-b2-02-09",
+    "ta-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-02-07",
+   "extra": [
+    "இன்னொரு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-02-01",
+     "replies": [
+      {
+       "line": "ta-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-02-03",
+     "replies": [
+      {
+       "line": "ta-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-02-05",
+     "replies": [
+      {
+       "line": "ta-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-02-07",
+    "ta-b2-02-08",
+    "ta-b2-02-09",
+    "ta-b2-02-10"
+   ]
+  }
+ ]
+}

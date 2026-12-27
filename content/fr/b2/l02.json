@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-02",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "fr-b2-02-01",
+   "native": "Que pensez-vous du télétravail ?",
+   "roman": "Que pensez-vous du télétravail ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-02",
+   "native": "À mon avis, cela fait gagner beaucoup de temps",
+   "roman": "À mon avis, cela fait gagner beaucoup de temps",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-03",
+   "native": "Mais les gens travaillent-ils vraiment chez eux ?",
+   "roman": "Mais les gens travaillent-ils vraiment chez eux ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-04",
+   "native": "La plupart oui, si l'on juge le travail sur les résultats",
+   "roman": "La plupart oui, si l'on juge le travail sur les résultats",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-05",
+   "native": "Vos collègues ne vous manqueraient pas ?",
+   "roman": "Vos collègues ne vous manqueraient pas ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-06",
+   "native": "Si, c'est pourquoi deux jours au bureau seraient l'idéal",
+   "roman": "Si, c'est pourquoi deux jours au bureau seraient l'idéal",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-07",
+   "native": "D'un côté, on évite les embouteillages et on profite de sa famille",
+   "roman": "D'un côté, on évite les embouteillages et on profite de sa famille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-08",
+   "native": "De l'autre, on peut se sentir seul, et le travail ne finit jamais",
+   "roman": "De l'autre, on peut se sentir seul, et le travail ne finit jamais",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-09",
+   "native": "Cela dépend aussi d'avoir ou non un endroit calme",
+   "roman": "Cela dépend aussi d'avoir ou non un endroit calme",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-02-10",
+   "native": "Tout bien considéré, je choisirais un mélange des deux",
+   "roman": "Tout bien considéré, je choisirais un mélange des deux",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-02-02",
+   "wrong": [
+    "fr-b2-02-04",
+    "fr-b2-02-06",
+    "fr-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-02-04",
+   "extra": [
+    "D'un"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-02-08",
+   "wrong": [
+    "fr-b2-02-07",
+    "fr-b2-02-09",
+    "fr-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-02-07",
+   "extra": [
+    "l'autre"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-02-01",
+     "replies": [
+      {
+       "line": "fr-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-02-03",
+     "replies": [
+      {
+       "line": "fr-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-02-05",
+     "replies": [
+      {
+       "line": "fr-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-02-07",
+    "fr-b2-02-08",
+    "fr-b2-02-09",
+    "fr-b2-02-10"
+   ]
+  }
+ ]
+}

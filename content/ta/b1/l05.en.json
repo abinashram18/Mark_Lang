@@ -1,0 +1,76 @@
+{
+ "id": "ta-b1-05",
+ "title": "Calling the house owner",
+ "story": "Water has been leaking in the bathroom since last night.",
+ "tip": "Since when: since, for\nநேத்துல இருந்து, ரெண்டு நாளா",
+ "notes": {
+  "rp_goal": "Explain the problem and fix a time for repair.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a problem at home: since when, how bad it is and when someone can come.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-05-01",
+   "pron": "HA-lo, E-dhaa-va-dhu pi-rach-cha-NAI-yaa?",
+   "meaning": "Hello, is anything wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-02",
+   "pron": "PAADH-room PAIP-pu-la I-run-dhu THAN-ni O-zhu-gu-dhu",
+   "meaning": "Water is leaking from the bathroom pipe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-03",
+   "pron": "EP-po I-run-dhu O-zhu-gu-dhu?",
+   "meaning": "Since when has it been leaking?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-04",
+   "pron": "NET-thu RAAT-thi-ri-yi-la I-run-dhu, IP-po IN-num a-dhi-ga-MAA-gu-dhu",
+   "meaning": "Since last night, and it is getting worse",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-05",
+   "pron": "NAA-laik-ku SAA-yang-gaa-lam aal A-nup-pa-ren",
+   "meaning": "I can send a man tomorrow evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-06",
+   "pron": "A-dhuk-kub PA-dhi-laa in-NAIK-ku KAA-lai-yi-la-ye VA-ra MU-di-yu-maa?",
+   "meaning": "Could he come this morning instead?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-07",
+   "pron": "KEE-zha O-ru PAK-ked VACH-chi-ruk-ken, AA-naa SEEK-ki-ram ni-RAI-yu-dhu",
+   "meaning": "I have put a bucket under it, but it fills up fast",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-08",
+   "pron": "SEEK-ki-ram SA-ri PAN-na-lan-naa SU-var KET-tub PO-yi-dum",
+   "meaning": "If it is not repaired soon, the wall will be damaged",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-09",
+   "pron": "REN-du MA-ni va-RAIK-kum naan VEED-la I-rup-pen",
+   "meaning": "I will be at home until two o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-10",
+   "pron": "A-var KI-lam-ba-ra-dhuk-ku mun-NAA-di E-nak-ku hbon PAN-nas SOL-lung-ga",
+   "meaning": "Please call me before he starts",
+   "status": "ai_draft"
+  }
+ ]
+}

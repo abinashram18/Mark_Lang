@@ -1,0 +1,76 @@
+{
+ "id": "ml-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nഞാൻ … നന്ദി പറയാൻ ആഗ്രഹിക്കുന്നു; … ഇല്ലാതെ … കഴിയുമായിരുന്നില്ല",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ml-c1-05-01",
+   "pron": "da-ya-VAA-yi VE-di-yi-lek-ku VAN-nu RAN-tu VAAK-ku san-SAA-rik-koo",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-02",
+   "pron": "el-LAA-vark-kum SHU-bha SAA-yaah-nam. I-thu njaan OT-tum pra-THEEK-shich-chil-la",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-03",
+   "pron": "i pu-ras-KAA-ram KIT-tum-pol EN-thu THON-nun-nu?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-04",
+   "pron": "a-bhi-MAA-nam THON-nun-nu, SA-thyam PA-ranj-njaal KU-rach-chu PA-ri-bhra-ma-vum UN-tu",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-05",
+   "pron": "AA-re-yeng-ki-lum pra-THYE-kam ORK-kaa-nun-to?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-06",
+   "pron": "O-ru pa-RAA-thi-yum pa-ra-YAA-the VAI-ku-vo-lam NIN-na EN-re TEE-mi-nu NAN-di PA-ra-yaan AA-gra-hik-kun-nu",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-07",
+   "pron": "EN-re KU-tum-bath-thin-re KSHA-ma il-LAA-the i JO-li THEERK-kaan ka-zhi-yu-MAA-yi-run-nil-la",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-08",
+   "pron": "O-ru CHO-dya-vum MAN-tath-tha-ra-mal-len-nu I-vi-tath-the EN-re AA-dya GU-ru KAA-nich-chu-than-nu",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-09",
+   "pron": "i pu-ras-KAA-rath-thil EN-re PE-run-tu, PAK-she I-thu NAM-mal el-LAA-va-ru-te-thu-maa-nu",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-10",
+   "pron": "VA-rum VAR-sham NA-muk-ku AA-gho-shik-kaan I-ni-yum o-ru-PAA-tu KAA-ra-nang-ngal THA-rat-te",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-06",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "hi-b2-06-01",
+   "native": "मैं शहर जाने की सोच रहा हूँ। तुम्हारा क्या ख़याल है?",
+   "roman": "main shahar jaane ki soch rahaa hoon tumhaaraa kya khayaal hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-02",
+   "native": "वहाँ काम ज़्यादा है, पर रहना महँगा है",
+   "roman": "vahaan kaam zyaadaa hai, par rahnaa mahangaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-03",
+   "native": "मैं इस शांत ज़िंदगी से ऊब गया हूँ",
+   "roman": "main is shaant zindgi se oob gayaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-04",
+   "native": "जब यह शांति छूट जाएगी, तब याद आएगी",
+   "roman": "jab yeh shaanti chhoot jaaegi, tab yaad aaegi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-05",
+   "native": "पर वहाँ अस्पताल और कॉलेज बेहतर हैं",
+   "roman": "par vahaan aspataal aur kolej behtar hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-06",
+   "native": "यह सच है, और ये बातें बहुत मायने रखती हैं",
+   "roman": "yeh sach hai, aur ye baaten bahut maayne rakhti hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-07",
+   "native": "गाँव में सब एक दूसरे को जानते हैं, जबकि शहर में पड़ोसी अक्सर अजनबी होते हैं",
+   "roman": "gaanv mein sab ek doosre ko jaante hain, jabki shahar mein padosi aksar ajanbi hote hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-08",
+   "native": "यहाँ हवा साफ़ है, और आने जाने में कम समय लगता है",
+   "roman": "yahaan havaa saaf hai, aur aane jaane mein kam samay lagtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-09",
+   "native": "शहर में जितना कमाओगे, उतना ही ख़र्च होगा",
+   "roman": "shahar mein jitnaa kamaaoge, utnaa hi kharch hogaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-06-10",
+   "native": "फ़ैसला करने से पहले एक साल आज़माकर क्यों न देखो?",
+   "roman": "faislaa karne se pahle ek saal aazmaakar kyon na dekho?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-06-02",
+   "wrong": [
+    "hi-b2-06-04",
+    "hi-b2-06-06",
+    "hi-b2-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-06-04",
+   "extra": [
+    "गाँव"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-06-08",
+   "wrong": [
+    "hi-b2-06-07",
+    "hi-b2-06-09",
+    "hi-b2-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-06-07",
+   "extra": [
+    "यहाँ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-06-01",
+     "replies": [
+      {
+       "line": "hi-b2-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-06-03",
+     "replies": [
+      {
+       "line": "hi-b2-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-06-05",
+     "replies": [
+      {
+       "line": "hi-b2-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-06-07",
+    "hi-b2-06-08",
+    "hi-b2-06-09",
+    "hi-b2-06-10"
+   ]
+  }
+ ]
+}

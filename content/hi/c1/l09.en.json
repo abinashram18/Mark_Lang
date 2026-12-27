@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-09",
+ "title": "Why learn a language?",
+ "story": "A student says phones can translate everything, so why bother.",
+ "tip": "Building up: the more, the more; it is through\nजितना …, उतना …; … के ज़रिए ही …",
+ "notes": {
+  "rp_goal": "Persuade with reasons and a story of your own.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Persuade someone to learn a language: two reasons, one story and an answer to their doubt.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-09-01",
+   "pron": "jab fon A-nu-vaad kar SAK-taa hai, to BHAA-shaa kyon SEE-khen?",
+   "meaning": "Why learn a language when my phone can translate?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-02",
+   "pron": "fon shabd PA-hun-chaa SAK-taa hai, par AAP-ke LI-e dost nahin BA-naa SAK-taa",
+   "meaning": "A phone can pass on words, but it cannot make friends for you",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-03",
+   "pron": "kya ME-ri UM-ra mein SHU-roo KAR-ne ke LI-e BA-hut der nahin ho GA-i?",
+   "meaning": "Is it not too late to start at my age?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-04",
+   "pron": "BA-de log LAH-jaa DHEE-re SEEKH-te hain, par VYAA-kran JAL-di SA-majh LE-te hain",
+   "meaning": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-05",
+   "pron": "AAP-ne khud yeh KAI-se KI-yaa?",
+   "meaning": "How did you manage it yourself?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-06",
+   "pron": "main roz THO-daa BOL-taa thaa aur GHAL-ti-yon se nahin DAR-taa thaa",
+   "meaning": "I spoke a little every day and was not afraid of mistakes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-07",
+   "pron": "JIT-naa ZYAA-daa BO-len-ge, UT-naa kam man mein A-nu-vaad ka-REN-ge",
+   "meaning": "The more you speak, the less you translate in your head",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-08",
+   "pron": "DOO-sri BHAA-shaa ke ZA-ri-e hi ham AP-ni BHAA-shaa ki AAD-ten pah-CHAAN-te hain",
+   "meaning": "It is through another language that we notice the habits of our own",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-09",
+   "pron": "jab PAH-li baar KO-i A-jan-bi ME-re MA-zaaq par HAN-saa, MU-jhe LA-gaa ki MEH-nat SA-phal HU-i",
+   "meaning": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-10",
+   "pron": "IS-li-e TAI-yaar HO-ne kaa INT-zaar mat KEE-ji-e; aaj ek VAA-kya se SHU-roo KEE-ji-e",
+   "meaning": "So do not wait to be ready; begin with one sentence today",
+   "status": "ai_draft"
+  }
+ ]
+}

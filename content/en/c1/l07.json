@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-07",
+ "lang": "en",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "en-c1-07-01",
+   "native": "What does this chart show?",
+   "roman": "What does this chart show?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-02",
+   "native": "It shows how people travelled to work over ten years",
+   "roman": "It shows how people travelled to work over ten years",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-03",
+   "native": "What is the most striking change?",
+   "roman": "What is the most striking change?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-04",
+   "native": "The use of the metro rose sharply, from ten to forty per cent",
+   "roman": "The use of the metro rose sharply, from ten to forty per cent",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-05",
+   "native": "And what happened to the others?",
+   "roman": "And what happened to the others?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-06",
+   "native": "Travel by bus fell slightly, while cycling remained almost stable",
+   "roman": "Travel by bus fell slightly, while cycling remained almost stable",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-07",
+   "native": "Overall, public transport became far more popular during this period",
+   "roman": "Overall, public transport became far more popular during this period",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-08",
+   "native": "The biggest jump came after the second line opened",
+   "roman": "The biggest jump came after the second line opened",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-09",
+   "native": "By the end, twice as many people took the metro as drove a car",
+   "roman": "By the end, twice as many people took the metro as drove a car",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-07-10",
+   "native": "This may be explained by rising fuel prices and crowded roads",
+   "roman": "This may be explained by rising fuel prices and crowded roads",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-07-02",
+   "wrong": [
+    "en-c1-07-04",
+    "en-c1-07-06",
+    "en-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-07-04",
+   "extra": [
+    "Overall"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-07-08",
+   "wrong": [
+    "en-c1-07-07",
+    "en-c1-07-09",
+    "en-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-07-07",
+   "extra": [
+    "The"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-07-01",
+     "replies": [
+      {
+       "line": "en-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-07-03",
+     "replies": [
+      {
+       "line": "en-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-07-05",
+     "replies": [
+      {
+       "line": "en-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-07-07",
+    "en-c1-07-08",
+    "en-c1-07-09",
+    "en-c1-07-10"
+   ]
+  }
+ ]
+}

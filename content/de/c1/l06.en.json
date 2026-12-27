@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-06",
+ "title": "A healthier town",
+ "story": "The council wants ideas to stop more people falling ill.",
+ "tip": "Preferring another way: rather than, we should\nStatt … zu …, sollten wir …",
+ "notes": {
+  "rp_goal": "Propose a policy and judge its costs.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Who is responsible for health: the person or the government? Propose one policy.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-06-01",
+   "pron": "dee guh-ZUNT-hait ist dokh pree-VAHT-za-khuh",
+   "meaning": "Surely people's health is their own business",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-02",
+   "pron": "noor TAIL-vai-zuh, den un-zruh um-GAY-bung prehkt, VOH-fewr veer uns en-CHAI-duhn",
+   "meaning": "Only partly, because our surroundings shape what we choose",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-03",
+   "pron": "VEWR-duhn zee AL-zoh ZEW-suh guht-RENG-kuh buhsh-TOY-ern?",
+   "meaning": "Would you tax sweet drinks, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-04",
+   "pron": "fi-LAIKHT, ZOH-fern das gelt in parks unt ZOW-buh-ruhs VA-ser fleest",
+   "meaning": "I might, provided the money is spent on parks and clean water",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-05",
+   "pron": "trift das nikht for A-luhm dee AR-muhn?",
+   "meaning": "Is that not punishing the poor?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-06",
+   "pron": "das KERN-tuh zain, ven nikht GLAIKH-tsai-tikh guh-ZUN-duhs E-suhn BI-li-ger virt",
+   "meaning": "It could be, unless healthy food becomes cheaper at the same time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-07",
+   "pron": "shtat dayn MEN-shuhn FOHR-vewr-fuh tsoo MA-khuhn, zol-tuhn veer dee guh-ZUN-duh vahl laikht MA-khuhn",
+   "meaning": "Rather than blaming people, we should make the healthy choice the easy one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-08",
+   "pron": "ain ZI-khuh-rer guhh-VAYK buh-VIRKT fi-LAIKHT mayr als HUN-dert pla-KAH-tuh",
+   "meaning": "A safe footpath may do more good than a hundred posters",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-09",
+   "pron": "FOHR-boy-guhn KOS-tuht vait VAY-ni-ger als HAI-luhn unt buh-KOMT dokh feel VAY-ni-ger gelt",
+   "meaning": "Prevention costs far less than treatment, yet it receives far less money",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-06-10",
+   "pron": "er-GAYB-ni-suh BROW-khuhn YAH-ruh, unt guh-RAH-duh des-HALP zol-tuhn veer yetst AN-fa-nguhn",
+   "meaning": "Results will take years, which is exactly why we should start now",
+   "status": "ai_draft"
+  }
+ ]
+}

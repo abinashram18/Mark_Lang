@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nആദ്യം …, പിന്നെ …, അവസാനം …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-01-01",
+   "pron": "VAA-raan-thyam eng-nga-ne-yun-TAA-yi-run-nu?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-02",
+   "pron": "A-ti-po-li AA-yi-run-nu. njaan NAAT-til PO-yi",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-03",
+   "pron": "AA-ru-te KOO-te-yaa-nu PO-ya-thu?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-04",
+   "pron": "ACH-chhan-re-yum AM-ma-yu-te-yum KOO-te PO-yi",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-05",
+   "pron": "A-vi-te en-THAA-nu CHEY-tha-thu?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-06",
+   "pron": "BAN-dhuk-ka-le KAN-tu, el-LAA-va-rum O-ru-mich-chu BHAK-sha-nam KA-zhich-chu",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-07",
+   "pron": "AA-dyam am-MOOM-ma-ye KAN-tu, PIN-ne am-pa-lath-thi-LEK-ku NA-tan-nu PO-yi",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-08",
+   "pron": "NJANG-ngal KA-zhich-chu-kon-ti-rik-kum-pol PET-ten-nu MA-zha THU-tang-ngi",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-09",
+   "pron": "el-LAA-va-rum a-kath-THEK-ku O-ti, NJANG-ngal o-ru-PAA-tu CHI-rich-chu",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-01-10",
+   "pron": "a-va-SAA-nam VAI-ki VEET-ti-leth-thi, KSHEE-nich-cheng-ki-lum san-THO-shath-tho-te",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

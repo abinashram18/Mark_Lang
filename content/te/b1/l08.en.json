@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\n… గురించి; … అని అనుకుంటున్నాను",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-08-01",
+   "pron": "i MA-dhya MAN-chi SI-ni-maa E-dai-naa CHOO-shaa-raa?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-02",
+   "pron": "A-vu-nu, PO-yi-na VAA-ram O-ka CHAK-ka-ni KU-tum-ba SI-ni-maa CHOO-shaa-nu",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-03",
+   "pron": "A-di DE-ni GU-rin-chi?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-04",
+   "pron": "KOO-tu-ri KO-sam VAN-ta NER-chu-ku-ne O-ka TAN-dri GU-rin-chi",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-05",
+   "pron": "vi-SHAA-da KA-thaa?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-06",
+   "pron": "KON-ni CHOT-la BAA-dha-gaa UN-tun-di, KAA-ni MU-gim-pu san-TO-sham",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-07",
+   "pron": "NA-ta-na AN-ni-ti-kan-te BAA-gun-da-ni NAA-ku A-ni-pin-chin-di",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-08",
+   "pron": "SI-ni-maa KON-chem ped-da-DAI-naa PAA-ta-lu BAA-gun-naa-yi",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-09",
+   "pron": "KU-tum-ban-to KA-li-si CHOO-daal-si-na SI-ni-maa",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-10",
+   "pron": "CHOO-shaa-ka MEE-ku E-laa A-ni-pin-chin-do CHEP-pan-di",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-01",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "kn-c1-01-01",
+   "native": "ಉನ್ನತ ಶಿಕ್ಷಣ ಉಚಿತವಾಗಿರಬೇಕು ಅಂತ ನೀವು ನಂಬುತ್ತೀರಾ?",
+   "roman": "unnata shikshana uchitavaagirabeku anta neevu nambutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-02",
+   "native": "ಬಹುಮಟ್ಟಿಗೆ ಹೌದು, ಆದರೂ ಖರ್ಚನ್ನು ಕಡೆಗಣಿಸಲು ಆಗುವುದಿಲ್ಲ",
+   "roman": "bahumattige haudu, aadaroo kharchannu kadeganisalu aaguvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-03",
+   "native": "ಬೇರೆಯವರ ಪದವಿಗೆ ಒಬ್ಬ ಕಾರ್ಮಿಕ ಯಾಕೆ ಹಣ ಕೊಡಬೇಕು?",
+   "roman": "bereyavara padavige obba kaarmika yaake hana kodabeku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-04",
+   "native": "ಯಾಕೆಂದರೆ ವೈದ್ಯರು, ಶಿಕ್ಷಕರು, ಎಂಜಿನಿಯರ್‌ಗಳಿಂದ ಇಡೀ ಸಮಾಜಕ್ಕೆ ಲಾಭ",
+   "roman": "yaakendare vaidyaru, shikshakaru, enjiniyargalinda idi samaajakke laabha",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-05",
+   "native": "ಹಾಗಾದರೆ ಹಣ ಎಲ್ಲಿಂದ ಬರುತ್ತದೆ?",
+   "roman": "haagaadare hana ellinda baruttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-06",
+   "native": "ಮುಂದೆ ಚೆನ್ನಾಗಿ ಸಂಪಾದಿಸುವವರು ಅದರಲ್ಲಿ ಸ್ವಲ್ಪ ವಾಪಸ್ ಕೊಡಬಹುದೇನೋ",
+   "roman": "munde chennaagi sampaadisuvavaru adaralli svalpa vaapas kodabahudeno",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-07",
+   "native": "ಬಡ ಕುಟುಂಬದ ಬುದ್ಧಿವಂತ ವಿದ್ಯಾರ್ಥಿಗಳೇ ಹೆಚ್ಚಾಗಿ ಮೊದಲು ಓದು ಬಿಡುತ್ತಾರೆ",
+   "roman": "bada kutumbada buddhivanta vidyaarthigale hechchaagi modalu odu biduttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-08",
+   "native": "ಗುಣಮಟ್ಟ ಕಳಪೆಯಾಗಿದ್ದರೆ ಉಚಿತ ಶಿಕ್ಷಣದಿಂದ ಹೆಚ್ಚು ಪ್ರಯೋಜನ ಇಲ್ಲ",
+   "roman": "gunamatta kalapeyaagiddare uchita shikshanadinda hechchu prayojana illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-09",
+   "native": "ನನ್ನ ಕೈಯಲ್ಲಿದ್ದರೆ ಮೊದಲು ಶಾಲೆಗಳ ಮೇಲೆ ಖರ್ಚು ಮಾಡುತ್ತೇನೆ",
+   "roman": "nanna kaiyalliddare modalu shaalegala mele kharchu maaduttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-10",
+   "native": "ಒಟ್ಟಿನಲ್ಲಿ, ಹಣ ಕೊಡಬೇಕಾ ಅನ್ನುವುದಲ್ಲ, ಯಾರು ಯಾವಾಗ ಕೊಡಬೇಕು ಅನ್ನುವುದೇ ಪ್ರಶ್ನೆ",
+   "roman": "ottinalli, hana kodabekaa annuvudalla, yaaru yaavaaga kodabeku annuvude prashne",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-01-02",
+   "wrong": [
+    "kn-c1-01-04",
+    "kn-c1-01-06",
+    "kn-c1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-01-04",
+   "extra": [
+    "ಬಡ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-01-08",
+   "wrong": [
+    "kn-c1-01-07",
+    "kn-c1-01-09",
+    "kn-c1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-01-07",
+   "extra": [
+    "ಗುಣಮಟ್ಟ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-01-01",
+     "replies": [
+      {
+       "line": "kn-c1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-01-03",
+     "replies": [
+      {
+       "line": "kn-c1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-01-05",
+     "replies": [
+      {
+       "line": "kn-c1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-01-07",
+    "kn-c1-01-08",
+    "kn-c1-01-09",
+    "kn-c1-01-10"
+   ]
+  }
+ ]
+}

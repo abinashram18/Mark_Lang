@@ -1,0 +1,248 @@
+{
+ "id": "te-b1-08",
+ "lang": "te",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "te-b1-08-01",
+   "native": "ఈ మధ్య మంచి సినిమా ఏదైనా చూశారా?",
+   "roman": "i madhya manchi sinimaa edainaa chooshaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-02",
+   "native": "అవును, పోయిన వారం ఒక చక్కని కుటుంబ సినిమా చూశాను",
+   "roman": "avunu, poyina vaaram oka chakkani kutumba sinimaa chooshaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-03",
+   "native": "అది దేని గురించి?",
+   "roman": "adi deni gurinchi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-04",
+   "native": "కూతురి కోసం వంట నేర్చుకునే ఒక తండ్రి గురించి",
+   "roman": "kooturi kosam vanta nerchukune oka tandri gurinchi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-05",
+   "native": "విషాద కథా?",
+   "roman": "vishaada kathaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-06",
+   "native": "కొన్ని చోట్ల బాధగా ఉంటుంది, కానీ ముగింపు సంతోషం",
+   "roman": "konni chotla baadhagaa untundi, kaani mugimpu santosham",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-07",
+   "native": "నటన అన్నిటికంటే బాగుందని నాకు అనిపించింది",
+   "roman": "natana annitikante baagundani naaku anipinchindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-08",
+   "native": "సినిమా కొంచెం పెద్దదైనా పాటలు బాగున్నాయి",
+   "roman": "sinimaa konchem peddadainaa paatalu baagunnaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-09",
+   "native": "కుటుంబంతో కలిసి చూడాల్సిన సినిమా",
+   "roman": "kutumbanto kalisi choodaalsina sinimaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-08-10",
+   "native": "చూశాక మీకు ఎలా అనిపించిందో చెప్పండి",
+   "roman": "chooshaaka meeku elaa anipinchindo cheppandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b1-08-02",
+   "wrong": [
+    "te-b1-08-04",
+    "te-b1-08-06",
+    "te-b1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b1-08-04",
+   "extra": [
+    "నటన"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b1-08-08",
+   "wrong": [
+    "te-b1-08-07",
+    "te-b1-08-09",
+    "te-b1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b1-08-07",
+   "extra": [
+    "సినిమా"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b1-08-01",
+     "replies": [
+      {
+       "line": "te-b1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b1-08-03",
+     "replies": [
+      {
+       "line": "te-b1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b1-08-05",
+     "replies": [
+      {
+       "line": "te-b1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b1-08-07",
+    "te-b1-08-08",
+    "te-b1-08-09",
+    "te-b1-08-10"
+   ]
+  }
+ ]
+}

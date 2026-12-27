@@ -1,0 +1,76 @@
+{
+ "id": "fr-c1-07",
+ "title": "Describing a chart",
+ "story": "An examiner slides a chart of city travel across the table.",
+ "tip": "Trends: rose from, fell by, remained stable\nest passé de … à … ; a baissé de … ; est resté stable",
+ "notes": {
+  "rp_goal": "Report the trends clearly and suggest why.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a change in numbers: the overall trend, two details, one comparison and a likely cause.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "fr-c1-07-01",
+   "pron": "kuh montr suh gra-FEEK?",
+   "meaning": "What does this chart show?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-02",
+   "pron": "eel montr ko-mahn lay zhahn a-LET oh tra-VAY sewr deez ahn",
+   "meaning": "It shows how people travelled to work over ten years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-03",
+   "pron": "kel e luh shahnzh-MAHN luh plew fra-PAHN?",
+   "meaning": "What is the most striking change?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-04",
+   "pron": "lew-ZAZH dew may-TROH a for-tuh-MAHN ohg-mahn-TAY, pa-SAHN duh deez a ka-RAHNT poor sahn",
+   "meaning": "The use of the metro rose sharply, from ten to forty per cent",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-05",
+   "pron": "ay layz ohtr mwa-YEN duh trahns-POR?",
+   "meaning": "And what happened to the others?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-06",
+   "pron": "luh bews a lay-zher-MAHN ruh-kew-LAY, tahn-dee kuh luh vay-LOH e res-TAY pres-kuh stabl",
+   "meaning": "Travel by bus fell slightly, while cycling remained almost stable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-07",
+   "pron": "dahn lahn-SAHNBL, lay trahns-PORZ ahn ko-MERN son duhv-NEW byen plew poh-pew-LER",
+   "meaning": "Overall, public transport became far more popular during this period",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-08",
+   "pron": "luh plew grahn bon a ew lyer a-pre loo-ver-TEWR duh la der-ZYEM leeny",
+   "meaning": "The biggest jump came after the second line opened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-09",
+   "pron": "a la fen, eel ee a-VE der fwa plew duh zhahn dahn luh may-TROH kahn vwa-TEWR",
+   "meaning": "By the end, twice as many people took the metro as drove a car",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-07-10",
+   "pron": "suh-la seks-PLEEK PER-TETR par la ohs duh lay-SAHNS ay lay rootz ahn-kon-BRAY",
+   "meaning": "This may be explained by rising fuel prices and crowded roads",
+   "status": "ai_draft"
+  }
+ ]
+}

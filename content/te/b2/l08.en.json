@@ -1,0 +1,76 @@
+{
+ "id": "te-b2-08",
+ "title": "An idea at a meeting",
+ "story": "Sales are falling, and the manager asks for ideas. Nobody speaks.",
+ "tip": "Presenting: I would like to suggest, to put it briefly\nనేను … సూచించాలనుకుంటున్నాను; క్లుప్తంగా …",
+ "notes": {
+  "rp_goal": "Present an idea and deal with questions.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Present an idea in one and a half minutes: the need, your idea, the cost and the benefit.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "te-b2-08-01",
+   "pron": "KAS-ta-mar-la-nu TI-ri-gi TECH-che AA-lo-cha-na E-va-ri dag-ga-RAI-naa UN-daa?",
+   "meaning": "Does anyone have an idea to bring back our customers?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-02",
+   "pron": "SHA-ni AA-di-vaa-raal-lo U-chi-ta hom DE-li-va-ri SOO-chin-chaa-la-nu-kun-tun-naa-nu",
+   "meaning": "I would like to suggest free home delivery on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-03",
+   "pron": "DAA-ni-ki CHAA-laa KHAR-chu KAA-daa?",
+   "meaning": "Would that not cost us too much?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-04",
+   "pron": "PRA-ti AAR-dar-ku ka-NEE-sa MOT-tam PE-di-te KAA-du",
+   "meaning": "Not if we set a minimum amount for each order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-05",
+   "pron": "A-di PA-ni CHES-tun-do LE-do E-laa TE-lus-tun-di?",
+   "meaning": "How would we know whether it works?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-06",
+   "pron": "O-ka NE-la PRA-yat-nin-chi am-ma-KAA-lu POL-cha-vach-chu",
+   "meaning": "We could try it for one month and compare the sales",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-07",
+   "pron": "KAS-ta-mar-lu PO-va-daa-ni-ki MU-khya KAA-ra-nam VAAL-la-ku RAA-va-daa-ni-ki SA-ma-yam LE-ka-po-va-dam",
+   "meaning": "The main reason customers leave is that they have no time to visit",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-08",
+   "pron": "KLUP-tan-gaa, du-KAA-naan-ni VAAL-la IN-ti-ke TEE-su-kel-taam",
+   "meaning": "To put it briefly, we bring the shop to their door",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-09",
+   "pron": "pra-MAA-dam UN-di, KAA-ni E-mi CHE-ya-ka-po-va-dam IN-kaa PED-da pra-MAA-dam",
+   "meaning": "There is a risk, but doing nothing is a bigger one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-10",
+   "pron": "MEE-ru OP-pu-kun-te i pra-YO-gaan-ni NE-ne na-di-pis-TAA-nu",
+   "meaning": "If you agree, I am ready to lead the trial",
+   "status": "ai_draft"
+  }
+ ]
+}

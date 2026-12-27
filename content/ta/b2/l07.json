@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-07",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ta-b2-07-01",
+   "native": "ஒவ்வொரு கோடையிலும் ஏன் தண்ணிப் பஞ்சம்?",
+   "roman": "ovvoru kodaiyilum en thannib panjjam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-02",
+   "native": "நிறைய தண்ணி வீணாகுது, சேத்து வைக்கறது ரொம்பக் கம்மி",
+   "roman": "niraiya thanni veenaagudhu, setthu vaikkaradhu rombag kammi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-03",
+   "native": "அது கவர்மெண்ட் வேலை இல்லையா?",
+   "roman": "adhu kavarmend velai illaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-04",
+   "native": "ஓரளவு, ஆனா ஒவ்வொரு வீட்லயும் நிறைய செய்யலாம்",
+   "roman": "oralavu, aanaa ovvoru veedlayum niraiya seyyalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-05",
+   "native": "அப்போ முதல்ல என்ன செய்யணும்?",
+   "roman": "appo mudhalla enna seyyanum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-06",
+   "native": "ஒழுகற பைப்பெல்லாம் உடனே சரி பண்ணப்படணும்",
+   "roman": "ozhugara paippellaam udane sari pannappadanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-07",
+   "native": "மாடியில விழற மழைத் தண்ணியைச் சேத்து தோட்டத்துக்குப் பயன்படுத்தலாம்",
+   "roman": "maadiyila vizhara mazhaidh thanniyais setthu thottatthukkub payanbadutthalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-08",
+   "native": "பக்கத்துல இருக்கற ஏரி பல வருஷமா குப்பையால நிறைஞ்சிருக்கு",
+   "roman": "pakkatthula irukkara eri pala varushamaa kuppaiyaala nirainjjirukku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-09",
+   "native": "இப்பவே எதுவும் செய்யலன்னா கிணறெல்லாம் வத்திடும்",
+   "roman": "ippave edhuvum seyyalannaa kinarellaam vatthidum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-07-10",
+   "native": "ஆயிரக்கணக்கான பேர் செஞ்சா சின்ன மாற்றமும் பெருசு",
+   "roman": "aayirakkanakkaana per senjjaa sinna maatramum perusu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-07-02",
+   "wrong": [
+    "ta-b2-07-04",
+    "ta-b2-07-06",
+    "ta-b2-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-07-04",
+   "extra": [
+    "மாடியில"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-07-08",
+   "wrong": [
+    "ta-b2-07-07",
+    "ta-b2-07-09",
+    "ta-b2-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-07-07",
+   "extra": [
+    "பக்கத்துல"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-07-01",
+     "replies": [
+      {
+       "line": "ta-b2-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-07-03",
+     "replies": [
+      {
+       "line": "ta-b2-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-07-05",
+     "replies": [
+      {
+       "line": "ta-b2-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-07-07",
+    "ta-b2-07-08",
+    "ta-b2-07-09",
+    "ta-b2-07-10"
+   ]
+  }
+ ]
+}

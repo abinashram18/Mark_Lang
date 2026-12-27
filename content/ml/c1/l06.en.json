@@ -1,0 +1,76 @@
+{
+ "id": "ml-c1-06",
+ "title": "A healthier town",
+ "story": "The council wants ideas to stop more people falling ill.",
+ "tip": "Preferring another way: rather than, we should\n… പകരം നമ്മൾ … ചെയ്യണം",
+ "notes": {
+  "rp_goal": "Propose a policy and judge its costs.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Who is responsible for health: the person or the government? Propose one policy.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ml-c1-06-01",
+   "pron": "AA-ro-gyam O-ro-ruth-tha-ru-te-yum SVAN-tham KAAR-ya-mal-le",
+   "meaning": "Surely people's health is their own business",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-02",
+   "pron": "BHAA-gi-ka-maa-yi MAA-thram, KAA-ra-nam chur-ru-PAA-taa-nu NAM-mu-te THI-ranj-nje-tup-pu-ka-le ROO-pap-pe-tuth-thun-na-thu",
+   "meaning": "Only partly, because our surroundings shape what we choose",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-03",
+   "pron": "EN-naal MA-dhu-ra PAA-nee-yang-ngalk-ku NI-ku-thi CHU-math-thu-mo?",
+   "meaning": "Would you tax sweet drinks, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-04",
+   "pron": "CHU-math-thaam, aa PA-nam PAARK-ku-kalk-kum SHUD-dha-ja-lath-thi-num che-la-VAAK-ku-meng-kil",
+   "meaning": "I might, provided the money is spent on parks and clean water",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-05",
+   "pron": "A-thu PAA-vang-nga-le SHIK-shik-kun-na-thal-le?",
+   "meaning": "Is that not punishing the poor?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-06",
+   "pron": "OP-pam PO-sha-kaa-haa-rath-thi-nu VI-la KU-ra-yun-nil-leng-kil ANG-nga-ne AA-kaam",
+   "meaning": "It could be, unless healthy food becomes cheaper at the same time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-07",
+   "pron": "AA-lu-ka-le KUR-ram PA-ra-yun-na-thi-nu PA-ka-ram NAM-mal AA-ro-gya-ka-ra-maa-ya VA-zhi e-lup-pa-MAAK-ka-nam",
+   "meaning": "Rather than blaming people, we should make the healthy choice the easy one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-08",
+   "pron": "NOO-ru POSR-ra-ru-ka-lek-kaal su-rak-shi-tha-MAA-ya O-ru na-tap-PAA-tha GU-nam chey-THEK-kaam",
+   "meaning": "A safe footpath may do more good than a hundred posters",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-09",
+   "pron": "chi-kith-sa-YEK-kaal pra-thi-RO-dhath-thi-nu CHE-la-vu VA-la-re ku-ra-VAA-nu, EN-nit-tum A-thi-nu KIT-tun-na PA-nam THEE-re ku-ra-VAA-nu",
+   "meaning": "Prevention costs far less than treatment, yet it receives far less money",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-06-10",
+   "pron": "PHA-lam KAA-naan VAR-shang-ngal E-tuk-kum, A-thu-kon-tu-than-ne IP-pol THU-tang-nga-nam",
+   "meaning": "Results will take years, which is exactly why we should start now",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-08",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ml-c1-08-01",
+   "native": "ആ ജോലി വേണ്ടെന്നു വെച്ചതിൽ എപ്പോഴെങ്കിലും ഖേദിക്കാറുണ്ടോ?",
+   "roman": "aa joli ventennu vechchathil eppozhengkilum khedikkaarunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-02",
+   "native": "ഇടയ്ക്കൊക്കെ, എങ്കിലും അത് ശരിയായ തീരുമാനമായിരുന്നു എന്നാണ് ഇപ്പോഴും തോന്നുന്നത്",
+   "roman": "itaykkokke, engkilum athu shariyaaya theerumaanamaayirunnu ennaanu ippozhum thonnunnathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-03",
+   "native": "അത് ഇത്ര പ്രയാസമാക്കിയത് എന്താണ്?",
+   "roman": "athu ithra prayaasamaakkiyathu enthaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-04",
+   "native": "ശമ്പളം വളരെ നല്ലതായിരുന്നു, പക്ഷേ അച്ഛനമ്മമാർക്ക് ഞാൻ അടുത്ത് വേണമായിരുന്നു",
+   "roman": "shampalam valare nallathaayirunnu, pakshe achchhanammamaarkku njaan atuththu venamaayirunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-05",
+   "native": "ഇന്നും അതേ തീരുമാനം എടുക്കുമോ?",
+   "roman": "innum athe theerumaanam etukkumo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-06",
+   "native": "മിക്കവാറും, പക്ഷേ ആലോചിക്കാൻ കൂടുതൽ സമയം ചോദിക്കും",
+   "roman": "mikkavaarum, pakshe aalochikkaan kootuthal samayam chodikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-07",
+   "native": "ഞാൻ പോയിരുന്നെങ്കിൽ കൂടുതൽ സമ്പാദിച്ചേനേ, പക്ഷേ ആ വർഷങ്ങൾ നഷ്ടമായേനേ",
+   "roman": "njaan poyirunnengkil kootuthal sampaadichchene, pakshe aa varshangngal nashtamaayene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-08",
+   "native": "പിന്നീട് തിരിച്ചു കിട്ടുന്നതും കിട്ടാത്തതും ഞാൻ തൂക്കി നോക്കി",
+   "roman": "pinneetu thirichchu kittunnathum kittaaththathum njaan thookki nokki",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-09",
+   "native": "പണം വീണ്ടും ഉണ്ടാക്കാം; പ്രിയപ്പെട്ടവരോടൊപ്പമുള്ള സമയം തിരിച്ചു വരില്ല",
+   "roman": "panam veentum untaakkaam; priyappettavarotoppamulla samayam thirichchu varilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-08-10",
+   "native": "ശാന്തമായി തീരുമാനിച്ച്, പിന്നെ തിരിഞ്ഞു നോക്കരുത് എന്ന് ഞാൻ പഠിച്ചു",
+   "roman": "shaanthamaayi theerumaanichchu, pinne thirinjnju nokkaruthu ennu njaan pathichchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-08-02",
+   "wrong": [
+    "ml-c1-08-04",
+    "ml-c1-08-06",
+    "ml-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-08-04",
+   "extra": [
+    "പോയിരുന്നെങ്കിൽ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-08-08",
+   "wrong": [
+    "ml-c1-08-07",
+    "ml-c1-08-09",
+    "ml-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-08-07",
+   "extra": [
+    "പിന്നീട്"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-08-01",
+     "replies": [
+      {
+       "line": "ml-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-08-03",
+     "replies": [
+      {
+       "line": "ml-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-08-05",
+     "replies": [
+      {
+       "line": "ml-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-08-07",
+    "ml-c1-08-08",
+    "ml-c1-08-09",
+    "ml-c1-08-10"
+   ]
+  }
+ ]
+}

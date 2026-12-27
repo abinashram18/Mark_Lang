@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-05",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ta-c1-05-01",
+   "native": "மேடைக்கு வந்து சில வார்த்தை சொல்லுங்க",
+   "roman": "medaikku vandhu sila vaartthai sollungga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-02",
+   "native": "எல்லாருக்கும் வணக்கம். இதை நான் எதிர்பார்க்கவே இல்ல",
+   "roman": "ellaarukkum vanakkam. idhai naan edhirbaarkkave illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-03",
+   "native": "இந்த விருது வாங்கறது எப்படி இருக்கு?",
+   "roman": "indha virudhu vaanggaradhu eppadi irukku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-04",
+   "native": "பெருமையா இருக்கு, உண்மையைச் சொன்னா கொஞ்சம் பதட்டமாவும் இருக்கு",
+   "roman": "perumaiyaa irukku, unmaiyais sonnaa konjjam padhattamaavum irukku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-05",
+   "native": "யாரையாவது குறிப்பிட விரும்பறீங்களா?",
+   "roman": "yaaraiyaavadhu kurippida virumbareenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-06",
+   "native": "ஒரு புகாரும் சொல்லாம லேட்டா வரைக்கும் இருந்த என் டீமுக்கு நன்றி சொல்ல விரும்பறேன்",
+   "roman": "oru pugaarum sollaama lettaa varaikkum irundha en teemukku nandi solla virumbaren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-07",
+   "native": "என் குடும்பத்தோட பொறுமை இல்லாம இந்த வேலை முடிஞ்சிருக்காது",
+   "roman": "en kudumbatthoda porumai illaama indha velai mudinjjirukkaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-08",
+   "native": "எந்தக் கேள்வியும் முட்டாள்தனம் இல்லன்னு இங்க என் முதல் குரு காட்டினார்",
+   "roman": "endhag kelviyum muttaaldhanam illannu ingga en mudhal kuru kaattinaar",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-09",
+   "native": "விருதுல என் பேர் இருக்கு, ஆனா இது நம்ம எல்லாருக்கும் சொந்தம்",
+   "roman": "virudhula en per irukku, aanaa idhu namma ellaarukkum sondham",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-05-10",
+   "native": "வர்ற வருஷம் கொண்டாட இன்னும் நிறைய காரணம் கொடுக்கட்டும்",
+   "roman": "varra varusham kondaada innum niraiya kaaranam kodukkattum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-05-02",
+   "wrong": [
+    "ta-c1-05-04",
+    "ta-c1-05-06",
+    "ta-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-05-04",
+   "extra": [
+    "என்"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-05-08",
+   "wrong": [
+    "ta-c1-05-07",
+    "ta-c1-05-09",
+    "ta-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-05-07",
+   "extra": [
+    "எந்தக்"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-05-01",
+     "replies": [
+      {
+       "line": "ta-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-05-03",
+     "replies": [
+      {
+       "line": "ta-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-05-05",
+     "replies": [
+      {
+       "line": "ta-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-05-07",
+    "ta-c1-05-08",
+    "ta-c1-05-09",
+    "ta-c1-05-10"
+   ]
+  }
+ ]
+}

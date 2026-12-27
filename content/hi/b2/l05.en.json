@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-05",
+ "title": "Talking about the rent",
+ "story": "The owner wants to raise the rent. You want to stay.",
+ "tip": "Suggesting politely: would you consider, how about\nक्या आप … पर विचार करेंगे? … कैसा रहेगा?",
+ "notes": {
+  "rp_goal": "Negotiate politely and reach an agreement.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Ask for something: a raise or a lower rent. Give two reasons and offer a middle way.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-05-01",
+   "pron": "AG-le ma-HEE-ne se ki-RAA-yaa doh HA-zaar ba-DHE-gaa",
+   "meaning": "From next month the rent will go up by two thousand",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-02",
+   "pron": "yeh KAA-fi ZYAA-daa ba-DHO-tri hai VA-jah poochh SAK-taa hoon?",
+   "meaning": "That is quite a big increase. May I ask why?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-03",
+   "pron": "ma-han-GAA-i badh GA-i hai, aur DOO-sre ma-KAA-non kaa ki-RAA-yaa ZYAA-daa hai",
+   "meaning": "Prices have gone up, and other houses cost more",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-04",
+   "pron": "SA-majh-taa hoon, par MAIN-ne ha-ME-shaa SA-may par DI-yaa hai aur ghar sam-BHAAL-kar RA-khaa hai",
+   "meaning": "I see, but I have always paid on time and looked after the house",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-05",
+   "pron": "to aap kya KAH-te hain?",
+   "meaning": "So what do you suggest?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-06",
+   "pron": "kya aap A-bhi ek HA-zaar aur BAA-qi AG-le saal par VI-chaar ka-REN-ge?",
+   "meaning": "Would you consider one thousand now and the rest next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-07",
+   "pron": "NA-yaa ki-RAA-e-daar DHOONDH-ne mein bhi SA-may aur PAI-saa LAG-taa hai",
+   "meaning": "Finding a new tenant takes time and costs money as well",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-08",
+   "pron": "doh saal kaa QA-raar kar len to DO-non NISH-chint ra-HEN-ge, KAI-saa ra-HE-gaa?",
+   "meaning": "How about signing for two years, so that both of us are sure?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-09",
+   "pron": "MA-ram-mat HO-ti RA-he to main VAA-jib RA-qam DE-ne ko TAI-yaar hoon",
+   "meaning": "I am happy to pay a fair amount, as long as repairs are done",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-05-10",
+   "pron": "jo tay HU-aa hai, U-se likh LE-te hain",
+   "meaning": "Let us write down what we have agreed",
+   "status": "ai_draft"
+  }
+ ]
+}

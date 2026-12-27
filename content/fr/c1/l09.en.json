@@ -1,0 +1,76 @@
+{
+ "id": "fr-c1-09",
+ "title": "Why learn a language?",
+ "story": "A student says phones can translate everything, so why bother.",
+ "tip": "Building up: the more, the more; it is through\nPlus …, moins … ; C'est grâce à … que …",
+ "notes": {
+  "rp_goal": "Persuade with reasons and a story of your own.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Persuade someone to learn a language: two reasons, one story and an answer to their doubt.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "fr-c1-09-01",
+   "pron": "poor-kwa a-PRAHNDR ewn lahng kahn mon tay-lay-FON tra-dew-EE?",
+   "meaning": "Why learn a language when my phone can translate?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-02",
+   "pron": "ern tay-lay-FON trahns-ME day moh, mez eel nuh voo fe pa da-MEE",
+   "meaning": "A phone can pass on words, but it cannot make friends for you",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-03",
+   "pron": "ne-teel pa troh tar poor ko-mahn-SAY a monn ahzh?",
+   "meaning": "Is it not too late to start at my age?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-04",
+   "pron": "layz a-DEWLT pren lak-SAHN lahnt-MAHN, me kon-PREN veet la gra-MER",
+   "meaning": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-05",
+   "pron": "ko-mahn ee et-vooz a-ree-VAY voo-MEM?",
+   "meaning": "How did you manage it yourself?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-06",
+   "pron": "zhuh pa-RLEZ ern per shak zhoor ay zhuh na-VE pa perr day foht",
+   "meaning": "I spoke a little every day and was not afraid of mistakes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-07",
+   "pron": "plewz on parl, mwenz on tra-dew-EE dahn sa tet",
+   "meaning": "The more you speak, the less you translate in your head",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-08",
+   "pron": "se grahs a ewn ohtr lahng kon ruh-MARK layz a-bee-TEWD duh la syen",
+   "meaning": "It is through another language that we notice the habits of our own",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-09",
+   "pron": "la pruh-MYER fwa kernn en-ko-NEW a ree a ma blag, zhay sew kuh suh-la va-LE la pen",
+   "meaning": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-09-10",
+   "pron": "a-lor na-tahn-DAY pa detr pre; ko-mahn-SAYZ oh-zhoor-dew-EE par ewn fraz",
+   "meaning": "So do not wait to be ready; begin with one sentence today",
+   "status": "ai_draft"
+  }
+ ]
+}

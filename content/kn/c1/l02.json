@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-02",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "kn-c1-02-01",
+   "native": "ಯಂತ್ರಗಳು ನಮ್ಮ ಕೆಲಸ ಕಿತ್ತುಕೊಳ್ಳುತ್ತವೆ ಅಂತ ನಿಮಗೆ ಚಿಂತೆ ಇಲ್ಲವಾ?",
+   "roman": "yantragalu namma kelasa kittukolluttave anta nimage chinte illavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-02",
+   "native": "ಕೆಲವು ಕೆಲಸಗಳು ಖಂಡಿತ ಹೋಗುತ್ತವೆ, ಆದರೆ ಹೊಸವು ಬರುವ ಸಾಧ್ಯತೆ ಇದೆ",
+   "roman": "kelavu kelasagalu khandita hoguttave, aadare hosavu baruva saadhyate ide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-03",
+   "native": "ನಿಮ್ಮ ಕೆಲಸ ಭದ್ರವಾಗಿರುವಾಗ ಹಾಗೆ ಹೇಳುವುದು ಸುಲಭ",
+   "roman": "nimma kelasa bhadravaagiruvaaga haage heluvudu sulabha",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-04",
+   "native": "ನಿಜ; ಈ ಬದಲಾವಣೆ ಎಲ್ಲರಿಗೂ ಒಂದೇ ರೀತಿ ನೋವು ಕೊಡುವುದಿಲ್ಲ",
+   "roman": "nija; i badalaavane ellarigoo onde reeti novu koduvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-05",
+   "native": "ಹಾಗಾದರೆ ಐವತ್ತು ವರ್ಷದವರು ಏನು ಮಾಡಬೇಕು?",
+   "roman": "haagaadare aivattu varshadavaru enu maadabeku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-06",
+   "native": "ಅವರಿಗೆ ಬರೀ ಸಲಹೆ ಅಲ್ಲ, ಸಂಬಳದ ಜೊತೆ ಕಲಿಯುವ ಸಮಯ ಬೇಕು",
+   "roman": "avarige bari salahe alla, sambalada jote kaliyuva samaya beku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-07",
+   "native": "ಮುಖ್ಯವಾದದ್ದು ಏನೆಂದರೆ, ಜನ ಒಂದು ಕೆಲಸದಿಂದ ಇನ್ನೊಂದಕ್ಕೆ ಎಷ್ಟು ಬೇಗ ಬದಲಾಗಬಲ್ಲರು",
+   "roman": "mukhyavaadaddu enendare, jana ondu kelasadinda innondakke eshtu bega badalaagaballaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-08",
+   "native": "ಹೊಸ ಸಾಧನಗಳ ಭಯ ಹೆಚ್ಚಾಗಿ ಹಾನಿಗಿಂತ ದೊಡ್ಡದು ಅಂತ ಇತಿಹಾಸ ಹೇಳುತ್ತದೆ",
+   "roman": "hosa saadhanagala bhaya hechchaagi haaniginta doddadu anta itihaasa heluttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-09",
+   "native": "ಹಾಗಿದ್ದರೂ, ಈ ಸಲ ಬದಲಾವಣೆ ಮೊದಲಿಗಿಂತ ವೇಗವಾಗಿರಬಹುದು",
+   "roman": "haagiddaroo, i sala badalaavane modaliginta vegavaagirabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-02-10",
+   "native": "ಸಾಧನಗಳ ಜೊತೆ ಹೋರಾಡುವ ಬದಲು ಲಾಭ ಯಾರಿಗೆ ಸಿಗಬೇಕು ಅಂತ ನಾವು ನಿರ್ಧರಿಸಬೇಕು",
+   "roman": "saadhanagala jote horaaduva badalu laabha yaarige sigabeku anta naavu nirdharisabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-02-02",
+   "wrong": [
+    "kn-c1-02-04",
+    "kn-c1-02-06",
+    "kn-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-02-04",
+   "extra": [
+    "ಮುಖ್ಯವಾದದ್ದು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-02-08",
+   "wrong": [
+    "kn-c1-02-07",
+    "kn-c1-02-09",
+    "kn-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-02-07",
+   "extra": [
+    "ಹೊಸ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-02-01",
+     "replies": [
+      {
+       "line": "kn-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-02-03",
+     "replies": [
+      {
+       "line": "kn-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-02-05",
+     "replies": [
+      {
+       "line": "kn-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-02-07",
+    "kn-c1-02-08",
+    "kn-c1-02-09",
+    "kn-c1-02-10"
+   ]
+  }
+ ]
+}

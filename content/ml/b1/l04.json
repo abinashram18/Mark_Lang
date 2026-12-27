@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-04",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ml-b1-04-01",
+   "native": "എല്ലാം ശരിയല്ലേ?",
+   "roman": "ellaam shariyalle?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-02",
+   "native": "ക്ഷമിക്കണം, ഞാൻ പറഞ്ഞത് ഇതല്ല",
+   "roman": "kshamikkanam, njaan paranjnjathu ithalla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-03",
+   "native": "അയ്യോ, നിങ്ങൾ എന്താണ് ചോദിച്ചത്?",
+   "roman": "ayyo, ningngal enthaanu chodichchathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-04",
+   "native": "ഉള്ളിയില്ലാത്ത വെജ് റൈസ് ആണ് ചോദിച്ചത്",
+   "roman": "ulliyillaaththa veju raisu aanu chodichchathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-05",
+   "native": "ഇത് മാറ്റി തരട്ടെ?",
+   "roman": "ithu maarri tharatte?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-06",
+   "native": "ശരി, കുറച്ചു വേഗം കൊണ്ടുവരാമോ?",
+   "roman": "shari, kurachchu vegam kontuvaraamo?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-07",
+   "native": "ഏകദേശം നാൽപ്പത് മിനിറ്റായി ഞങ്ങൾ കാത്തിരിക്കുന്നു",
+   "roman": "ekadesham naalppathu minirraayi njangngal kaaththirikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-08",
+   "native": "വഴക്കിടാൻ ഉദ്ദേശമില്ല, പക്ഷേ ബില്ലും ഒന്ന് നോക്കണം",
+   "roman": "vazhakkitaan uddeshamilla, pakshe billum onnu nokkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-09",
+   "native": "കഴിഞ്ഞ തവണ രുചി നന്നായിരുന്നു, അതാണ് വീണ്ടും വന്നത്",
+   "roman": "kazhinjnja thavana ruchi nannaayirunnu, athaanu veentum vannathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-10",
+   "native": "മനസ്സിലാക്കി ശരിയാക്കിയതിന് നന്ദി",
+   "roman": "manassilaakki shariyaakkiyathinu nandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-04-02",
+   "wrong": [
+    "ml-b1-04-04",
+    "ml-b1-04-06",
+    "ml-b1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-04-04",
+   "extra": [
+    "ഏകദേശം"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-04-08",
+   "wrong": [
+    "ml-b1-04-07",
+    "ml-b1-04-09",
+    "ml-b1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-04-07",
+   "extra": [
+    "വഴക്കിടാൻ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-04-01",
+     "replies": [
+      {
+       "line": "ml-b1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-04-03",
+     "replies": [
+      {
+       "line": "ml-b1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-04-05",
+     "replies": [
+      {
+       "line": "ml-b1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-04-07",
+    "ml-b1-04-08",
+    "ml-b1-04-09",
+    "ml-b1-04-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-b1-08",
+ "lang": "hi",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "hi-b1-08-01",
+   "native": "हाल में कोई अच्छी फ़िल्म देखी?",
+   "roman": "haal mein koi achchhi film dekhi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-02",
+   "native": "हाँ, पिछले हफ़्ते एक प्यारी पारिवारिक फ़िल्म देखी",
+   "roman": "haan, pichhle hafte ek pyaari paarivaarik film dekhi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-03",
+   "native": "वह किस बारे में है?",
+   "roman": "voh kis baare mein hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-04",
+   "native": "एक पिता के बारे में जो अपनी बेटी के लिए खाना बनाना सीखता है",
+   "roman": "ek pitaa ke baare mein jo apni beti ke lie khaanaa banaanaa seekhtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-05",
+   "native": "क्या कहानी दुख भरी है?",
+   "roman": "kya kahaani dukh bhari hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-06",
+   "native": "कुछ हिस्से दुखी करते हैं, पर अंत सुखद है",
+   "roman": "kuchh hisse dukhi karte hain, par ant sukhad hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-07",
+   "native": "मुझे लगता है कि अभिनय सबसे अच्छा था",
+   "roman": "mujhe lagtaa hai ki abhinay sabse achchhaa thaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-08",
+   "native": "गाने अच्छे थे, हालाँकि फ़िल्म थोड़ी लंबी थी",
+   "roman": "gaane achchhe the, haalaanki film thodi lambi thi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-09",
+   "native": "आपको इसे परिवार के साथ देखना चाहिए",
+   "roman": "aapko ise parivaar ke saath dekhnaa chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-08-10",
+   "native": "देखने के बाद बताइए कि आपको कैसी लगी",
+   "roman": "dekhne ke baad bataaie ki aapko kaisi lagi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b1-08-02",
+   "wrong": [
+    "hi-b1-08-04",
+    "hi-b1-08-06",
+    "hi-b1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b1-08-04",
+   "extra": [
+    "मुझे"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b1-08-08",
+   "wrong": [
+    "hi-b1-08-07",
+    "hi-b1-08-09",
+    "hi-b1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b1-08-07",
+   "extra": [
+    "गाने"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b1-08-01",
+     "replies": [
+      {
+       "line": "hi-b1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b1-08-03",
+     "replies": [
+      {
+       "line": "hi-b1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b1-08-05",
+     "replies": [
+      {
+       "line": "hi-b1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b1-08-07",
+    "hi-b1-08-08",
+    "hi-b1-08-09",
+    "hi-b1-08-10"
+   ]
+  }
+ ]
+}

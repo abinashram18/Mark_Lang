@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-07",
+ "title": "Saving water",
+ "story": "The tanker has not come again, and the residents are meeting.",
+ "tip": "What is done to things: is wasted, should be saved\nപാഴാകുന്നു; സംരക്ഷിക്കപ്പെടണം",
+ "notes": {
+  "rp_goal": "Describe the problem and propose what should be done.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a problem in your area's environment: the cause, the effect and two solutions.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-07-01",
+   "pron": "EL-laa VE-na-li-lum NA-muk-ku vel-lak-SHAA-mam VA-run-na-thu EN-thu-kon-tu?",
+   "meaning": "Why are we short of water every summer?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-02",
+   "pron": "o-ru-PAA-tu VEL-lam PAA-zhaa-kun-nu, VA-la-re KU-rach-che SAM-bha-rik-kun-nul-loo",
+   "meaning": "A lot of water is wasted, and very little is stored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-03",
+   "pron": "A-thu sark-KAA-rin-re PA-ni-yal-le?",
+   "meaning": "Surely that is the government's job",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-04",
+   "pron": "KU-re-yok-ke, PAK-she O-ro VEET-ti-lum o-ru-PAA-tu CHEY-yaam",
+   "meaning": "Partly, but much can be done in every home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-05",
+   "pron": "EN-naal AA-dyam EN-thu CHEY-ya-nam?",
+   "meaning": "What should we do first, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-06",
+   "pron": "CHO-run-na PAIP-pu-kal U-ta-ne nan-NAAK-ka-nam",
+   "meaning": "Leaking pipes should be repaired at once",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-07",
+   "pron": "TE-ra-si-le MA-zha-vel-lam SHE-kha-rich-chu THOT-tath-thil u-pa-YO-gik-kaam",
+   "meaning": "Rainwater can be collected from the roof and used in the garden",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-08",
+   "pron": "A-tuth-thul-la KU-lam var-shang-nga-LAA-yi CHAP-pu-cha-va-ru-kon-tu NI-ranj-nji-rik-kun-nu",
+   "meaning": "The lake near us has been filled with rubbish for years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-09",
+   "pron": "IP-pol ON-num CHEY-thil-leng-kil KI-na-ru-kal VAR-rum",
+   "meaning": "Unless we act now, the wells will run dry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-07-10",
+   "pron": "AA-yi-rak-ka-nak-ki-nu AA-lu-kal CHEY-thaal CHE-ri-ya MAAR-rang-nga-lum va-lu-THAA-nu",
+   "meaning": "Small changes matter when thousands of people make them",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "ta-b1-10",
+ "title": "The missed train",
+ "story": "The train has gone and your interview is tomorrow morning.",
+ "ending": "B1 is done. You can now tell what happened and why.",
+ "tip": "What happened before: had already\n… வர்றதுக்குள்ள … போயிருந்துச்சு",
+ "notes": {
+  "rp_goal": "Explain what happened and find another way.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell about a journey that went wrong and how you solved it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-10-01",
+   "pron": "ka-va-LAI-yaa i-ruk-KEENG-ga. EN-na AACH-chu?",
+   "meaning": "You look worried. What has happened?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-02",
+   "pron": "PENG-ga-loor TRE-yi-naidh THA-va-ra VIT-tut-ten",
+   "meaning": "I have missed my train to Bangalore",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-03",
+   "pron": "EP-pa-di AACH-chu?",
+   "meaning": "How did that happen?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-04",
+   "pron": "naan SDE-shan VAR-ra-dhuk-kul-la A-dhu PO-yi-run-dhuch-chu",
+   "meaning": "When I reached the station, it had already left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-05",
+   "pron": "in-NAIK-ku VE-ra TRE-yin I-ruk-kaa?",
+   "meaning": "Is there another train today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-06",
+   "pron": "IL-lai, a-dha-NAA-la naid PAS-la PO-ga-num",
+   "meaning": "No, so I will have to take the night bus",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-07",
+   "pron": "ma-ZHAI-yaa-la TRAAH-big PA-yang-ga-ra-maa I-run-dhuch-chu",
+   "meaning": "The traffic was terrible because of the rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-08",
+   "pron": "NAA-laik-kug KAA-lai ON-ba-dhu MA-nik-kul-la ANG-ga I-ruk-ka-num",
+   "meaning": "I have to be there by nine tomorrow morning",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-09",
+   "pron": "pas ENG-ga NIK-kum-nu SOL-la MU-di-yu-maa?",
+   "meaning": "Could you tell me where the buses stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-10-10",
+   "pron": "A-dut-tha THA-da-vai O-ru MA-ni NE-ram mun-NAA-di-ye KI-lam-bu-ven",
+   "meaning": "Next time I will leave one hour earlier",
+   "status": "ai_draft"
+  }
+ ]
+}

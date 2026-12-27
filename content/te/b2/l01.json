@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-01",
+ "lang": "te",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "te-b2-01-01",
+   "native": "మీ అనుభవం గురించి చెప్పండి",
+   "roman": "mi anubhavam gurinchi cheppandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-02",
+   "native": "నేను మూడేళ్ళుగా కస్టమర్ సర్వీస్‌లో పని చేస్తున్నాను",
+   "roman": "nenu moodellugaa kastamar sarveeslo pani chestunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-03",
+   "native": "మీ పెద్ద బలం ఏమిటి?",
+   "roman": "mi pedda balam emiti?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-04",
+   "native": "కస్టమర్ కోపంగా ఉన్నా నేను ప్రశాంతంగా ఉంటాను",
+   "roman": "kastamar kopangaa unnaa nenu prashaantangaa untaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-05",
+   "native": "ఇప్పుడున్న ఉద్యోగం ఎందుకు వదలాలనుకుంటున్నారు?",
+   "roman": "ippudunna udyogam enduku vadalaalanukuntunnaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-06",
+   "native": "ఇంకా నేర్చుకోవాలి, బాధ్యత తీసుకోవాలి",
+   "roman": "inkaa nerchukovaali, baadhyata teesukovaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-07",
+   "native": "ఉదాహరణకు, పోయిన ఏడాది ఎవరూ తీర్చలేని సమస్యను నేను పరిష్కరించాను",
+   "roman": "udaaharanaku, poyina edaadi evaroo teerchaleni samasyanu nenu parishkarinchaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-08",
+   "native": "కాదని చెప్పలేకపోవడం నా బలహీనత, కానీ మార్చుకుంటున్నాను",
+   "roman": "kaadani cheppalekapovadam naa balaheenata, kaani maarchukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-09",
+   "native": "ఎదగడానికి అవకాశం ఇస్తుంది కాబట్టి మీ కంపెనీ నాకు నచ్చింది",
+   "roman": "edagadaaniki avakaasham istundi kaabatti mi kampeni naaku nachchindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-01-10",
+   "native": "ఐదేళ్ళలో ఒక చిన్న టీమ్‌ను నడిపిస్తానని అనుకుంటున్నాను",
+   "roman": "aidellalo oka chinna teemnu nadipistaanani anukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-01-02",
+   "wrong": [
+    "te-b2-01-04",
+    "te-b2-01-06",
+    "te-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-01-04",
+   "extra": [
+    "ఉదాహరణకు"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-01-08",
+   "wrong": [
+    "te-b2-01-07",
+    "te-b2-01-09",
+    "te-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-01-07",
+   "extra": [
+    "కాదని"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-01-01",
+     "replies": [
+      {
+       "line": "te-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-01-03",
+     "replies": [
+      {
+       "line": "te-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-01-05",
+     "replies": [
+      {
+       "line": "te-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-01-07",
+    "te-b2-01-08",
+    "te-b2-01-09",
+    "te-b2-01-10"
+   ]
+  }
+ ]
+}

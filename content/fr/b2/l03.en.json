@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-03",
+ "title": "Phones and children",
+ "story": "At a family dinner, a child will not put the phone down.",
+ "tip": "What will happen if: if, will\nSi + présent, … futur",
+ "notes": {
+  "rp_goal": "Argue your view and answer a worry.",
+  "not_asked": "That does not answer the question.",
+  "talk": "At what age should a child have a phone? Say what could happen if rules are too loose or too strict.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-03-01",
+   "pron": "layz ahn-FAHN duh-VRE-teelz a-VWAR lerr propr tay-lay-FON?",
+   "meaning": "Should children have their own phones?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-02",
+   "pron": "zhuh pahns kuh suh-la day-PAHN duh lerr ahzh ay duh lerr ew-ZAZH",
+   "meaning": "I think it depends on their age and how they use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-03",
+   "pron": "me tool-MOND ahnn a ern dahn lerr klas",
+   "meaning": "But everyone in their class has one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-04",
+   "pron": "PER-TETR, me suh-la nuh ver pa deer kuh se bon poor er",
+   "meaning": "That may be so, but it does not mean it is good for them",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-05",
+   "pron": "ko-mahn a-LAY-voo lay zhwendr oh-truh-MAHN?",
+   "meaning": "How else will you reach them?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-06",
+   "pron": "ern tay-lay-FON senpl sew-FEE poor a-PLAY a la me-ZON",
+   "meaning": "A simple phone is enough for calling home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-07",
+   "pron": "see layz ahn-FAHN ruh-GARD dayz ay-KRAHN tar luh swar, eel nuh dor-mee-RON pa byen",
+   "meaning": "If children use screens late at night, they will not sleep properly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-08",
+   "pron": "see nooz en-ter-dee-ZON kon-plet-MAHN luh tay-lay-FON, eel lew-tee-lee-ZRONT ahn ka-SHET",
+   "meaning": "If we ban phones completely, they will use them in secret",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-09",
+   "pron": "lay pa-RAHN dwav mon-TRAY leg-ZAHNPL oh lyer duh serl-MAHN do-NAY dayz ordr",
+   "meaning": "Parents need to set an example, instead of only giving orders",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-03-10",
+   "pron": "kel-kuh regl kler val myer kuh day dees-PEWT sahn fen",
+   "meaning": "A few clear rules work better than constant arguments",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-03",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ta-b2-03-01",
+   "native": "குழந்தைகளுக்குன்னு தனி ஃபோன் இருக்கணுமா?",
+   "roman": "kuzhandhaigalukkunnu thani hbon irukkanumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-02",
+   "native": "வயசையும் எப்படிப் பயன்படுத்தறாங்கறதையும் பொறுத்ததுன்னு நினைக்கிறேன்",
+   "roman": "vayasaiyum eppadib payanbaduttharaanggaradhaiyum porutthadhunnu ninaikkiren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-03",
+   "native": "ஆனா அவங்க கிளாஸ்ல எல்லார்கிட்டயும் இருக்கே",
+   "roman": "aanaa avangga kilaasla ellaargittayum irukke",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-04",
+   "native": "இருக்கலாம், ஆனா அதுக்காக அது நல்லதுன்னு ஆகாது",
+   "roman": "irukkalaam, aanaa adhukkaaga adhu nalladhunnu aagaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-05",
+   "native": "வேற எப்படி அவங்களைத் தொடர்பு பண்ணுவீங்க?",
+   "roman": "vera eppadi avanggalaidh thodarbu pannuveengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-06",
+   "native": "வீட்டுக்கு ஃபோன் பண்ண சாதா ஃபோன் போதும்",
+   "roman": "veettukku hbon panna saadhaa hbon podhum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-07",
+   "native": "குழந்தைங்க ராத்திரி லேட்டா ஸ்க்ரீன் பாத்தா சரியா தூங்க மாட்டாங்க",
+   "roman": "kuzhandhaingga raatthiri lettaa sgreen paatthaa sariyaa thoongga maattaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-08",
+   "native": "ஃபோனை முழுசா தடை பண்ணா, ஒளிஞ்சு பயன்படுத்துவாங்க",
+   "roman": "hbonai muzhusaa thadai pannaa, olinjju payanbadutthuvaangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-09",
+   "native": "பெத்தவங்க ஆர்டர் போடறதுக்குப் பதிலா முன்னுதாரணமா இருக்கணும்",
+   "roman": "petthavangga aardar podaradhukkub padhilaa munnudhaaranamaa irukkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-03-10",
+   "native": "தினமும் சண்டை போடறதை விட சில தெளிவான ரூல்ஸ் நல்லா வேலை செய்யும்",
+   "roman": "thinamum sandai podaradhai vida sila thelivaana rools nallaa velai seyyum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-03-02",
+   "wrong": [
+    "ta-b2-03-04",
+    "ta-b2-03-06",
+    "ta-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-03-04",
+   "extra": [
+    "குழந்தைங்க"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-03-08",
+   "wrong": [
+    "ta-b2-03-07",
+    "ta-b2-03-09",
+    "ta-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-03-07",
+   "extra": [
+    "ஃபோனை"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-03-01",
+     "replies": [
+      {
+       "line": "ta-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-03-03",
+     "replies": [
+      {
+       "line": "ta-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-03-05",
+     "replies": [
+      {
+       "line": "ta-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-03-07",
+    "ta-b2-03-08",
+    "ta-b2-03-09",
+    "ta-b2-03-10"
+   ]
+  }
+ ]
+}

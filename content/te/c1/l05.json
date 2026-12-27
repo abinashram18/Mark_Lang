@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-05",
+ "lang": "te",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "te-c1-05-01",
+   "native": "దయచేసి వేదిక మీదికి వచ్చి రెండు మాటలు చెప్పండి",
+   "roman": "dayachesi vedika meediki vachchi rendu maatalu cheppandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-02",
+   "native": "అందరికీ శుభ సాయంత్రం. ఇది నేను అస్సలు ఊహించలేదు",
+   "roman": "andariki shubha saayantram. idi nenu assalu oohinchaledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-03",
+   "native": "ఈ అవార్డు అందుకోవడం ఎలా ఉంది?",
+   "roman": "i avaardu andukovadam elaa undi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-04",
+   "native": "గౌరవంగా ఉంది, నిజం చెప్పాలంటే కొంచెం కంగారుగా కూడా ఉంది",
+   "roman": "gauravangaa undi, nijam cheppaalante konchem kangaarugaa koodaa undi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-05",
+   "native": "ఎవరి పేరైనా ప్రస్తావించాలనుకుంటున్నారా?",
+   "roman": "evari perainaa prastaavinchaalanukuntunnaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-06",
+   "native": "ఒక్క ఫిర్యాదు లేకుండా ఆలస్యం వరకు ఉన్న నా టీమ్‌కు ధన్యవాదాలు చెప్పాలనుకుంటున్నాను",
+   "roman": "okka phiryaadu lekundaa aalasyam varaku unna naa teemku dhanyavaadaalu cheppaalanukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-07",
+   "native": "నా కుటుంబం ఓర్పు లేకుండా ఈ పని పూర్తి చేయలేకపోయేవాడిని",
+   "roman": "naa kutumbam orpu lekundaa i pani poorti cheyalekapoyevaadini",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-08",
+   "native": "ఏ ప్రశ్నా తెలివితక్కువది కాదని ఇక్కడ నా మొదటి గురువు చూపించారు",
+   "roman": "e prashnaa telivitakkuvadi kaadani ikkada naa modati guruvu choopinchaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-09",
+   "native": "ఈ అవార్డు మీద నా పేరు ఉంది, కానీ ఇది మనందరిది",
+   "roman": "i avaardu meeda naa peru undi, kaani idi manandaridi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-10",
+   "native": "రాబోయే ఏడాది మనకు సంబరాలకు మరెన్నో కారణాలు ఇవ్వాలి",
+   "roman": "raaboye edaadi manaku sambaraalaku marenno kaaranaalu ivvaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-05-02",
+   "wrong": [
+    "te-c1-05-04",
+    "te-c1-05-06",
+    "te-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-05-04",
+   "extra": [
+    "నా"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-05-08",
+   "wrong": [
+    "te-c1-05-07",
+    "te-c1-05-09",
+    "te-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-05-07",
+   "extra": [
+    "ఏ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-05-01",
+     "replies": [
+      {
+       "line": "te-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-05-03",
+     "replies": [
+      {
+       "line": "te-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-05-05",
+     "replies": [
+      {
+       "line": "te-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-05-07",
+    "te-c1-05-08",
+    "te-c1-05-09",
+    "te-c1-05-10"
+   ]
+  }
+ ]
+}

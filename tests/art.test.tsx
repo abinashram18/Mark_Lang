@@ -6,13 +6,13 @@ import { ART, lessonArt } from '../src/ui/art.tsx'
 import { fixtureCourses, makeDeps } from './helpers.ts'
 
 const ids = (lang: string) =>
-  ['a0', 'a1', 'a2'].flatMap((level) => Array.from({ length: 10 }, (_, i) => `${lang}-${level}-${String(i + 1).padStart(2, '0')}`))
+  ['a0', 'a1', 'a2', 'b1', 'b2', 'c1'].flatMap((level) => Array.from({ length: 10 }, (_, i) => `${lang}-${level}-${String(i + 1).padStart(2, '0')}`))
 
 describe('a picture for every lesson', () => {
-  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])('draws all 30 %s lessons, no two alike', (lang) => {
+  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'])('draws all 60 %s lessons, no two alike', (lang) => {
     const pictures = ids(lang).map(lessonArt)
     for (const name of pictures) expect(ART[name], name).toBeTruthy()
-    expect(new Set(pictures).size).toBe(30)
+    expect(new Set(pictures).size).toBe(60)
   })
 
   it('shows an auto in India and a taxi in Europe', () => {
@@ -22,7 +22,7 @@ describe('a picture for every lesson', () => {
   })
 
   it('still draws a lesson it does not know', () => {
-    expect(ART[lessonArt('hi-b1-07')]).toBeTruthy()
+    expect(ART[lessonArt('hi-z9-07')]).toBeTruthy()
   })
 })
 

@@ -1,0 +1,269 @@
+{
+ "id": "de-c1-02",
+ "lang": "de",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "de-c1-02-01",
+   "native": "Haben Sie keine Angst, dass Maschinen uns die Arbeit wegnehmen?",
+   "roman": "Haben Sie keine Angst, dass Maschinen uns die Arbeit wegnehmen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-02",
+   "native": "Manche Berufe werden sicher verschwinden, aber neue dürften entstehen",
+   "roman": "Manche Berufe werden sicher verschwinden, aber neue dürften entstehen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Manche Berufe werden sicher verschwinden, aber neue duerften entstehen"
+   ]
+  },
+  {
+   "id": "de-c1-02-03",
+   "native": "Das sagt sich leicht, wenn die eigene Stelle sicher ist",
+   "roman": "Das sagt sich leicht, wenn die eigene Stelle sicher ist",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-04",
+   "native": "Da haben Sie recht; der Wandel trifft nicht alle gleich",
+   "roman": "Da haben Sie recht; der Wandel trifft nicht alle gleich",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-02-05",
+   "native": "Was soll denn jemand mit fünfzig machen?",
+   "roman": "Was soll denn jemand mit fünfzig machen?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Was soll denn jemand mit fuenfzig machen?"
+   ]
+  },
+  {
+   "id": "de-c1-02-06",
+   "native": "Solche Menschen brauchen bezahlte Zeit zum Lernen, nicht nur Ratschläge",
+   "roman": "Solche Menschen brauchen bezahlte Zeit zum Lernen, nicht nur Ratschläge",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Solche Menschen brauchen bezahlte Zeit zum Lernen, nicht nur Ratschlaege"
+   ]
+  },
+  {
+   "id": "de-c1-02-07",
+   "native": "Entscheidend ist, wie schnell man von einer Tätigkeit zur anderen wechseln kann",
+   "roman": "Entscheidend ist, wie schnell man von einer Tätigkeit zur anderen wechseln kann",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Entscheidend ist, wie schnell man von einer Taetigkeit zur anderen wechseln kann"
+   ]
+  },
+  {
+   "id": "de-c1-02-08",
+   "native": "Die Geschichte zeigt, dass die Angst vor neuen Werkzeugen oft größer ist als der Schaden",
+   "roman": "Die Geschichte zeigt, dass die Angst vor neuen Werkzeugen oft größer ist als der Schaden",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Die Geschichte zeigt, dass die Angst vor neuen Werkzeugen oft groesser ist als der Schaden"
+   ]
+  },
+  {
+   "id": "de-c1-02-09",
+   "native": "Trotzdem könnte der Wandel diesmal schneller verlaufen als früher",
+   "roman": "Trotzdem könnte der Wandel diesmal schneller verlaufen als früher",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Trotzdem koennte der Wandel diesmal schneller verlaufen als frueher"
+   ]
+  },
+  {
+   "id": "de-c1-02-10",
+   "native": "Statt gegen die Technik zu kämpfen, sollten wir entscheiden, wer vom Gewinn profitiert",
+   "roman": "Statt gegen die Technik zu kämpfen, sollten wir entscheiden, wer vom Gewinn profitiert",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Statt gegen die Technik zu kaempfen, sollten wir entscheiden, wer vom Gewinn profitiert"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-02-02",
+   "wrong": [
+    "de-c1-02-04",
+    "de-c1-02-06",
+    "de-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-02-04",
+   "extra": [
+    "Entscheidend"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-02-08",
+   "wrong": [
+    "de-c1-02-07",
+    "de-c1-02-09",
+    "de-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-02-07",
+   "extra": [
+    "Die"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-02-01",
+     "replies": [
+      {
+       "line": "de-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-02-03",
+     "replies": [
+      {
+       "line": "de-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-02-05",
+     "replies": [
+      {
+       "line": "de-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-02-07",
+    "de-c1-02-08",
+    "de-c1-02-09",
+    "de-c1-02-10"
+   ]
+  }
+ ]
+}

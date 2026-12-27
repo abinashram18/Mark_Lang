@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-02",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "en-c1-02-01",
+   "native": "Are you not worried that machines will take our jobs?",
+   "roman": "Are you not worried that machines will take our jobs?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-02",
+   "native": "Some jobs will certainly disappear, but new ones are likely to appear",
+   "roman": "Some jobs will certainly disappear, but new ones are likely to appear",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-03",
+   "native": "That is easy to say when your own job is safe",
+   "roman": "That is easy to say when your own job is safe",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-04",
+   "native": "Fair enough; the change will not hurt everyone equally",
+   "roman": "Fair enough; the change will not hurt everyone equally",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-05",
+   "native": "What should a person of fifty do, then?",
+   "roman": "What should a person of fifty do, then?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-06",
+   "native": "They need paid time to learn, not just advice",
+   "roman": "They need paid time to learn, not just advice",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-07",
+   "native": "What matters is how quickly people can move from one kind of work to another",
+   "roman": "What matters is how quickly people can move from one kind of work to another",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-08",
+   "native": "History suggests that fear of new tools is often greater than the harm",
+   "roman": "History suggests that fear of new tools is often greater than the harm",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-09",
+   "native": "Even so, this time the change may be faster than before",
+   "roman": "Even so, this time the change may be faster than before",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-02-10",
+   "native": "Rather than fighting the tools, we should decide who shares the gain",
+   "roman": "Rather than fighting the tools, we should decide who shares the gain",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-02-02",
+   "wrong": [
+    "en-c1-02-04",
+    "en-c1-02-06",
+    "en-c1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-02-04",
+   "extra": [
+    "What"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-02-08",
+   "wrong": [
+    "en-c1-02-07",
+    "en-c1-02-09",
+    "en-c1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-02-07",
+   "extra": [
+    "History"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-02-01",
+     "replies": [
+      {
+       "line": "en-c1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-02-03",
+     "replies": [
+      {
+       "line": "en-c1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-02-05",
+     "replies": [
+      {
+       "line": "en-c1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-02-07",
+    "en-c1-02-08",
+    "en-c1-02-09",
+    "en-c1-02-10"
+   ]
+  }
+ ]
+}

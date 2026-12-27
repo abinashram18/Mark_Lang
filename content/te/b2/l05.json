@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-05",
+ "lang": "te",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "te-b2-05-01",
+   "native": "వచ్చే నెల నుంచి అద్దె రెండు వేలు పెరుగుతుంది",
+   "roman": "vachche nela nunchi adde rendu velu perugutundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-02",
+   "native": "అది చాలా ఎక్కువ పెంపు. ఎందుకో అడగవచ్చా?",
+   "roman": "adi chaalaa ekkuva pempu. enduko adagavachchaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-03",
+   "native": "ధరలు పెరిగాయి, మిగతా ఇళ్ళకు ఇంకా ఎక్కువ",
+   "roman": "dharalu perigaayi, migataa illaku inkaa ekkuva",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-04",
+   "native": "అర్థమైంది, కానీ నేను ఎప్పుడూ సమయానికి ఇచ్చాను, ఇల్లు బాగా చూసుకున్నాను",
+   "roman": "arthamaindi, kaani nenu eppudoo samayaaniki ichchaanu, illu baagaa choosukunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-05",
+   "native": "మరి మీరేమంటారు?",
+   "roman": "mari meeremantaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-06",
+   "native": "ఇప్పుడు వెయ్యి, మిగతాది వచ్చే ఏడాది అని ఆలోచిస్తారా?",
+   "roman": "ippudu veyyi, migataadi vachche edaadi ani aalochistaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-07",
+   "native": "కొత్త అద్దెదారును వెతకడానికి కూడా సమయం, డబ్బు పడతాయి",
+   "roman": "kotta addedaarunu vetakadaaniki koodaa samayam, dabbu padataayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-08",
+   "native": "రెండేళ్ళ ఒప్పందం చేసుకుంటే ఇద్దరికీ నిశ్చింత, ఎలా ఉంటుంది?",
+   "roman": "rendella oppandam chesukunte iddariki nishchinta, elaa untundi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-09",
+   "native": "మరమ్మతులు చేస్తే న్యాయమైన మొత్తం ఇవ్వడానికి సిద్ధమే",
+   "roman": "marammatulu cheste nyaayamaina mottam ivvadaaniki siddhame",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-05-10",
+   "native": "మనం ఒప్పుకున్నది రాసుకుందాం",
+   "roman": "manam oppukunnadi raasukundaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-05-02",
+   "wrong": [
+    "te-b2-05-04",
+    "te-b2-05-06",
+    "te-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-05-04",
+   "extra": [
+    "కొత్త"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-05-08",
+   "wrong": [
+    "te-b2-05-07",
+    "te-b2-05-09",
+    "te-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-05-07",
+   "extra": [
+    "రెండేళ్ళ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-05-01",
+     "replies": [
+      {
+       "line": "te-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-05-03",
+     "replies": [
+      {
+       "line": "te-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-05-05",
+     "replies": [
+      {
+       "line": "te-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-05-07",
+    "te-b2-05-08",
+    "te-b2-05-09",
+    "te-b2-05-10"
+   ]
+  }
+ ]
+}

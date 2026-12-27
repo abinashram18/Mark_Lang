@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-09",
+ "title": "Asking for help at work",
+ "story": "The report is due today and one part is beyond you.",
+ "tip": "Asking for and offering help: can you, shall I\n… ചെയ്യാമോ? … ചെയ്യട്ടെ?",
+ "notes": {
+  "rp_goal": "Ask a colleague for help and agree on a time.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a piece of work you do, where it gets hard and whom you ask.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-09-01",
+   "pron": "thi-rak-ki-LAA-no? EN-theng-ki-lum VE-no?",
+   "meaning": "Are you busy? Do you need something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-02",
+   "pron": "i rip-PORT-til ON-nu sa-HAA-yik-kaa-mo?",
+   "meaning": "Could you help me with this report?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-03",
+   "pron": "E-thu BHAA-gath-thaa-nu KU-tung-ngi-ya-thu?",
+   "meaning": "Which part are you stuck on?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-04",
+   "pron": "i PAT-ti-ka ENG-nga-ne un-TAAK-ka-na-men-nu ma-nas-si-LAA-kun-nil-la",
+   "meaning": "I do not understand how to make this table",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-05",
+   "pron": "OO-nu KA-zhinj-nju KAA-nich-chu THA-raam. KU-zhap-pa-mil-lal-lo?",
+   "meaning": "I can show you after lunch. Is that all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-06",
+   "pron": "VA-la-re NAL-la-thu. A-thi-na-kam BAAK-ki THEERK-kaam",
+   "meaning": "That is perfect. I will finish the rest before then",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-07",
+   "pron": "KA-nak-ku-kal SHE-kha-rich-chu, PAK-she AA-ke THU-ka OK-kun-nil-la",
+   "meaning": "I have collected the numbers, but the total does not match",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-08",
+   "pron": "MAA-ne-jark-ku ANJ-chu MA-nik-ku MUM-pu VE-nam",
+   "meaning": "The manager wants it before five o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-09",
+   "pron": "A-tuth-tha THA-va-na a-va-SAA-na NI-mi-sha-mal-la, NE-rath-the CHO-dik-kum",
+   "meaning": "Next time I will ask earlier, not at the last minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-09-10",
+   "pron": "NAN-di. O-ru CHAA-ya njaan KA-tap-pet-ti-rik-kun-nu",
+   "meaning": "Thank you. I owe you a cup of tea",
+   "status": "ai_draft"
+  }
+ ]
+}

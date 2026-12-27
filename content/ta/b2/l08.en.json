@@ -1,0 +1,76 @@
+{
+ "id": "ta-b2-08",
+ "title": "An idea at a meeting",
+ "story": "Sales are falling, and the manager asks for ideas. Nobody speaks.",
+ "tip": "Presenting: I would like to suggest, to put it briefly\nநான் … சொல்ல விரும்பறேன்; சுருக்கமா சொன்னா …",
+ "notes": {
+  "rp_goal": "Present an idea and deal with questions.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Present an idea in one and a half minutes: the need, your idea, the cost and the benefit.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ta-b2-08-01",
+   "pron": "KAS-da-mar-ga-laidh THI-rum-bag KON-du VA-ra YAAR-git-ta-yaa-va-dhu YO-sa-nai I-ruk-kaa?",
+   "meaning": "Does anyone have an idea to bring back our customers?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-02",
+   "pron": "SA-ni NJAA-yi-ru-la hbree hom TE-li-va-ri ko-duk-ka-LAAM-nu SOL-la VI-rum-ba-ren",
+   "meaning": "I would like to suggest free home delivery on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-03",
+   "pron": "A-dhu ROM-ba se-la-VAA-gaa-dhaa?",
+   "meaning": "Would that not cost us too much?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-04",
+   "pron": "OV-vo-ru AAR-da-ruk-kum O-ru ku-RAIN-dha-bad-sa THO-gai VACH-chaa AA-gaa-dhu",
+   "meaning": "Not if we set a minimum amount for each order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-05",
+   "pron": "A-dhu VE-lai sey-yu-DHAAN-nu EP-pa-didh THE-ri-yum?",
+   "meaning": "How would we know whether it works?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-06",
+   "pron": "O-ru MAA-sam MU-yar-si PAN-ni vir-ba-NAI-yai OP-pi-da-laam",
+   "meaning": "We could try it for one month and compare the sales",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-07",
+   "pron": "KAS-da-mar PO-ra-dhuk-ku MUK-ki-yag KAA-ra-nam ka-DAIK-ku VA-ra NE-ram il-LAA-dha-dhu",
+   "meaning": "The main reason customers leave is that they have no time to visit",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-08",
+   "pron": "SU-ruk-ka-maa SON-naa, ka-DAI-yai A-vang-ga VEET-tuk-ke KON-du PO-rom",
+   "meaning": "To put it briefly, we bring the shop to their door",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-09",
+   "pron": "risg I-ruk-ku, AA-naa E-dhu-vum sey-YAA-ma I-ruk-ka-ra-dhu a-DHAI-vi-dab PE-ri-ya risg",
+   "meaning": "There is a risk, but doing nothing is a bigger one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-08-10",
+   "pron": "NEENG-ga OT-thuk-kit-taa, NAA-ne IN-dha MU-yar-si-yai NA-dat-thadh THA-yaar",
+   "meaning": "If you agree, I am ready to lead the trial",
+   "status": "ai_draft"
+  }
+ ]
+}

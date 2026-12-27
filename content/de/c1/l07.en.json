@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-07",
+ "title": "Describing a chart",
+ "story": "An examiner slides a chart of city travel across the table.",
+ "tip": "Trends: rose from, fell by, remained stable\nstieg von … auf … ; sank um … ; blieb stabil",
+ "notes": {
+  "rp_goal": "Report the trends clearly and suggest why.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a change in numbers: the overall trend, two details, one comparison and a likely cause.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-07-01",
+   "pron": "vas tsaikt dee-zuhs dee-ag-RAM?",
+   "meaning": "What does this chart show?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-02",
+   "pron": "es tsaikt, vee dee MEN-shuhn in tsayn YAH-ruhn tsoor AR-bait guh-FAH-ruhn zint",
+   "meaning": "It shows how people travelled to work over ten years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-03",
+   "pron": "vas ist dee OWF-fe-likhs-tuh fe-REN-duh-rung?",
+   "meaning": "What is the most striking change?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-04",
+   "pron": "dee NU-tsung der OO-BAHN shteek DOY-tlikh fon tsayn owf FEER-tsikh proh-TSENT",
+   "meaning": "The use of the metro rose sharply, from ten to forty per cent",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-05",
+   "pron": "unt vas guh-SHAH mit dayn AN-duh-ruhn fer-KAYRS-mi-tuhln?",
+   "meaning": "And what happened to the others?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-06",
+   "pron": "dee FAHR-tuhn mit daym bus ZANG-kuhn laikht, veh-ruhnt das FAH-raht fast shta-BEEL bleep",
+   "meaning": "Travel by bus fell slightly, while cycling remained almost stable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-07",
+   "pron": "INS-gay-zamt vduh der ER-fuhn-tli-khuh fer-KAYR in dee-zer tsait feel buh-LEEP-ter",
+   "meaning": "Overall, public transport became far more popular during this period",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-08",
+   "pron": "der GRERS-tuh shprung kahm, nakh-DAYM dee TSVAI-tuh LEE-ni-uh e-RERF-nuht vor-duhn vahr",
+   "meaning": "The biggest jump came after the second line opened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-09",
+   "pron": "am EN-duh FOO-ruhn DO-puhlt zoh FEE-luh mit der OO-BAHN vee mit daym OW-toh",
+   "meaning": "By the end, twice as many people took the metro as drove a car",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-07-10",
+   "pron": "das lest zikh fi-LAIKHT mit SHTAI-guhn-duhn BEN-tsinp-rai-zuhn unt FO-luhn SHTRAH-suhn er-KLEH-ruhn",
+   "meaning": "This may be explained by rising fuel prices and crowded roads",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-04",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ml-b2-04-01",
+   "native": "ഒരേ ഓർഡറിന് എന്റെ പണം രണ്ടു തവണ എടുത്തു",
+   "roman": "ore ordarinu enre panam rantu thavana etuththu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-02",
+   "native": "വളരെ ക്ഷമിക്കണം. നിങ്ങളുടെ അക്കൗണ്ട് നോക്കാം",
+   "roman": "valare kshamikkanam. ningngalute akkauntu nokkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-03",
+   "native": "ഇങ്ങനെ സംഭവിക്കുന്നത് ഇത് രണ്ടാം തവണയാണ്",
+   "roman": "ingngane sambhavikkunnathu ithu rantaam thavanayaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-04",
+   "native": "നിങ്ങളുടെ വിഷമം മനസ്സിലാകും. തെറ്റ് ഞങ്ങളുടെ ഭാഗത്താണ്",
+   "roman": "ningngalute vishamam manassilaakum. therru njangngalute bhaagaththaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-05",
+   "native": "അപ്പോൾ എന്റെ പണം എന്ന് തിരികെ കിട്ടും?",
+   "roman": "appol enre panam ennu thirike kittum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-06",
+   "native": "അഞ്ചു പ്രവൃത്തി ദിവസത്തിനുള്ളിൽ കിട്ടണം",
+   "roman": "anjchu pravriththi divasaththinullil kittanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-07",
+   "native": "ഇന്നുതന്നെ നിങ്ങൾക്ക് ഒരു സ്ഥിരീകരണ സന്ദേശം അയക്കാം",
+   "roman": "innuthanne ningngalkku oru sthireekarana sandesham ayakkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-08",
+   "native": "തിങ്കളാഴ്ചയ്ക്കുള്ളിൽ പണം വന്നില്ലെങ്കിൽ ഈ നമ്പറിൽ വിളിക്കണം",
+   "roman": "thingkalaazhchaykkullil panam vannillengkil i namparil vilikkanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-09",
+   "native": "വീണ്ടും ഉണ്ടാകാതിരിക്കാൻ പരാതി രേഖപ്പെടുത്തിയിട്ടുണ്ട്",
+   "roman": "veentum untaakaathirikkaan paraathi rekhappetuththiyittuntu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-04-10",
+   "native": "വേറെ എന്തെങ്കിലും സഹായം വേണോ?",
+   "roman": "vere enthengkilum sahaayam veno?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-04-02",
+   "wrong": [
+    "ml-b2-04-04",
+    "ml-b2-04-06",
+    "ml-b2-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-04-04",
+   "extra": [
+    "ഇന്നുതന്നെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-04-08",
+   "wrong": [
+    "ml-b2-04-07",
+    "ml-b2-04-09",
+    "ml-b2-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-04-07",
+   "extra": [
+    "തിങ്കളാഴ്ചയ്ക്കുള്ളിൽ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-04-01",
+     "replies": [
+      {
+       "line": "ml-b2-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-04-03",
+     "replies": [
+      {
+       "line": "ml-b2-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-04-05",
+     "replies": [
+      {
+       "line": "ml-b2-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-04-07",
+    "ml-b2-04-08",
+    "ml-b2-04-09",
+    "ml-b2-04-10"
+   ]
+  }
+ ]
+}

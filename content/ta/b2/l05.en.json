@@ -1,0 +1,76 @@
+{
+ "id": "ta-b2-05",
+ "title": "Talking about the rent",
+ "story": "The owner wants to raise the rent. You want to stay.",
+ "tip": "Suggesting politely: would you consider, how about\n… யோசிக்க முடியுமா? … எப்படி?",
+ "notes": {
+  "rp_goal": "Negotiate politely and reach an agreement.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Ask for something: a raise or a lower rent. Give two reasons and offer a middle way.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ta-b2-05-01",
+   "pron": "A-dut-tha MAA-sat-thu-la I-run-dhu VAA-da-gai ren-DAA-yi-ram KOO-dum",
+   "meaning": "From next month the rent will go up by two thousand",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-02",
+   "pron": "A-dhu KONJ-jam A-dhi-gam. EN-nu KEK-ka-laa-maa?",
+   "meaning": "That is quite a big increase. May I ask why?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-03",
+   "pron": "vi-LAI-vaa-si E-ri-duch-chu, MAT-tha VEE-del-laam IN-num A-dhi-gam",
+   "meaning": "Prices have gone up, and other houses cost more",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-04",
+   "pron": "PU-ri-yu-dhu, AA-naa naan EP-pa-vum sa-ri-YAA-na NE-rat-thu-la KO-dut-thi-ruk-ken, VEET-tai-yum NAL-laa PAAT-thuk-ka-ren",
+   "meaning": "I see, but I have always paid on time and looked after the house",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-05",
+   "pron": "AP-po NEENG-ga EN-na sol-REENG-ga?",
+   "meaning": "So what do you suggest?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-06",
+   "pron": "IP-po AA-yi-ram, MEE-dhi A-dut-tha VA-ru-sham-nu YO-sik-ka MU-di-yu-maa?",
+   "meaning": "Would you consider one thousand now and the rest next year?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-07",
+   "pron": "PU-dhu VAA-da-gaik-kaa-ra-raidh THE-da-ra-dhuk-kum NE-ra-mum KAA-sum AA-gum",
+   "meaning": "Finding a new tenant takes time and costs money as well",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-08",
+   "pron": "REN-du VA-ru-sha OP-pan-dham POT-taa REN-du PE-ruk-kum NIM-ma-dhi, EP-pa-di?",
+   "meaning": "How about signing for two years, so that both of us are sure?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-09",
+   "pron": "RIP-per VE-lai NA-dan-dhaa ni-YAA-ya-maa-na THO-gai KO-duk-kadh THA-yaar",
+   "meaning": "I am happy to pay a fair amount, as long as repairs are done",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-10",
+   "pron": "NAA-ma PE-si MU-dich-cha-dhai E-zhu-dhi VACH-chuk-ka-laam",
+   "meaning": "Let us write down what we have agreed",
+   "status": "ai_draft"
+  }
+ ]
+}

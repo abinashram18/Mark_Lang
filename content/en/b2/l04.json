@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-04",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "en-b2-04-01",
+   "native": "I have been charged twice for the same order",
+   "roman": "I have been charged twice for the same order",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-02",
+   "native": "I am very sorry. Let me check your account",
+   "roman": "I am very sorry. Let me check your account",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-03",
+   "native": "This is the second time it has happened",
+   "roman": "This is the second time it has happened",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-04",
+   "native": "I understand why you are upset. It was a fault on our side",
+   "roman": "I understand why you are upset. It was a fault on our side",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-05",
+   "native": "So when will I get my money back?",
+   "roman": "So when will I get my money back?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-06",
+   "native": "It should reach you within five working days",
+   "roman": "It should reach you within five working days",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-07",
+   "native": "What I can do is send you a confirmation message today",
+   "roman": "What I can do is send you a confirmation message today",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-08",
+   "native": "If the money has not arrived by Monday, please call this number",
+   "roman": "If the money has not arrived by Monday, please call this number",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-09",
+   "native": "I have noted the complaint so that it does not happen again",
+   "roman": "I have noted the complaint so that it does not happen again",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-04-10",
+   "native": "Is there anything else I can help you with?",
+   "roman": "Is there anything else I can help you with?",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-04-02",
+   "wrong": [
+    "en-b2-04-04",
+    "en-b2-04-06",
+    "en-b2-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-04-04",
+   "extra": [
+    "What"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-04-08",
+   "wrong": [
+    "en-b2-04-07",
+    "en-b2-04-09",
+    "en-b2-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-04-07",
+   "extra": [
+    "If"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-04-01",
+     "replies": [
+      {
+       "line": "en-b2-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-04-03",
+     "replies": [
+      {
+       "line": "en-b2-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-04-05",
+     "replies": [
+      {
+       "line": "en-b2-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-04-07",
+    "en-b2-04-08",
+    "en-b2-04-09",
+    "en-b2-04-10"
+   ]
+  }
+ ]
+}

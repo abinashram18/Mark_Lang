@@ -1,0 +1,76 @@
+{
+ "id": "kn-c1-01",
+ "title": "Should college be free?",
+ "story": "A debate at your library. You are asked to speak first.",
+ "tip": "Conceding a point: although; were it up to me\n… ಆದರೂ …; ನನ್ನ ಕೈಯಲ್ಲಿದ್ದರೆ …",
+ "notes": {
+  "rp_goal": "Defend a view and accept what is weak in it.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Should higher education be free? Give your view, the strongest point against it and your answer.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "kn-c1-01-01",
+   "pron": "UN-na-ta SHIK-sha-na u-chi-ta-VAA-gi-ra-be-ku AN-ta NEE-vu nam-but-TEE-raa?",
+   "meaning": "Do you believe that higher education should be free?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-02",
+   "pron": "BA-hu-mat-ti-ge HAU-du, AA-da-roo KHAR-chan-nu KA-de-ga-ni-sa-lu AA-gu-vu-dil-la",
+   "meaning": "To a large extent, yes, although the cost cannot be ignored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-03",
+   "pron": "BE-re-ya-va-ra PA-da-vi-ge OB-ba KAAR-mi-ka YAA-ke HA-na ko-da-BE-ku?",
+   "meaning": "Why should a worker pay for someone else's degree?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-04",
+   "pron": "YAA-ken-da-re VAI-dya-ru, SHIK-sha-ka-ru, EN-ji-ni-yar-ga-lin-da I-di sa-MAA-jak-ke LAA-bha",
+   "meaning": "Because the whole society gains from doctors, teachers and engineers",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-05",
+   "pron": "HAA-gaa-da-re HA-na EL-lin-da BA-rut-ta-de?",
+   "meaning": "And where would the money come from?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-06",
+   "pron": "MUN-de chen-NAA-gi sam-PAA-di-su-va-va-ru A-da-ral-li SVAL-pa VAA-pas ko-da-ba-hu-DE-no",
+   "meaning": "Perhaps those who earn well later could pay part of it back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-07",
+   "pron": "BA-da KU-tum-ba-da BUD-dhi-van-ta vi-DYAAR-thi-ga-le hech-CHAA-gi MO-da-lu O-du bi-dut-TAA-re",
+   "meaning": "It is often the brightest students from poor families who give up first",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-08",
+   "pron": "GU-na-mat-ta ka-la-pe-YAA-gid-da-re U-chi-ta SHIK-sha-na-din-da HECH-chu pra-YO-ja-na IL-la",
+   "meaning": "Free education is of little use if the quality is poor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-09",
+   "pron": "NAN-na KAI-yal-lid-da-re MO-da-lu SHAA-le-ga-la ME-le KHAR-chu MAA-dut-te-ne",
+   "meaning": "Were it up to me, I would spend first on schools",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-01-10",
+   "pron": "OT-ti-nal-li, HA-na ko-da-BE-kaa AN-nu-vu-dal-la, YAA-ru YAA-vaa-ga ko-da-BE-ku AN-nu-vu-de PRASH-ne",
+   "meaning": "In short, the question is not whether to pay, but who should pay and when",
+   "status": "ai_draft"
+  }
+ ]
+}

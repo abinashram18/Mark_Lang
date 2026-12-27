@@ -1,0 +1,76 @@
+{
+ "id": "ml-c1-09",
+ "title": "Why learn a language?",
+ "story": "A student says phones can translate everything, so why bother.",
+ "tip": "Building up: the more, the more; it is through\nഎത്ര … അത്ര …; … വഴിയാണ് …",
+ "notes": {
+  "rp_goal": "Persuade with reasons and a story of your own.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Persuade someone to learn a language: two reasons, one story and an answer to their doubt.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ml-c1-09-01",
+   "pron": "phon pa-ri-BHAA-shap-pe-tuth-thum-pol BHAA-sha EN-thi-nu PA-thik-ka-nam?",
+   "meaning": "Why learn a language when my phone can translate?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-02",
+   "pron": "PHO-ni-nu VAAK-ku-kal ETH-thik-kaam, PAK-she NING-ngalk-ku VEN-ti KOOT-tu-kaa-re un-TAAK-kaan PAR-ril-la",
+   "meaning": "A phone can pass on words, but it cannot make friends for you",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-03",
+   "pron": "EN-re PRAA-yath-thil THU-tang-ngaan VAI-kip-po-yil-le?",
+   "meaning": "Is it not too late to start at my age?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-04",
+   "pron": "MU-thirn-na-var uch-CHAA-ra-nam pa-thuk-ke-YAA-nu PA-thik-ku-ka, PAK-she VYAA-ka-ra-nam VE-gam ma-nas-si-LAAK-kum",
+   "meaning": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-05",
+   "pron": "NING-ngal eng-nga-ne-YAA-nu SAA-dhich-cha-thu?",
+   "meaning": "How did you manage it yourself?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-06",
+   "pron": "njaan DI-va-sa-vum KU-rach-chu san-SAA-rich-chu, THER-ru-ka-le PE-tich-chil-la",
+   "meaning": "I spoke a little every day and was not afraid of mistakes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-07",
+   "pron": "E-thra KOO-tu-thal san-SAA-rik-kun-no A-thra KU-rach-che MA-nas-sil pa-ri-BHAA-shap-pe-tuth-thoo",
+   "meaning": "The more you speak, the less you translate in your head",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-08",
+   "pron": "MAR-ro-ru BHAA-sha va-zhi-YAA-nu NAM-mu-te BHAA-sha-yu-te SHEE-lang-ngal NAM-mal SHRAD-dhik-kun-na-thu",
+   "meaning": "It is through another language that we notice the habits of our own",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-09",
+   "pron": "AA-dya-maa-yi O-ru A-pa-ri-chi-than EN-re tha-MAA-shayk-ku CHI-rich-chap-pol, a-DHVAA-nam ve-ru-the-YAA-yil-la EN-nu ma-nas-si-LAA-yi",
+   "meaning": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-10",
+   "pron": "A-thu-kon-tu thay-YAA-raa-kaan KAATH-thi-rik-ken-ta; IN-nu-than-ne O-ru VAA-kyam KON-tu THU-tang-ngoo",
+   "meaning": "So do not wait to be ready; begin with one sentence today",
+   "status": "ai_draft"
+  }
+ ]
+}

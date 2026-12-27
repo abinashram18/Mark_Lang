@@ -1,0 +1,76 @@
+{
+ "id": "te-b2-04",
+ "title": "A support call",
+ "story": "A customer has been charged twice and is not happy.",
+ "tip": "Offering a solution: let me, what I can do is\nనేను … చూస్తాను; నేను … చేయగలను",
+ "notes": {
+  "rp_goal": "Calm the customer, explain the cause and offer a fix.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a problem to a customer: what happened, why, what you will do and by when.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "te-b2-04-01",
+   "pron": "O-ke AAR-dar-ku naa DAG-ga-ra ren-du-SAAR-lu DAB-bu TEE-su-kun-naa-ru",
+   "meaning": "I have been charged twice for the same order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-02",
+   "pron": "CHAA-laa KSHA-min-chan-di. mi KHAA-taa CHOOS-taa-nu",
+   "meaning": "I am very sorry. Let me check your account",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-03",
+   "pron": "I-laa JA-ra-ga-dam I-di ren-DO-saa-ri",
+   "meaning": "This is the second time it has happened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-04",
+   "pron": "MEE-ku KO-pam EN-du-ko ar-tha-ma-vu-TON-di. TAP-pu maa VAI-pe",
+   "meaning": "I understand why you are upset. It was a fault on our side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-05",
+   "pron": "MA-ri naa DAB-bu EP-pu-du TI-ri-gi VAS-tun-di?",
+   "meaning": "So when will I get my money back?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-06",
+   "pron": "AI-du PA-ni di-NAAL-lo MEE-ku CHE-ru-tun-di",
+   "meaning": "It should reach you within five working days",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-07",
+   "pron": "i RO-je MEE-ku nir-DHAA-ra-na san-DE-sham PAM-pa-ga-la-nu",
+   "meaning": "What I can do is send you a confirmation message today",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-08",
+   "pron": "SO-ma-vaa-ram LO-pu DAB-bu RAA-ka-po-te i NAM-bar-ku phon CHE-yan-di",
+   "meaning": "If the money has not arrived by Monday, please call this number",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-09",
+   "pron": "MAL-li JA-ra-ga-kun-daa phir-YAA-du na-MO-du CHE-shaa-nu",
+   "meaning": "I have noted the complaint so that it does not happen again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-04-10",
+   "pron": "in-KE-mai-naa SAA-yam KAA-vaa-laa?",
+   "meaning": "Is there anything else I can help you with?",
+   "status": "ai_draft"
+  }
+ ]
+}

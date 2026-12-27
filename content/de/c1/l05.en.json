@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nIch möchte … danken; Ohne … hätte ich … nicht …",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-05-01",
+   "pron": "KO-muhn zee BI-tuh nahkh forn unt ZAH-guhn zee ain pahr VOR-tuh",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-02",
+   "pron": "GOO-tuhn AH-buhnt tsoo-ZA-muhn. dah-MIT ha-tuh ikh ew-ber-HOWPT nikht guh-REKH-nuht",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-03",
+   "pron": "vee fewlt es zikh an, dee-zuhn prais tsoo buh-KO-muhn?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-04",
+   "pron": "ikh FEW-luh mikh guh-AYRT unt bin AY-rlikh guh-ZAHKT ET-vahs NER-vers",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-05",
+   "pron": "MERKH-tuhn zee YAY-man-duhn buh-ZON-ders er-VEH-nuhn?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-06",
+   "pron": "ikh MERKH-tuh mai-nuhm teem DANG-kuhn, das OH-nuh ain vort der KLAH-guh LA-nguh guh-BLEE-buhn ist",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-07",
+   "pron": "OH-nuh dee guh-DULT mai-ner fa-MEE-li-uh he-tuh ikh dee-zuh AR-bait nikht guh-SHAFT",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-08",
+   "pron": "main AYRS-ter LAY-rer heer hat meer guh-TSAIKT, das KAI-nuh FRAH-guh dum ist",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-09",
+   "pron": "owf dee-zuhm prais shtayt main NAH-muh, ah-ber er guh-HERRT uns A-luhn",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-05-10",
+   "pron": "MER-guh das KO-muhn-duh yahr uns nokh FEE-luh GREWN-duh tsum FAI-ern BRI-nguhn",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

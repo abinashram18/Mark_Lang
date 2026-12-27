@@ -1,0 +1,263 @@
+{
+ "id": "de-c1-10",
+ "lang": "de",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "de-c1-10-01",
+   "native": "Entschuldigung, ich bin noch nicht fertig",
+   "roman": "Entschuldigung, ich bin noch nicht fertig",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-02",
+   "native": "Bitte sehr, danach hören wir die andere Seite",
+   "roman": "Bitte sehr, danach hören wir die andere Seite",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Bitte sehr, danach hoeren wir die andere Seite"
+   ]
+  },
+  {
+   "id": "de-c1-10-03",
+   "native": "Das Parkproblem wird schon viel zu lange ignoriert",
+   "roman": "Das Parkproblem wird schon viel zu lange ignoriert",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-04",
+   "native": "Ich verstehe. Welche Änderung wünschen Sie sich?",
+   "roman": "Ich verstehe. Welche Änderung wünschen Sie sich?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich verstehe. Welche Aenderung wuenschen Sie sich?"
+   ]
+  },
+  {
+   "id": "de-c1-10-05",
+   "native": "Aber die Kinder brauchen diesen Platz zum Spielen",
+   "roman": "Aber die Kinder brauchen diesen Platz zum Spielen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-06",
+   "native": "Das ist ein wichtiger Punkt, den wir nicht aus den Augen verlieren sollten",
+   "roman": "Das ist ein wichtiger Punkt, den wir nicht aus den Augen verlieren sollten",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-07",
+   "native": "Bisher haben wir zwei Anliegen gehört, und beide sind berechtigt",
+   "roman": "Bisher haben wir zwei Anliegen gehört, und beide sind berechtigt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Bisher haben wir zwei Anliegen gehoert, und beide sind berechtigt"
+   ]
+  },
+  {
+   "id": "de-c1-10-08",
+   "native": "Ich fasse zusammen, bevor wir abstimmen",
+   "roman": "Ich fasse zusammen, bevor wir abstimmen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-09",
+   "native": "Wir sind uns einig, dass am Tor probeweise Parkplätze markiert werden",
+   "roman": "Wir sind uns einig, dass am Tor probeweise Parkplätze markiert werden",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wir sind uns einig, dass am Tor probeweise Parkplaetze markiert werden"
+   ]
+  },
+  {
+   "id": "de-c1-10-10",
+   "native": "In einem Monat treffen wir uns wieder und ändern es, falls es nicht klappt",
+   "roman": "In einem Monat treffen wir uns wieder und ändern es, falls es nicht klappt",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "In einem Monat treffen wir uns wieder und aendern es, falls es nicht klappt"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-10-02",
+   "wrong": [
+    "de-c1-10-04",
+    "de-c1-10-06",
+    "de-c1-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-10-04",
+   "extra": [
+    "Bisher"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-10-08",
+   "wrong": [
+    "de-c1-10-07",
+    "de-c1-10-09",
+    "de-c1-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-10-07",
+   "extra": [
+    "Ich"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-10-01",
+     "replies": [
+      {
+       "line": "de-c1-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-10-03",
+     "replies": [
+      {
+       "line": "de-c1-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-10-05",
+     "replies": [
+      {
+       "line": "de-c1-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-10-07",
+    "de-c1-10-08",
+    "de-c1-10-09",
+    "de-c1-10-10"
+   ]
+  }
+ ]
+}

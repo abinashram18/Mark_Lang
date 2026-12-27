@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\nकहते हैं कि …; सुना है …",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-09-01",
+   "pron": "NA-e FLAA-ee-o-var ke BAA-re mein SU-naa?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-02",
+   "pron": "KAH-te hain ki TYO-haar ke baad kaam SHU-roo HO-gaa",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-03",
+   "pron": "AAP-ko KIS-ne ba-TAA-yaa?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-04",
+   "pron": "STHAA-neey AKH-baar mein thaa, IS-li-e sach hi LAG-taa hai",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-05",
+   "pron": "AAP-ko kya LAG-taa hai, ha-MAA-re LI-e ACH-chhaa HO-gaa?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-06",
+   "pron": "IS-se TRAI-fik gha-TE-gaa, par kuchh du-KAA-nen band KAR-ni pad SAK-ti hain",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-07",
+   "pron": "SU-naa hai du-KAAN-daa-ron se KA-haa GA-yaa hai ki UN-hen PAI-saa mi-LE-gaa",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-08",
+   "pron": "kaam mein KIT-naa SA-may la-GE-gaa, yeh theek se KO-i nahin JAAN-taa",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-09",
+   "pron": "CHIN-taa KAR-ne se PAH-le main sar-KAA-ri SOOCH-naa kaa INT-zaar KAR-naa CHAA-hoon-gaa",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-10",
+   "pron": "A-gar ha-MAA-ri GA-li par A-sar PA-de, to HA-men MIL-kar AA-vaaz u-THAA-ni CHAA-hi-e",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}

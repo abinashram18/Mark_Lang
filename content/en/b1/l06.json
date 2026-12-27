@@ -1,0 +1,248 @@
+{
+ "id": "en-b1-06",
+ "lang": "en",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "en-b1-06-01",
+   "native": "You look tired. Are you all right?",
+   "roman": "You look tired. Are you all right?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-02",
+   "native": "I have not been sleeping well lately",
+   "roman": "I have not been sleeping well lately",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-03",
+   "native": "Are you worried about something?",
+   "roman": "Are you worried about something?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-04",
+   "native": "There is too much work, and I think about it at night",
+   "roman": "There is too much work, and I think about it at night",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-05",
+   "native": "You should stop using your phone in bed",
+   "roman": "You should stop using your phone in bed",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-06",
+   "native": "You are right. I will try that tonight",
+   "roman": "You are right. I will try that tonight",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-07",
+   "native": "I used to walk every evening, but I have stopped",
+   "roman": "I used to walk every evening, but I have stopped",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-08",
+   "native": "When I drink coffee late, I stay awake for hours",
+   "roman": "When I drink coffee late, I stay awake for hours",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-09",
+   "native": "I think I will speak to my manager about the workload",
+   "roman": "I think I will speak to my manager about the workload",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-06-10",
+   "native": "If it does not improve, I will see a doctor",
+   "roman": "If it does not improve, I will see a doctor",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b1-06-02",
+   "wrong": [
+    "en-b1-06-04",
+    "en-b1-06-06",
+    "en-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b1-06-04",
+   "extra": [
+    "used"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b1-06-08",
+   "wrong": [
+    "en-b1-06-07",
+    "en-b1-06-09",
+    "en-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b1-06-07",
+   "extra": [
+    "When"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b1-06-01",
+     "replies": [
+      {
+       "line": "en-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b1-06-03",
+     "replies": [
+      {
+       "line": "en-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b1-06-05",
+     "replies": [
+      {
+       "line": "en-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b1-06-07",
+    "en-b1-06-08",
+    "en-b1-06-09",
+    "en-b1-06-10"
+   ]
+  }
+ ]
+}

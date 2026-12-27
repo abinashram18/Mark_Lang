@@ -1,0 +1,76 @@
+{
+ "id": "te-c1-05",
+ "title": "A short speech of thanks",
+ "story": "You are given an award at the yearly function and handed the microphone.",
+ "tip": "Thanking formally: I would like to thank; without you\nనేను … కు ధన్యవాదాలు చెప్పాలనుకుంటున్నాను; … లేకుండా … చేయలేకపోయేవాడిని",
+ "notes": {
+  "rp_goal": "Thank people warmly and end well.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Give a short thank-you speech: how you feel, two people and what they did, and a wish.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "te-c1-05-01",
+   "pron": "da-ya-CHE-si VE-di-ka MEE-di-ki VACH-chi REN-du MAA-ta-lu CHEP-pan-di",
+   "meaning": "Please come up and say a few words",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-02",
+   "pron": "AN-da-ri-ki SHU-bha SAA-yan-tram. I-di NE-nu AS-sa-lu OO-hin-cha-le-du",
+   "meaning": "Good evening, everyone. I had not expected this at all",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-03",
+   "pron": "i a-VAAR-du an-du-KO-va-dam E-laa UN-di?",
+   "meaning": "How does it feel to receive this award?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-04",
+   "pron": "GAU-ra-van-gaa UN-di, NI-jam chep-PAA-lan-te KON-chem kan-GAA-ru-gaa KOO-daa UN-di",
+   "meaning": "I am honoured and, to be honest, a little nervous",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-05",
+   "pron": "E-va-ri PE-rai-naa pras-TAA-vin-chaa-la-nu-kun-tun-naa-raa?",
+   "meaning": "Is there anyone you would like to mention?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-06",
+   "pron": "OK-ka phir-YAA-du LE-kun-daa AA-la-syam VA-ra-ku UN-na naa TEEM-ku dhan-ya-VAA-daa-lu chep-PAA-la-nu-kun-tun-naa-nu",
+   "meaning": "I would like to thank my team, who stayed late without a single complaint",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-07",
+   "pron": "naa KU-tum-bam OR-pu LE-kun-daa i PA-ni POOR-ti CHE-ya-le-ka-po-ye-vaa-di-ni",
+   "meaning": "Without my family's patience, I could not have finished this work",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-08",
+   "pron": "e PRASH-naa TE-li-vi-tak-ku-va-di KAA-da-ni IK-ka-da naa MO-da-ti GU-ru-vu CHOO-pin-chaa-ru",
+   "meaning": "My first teacher here showed me that no question is foolish",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-09",
+   "pron": "i a-VAAR-du MEE-da naa PE-ru UN-di, KAA-ni I-di MA-nan-da-ri-di",
+   "meaning": "This award has my name on it, but it belongs to all of us",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-05-10",
+   "pron": "RAA-bo-ye E-daa-di MA-na-ku sam-ba-RAA-la-ku MA-ren-no KAA-ra-naa-lu iv-VAA-li",
+   "meaning": "May the coming year bring us many more reasons to celebrate",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nZuerst …, dann …, am Ende … (Verb an zweiter Stelle)",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-01-01",
+   "pron": "vee vahr dain VO-khuh-nuhn-duh?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-02",
+   "pron": "es vahr tol. ikh bin in main dorf guh-FAH-ruhn",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-03",
+   "pron": "mit vaym bist doo guh-FAH-ruhn?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-04",
+   "pron": "ikh bin mit mai-nuhn EL-tern guh-FAH-ruhn",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-05",
+   "pron": "vas hahpt eer dort guh-MAKHT?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-06",
+   "pron": "veer hah-buhn fer-VAN-tuh buh-ZOOKHT unt tsoo-ZA-muhn guh-GE-suhn",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-07",
+   "pron": "tsoo-AYRST hah-buhn veer mai-nuh OH-mah buh-ZOOKHT, dan zint veer tsum TEM-puhl guh-LOW-fuhn",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-08",
+   "pron": "veh-ruhnt veer guh-GE-suhn HAH-buhn, hat es PLER-tslikh guh-REG-nuht",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-09",
+   "pron": "A-luh zint ins hows guh-RANT, unt veer hah-buhn feel guh-LAKHT",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-10",
+   "pron": "am EN-duh kah-muhn veer shpeht nahkh HOW-zuh, MEW-duh, ah-ber GLEW-klikh",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

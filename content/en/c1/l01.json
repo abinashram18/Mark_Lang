@@ -1,0 +1,248 @@
+{
+ "id": "en-c1-01",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "en-c1-01-01",
+   "native": "Do you believe that higher education should be free?",
+   "roman": "Do you believe that higher education should be free?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-02",
+   "native": "To a large extent, yes, although the cost cannot be ignored",
+   "roman": "To a large extent, yes, although the cost cannot be ignored",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-03",
+   "native": "Why should a worker pay for someone else's degree?",
+   "roman": "Why should a worker pay for someone else's degree?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-04",
+   "native": "Because the whole society gains from doctors, teachers and engineers",
+   "roman": "Because the whole society gains from doctors, teachers and engineers",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-05",
+   "native": "And where would the money come from?",
+   "roman": "And where would the money come from?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-06",
+   "native": "Perhaps those who earn well later could pay part of it back",
+   "roman": "Perhaps those who earn well later could pay part of it back",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-07",
+   "native": "It is often the brightest students from poor families who give up first",
+   "roman": "It is often the brightest students from poor families who give up first",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-08",
+   "native": "Free education is of little use if the quality is poor",
+   "roman": "Free education is of little use if the quality is poor",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-09",
+   "native": "Were it up to me, I would spend first on schools",
+   "roman": "Were it up to me, I would spend first on schools",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-c1-01-10",
+   "native": "In short, the question is not whether to pay, but who should pay and when",
+   "roman": "In short, the question is not whether to pay, but who should pay and when",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-c1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-c1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-c1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-c1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-c1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-c1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-c1-01-02",
+   "wrong": [
+    "en-c1-01-04",
+    "en-c1-01-06",
+    "en-c1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-c1-01-04",
+   "extra": [
+    "It"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-c1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-c1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-c1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-c1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-c1-01-08",
+   "wrong": [
+    "en-c1-01-07",
+    "en-c1-01-09",
+    "en-c1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-c1-01-07",
+   "extra": [
+    "Free"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-c1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-c1-01-01",
+     "replies": [
+      {
+       "line": "en-c1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-c1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-c1-01-03",
+     "replies": [
+      {
+       "line": "en-c1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-c1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-c1-01-05",
+     "replies": [
+      {
+       "line": "en-c1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-c1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-c1-01-07",
+    "en-c1-01-08",
+    "en-c1-01-09",
+    "en-c1-01-10"
+   ]
+  }
+ ]
+}

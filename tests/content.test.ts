@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { courseOptions, loadCourse, mergeLine } from '../src/content/load.ts'
 import { validateContent } from '../src/content/validate.ts'
 import { checkAnswer } from '../src/core/answer.ts'
+import { wordTiles } from '../src/core/tiles.ts'
 import { t } from '../src/i18n/index.ts'
 
 /** A small valid content set. Each test breaks one thing in a copy of it. */
@@ -120,7 +121,8 @@ describe('Hindi A0 lessons', () => {
     for (const lesson of course.lessons) {
       expect(lesson.lineIds.length, lesson.id).toBeGreaterThanOrEqual(8)
       expect(lesson.lineIds.length, lesson.id).toBeLessThanOrEqual(12)
-      for (const type of ['listen', 'choice', 'tiles', 'type', 'drill']) {
+      // Swapping a word is a beginner's exercise; from B1 a lesson ends in free speaking instead.
+      for (const type of ['listen', 'choice', 'tiles', 'type', lesson.level.startsWith('A') ? 'drill' : 'talk']) {
         expect(count(lesson, type), `${lesson.id} ${type}`).toBeGreaterThanOrEqual(1)
       }
     }
@@ -294,7 +296,8 @@ describe.each([
       expect(lesson.lineIds.length, lesson.id).toBeGreaterThanOrEqual(8)
       expect(lesson.lineIds.length, lesson.id).toBeLessThanOrEqual(12)
       for (const id of lesson.lineIds) expect(lesson.line(id).native, id).toMatch(script)
-      for (const type of ['listen', 'choice', 'tiles', 'type', 'drill']) {
+      // Swapping a word is a beginner's exercise; from B1 a lesson ends in free speaking instead.
+      for (const type of ['listen', 'choice', 'tiles', 'type', lesson.level.startsWith('A') ? 'drill' : 'talk']) {
         expect(lesson.steps.some((s) => s.type === type), `${lesson.id} ${type}`).toBe(true)
       }
     }
@@ -416,6 +419,20 @@ describe('menu text for any language', () => {
   it.each(['ta', 'en'] as const)('names the language being learned (%s)', (base) => {
     for (const key of ['type_this', 'voice_help_title'] as const) {
       expect(t(base, key, { lang: 'XYZ' })).toContain('XYZ')
+    }
+  })
+})
+
+describe('word tiles', () => {
+  it.each(['hi', 'en', 'ta', 'ml', 'te', 'kn', 'de', 'fr'] as const)('are all words in %s, never a punctuation mark on its own', (lang) => {
+    const course = loadCourse(lang, lang === 'ta' ? 'en' : 'ta')!
+    for (const lesson of course.lessons) {
+      for (const step of lesson.steps) {
+        if (step.type !== 'tiles') continue
+        for (const tile of [...wordTiles(lesson.line(step.line).native), ...step.extra]) {
+          expect(tile, `${step.line}: ${tile}`).toMatch(/[\p{L}\p{N}]/u)
+        }
+      }
     }
   })
 })

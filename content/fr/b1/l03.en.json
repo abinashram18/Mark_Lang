@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\nIl a …; je voudrais …",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-03-01",
+   "pron": "wee, ko-mahn pew-EEZH vooz e-DAY?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-02",
+   "pron": "zhay ash-TAY suh meek-SERR ee-SEE eel ee a der zhoor",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-03",
+   "pron": "kel e luh pro-BLEM?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-04",
+   "pron": "eel nuh marsh plew. eel nuh sa-LEWM pa",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-05",
+   "pron": "vooz a-VAY luh tee-KE duh kes?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-06",
+   "pron": "wee, vwa-see luh tee-KE ay la kart duh ga-rahn-TEE",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-07",
+   "pron": "zhuh voo-DREZ ern nerf, oo etr rahn-boor-SAY",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-08",
+   "pron": "zhuh nuh lay ew-tee-lee-ZAY kuh der fwa, ahn sew-ee-VAHN luh mod dahnp-LWA",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-09",
+   "pron": "zhuh se kuh suh ne pa vohtr foht, me zhuh nuh per pa lew-tee-lee-ZAY",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-03-10",
+   "pron": "poo-RYAY-voo luh vay-ree-FYAY ment-NAHN pahn-DAHN kuh zha-TAHN?",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ta-b1-03",
+ "title": "Returning something to a shop",
+ "story": "The new mixer stopped on the second day. The shopkeeper looks busy.",
+ "tip": "What has happened and what you want: have done, would like\n… ஆயிடுச்சு; … வேணும்",
+ "notes": {
+  "rp_goal": "Explain the problem and ask for a new one or your money.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain to a shopkeeper what you bought, what went wrong and what you want.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-03-01",
+   "pron": "SOL-lung-ga, EN-na VE-num?",
+   "meaning": "Yes, how can I help you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-02",
+   "pron": "REN-du NAA-laik-ku mun-NAA-di IN-dha MIG-si-yai ING-ga-dhaan VAANG-gi-nen",
+   "meaning": "I bought this mixer here two days ago",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-03",
+   "pron": "A-dhu-la EN-na PI-rach-cha-nai?",
+   "meaning": "What is the problem with it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-04",
+   "pron": "VE-lai SEY-ya-ra-dhu NIN-nu-duch-chu. aan AA-ga-ve IL-lai",
+   "meaning": "It has stopped working. It does not switch on",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-05",
+   "pron": "pil vach-chi-ruk-KEENG-ga-laa?",
+   "meaning": "Do you have the bill?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-06",
+   "pron": "I-ruk-ku, I-dho PIL-lum VAA-ran-di KAAR-dum",
+   "meaning": "Yes, here is the bill and the warranty card",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-07",
+   "pron": "E-nak-kub PU-dhu-su VE-num, IL-lan-naa KAA-saidh THI-rup-pidh THAANG-ga",
+   "meaning": "I would like a new one, or my money back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-08",
+   "pron": "REN-du tha-da-VAI-dhaan yoos PAN-nen, SON-na-ba-di-dhaan SENJ-jen",
+   "meaning": "I used it only twice, and I followed the instructions",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-09",
+   "pron": "UNG-ga THAP-pu IL-lan-nu PU-ri-yu-dhu, AA-naa en-NAA-la I-dhai yoos PAN-na MU-di-ya-la",
+   "meaning": "I understand it is not your fault, but I cannot use it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-03-10",
+   "pron": "naan VE-yid PAN-ren, IP-pa-ve seg PAN-na MU-di-yu-maa?",
+   "meaning": "Could you check it now while I wait?",
+   "status": "ai_draft"
+  }
+ ]
+}

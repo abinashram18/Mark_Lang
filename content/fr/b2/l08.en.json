@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-08",
+ "title": "An idea at a meeting",
+ "story": "Sales are falling, and the manager asks for ideas. Nobody speaks.",
+ "tip": "Presenting: I would like to suggest, to put it briefly\nJe voudrais proposer … ; En bref, …",
+ "notes": {
+  "rp_goal": "Present an idea and deal with questions.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Present an idea in one and a half minutes: the need, your idea, the cost and the benefit.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-08-01",
+   "pron": "kel-kern a ewn ee-DAY poor fer ruhv-NEER noh klee-AHN?",
+   "meaning": "Does anyone have an idea to bring back our customers?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-02",
+   "pron": "zhuh voo-DRE proh-poh-ZAY la lee-vre-ZON gra-tew-EET luh WEE-KEND",
+   "meaning": "I would like to suggest free home delivery on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-03",
+   "pron": "es kuh suh-la nuh noo koo-TRE pa troh sher?",
+   "meaning": "Would that not cost us too much?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-04",
+   "pron": "pa see noo feek-SONZ ern mon-TAHN mee-nee-MOM par ko-MAHND",
+   "meaning": "Not if we set a minimum amount for each order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-05",
+   "pron": "ko-mahn soh-RON-noo see sa marsh?",
+   "meaning": "How would we know whether it works?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-06",
+   "pron": "noo poo-RYONZ ay-se-YAY ern mwaz ay kon-pa-RAY lay vahnt",
+   "meaning": "We could try it for one month and compare the sales",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-07",
+   "pron": "la re-ZON pren-see-PAL, se kuh lay klee-AHN non pa luh tahn duh vuh-NEER",
+   "meaning": "The main reason customers leave is that they have no time to visit",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-08",
+   "pron": "ahn bref, nooz a-por-TON luh ma-ga-ZEN a lerr port",
+   "meaning": "To put it briefly, we bring the shop to their door",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-09",
+   "pron": "eel ee a ern reesk, me nuh ryen fer ahnn et ern plew grahn",
+   "meaning": "There is a risk, but doing nothing is a bigger one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-08-10",
+   "pron": "see vooz et da-KOR, zhuh sew-ee pre a dee-ree-ZHAY lay-SE",
+   "meaning": "If you agree, I am ready to lead the trial",
+   "status": "ai_draft"
+  }
+ ]
+}

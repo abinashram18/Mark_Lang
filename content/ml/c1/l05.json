@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-05",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "ml-c1-05-01",
+   "native": "ദയവായി വേദിയിലേക്കു വന്ന് രണ്ടു വാക്ക് സംസാരിക്കൂ",
+   "roman": "dayavaayi vediyilekku vannu rantu vaakku sansaarikkoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-02",
+   "native": "എല്ലാവർക്കും ശുഭ സായാഹ്നം. ഇത് ഞാൻ ഒട്ടും പ്രതീക്ഷിച്ചില്ല",
+   "roman": "ellaavarkkum shubha saayaahnam. ithu njaan ottum pratheekshichchilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-03",
+   "native": "ഈ പുരസ്കാരം കിട്ടുമ്പോൾ എന്തു തോന്നുന്നു?",
+   "roman": "i puraskaaram kittumpol enthu thonnunnu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-04",
+   "native": "അഭിമാനം തോന്നുന്നു, സത്യം പറഞ്ഞാൽ കുറച്ച് പരിഭ്രമവും ഉണ്ട്",
+   "roman": "abhimaanam thonnunnu, sathyam paranjnjaal kurachchu paribhramavum untu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-05",
+   "native": "ആരെയെങ്കിലും പ്രത്യേകം ഓർക്കാനുണ്ടോ?",
+   "roman": "aareyengkilum prathyekam orkkaanunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-06",
+   "native": "ഒരു പരാതിയും പറയാതെ വൈകുവോളം നിന്ന എന്റെ ടീമിന് നന്ദി പറയാൻ ആഗ്രഹിക്കുന്നു",
+   "roman": "oru paraathiyum parayaathe vaikuvolam ninna enre teeminu nandi parayaan aagrahikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-07",
+   "native": "എന്റെ കുടുംബത്തിന്റെ ക്ഷമ ഇല്ലാതെ ഈ ജോലി തീർക്കാൻ കഴിയുമായിരുന്നില്ല",
+   "roman": "enre kutumbaththinre kshama illaathe i joli theerkkaan kazhiyumaayirunnilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-08",
+   "native": "ഒരു ചോദ്യവും മണ്ടത്തരമല്ലെന്ന് ഇവിടത്തെ എന്റെ ആദ്യ ഗുരു കാണിച്ചുതന്നു",
+   "roman": "oru chodyavum mantaththaramallennu ivitaththe enre aadya guru kaanichchuthannu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-09",
+   "native": "ഈ പുരസ്കാരത്തിൽ എന്റെ പേരുണ്ട്, പക്ഷേ ഇത് നമ്മൾ എല്ലാവരുടേതുമാണ്",
+   "roman": "i puraskaaraththil enre peruntu, pakshe ithu nammal ellaavarutethumaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-05-10",
+   "native": "വരും വർഷം നമുക്ക് ആഘോഷിക്കാൻ ഇനിയും ഒരുപാട് കാരണങ്ങൾ തരട്ടെ",
+   "roman": "varum varsham namukku aaghoshikkaan iniyum orupaatu kaaranangngal tharatte",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-05-02",
+   "wrong": [
+    "ml-c1-05-04",
+    "ml-c1-05-06",
+    "ml-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-05-04",
+   "extra": [
+    "എന്റെ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-05-08",
+   "wrong": [
+    "ml-c1-05-07",
+    "ml-c1-05-09",
+    "ml-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-05-07",
+   "extra": [
+    "ഒരു"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-05-01",
+     "replies": [
+      {
+       "line": "ml-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-05-03",
+     "replies": [
+      {
+       "line": "ml-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-05-05",
+     "replies": [
+      {
+       "line": "ml-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-05-07",
+    "ml-c1-05-08",
+    "ml-c1-05-09",
+    "ml-c1-05-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ta-c1-06",
+ "lang": "ta",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ta-c1-06-01",
+   "native": "உடல்நலம் அவங்கவங்க சொந்த விஷயம்தானே",
+   "roman": "udalnalam avanggavangga sondha vishayamdhaane",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-02",
+   "native": "ஓரளவுதான், ஏன்னா சுத்தி இருக்கற சூழல்தான் நம்ம தேர்வை வடிவமைக்குது",
+   "roman": "oralavudhaan, ennaa sutthi irukkara soozhaldhaan namma thervai vadivamaikkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-03",
+   "native": "அப்போ இனிப்பு பானத்துக்கு வரி போடுவீங்களா?",
+   "roman": "appo inippu paanatthukku vari poduveenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-04",
+   "native": "போடலாம், அந்தக் காசு பூங்காவுக்கும் சுத்தமான தண்ணிக்கும் செலவானா",
+   "roman": "podalaam, andhag kaasu poonggaavukkum sutthamaana thannikkum selavaanaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-05",
+   "native": "அது ஏழைகளைத் தண்டிக்கறது ஆகாதா?",
+   "roman": "adhu ezhaigalaidh thandikkaradhu aagaadhaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-06",
+   "native": "அதே நேரத்துல சத்தான உணவு விலை குறையலன்னா, அப்படி ஆகலாம்",
+   "roman": "adhe neratthula satthaana unavu vilai kuraiyalannaa, appadi aagalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-07",
+   "native": "மனுஷங்களைக் குறை சொல்றதுக்குப் பதிலா, ஆரோக்கியமான தேர்வை ஈசியாக்கணும்",
+   "roman": "manushanggalaig kurai solradhukkub padhilaa, aarokkiyamaana thervai eesiyaakkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-08",
+   "native": "நூறு போஸ்டரை விட ஒரு பாதுகாப்பான நடைபாதை அதிக நன்மை செய்யலாம்",
+   "roman": "nooru posdarai vida oru paadhugaappaana nadaibaadhai adhiga nanmai seyyalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-09",
+   "native": "சிகிச்சையை விட தடுப்புக்குச் செலவு ரொம்பக் கம்மி, ஆனா காசு ஒதுக்கறதும் கம்மி",
+   "roman": "sigichchaiyai vida thaduppukkus selavu rombag kammi, aanaa kaasu odhukkaradhum kammi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-06-10",
+   "native": "பலன் தெரிய பல வருஷம் ஆகும், அதனாலதான் இப்பவே ஆரம்பிக்கணும்",
+   "roman": "palan theriya pala varusham aagum, adhanaaladhaan ippave aarambikkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-c1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-c1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-c1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-c1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-c1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-c1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-c1-06-02",
+   "wrong": [
+    "ta-c1-06-04",
+    "ta-c1-06-06",
+    "ta-c1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-c1-06-04",
+   "extra": [
+    "மனுஷங்களைக்"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-c1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-c1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-c1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-c1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-c1-06-08",
+   "wrong": [
+    "ta-c1-06-07",
+    "ta-c1-06-09",
+    "ta-c1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-c1-06-07",
+   "extra": [
+    "நூறு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-c1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-c1-06-01",
+     "replies": [
+      {
+       "line": "ta-c1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-c1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-c1-06-03",
+     "replies": [
+      {
+       "line": "ta-c1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-c1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-c1-06-05",
+     "replies": [
+      {
+       "line": "ta-c1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-c1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-c1-06-07",
+    "ta-c1-06-08",
+    "ta-c1-06-09",
+    "ta-c1-06-10"
+   ]
+  }
+ ]
+}

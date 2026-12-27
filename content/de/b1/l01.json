@@ -1,0 +1,254 @@
+{
+ "id": "de-b1-01",
+ "lang": "de",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "de-b1-01-01",
+   "native": "Wie war dein Wochenende?",
+   "roman": "Wie war dein Wochenende?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-02",
+   "native": "Es war toll. Ich bin in mein Dorf gefahren",
+   "roman": "Es war toll. Ich bin in mein Dorf gefahren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-03",
+   "native": "Mit wem bist du gefahren?",
+   "roman": "Mit wem bist du gefahren?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-04",
+   "native": "Ich bin mit meinen Eltern gefahren",
+   "roman": "Ich bin mit meinen Eltern gefahren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-05",
+   "native": "Was habt ihr dort gemacht?",
+   "roman": "Was habt ihr dort gemacht?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-06",
+   "native": "Wir haben Verwandte besucht und zusammen gegessen",
+   "roman": "Wir haben Verwandte besucht und zusammen gegessen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-07",
+   "native": "Zuerst haben wir meine Oma besucht, dann sind wir zum Tempel gelaufen",
+   "roman": "Zuerst haben wir meine Oma besucht, dann sind wir zum Tempel gelaufen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-08",
+   "native": "Während wir gegessen haben, hat es plötzlich geregnet",
+   "roman": "Während wir gegessen haben, hat es plötzlich geregnet",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Waehrend wir gegessen haben, hat es ploetzlich geregnet"
+   ]
+  },
+  {
+   "id": "de-b1-01-09",
+   "native": "Alle sind ins Haus gerannt, und wir haben viel gelacht",
+   "roman": "Alle sind ins Haus gerannt, und wir haben viel gelacht",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-01-10",
+   "native": "Am Ende kamen wir spät nach Hause, müde, aber glücklich",
+   "roman": "Am Ende kamen wir spät nach Hause, müde, aber glücklich",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Am Ende kamen wir spaet nach Hause, muede, aber gluecklich"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b1-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b1-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b1-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b1-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b1-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b1-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b1-01-02",
+   "wrong": [
+    "de-b1-01-04",
+    "de-b1-01-06",
+    "de-b1-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b1-01-04",
+   "extra": [
+    "Zuerst"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b1-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b1-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b1-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b1-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b1-01-08",
+   "wrong": [
+    "de-b1-01-07",
+    "de-b1-01-09",
+    "de-b1-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b1-01-07",
+   "extra": [
+    "Während"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b1-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b1-01-01",
+     "replies": [
+      {
+       "line": "de-b1-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b1-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b1-01-03",
+     "replies": [
+      {
+       "line": "de-b1-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b1-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b1-01-05",
+     "replies": [
+      {
+       "line": "de-b1-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b1-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b1-01-07",
+    "de-b1-01-08",
+    "de-b1-01-09",
+    "de-b1-01-10"
+   ]
+  }
+ ]
+}

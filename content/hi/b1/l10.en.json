@@ -1,0 +1,77 @@
+{
+ "id": "hi-b1-10",
+ "title": "The missed train",
+ "story": "The train has gone and your interview is tomorrow morning.",
+ "ending": "B1 is done. You can now tell what happened and why.",
+ "tip": "What happened before: had already\n… चुकी थी; … से पहले ही …",
+ "notes": {
+  "rp_goal": "Explain what happened and find another way.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell about a journey that went wrong and how you solved it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-10-01",
+   "pron": "pa-RE-shaan lag RA-he hain kya HU-aa?",
+   "meaning": "You look worried. What has happened?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-02",
+   "pron": "ME-ri BENG-lu-ru ki tren chhoot GA-i",
+   "meaning": "I have missed my train to Bangalore",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-03",
+   "pron": "yeh KAI-se HU-aa?",
+   "meaning": "How did that happen?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-04",
+   "pron": "jab main STE-shan PA-hun-chaa, voh NI-kal CHU-ki thi",
+   "meaning": "When I reached the station, it had already left",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-05",
+   "pron": "kya aaj KO-i aur tren hai?",
+   "meaning": "Is there another train today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-06",
+   "pron": "nahin, IS-li-e raat ki bas PA-kad-ni pa-DE-gi",
+   "meaning": "No, so I will have to take the night bus",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-07",
+   "pron": "BAA-rish ki VA-jah se TRAI-fik BA-hut KHA-raab thaa",
+   "meaning": "The traffic was terrible because of the rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-08",
+   "pron": "MU-jhe kal SU-bah nau BA-je tak vahaan PA-hunch-naa hai",
+   "meaning": "I have to be there by nine tomorrow morning",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-09",
+   "pron": "kya aap BA-taa SAK-te hain ki BA-sen kahaan RUK-ti hain?",
+   "meaning": "Could you tell me where the buses stop?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-10-10",
+   "pron": "AG-li baar ek GHAN-taa PAH-le nik-LOON-gaa",
+   "meaning": "Next time I will leave one hour earlier",
+   "status": "ai_draft"
+  }
+ ]
+}

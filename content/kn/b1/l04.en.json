@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\n… ಮಾಡಬಹುದಾ?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-04-01",
+   "pron": "EL-laa sa-ri-YAA-gi-de-yaa?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-02",
+   "pron": "KSHA-mi-si, NAA-nu HE-lid-du I-dal-la",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-03",
+   "pron": "oh, NEE-vu E-nu KE-lid-di-ri?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-04",
+   "pron": "EE-rul-li IL-la-da vej rais KE-lid-de",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-05",
+   "pron": "I-dan-nu ba-da-LAA-yi-si KO-da-laa?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-06",
+   "pron": "HAU-du, SVAL-pa BE-ga TA-ra-lu AA-gut-ta-daa?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-07",
+   "pron": "HECH-chu KA-di-me NA-la-vat-tu NI-mi-sha-din-da KAA-yut-tid-de-ve",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-08",
+   "pron": "JA-ga-la MAA-du-va ud-DE-sha IL-la, AA-da-re bil KOO-da NO-di",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-09",
+   "pron": "HO-da SA-la RU-chi chen-NAA-git-tu, A-dak-ke MAT-te BAN-de-vu",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-04-10",
+   "pron": "AR-tha MAA-di-kon-du SA-ri-pa-di-sid-dak-ke dhan-ya-VAA-da",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

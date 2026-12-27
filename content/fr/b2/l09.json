@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-09",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "fr-b2-09-01",
+   "native": "Tu as entendu parler du nouveau pont ?",
+   "roman": "Tu as entendu parler du nouveau pont ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-02",
+   "native": "On dit que les travaux commenceront après la fête",
+   "roman": "On dit que les travaux commenceront après la fête",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-03",
+   "native": "Qui t'a dit ça ?",
+   "roman": "Qui t'a dit ça ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-04",
+   "native": "C'était dans le journal local, donc ça semble vrai",
+   "roman": "C'était dans le journal local, donc ça semble vrai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-05",
+   "native": "Tu crois que ce sera bien pour nous ?",
+   "roman": "Tu crois que ce sera bien pour nous ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-06",
+   "native": "Il y aura moins de circulation, mais certains magasins devront peut-être fermer",
+   "roman": "Il y aura moins de circulation, mais certains magasins devront peut-être fermer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-07",
+   "native": "Apparemment, on a promis aux propriétaires de les payer",
+   "roman": "Apparemment, on a promis aux propriétaires de les payer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-08",
+   "native": "Personne ne sait exactement combien de temps les travaux vont durer",
+   "roman": "Personne ne sait exactement combien de temps les travaux vont durer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-09",
+   "native": "Je préfère attendre l'annonce officielle avant de m'inquiéter",
+   "roman": "Je préfère attendre l'annonce officielle avant de m'inquiéter",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-10",
+   "native": "Si notre rue est touchée, nous devrons protester ensemble",
+   "roman": "Si notre rue est touchée, nous devrons protester ensemble",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-09-02",
+   "wrong": [
+    "fr-b2-09-04",
+    "fr-b2-09-06",
+    "fr-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-09-04",
+   "extra": [
+    "Apparemment"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-09-08",
+   "wrong": [
+    "fr-b2-09-07",
+    "fr-b2-09-09",
+    "fr-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-09-07",
+   "extra": [
+    "Personne"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-09-01",
+     "replies": [
+      {
+       "line": "fr-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-09-03",
+     "replies": [
+      {
+       "line": "fr-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-09-05",
+     "replies": [
+      {
+       "line": "fr-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-09-07",
+    "fr-b2-09-08",
+    "fr-b2-09-09",
+    "fr-b2-09-10"
+   ]
+  }
+ ]
+}

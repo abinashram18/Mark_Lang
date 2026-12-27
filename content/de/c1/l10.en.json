@@ -1,0 +1,77 @@
+{
+ "id": "de-c1-10",
+ "title": "Leading a discussion",
+ "story": "You chair the residents' meeting, and two people are talking at once.",
+ "ending": "C1 is done. Now talk with real people, long and often.",
+ "tip": "Chairing: so far we have; let me sum up\nBisher haben wir … ; Ich fasse zusammen",
+ "notes": {
+  "rp_goal": "Give everyone a turn and sum up fairly.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Sum up a discussion: the question, both views, what was agreed and what happens next.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-10-01",
+   "pron": "en-CHUL-di-gung, ikh bin nokh nikht FER-tikh",
+   "meaning": "Excuse me, I have not finished speaking yet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-02",
+   "pron": "BI-tuh zayr, da-NAKH HER-ruhn veer dee AN-duh-ruh ZAI-tuh",
+   "meaning": "Please go ahead, and then we will hear the other side",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-03",
+   "pron": "das PARKP-roh-blaym virt shohn feel tsoo LA-nguh ig-noh-REERT",
+   "meaning": "The parking problem has been ignored for too long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-04",
+   "pron": "ikh fersh-TAY-uh. VEL-khuh EN-duh-rung VEWN-shuhn zee zikh?",
+   "meaning": "I understand. Could you tell us what change you would like to see?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-05",
+   "pron": "ah-ber dee KIN-der BROW-khuhn dee-zuhn plats tsum SHPEE-luhn",
+   "meaning": "But children need that space to play",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-06",
+   "pron": "das ist ain VIKH-ti-ger pungkt, dayn veer nikht ows dayn OW-guhn fe-RLEE-ruhn zol-tuhn",
+   "meaning": "That is an important point, and we should not lose sight of it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-07",
+   "pron": "bis-HAYR hah-buhn veer tsvai A-nlee-guhn guh-HERRT, unt BAI-duh zint buh-REKH-tikht",
+   "meaning": "So far we have heard two needs, and both of them are reasonable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-08",
+   "pron": "ikh FA-suh tsoo-ZA-muhn, buh-FOHR veer APSH-ti-muhn",
+   "meaning": "Let me sum up before we move on to the vote",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-09",
+   "pron": "veer zint uns AI-nikh, das am tohr PROH-buh-vai-zuh PARK-ple-tsuh mar-KEERT ver-duhn",
+   "meaning": "We agree that the gate side will be marked for parking on a trial basis",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-10-10",
+   "pron": "in ai-nuhm MOH-naht TRE-fuhn veer uns VEE-der unt EN-dern es, fals es nikht klapt",
+   "meaning": "We will meet again in a month and change it if it does not work",
+   "status": "ai_draft"
+  }
+ ]
+}

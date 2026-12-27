@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-04",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "fr-c1-04-01",
+   "native": "Je veux que cela sorte la semaine prochaine. Des objections ?",
+   "roman": "Je veux que cela sorte la semaine prochaine. Des objections ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-02",
+   "native": "Je comprends l'urgence ; cependant, j'ai une sérieuse inquiétude",
+   "roman": "Je comprends l'urgence ; cependant, j'ai une sérieuse inquiétude",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-03",
+   "native": "Nous ne pouvons pas continuer à repousser",
+   "roman": "Nous ne pouvons pas continuer à repousser",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-04",
+   "native": "Je suis d'accord, c'est pourquoi je propose de sortir d'abord une petite partie",
+   "roman": "Je suis d'accord, c'est pourquoi je propose de sortir d'abord une petite partie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-05",
+   "native": "Et si la concurrence arrive avant nous ?",
+   "roman": "Et si la concurrence arrive avant nous ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-06",
+   "native": "Les clients pardonnent plus facilement un produit en retard qu'un produit défectueux",
+   "roman": "Les clients pardonnent plus facilement un produit en retard qu'un produit défectueux",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-07",
+   "native": "La dernière fois qu'on s'est précipités, il a fallu deux mois pour réparer les dégâts",
+   "roman": "La dernière fois qu'on s'est précipités, il a fallu deux mois pour réparer les dégâts",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-08",
+   "native": "Je me trompe peut-être, mais les résultats des tests ne me rassurent pas",
+   "roman": "Je me trompe peut-être, mais les résultats des tests ne me rassurent pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-09",
+   "native": "Pourrions-nous fixer ce qui doit absolument marcher avant la sortie ?",
+   "roman": "Pourrions-nous fixer ce qui doit absolument marcher avant la sortie ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-04-10",
+   "native": "Quelle que soit votre décision, je ferai de mon mieux pour qu'elle réussisse",
+   "roman": "Quelle que soit votre décision, je ferai de mon mieux pour qu'elle réussisse",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-04-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-04-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-04-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-04-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-04-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-04-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-04-02",
+   "wrong": [
+    "fr-c1-04-04",
+    "fr-c1-04-06",
+    "fr-c1-04-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-04-04",
+   "extra": [
+    "La"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-04-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-04-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-04-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-04-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-04-08",
+   "wrong": [
+    "fr-c1-04-07",
+    "fr-c1-04-09",
+    "fr-c1-04-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-04-07",
+   "extra": [
+    "Je"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-04-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-04-01",
+     "replies": [
+      {
+       "line": "fr-c1-04-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-04-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-04-03",
+     "replies": [
+      {
+       "line": "fr-c1-04-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-04-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-04-05",
+     "replies": [
+      {
+       "line": "fr-c1-04-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-04-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-04-07",
+    "fr-c1-04-08",
+    "fr-c1-04-09",
+    "fr-c1-04-10"
+   ]
+  }
+ ]
+}

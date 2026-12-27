@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\n… എന്നു പറയുന്നു; … അത്രേ",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-09-01",
+   "pron": "PU-thi-ya PHLAI-o-va-rin-re KAAR-yam KET-to?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-02",
+   "pron": "UTH-sa-vam KA-zhinj-nju PA-ni THU-tang-ngu-men-nu PA-ra-yun-nu",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-03",
+   "pron": "AA-raa-nu PA-ranj-nja-thu?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-04",
+   "pron": "NAAT-ti-le PA-thrath-thil VAN-nu, A-thu-kon-tu sa-thya-MAA-nen-nu THON-nun-nu",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-05",
+   "pron": "NA-muk-ku A-thu nal-la-THAA-ku-mo, EN-thu THON-nun-nu?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-06",
+   "pron": "TRAA-phi-ku KU-ra-yum, PAK-she CHI-la KA-ta-kal a-tayk-KEN-ti van-NEK-kaam",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-07",
+   "pron": "U-ta-ma-kalk-ku PA-nam KO-tuk-ku-men-nu PA-ranj-njit-tun-ta-thre",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-08",
+   "pron": "PA-ni E-thra KAA-lam E-tuk-ku-men-nu AARK-kum kri-thya-MAA-yi A-ri-yil-la",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-09",
+   "pron": "VE-va-laa-thip-pe-tum MUM-pu AU-dyo-gi-ka A-ri-yip-pi-nu KAAK-kun-na-thaa-nu NAL-la-thu",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-10",
+   "pron": "NAM-mu-te THE-ru-vi-ne BAA-dhich-chaal el-LAA-va-rum O-ru-mich-chu SHAB-da-mu-yarth-tha-nam",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "kn-b1-05",
+ "lang": "kn",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "kn-b1-05-01",
+   "native": "ಹಲೋ, ಏನಾದರೂ ತೊಂದರೆಯಾ?",
+   "roman": "halo, enaadaroo tondareyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-02",
+   "native": "ಬಾತ್‌ರೂಮ್ ಪೈಪಿನಿಂದ ನೀರು ಸೋರುತ್ತಿದೆ",
+   "roman": "baatroom paipininda neeru soruttide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-03",
+   "native": "ಯಾವಾಗಿನಿಂದ ಸೋರುತ್ತಿದೆ?",
+   "roman": "yaavaagininda soruttide?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-04",
+   "native": "ನಿನ್ನೆ ರಾತ್ರಿಯಿಂದ, ಈಗ ಇನ್ನೂ ಜಾಸ್ತಿ ಆಗುತ್ತಿದೆ",
+   "roman": "ninne raatriyinda, eega innoo jaasti aaguttide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-05",
+   "native": "ನಾಳೆ ಸಂಜೆ ಒಬ್ಬರನ್ನು ಕಳಿಸುತ್ತೇನೆ",
+   "roman": "naale sanje obbarannu kalisuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-06",
+   "native": "ಅದರ ಬದಲು ಇವತ್ತು ಬೆಳಿಗ್ಗೆಯೇ ಬರಲು ಆಗುತ್ತದಾ?",
+   "roman": "adara badalu ivattu beliggeye baralu aaguttadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-07",
+   "native": "ಕೆಳಗೆ ಬಕೆಟ್ ಇಟ್ಟಿದ್ದೇನೆ, ಆದರೆ ಬೇಗ ತುಂಬುತ್ತಿದೆ",
+   "roman": "kelage baket ittiddene, aadare bega tumbuttide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-08",
+   "native": "ಬೇಗ ಸರಿ ಮಾಡದಿದ್ದರೆ ಗೋಡೆ ಹಾಳಾಗುತ್ತದೆ",
+   "roman": "bega sari maadadiddare gode haalaaguttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-09",
+   "native": "ನಾನು ಎರಡು ಗಂಟೆಯವರೆಗೆ ಮನೆಯಲ್ಲಿ ಇರುತ್ತೇನೆ",
+   "roman": "naanu eradu ganteyavarege maneyalli iruttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-05-10",
+   "native": "ಅವರು ಹೊರಡುವ ಮುಂಚೆ ನನಗೆ ಫೋನ್ ಮಾಡಲು ಹೇಳಿ",
+   "roman": "avaru horaduva munche nanage phon maadalu heli",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b1-05-02",
+   "wrong": [
+    "kn-b1-05-04",
+    "kn-b1-05-06",
+    "kn-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b1-05-04",
+   "extra": [
+    "ಕೆಳಗೆ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b1-05-08",
+   "wrong": [
+    "kn-b1-05-07",
+    "kn-b1-05-09",
+    "kn-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b1-05-07",
+   "extra": [
+    "ಸರಿ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b1-05-01",
+     "replies": [
+      {
+       "line": "kn-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b1-05-03",
+     "replies": [
+      {
+       "line": "kn-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b1-05-05",
+     "replies": [
+      {
+       "line": "kn-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b1-05-07",
+    "kn-b1-05-08",
+    "kn-b1-05-09",
+    "kn-b1-05-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-02",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "en-b2-02-01",
+   "native": "What do you think about working from home?",
+   "roman": "What do you think about working from home?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-02",
+   "native": "In my opinion, it saves a lot of time",
+   "roman": "In my opinion, it saves a lot of time",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-03",
+   "native": "But do people really work at home?",
+   "roman": "But do people really work at home?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-04",
+   "native": "Most do, if the work is measured by results",
+   "roman": "Most do, if the work is measured by results",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-05",
+   "native": "Would you not miss your colleagues?",
+   "roman": "Would you not miss your colleagues?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-06",
+   "native": "I would, which is why two days at the office would be ideal",
+   "roman": "I would, which is why two days at the office would be ideal",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-07",
+   "native": "On the one hand, you avoid the traffic and spend time with your family",
+   "roman": "On the one hand, you avoid the traffic and spend time with your family",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-08",
+   "native": "On the other hand, it can be lonely, and work never seems to end",
+   "roman": "On the other hand, it can be lonely, and work never seems to end",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-09",
+   "native": "It also depends on whether you have a quiet place",
+   "roman": "It also depends on whether you have a quiet place",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-02-10",
+   "native": "All things considered, I would choose a mixture of both",
+   "roman": "All things considered, I would choose a mixture of both",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-02-02",
+   "wrong": [
+    "en-b2-02-04",
+    "en-b2-02-06",
+    "en-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-02-04",
+   "extra": [
+    "On"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-02-08",
+   "wrong": [
+    "en-b2-02-07",
+    "en-b2-02-09",
+    "en-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-02-07",
+   "extra": [
+    "other"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-02-01",
+     "replies": [
+      {
+       "line": "en-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-02-03",
+     "replies": [
+      {
+       "line": "en-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-02-05",
+     "replies": [
+      {
+       "line": "en-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-02-07",
+    "en-b2-02-08",
+    "en-b2-02-09",
+    "en-b2-02-10"
+   ]
+  }
+ ]
+}

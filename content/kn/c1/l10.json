@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-10",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "kn-c1-10-01",
+   "native": "ಕ್ಷಮಿಸಿ, ನನ್ನ ಮಾತು ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ",
+   "roman": "kshamisi, nanna maatu innoo mugidilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-02",
+   "native": "ಹೇಳಿ, ನಂತರ ಇನ್ನೊಂದು ಕಡೆಯವರದು ಕೇಳೋಣ",
+   "roman": "heli, nantara innondu kadeyavaradu kelona",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-03",
+   "native": "ಪಾರ್ಕಿಂಗ್ ಸಮಸ್ಯೆಯನ್ನು ತುಂಬಾ ಕಾಲದಿಂದ ಕಡೆಗಣಿಸಲಾಗಿದೆ",
+   "roman": "paarking samasyeyannu tumbaa kaaladinda kadeganisalaagide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-04",
+   "native": "ಅರ್ಥ ಆಯಿತು. ಯಾವ ಬದಲಾವಣೆ ಬೇಕು ಅಂತ ಹೇಳುತ್ತೀರಾ?",
+   "roman": "artha aayitu. yaava badalaavane beku anta helutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-05",
+   "native": "ಆದರೆ ಮಕ್ಕಳಿಗೆ ಆಟ ಆಡಲು ಆ ಜಾಗ ಬೇಕು",
+   "roman": "aadare makkalige aata aadalu aa jaaga beku",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-06",
+   "native": "ಅದು ಮುಖ್ಯವಾದ ವಿಷಯ, ಅದನ್ನು ನಾವು ಮರೆಯಬಾರದು",
+   "roman": "adu mukhyavaada vishaya, adannu naavu mareyabaaradu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-07",
+   "native": "ಇಲ್ಲಿಯವರೆಗೆ ನಾವು ಎರಡು ಅಗತ್ಯಗಳನ್ನು ಕೇಳಿದೆವು, ಎರಡೂ ನ್ಯಾಯವಾಗಿವೆ",
+   "roman": "illiyavarege naavu eradu agatyagalannu kelidevu, eradoo nyaayavaagive",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-08",
+   "native": "ಮತಕ್ಕೆ ಹೋಗುವ ಮುಂಚೆ ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಹೇಳುತ್ತೇನೆ",
+   "roman": "matakke hoguva munche sankshiptavaagi heluttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-09",
+   "native": "ಗೇಟಿನ ಕಡೆ ಪ್ರಾಯೋಗಿಕವಾಗಿ ಪಾರ್ಕಿಂಗ್ ಮಾಡಲು ಒಪ್ಪಿದ್ದೇವೆ",
+   "roman": "getina kade praayogikavaagi paarking maadalu oppiddeve",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-10-10",
+   "native": "ಒಂದು ತಿಂಗಳ ನಂತರ ಮತ್ತೆ ಸೇರೋಣ, ಸರಿಯಾಗದಿದ್ದರೆ ಬದಲಿಸೋಣ",
+   "roman": "ondu tingala nantara matte serona, sariyaagadiddare badalisona",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-10-02",
+   "wrong": [
+    "kn-c1-10-04",
+    "kn-c1-10-06",
+    "kn-c1-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-10-04",
+   "extra": [
+    "ಇಲ್ಲಿಯವರೆಗೆ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-10-08",
+   "wrong": [
+    "kn-c1-10-07",
+    "kn-c1-10-09",
+    "kn-c1-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-10-07",
+   "extra": [
+    "ಮತಕ್ಕೆ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-10-01",
+     "replies": [
+      {
+       "line": "kn-c1-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-10-03",
+     "replies": [
+      {
+       "line": "kn-c1-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-10-05",
+     "replies": [
+      {
+       "line": "kn-c1-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-10-07",
+    "kn-c1-10-08",
+    "kn-c1-10-09",
+    "kn-c1-10-10"
+   ]
+  }
+ ]
+}

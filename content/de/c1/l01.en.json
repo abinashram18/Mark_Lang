@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-01",
+ "title": "Should college be free?",
+ "story": "A debate at your library. You are asked to speak first.",
+ "tip": "Conceding a point: although; were it up to me\nobwohl … ; Wenn es nach mir ginge, …",
+ "notes": {
+  "rp_goal": "Defend a view and accept what is weak in it.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Should higher education be free? Give your view, the strongest point against it and your answer.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-01-01",
+   "pron": "zint zee der MAI-nung, das ain SHTOO-dee-um KOS-tuh-nlohs zain zol-tuh?",
+   "meaning": "Do you believe that higher education should be free?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-02",
+   "pron": "VAIT-gay-uhnt yah, op-VOHL man dee KOS-tuhn nikht ig-noh-REE-ruhn kan",
+   "meaning": "To a large extent, yes, although the cost cannot be ignored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-03",
+   "pron": "vah-RUM zol-tuh ain AR-bai-ter fewr das SHTOO-dee-um AN-duh-rer TSAH-luhn?",
+   "meaning": "Why should a worker pay for someone else's degree?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-04",
+   "pron": "vail dee GAN-tsuh guh-ZEL-shaft fon ERTS-tuhn, LAY-rern unt in-juh-NYER-ruhn proh-fee-TEERT",
+   "meaning": "Because the whole society gains from doctors, teachers and engineers",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-05",
+   "pron": "unt voh-HAYR zol das gelt KO-muhn?",
+   "meaning": "And where would the money come from?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-06",
+   "pron": "fi-LAIKHT KERN-tuhn GUT-fer-di-uh-ner SHPEH-ter ai-nuhn tail tsoo-REWK-tsah-luhn",
+   "meaning": "Perhaps those who earn well later could pay part of it back",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-07",
+   "pron": "oft GAY-buhn guh-RAH-duh dee buh-GAHP-tuhs-tuhn KIN-der ows AR-muhn fa-MEE-li-uhn tsoo-AYRST owf",
+   "meaning": "It is often the brightest students from poor families who give up first",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-08",
+   "pron": "ain KOS-tuh-nloh-zuhs SHTOO-dee-um newtst VAY-nikh, ven dee kvah-lee-TEHT shlekht ist",
+   "meaning": "Free education is of little use if the quality is poor",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-09",
+   "pron": "ven es nahkh meer GI-nguh, VEWR-duh ikh tsoo-AYRST in dee SHOO-luhn in-ves-TEE-ruhn",
+   "meaning": "Were it up to me, I would spend first on schools",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-01-10",
+   "pron": "kts guh-ZAHKT gayt es nikht dah-RUM, op man tsahlt, ZON-dern vayr unt van",
+   "meaning": "In short, the question is not whether to pay, but who should pay and when",
+   "status": "ai_draft"
+  }
+ ]
+}

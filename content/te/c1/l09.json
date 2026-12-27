@@ -1,0 +1,248 @@
+{
+ "id": "te-c1-09",
+ "lang": "te",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "te-c1-09-01",
+   "native": "ఫోన్ అనువదించగలిగినప్పుడు భాష ఎందుకు నేర్చుకోవాలి?",
+   "roman": "phon anuvadinchagaliginappudu bhaasha enduku nerchukovaali?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-02",
+   "native": "ఫోన్ మాటలు చేరవేయగలదు, కానీ మీ కోసం స్నేహితులను చేయలేదు",
+   "roman": "phon maatalu cheraveyagaladu, kaani mi kosam snehitulanu cheyaledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-03",
+   "native": "నా వయసులో మొదలుపెట్టడానికి ఆలస్యం కాలేదా?",
+   "roman": "naa vayasulo modalupettadaaniki aalasyam kaaledaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-04",
+   "native": "పెద్దవాళ్ళు యాస నెమ్మదిగా నేర్చుకోవచ్చు, కానీ వ్యాకరణం త్వరగా అర్థం చేసుకుంటారు",
+   "roman": "peddavaallu yaasa nemmadigaa nerchukovachchu, kaani vyaakaranam tvaragaa artham chesukuntaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-05",
+   "native": "మీరు స్వయంగా ఎలా సాధించారు?",
+   "roman": "meeru svayangaa elaa saadhinchaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-06",
+   "native": "రోజూ కొంచెం మాట్లాడేవాడిని, తప్పులకు భయపడలేదు",
+   "roman": "rojoo konchem maatlaadevaadini, tappulaku bhayapadaledu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-07",
+   "native": "ఎంత ఎక్కువ మాట్లాడితే అంత తక్కువ మనసులో అనువదిస్తారు",
+   "roman": "enta ekkuva maatlaadite anta takkuva manasulo anuvadistaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-08",
+   "native": "మరో భాష ద్వారానే మన భాష అలవాట్లను గమనిస్తాం",
+   "roman": "maro bhaasha dvaaraane mana bhaasha alavaatlanu gamanistaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-09",
+   "native": "మొదటిసారి ఒక అపరిచితుడు నా జోక్‌కు నవ్వినప్పుడు, శ్రమ ఫలించిందని తెలిసింది",
+   "roman": "modatisaari oka aparichitudu naa jokku navvinappudu, shrama phalinchindani telisindi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-09-10",
+   "native": "కాబట్టి సిద్ధం అయ్యేవరకు ఆగకండి; ఈ రోజే ఒక వాక్యంతో మొదలుపెట్టండి",
+   "roman": "kaabatti siddham ayyevaraku aagakandi; i roje oka vaakyanto modalupettandi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-c1-09-02",
+   "wrong": [
+    "te-c1-09-04",
+    "te-c1-09-06",
+    "te-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-c1-09-04",
+   "extra": [
+    "ఎంత"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-c1-09-08",
+   "wrong": [
+    "te-c1-09-07",
+    "te-c1-09-09",
+    "te-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-c1-09-07",
+   "extra": [
+    "మరో"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-c1-09-01",
+     "replies": [
+      {
+       "line": "te-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-c1-09-03",
+     "replies": [
+      {
+       "line": "te-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-c1-09-05",
+     "replies": [
+      {
+       "line": "te-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-c1-09-07",
+    "te-c1-09-08",
+    "te-c1-09-09",
+    "te-c1-09-10"
+   ]
+  }
+ ]
+}

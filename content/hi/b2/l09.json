@@ -1,0 +1,248 @@
+{
+ "id": "hi-b2-09",
+ "lang": "hi",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "hi-b2-09-01",
+   "native": "नए फ़्लाईओवर के बारे में सुना?",
+   "roman": "nae flaaeeovar ke baare mein sunaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-02",
+   "native": "कहते हैं कि त्योहार के बाद काम शुरू होगा",
+   "roman": "kahte hain ki tyohaar ke baad kaam shuroo hogaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-03",
+   "native": "आपको किसने बताया?",
+   "roman": "aapko kisne bataayaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-04",
+   "native": "स्थानीय अख़बार में था, इसलिए सच ही लगता है",
+   "roman": "sthaaneey akhbaar mein thaa, islie sach hi lagtaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-05",
+   "native": "आपको क्या लगता है, हमारे लिए अच्छा होगा?",
+   "roman": "aapko kya lagtaa hai, hamaare lie achchhaa hogaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-06",
+   "native": "इससे ट्रैफ़िक घटेगा, पर कुछ दुकानें बंद करनी पड़ सकती हैं",
+   "roman": "isse traifik ghategaa, par kuchh dukaanen band karni pad sakti hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-07",
+   "native": "सुना है दुकानदारों से कहा गया है कि उन्हें पैसा मिलेगा",
+   "roman": "sunaa hai dukaandaaron se kahaa gayaa hai ki unhen paisaa milegaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-08",
+   "native": "काम में कितना समय लगेगा, यह ठीक से कोई नहीं जानता",
+   "roman": "kaam mein kitnaa samay lagegaa, yeh theek se koi nahin jaantaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-09",
+   "native": "चिंता करने से पहले मैं सरकारी सूचना का इंतज़ार करना चाहूँगा",
+   "roman": "chintaa karne se pahle main sarkaari soochnaa kaa intzaar karnaa chaahoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-09-10",
+   "native": "अगर हमारी गली पर असर पड़े, तो हमें मिलकर आवाज़ उठानी चाहिए",
+   "roman": "agar hamaari gali par asar pade, to hamen milkar aavaaz uthaani chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b2-09-02",
+   "wrong": [
+    "hi-b2-09-04",
+    "hi-b2-09-06",
+    "hi-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b2-09-04",
+   "extra": [
+    "सुना"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b2-09-08",
+   "wrong": [
+    "hi-b2-09-07",
+    "hi-b2-09-09",
+    "hi-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b2-09-07",
+   "extra": [
+    "काम"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b2-09-01",
+     "replies": [
+      {
+       "line": "hi-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b2-09-03",
+     "replies": [
+      {
+       "line": "hi-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b2-09-05",
+     "replies": [
+      {
+       "line": "hi-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b2-09-07",
+    "hi-b2-09-08",
+    "hi-b2-09-09",
+    "hi-b2-09-10"
+   ]
+  }
+ ]
+}

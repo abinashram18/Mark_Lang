@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-08",
+ "lang": "te",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "te-b2-08-01",
+   "native": "కస్టమర్లను తిరిగి తెచ్చే ఆలోచన ఎవరి దగ్గరైనా ఉందా?",
+   "roman": "kastamarlanu tirigi techche aalochana evari daggarainaa undaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-02",
+   "native": "శని ఆదివారాల్లో ఉచిత హోమ్ డెలివరీ సూచించాలనుకుంటున్నాను",
+   "roman": "shani aadivaaraallo uchita hom delivari soochinchaalanukuntunnaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-03",
+   "native": "దానికి చాలా ఖర్చు కాదా?",
+   "roman": "daaniki chaalaa kharchu kaadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-04",
+   "native": "ప్రతి ఆర్డర్‌కు కనీస మొత్తం పెడితే కాదు",
+   "roman": "prati aardarku kaneesa mottam pedite kaadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-05",
+   "native": "అది పని చేస్తుందో లేదో ఎలా తెలుస్తుంది?",
+   "roman": "adi pani chestundo ledo elaa telustundi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-06",
+   "native": "ఒక నెల ప్రయత్నించి అమ్మకాలు పోల్చవచ్చు",
+   "roman": "oka nela prayatninchi ammakaalu polchavachchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-07",
+   "native": "కస్టమర్లు పోవడానికి ముఖ్య కారణం వాళ్ళకు రావడానికి సమయం లేకపోవడం",
+   "roman": "kastamarlu povadaaniki mukhya kaaranam vaallaku raavadaaniki samayam lekapovadam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-08",
+   "native": "క్లుప్తంగా, దుకాణాన్ని వాళ్ళ ఇంటికే తీసుకెళ్తాం",
+   "roman": "kluptangaa, dukaanaanni vaalla intike teesukeltaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-09",
+   "native": "ప్రమాదం ఉంది, కానీ ఏమీ చేయకపోవడం ఇంకా పెద్ద ప్రమాదం",
+   "roman": "pramaadam undi, kaani emi cheyakapovadam inkaa pedda pramaadam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-08-10",
+   "native": "మీరు ఒప్పుకుంటే ఈ ప్రయోగాన్ని నేనే నడిపిస్తాను",
+   "roman": "meeru oppukunte i prayogaanni nene nadipistaanu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-08-02",
+   "wrong": [
+    "te-b2-08-04",
+    "te-b2-08-06",
+    "te-b2-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-08-04",
+   "extra": [
+    "కస్టమర్లు"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-08-08",
+   "wrong": [
+    "te-b2-08-07",
+    "te-b2-08-09",
+    "te-b2-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-08-07",
+   "extra": [
+    "క్లుప్తంగా"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-08-01",
+     "replies": [
+      {
+       "line": "te-b2-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-08-03",
+     "replies": [
+      {
+       "line": "te-b2-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-08-05",
+     "replies": [
+      {
+       "line": "te-b2-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-08-07",
+    "te-b2-08-08",
+    "te-b2-08-09",
+    "te-b2-08-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "de-b2-03",
+ "lang": "de",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "de-b2-03-01",
+   "native": "Sollten Kinder ein eigenes Handy haben?",
+   "roman": "Sollten Kinder ein eigenes Handy haben?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-02",
+   "native": "Ich denke, das hängt vom Alter und vom Gebrauch ab",
+   "roman": "Ich denke, das hängt vom Alter und vom Gebrauch ab",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich denke, das haengt vom Alter und vom Gebrauch ab"
+   ]
+  },
+  {
+   "id": "de-b2-03-03",
+   "native": "Aber in ihrer Klasse hat jeder eins",
+   "roman": "Aber in ihrer Klasse hat jeder eins",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-04",
+   "native": "Das mag sein, aber das heißt nicht, dass es gut für sie ist",
+   "roman": "Das mag sein, aber das heißt nicht, dass es gut für sie ist",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das mag sein, aber das heisst nicht, dass es gut fuer sie ist"
+   ]
+  },
+  {
+   "id": "de-b2-03-05",
+   "native": "Wie wollen Sie sie sonst erreichen?",
+   "roman": "Wie wollen Sie sie sonst erreichen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-06",
+   "native": "Um zu Hause anzurufen, reicht ein einfaches Telefon",
+   "roman": "Um zu Hause anzurufen, reicht ein einfaches Telefon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-07",
+   "native": "Wenn Kinder spät abends auf Bildschirme schauen, schlafen sie nicht richtig",
+   "roman": "Wenn Kinder spät abends auf Bildschirme schauen, schlafen sie nicht richtig",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wenn Kinder spaet abends auf Bildschirme schauen, schlafen sie nicht richtig"
+   ]
+  },
+  {
+   "id": "de-b2-03-08",
+   "native": "Wenn wir Handys ganz verbieten, benutzen sie sie heimlich",
+   "roman": "Wenn wir Handys ganz verbieten, benutzen sie sie heimlich",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-03-09",
+   "native": "Eltern müssen ein Vorbild sein, statt nur Befehle zu geben",
+   "roman": "Eltern müssen ein Vorbild sein, statt nur Befehle zu geben",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Eltern muessen ein Vorbild sein, statt nur Befehle zu geben"
+   ]
+  },
+  {
+   "id": "de-b2-03-10",
+   "native": "Ein paar klare Regeln helfen mehr als ständiger Streit",
+   "roman": "Ein paar klare Regeln helfen mehr als ständiger Streit",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ein paar klare Regeln helfen mehr als staendiger Streit"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-03-02",
+   "wrong": [
+    "de-b2-03-04",
+    "de-b2-03-06",
+    "de-b2-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-03-04",
+   "extra": [
+    "Wenn"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-03-08",
+   "wrong": [
+    "de-b2-03-07",
+    "de-b2-03-09",
+    "de-b2-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-03-07",
+   "extra": [
+    "wir"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-03-01",
+     "replies": [
+      {
+       "line": "de-b2-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-03-03",
+     "replies": [
+      {
+       "line": "de-b2-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-03-05",
+     "replies": [
+      {
+       "line": "de-b2-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-03-07",
+    "de-b2-03-08",
+    "de-b2-03-09",
+    "de-b2-03-10"
+   ]
+  }
+ ]
+}

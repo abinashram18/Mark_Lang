@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-02",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "fr-b1-02-01",
+   "native": "Comment est ta ville ?",
+   "roman": "Comment est ta ville ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-02",
+   "native": "Elle est petite, mais très animée",
+   "roman": "Elle est petite, mais très animée",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-03",
+   "native": "Qu'est-ce que tu préfères là-bas ?",
+   "roman": "Qu'est-ce que tu préfères là-bas ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-04",
+   "native": "J'aime les gens, parce que tout le monde s'entraide",
+   "roman": "J'aime les gens, parce que tout le monde s'entraide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-05",
+   "native": "Il y a quelque chose que tu n'aimes pas ?",
+   "roman": "Il y a quelque chose que tu n'aimes pas ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-06",
+   "native": "Les routes sont mauvaises, surtout pendant la saison des pluies",
+   "roman": "Les routes sont mauvaises, surtout pendant la saison des pluies",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-07",
+   "native": "Il y a un grand lac où les gens se promènent le soir",
+   "roman": "Il y a un grand lac où les gens se promènent le soir",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-08",
+   "native": "La nourriture y est moins chère et meilleure qu'en ville",
+   "roman": "La nourriture y est moins chère et meilleure qu'en ville",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-09",
+   "native": "J'ai déménagé pour le travail, alors elle me manque beaucoup",
+   "roman": "J'ai déménagé pour le travail, alors elle me manque beaucoup",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-02-10",
+   "native": "Si tu viens, je te ferai visiter",
+   "roman": "Si tu viens, je te ferai visiter",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-02-02",
+   "wrong": [
+    "fr-b1-02-04",
+    "fr-b1-02-06",
+    "fr-b1-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-02-04",
+   "extra": [
+    "Il"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-02-08",
+   "wrong": [
+    "fr-b1-02-07",
+    "fr-b1-02-09",
+    "fr-b1-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-02-07",
+   "extra": [
+    "La"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-02-01",
+     "replies": [
+      {
+       "line": "fr-b1-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-02-03",
+     "replies": [
+      {
+       "line": "fr-b1-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-02-05",
+     "replies": [
+      {
+       "line": "fr-b1-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-02-07",
+    "fr-b1-02-08",
+    "fr-b1-02-09",
+    "fr-b1-02-10"
+   ]
+  }
+ ]
+}

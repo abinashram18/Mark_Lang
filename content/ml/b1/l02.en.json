@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-02",
+ "title": "Why I like my town",
+ "story": "A visitor asks about the place you come from. Make them want to see it.",
+ "tip": "Giving reasons: because, so\n… കാരണം …; അതുകൊണ്ട് …",
+ "notes": {
+  "rp_goal": "Describe your town and give reasons.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe your town: what is good, what is not, and why you like it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-02-01",
+   "pron": "NING-nga-lu-te NAA-tu ENG-nga-ne-yun-tu?",
+   "meaning": "What is your town like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-02",
+   "pron": "CHE-ri-ya NAA-taa-nu, PAK-she NAL-la u-SHAA-raa-nu",
+   "meaning": "It is small, but very lively",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-03",
+   "pron": "A-vi-te ER-ra-vum ISH-tam en-THAA-nu?",
+   "meaning": "What do you like most about it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-04",
+   "pron": "AA-lu-ka-le ish-ta-MAA-nu, KAA-ra-nam el-LAA-va-rum PA-ras-pa-ram sa-HAA-yik-kum",
+   "meaning": "I like the people, because everyone helps each other",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-05",
+   "pron": "ish-ta-mil-LAATH-tha EN-theng-ki-lum UN-to?",
+   "meaning": "Is there anything you do not like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-06",
+   "pron": "RO-du-kal MO-sha-maa-nu, pra-THYE-kich-chu ma-zhak-KAA-lath-thu",
+   "meaning": "The roads are bad, especially in the rainy season",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-07",
+   "pron": "A-vi-te O-ru VA-li-ya KAA-ya-lun-tu, VAI-kun-ne-ram AA-lu-kal A-vi-te NA-tak-kum",
+   "meaning": "There is a big lake where people walk in the evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-08",
+   "pron": "A-vi-tath-the BHAK-sha-nath-thi-nu na-ga-rath-THEK-kaal VI-la KU-ra-vum RU-chi KOO-tu-tha-lu-maa-nu",
+   "meaning": "The food there is cheaper and tastier than in the city",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-09",
+   "pron": "JO-lik-kaa-yi PU-rath-thu VAN-nu, A-thu-kon-tu NAA-tu o-ru-PAA-tu ORM-ma VA-rum",
+   "meaning": "I moved away for work, so I miss it a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-02-10",
+   "pron": "NING-ngal VAN-naal njaan EL-laam CHUR-ri KAA-nik-kaam",
+   "meaning": "If you come, I will show you around",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\nआपको … चाहिए; … करके देखिए",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-06-01",
+   "pron": "aap THA-ke lag RA-he hain theek to hain?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-02",
+   "pron": "AAJ-kal MU-jhe ACH-chhi neend nahin AA-ti",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-03",
+   "pron": "KI-si baat ki CHIN-taa hai?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-04",
+   "pron": "kaam BA-hut hai, aur raat ko bhi VA-hi SOCH-taa RAH-taa hoon",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-05",
+   "pron": "AAP-ko BIS-tar par fon cha-LAA-naa band KAR-naa CHAA-hi-e",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-06",
+   "pron": "aap theek KAH-te hain aaj raat KO-shish ka-ROON-gaa",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-07",
+   "pron": "main PAH-le roz shaam ko TA-hal-taa thaa, par ab chhod DI-yaa hai",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-08",
+   "pron": "jab der se KO-fi PEE-taa hoon, to GHAN-ton JAAG-taa RAH-taa hoon",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-09",
+   "pron": "SOCH-taa hoon ki kaam ke bojh ke BAA-re mein MAI-ne-jar se baat KA-roon",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-10",
+   "pron": "AA-raam na MI-laa to DOK-tar ko di-KHAA-oon-gaa",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

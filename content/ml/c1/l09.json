@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-09",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ml-c1-09-01",
+   "native": "ഫോൺ പരിഭാഷപ്പെടുത്തുമ്പോൾ ഭാഷ എന്തിന് പഠിക്കണം?",
+   "roman": "phon paribhaashappetuththumpol bhaasha enthinu pathikkanam?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-02",
+   "native": "ഫോണിന് വാക്കുകൾ എത്തിക്കാം, പക്ഷേ നിങ്ങൾക്കു വേണ്ടി കൂട്ടുകാരെ ഉണ്ടാക്കാൻ പറ്റില്ല",
+   "roman": "phoninu vaakkukal eththikkaam, pakshe ningngalkku venti koottukaare untaakkaan parrilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-03",
+   "native": "എന്റെ പ്രായത്തിൽ തുടങ്ങാൻ വൈകിപ്പോയില്ലേ?",
+   "roman": "enre praayaththil thutangngaan vaikippoyille?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-04",
+   "native": "മുതിർന്നവർ ഉച്ചാരണം പതുക്കെയാണ് പഠിക്കുക, പക്ഷേ വ്യാകരണം വേഗം മനസ്സിലാക്കും",
+   "roman": "muthirnnavar uchchaaranam pathukkeyaanu pathikkuka, pakshe vyaakaranam vegam manassilaakkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-05",
+   "native": "നിങ്ങൾ എങ്ങനെയാണ് സാധിച്ചത്?",
+   "roman": "ningngal engnganeyaanu saadhichchathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-06",
+   "native": "ഞാൻ ദിവസവും കുറച്ചു സംസാരിച്ചു, തെറ്റുകളെ പേടിച്ചില്ല",
+   "roman": "njaan divasavum kurachchu sansaarichchu, therrukale petichchilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-07",
+   "native": "എത്ര കൂടുതൽ സംസാരിക്കുന്നോ അത്ര കുറച്ചേ മനസ്സിൽ പരിഭാഷപ്പെടുത്തൂ",
+   "roman": "ethra kootuthal sansaarikkunno athra kurachche manassil paribhaashappetuththoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-08",
+   "native": "മറ്റൊരു ഭാഷ വഴിയാണ് നമ്മുടെ ഭാഷയുടെ ശീലങ്ങൾ നമ്മൾ ശ്രദ്ധിക്കുന്നത്",
+   "roman": "marroru bhaasha vazhiyaanu nammute bhaashayute sheelangngal nammal shraddhikkunnathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-09",
+   "native": "ആദ്യമായി ഒരു അപരിചിതൻ എന്റെ തമാശയ്ക്ക് ചിരിച്ചപ്പോൾ, അധ്വാനം വെറുതെയായില്ല എന്ന് മനസ്സിലായി",
+   "roman": "aadyamaayi oru aparichithan enre thamaashaykku chirichchappol, adhvaanam verutheyaayilla ennu manassilaayi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-09-10",
+   "native": "അതുകൊണ്ട് തയ്യാറാകാൻ കാത്തിരിക്കേണ്ട; ഇന്നുതന്നെ ഒരു വാക്യം കൊണ്ട് തുടങ്ങൂ",
+   "roman": "athukontu thayyaaraakaan kaaththirikkenta; innuthanne oru vaakyam kontu thutangngoo",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-09-02",
+   "wrong": [
+    "ml-c1-09-04",
+    "ml-c1-09-06",
+    "ml-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-09-04",
+   "extra": [
+    "എത്ര"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-09-08",
+   "wrong": [
+    "ml-c1-09-07",
+    "ml-c1-09-09",
+    "ml-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-09-07",
+   "extra": [
+    "മറ്റൊരു"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-09-01",
+     "replies": [
+      {
+       "line": "ml-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-09-03",
+     "replies": [
+      {
+       "line": "ml-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-09-05",
+     "replies": [
+      {
+       "line": "ml-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-09-07",
+    "ml-c1-09-08",
+    "ml-c1-09-09",
+    "ml-c1-09-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-01",
+ "title": "Your strengths at an interview",
+ "story": "The interviewer closes your file and looks up.",
+ "tip": "Experience up to now: have been doing, for, since\nJe travaille … depuis … ; Un de mes points forts est …",
+ "notes": {
+  "rp_goal": "Talk about your experience and strengths with examples.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Introduce yourself for a job: experience, one strength with an example, and why this job.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-01-01",
+   "pron": "poo-VAY-voo muh pa-RLAY duh vohtr eks-pay-RYAHNS?",
+   "meaning": "Could you tell me about your experience?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-02",
+   "pron": "zhuh tra-VAY dahn luh ser-VEES klee-AHN duh-pew-ee trwaz ahn",
+   "meaning": "I have been working in customer service for three years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-03",
+   "pron": "kel e vohtr plew grahn pwen for?",
+   "meaning": "What would you say is your greatest strength?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-04",
+   "pron": "zhuh rest kalm, mem kahnt ern klee-AHN et ahn koh-LER",
+   "meaning": "I stay calm, even when a customer is angry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-05",
+   "pron": "poor-kwa voo-LAY-voo kee-TAY vohtr post ak-tew-EL?",
+   "meaning": "Why do you want to leave your present job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-06",
+   "pron": "zhuh verz a-PRAHNDR da-vahn-TAZH ay prahndr day res-pon-sa-bee-lee-TAY",
+   "meaning": "I want to learn more and take on responsibility",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-07",
+   "pron": "par eg-ZAHNPL, lahn der-NYAY zhay ray-GLAY ern pro-BLEM kuh per-SON na-ree-VET a ray-GLAY",
+   "meaning": "For example, last year I solved a problem that nobody else could",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-08",
+   "pron": "mon pwen febl, se kuh zhay dew mal a deer non, me zhee tra-VAY",
+   "meaning": "My weakness is that I find it hard to say no, but I am working on it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-09",
+   "pron": "vohtr ahn-truh-PREEZ men-tay-RES pars-kon pert ee ay-voh-lew-AY",
+   "meaning": "Your company interests me because it gives people room to grow",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-10",
+   "pron": "dahn senk ahn, zhuh muh vwaz a la tet dewn puh-TEET ay-KEEP",
+   "meaning": "In five years I see myself leading a small team",
+   "status": "ai_draft"
+  }
+ ]
+}

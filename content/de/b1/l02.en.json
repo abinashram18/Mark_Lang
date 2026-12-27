@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-02",
+ "title": "Why I like my town",
+ "story": "A visitor asks about the place you come from. Make them want to see it.",
+ "tip": "Giving reasons: because, so\n…, weil … (Verb am Ende); …, deshalb …",
+ "notes": {
+  "rp_goal": "Describe your town and give reasons.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe your town: what is good, what is not, and why you like it.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-02-01",
+   "pron": "vee ist dai-nuh shtat?",
+   "meaning": "What is your town like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-02",
+   "pron": "zee ist klain, ah-ber zayr lay-BEN-dikh",
+   "meaning": "It is small, but very lively",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-03",
+   "pron": "vas guh-FELT deer dort am BES-tuhn?",
+   "meaning": "What do you like most about it?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-04",
+   "pron": "ikh mahk dee LOY-tuh, vail zikh A-luh gay-guhn-ZAI-tikh HEL-fuhn",
+   "meaning": "I like the people, because everyone helps each other",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-05",
+   "pron": "geept es ET-vahs, das deer nikht guh-FELT?",
+   "meaning": "Is there anything you do not like?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-06",
+   "pron": "dee SHTRAH-suhn zint shlekht, buh-ZON-ders in der RAY-guhn-tsait",
+   "meaning": "The roads are bad, especially in the rainy season",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-07",
+   "pron": "es geept ai-nuhn GROH-suhn zay, an daym dee LOY-tuh AH-buhnts shpa-TSEE-ruhn GAY-uhn",
+   "meaning": "There is a big lake where people walk in the evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-08",
+   "pron": "das E-suhn dort ist BI-li-ger unt LE-kuh-rer als in der shtat",
+   "meaning": "The food there is cheaper and tastier than in the city",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-09",
+   "pron": "ikh bin fewr dee AR-bait ve-gay-TSOH-guhn, des-HALP fer-MI-suh ikh zee zayr",
+   "meaning": "I moved away for work, so I miss it a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-02-10",
+   "pron": "ven doo komst, TSAI-guh ikh deer A-luhs",
+   "meaning": "If you come, I will show you around",
+   "status": "ai_draft"
+  }
+ ]
+}

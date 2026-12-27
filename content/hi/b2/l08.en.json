@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-08",
+ "title": "An idea at a meeting",
+ "story": "Sales are falling, and the manager asks for ideas. Nobody speaks.",
+ "tip": "Presenting: I would like to suggest, to put it briefly\nमैं … का सुझाव देना चाहता हूँ; थोड़े में …",
+ "notes": {
+  "rp_goal": "Present an idea and deal with questions.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Present an idea in one and a half minutes: the need, your idea, the cost and the benefit.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-08-01",
+   "pron": "GRAAH-kon ko VAA-pas LAA-ne kaa KI-si ke paas KO-i VI-chaar hai?",
+   "meaning": "Does anyone have an idea to bring back our customers?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-02",
+   "pron": "main SHA-ni-vaar RA-vi-vaar ko muft hom di-LEE-vri kaa SU-jhaav DE-naa CHAAH-taa hoon",
+   "meaning": "I would like to suggest free home delivery on weekends",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-03",
+   "pron": "kya IS-men kharch BA-hut nahin HO-gaa?",
+   "meaning": "Would that not cost us too much?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-04",
+   "pron": "A-gar har OR-dar ki ek kam se kam RA-qam RA-khen, to nahin",
+   "meaning": "Not if we set a minimum amount for each order",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-05",
+   "pron": "HA-men KAI-se PA-taa cha-LE-gaa ki yeh kaam kar RA-haa hai?",
+   "meaning": "How would we know whether it works?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-06",
+   "pron": "ham ek ma-HEE-naa AAZ-maa-kar BI-kri ki TUL-naa kar SAK-te hain",
+   "meaning": "We could try it for one month and compare the sales",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-07",
+   "pron": "GRAAH-kon ke JAA-ne ki MU-khya VA-jah yeh hai ki UN-ke paas AA-ne kaa SA-may nahin",
+   "meaning": "The main reason customers leave is that they have no time to visit",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-08",
+   "pron": "THO-de mein, ham DU-kaan ko UN-ke dar-VAA-ze tak le JAA-te hain",
+   "meaning": "To put it briefly, we bring the shop to their door",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-09",
+   "pron": "JO-khim hai, par kuchh na KAR-naa US-se BA-daa JO-khim hai",
+   "meaning": "There is a risk, but doing nothing is a bigger one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-08-10",
+   "pron": "aap man-ZOO-ri den to main yeh PRA-yog sam-BHAAL-ne ko TAI-yaar hoon",
+   "meaning": "If you agree, I am ready to lead the trial",
+   "status": "ai_draft"
+  }
+ ]
+}

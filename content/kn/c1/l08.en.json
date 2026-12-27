@@ -1,0 +1,76 @@
+{
+ "id": "kn-c1-08",
+ "title": "A hard choice",
+ "story": "A friend asks whether you were right to refuse that job abroad.",
+ "tip": "Looking back: had I, I would have\nನಾನು … ಇದ್ದಿದ್ದರೆ … ಇರುತ್ತಿದ್ದೆ",
+ "notes": {
+  "rp_goal": "Look back honestly and say what you learned.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a hard decision: the choices, what you gave up, and what you would do today.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "kn-c1-08-01",
+   "pron": "aa KE-la-sa BE-da AN-dad-dak-ke en-DAA-da-roo pash-CHAAT-taa-pa AA-gut-ta-daa?",
+   "meaning": "Do you ever regret turning down that job?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-02",
+   "pron": "AA-gaa-ga, AA-da-roo A-du sa-ri-YAA-da nir-DHAA-ra AN-ta-le EE-ga-loo A-ni-sut-ta-de",
+   "meaning": "Now and then, though I still think it was the right choice",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-03",
+   "pron": "A-du YAA-ke ASH-tu kash-ta-VAA-git-tu?",
+   "meaning": "What made it so difficult?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-04",
+   "pron": "SAM-ba-la TUM-baa chen-NAA-git-tu, AA-da-re AP-pa AM-ma-ni-ge NAA-nu HAT-ti-ra BE-kit-tu",
+   "meaning": "The salary was excellent, but my parents needed me close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-05",
+   "pron": "I-vat-too A-de nir-DHAA-ra te-ge-du-kol-lut-TEE-raa?",
+   "meaning": "Would you decide the same way today?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-06",
+   "pron": "BA-hu-shah, AA-da-re YO-chi-sa-lu IN-noo SA-ma-ya KE-lut-te-ne",
+   "meaning": "Probably, but I would ask for more time to think",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-07",
+   "pron": "NAA-nu HO-gid-da-re HECH-chu sam-PAA-di-sut-tid-de, AA-da-re aa VAR-sha-ga-lan-nu KA-le-du-kol-lut-tid-de",
+   "meaning": "Had I gone, I would have earned more, but I would have missed those years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-08",
+   "pron": "MUN-de MA-ra-li SI-gu-vu-dan-noo SI-ga-di-ru-vu-dan-noo TOO-gi NO-di-de",
+   "meaning": "I weighed what I could get back later against what I could not",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-09",
+   "pron": "HA-na MAT-te GA-li-sa-ba-hu-du; NAM-ma-va-ra JO-te-gi-na SA-ma-ya MA-ra-li BA-ru-vu-dil-la",
+   "meaning": "Money can be earned again; time with people cannot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-10",
+   "pron": "SHAAN-ta MA-nas-si-nin-da NIR-dha-ri-si, NAN-ta-ra HIN-de NO-du-vu-dan-nu nil-li-sa-BE-ku AN-ta KA-li-te",
+   "meaning": "What I learned is to decide with a calm head and then stop looking back",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-05",
+ "title": "Calling the house owner",
+ "story": "Water has been leaking in the bathroom since last night.",
+ "tip": "Since when: since, for\n… से …; कल से, दो दिन से",
+ "notes": {
+  "rp_goal": "Explain the problem and fix a time for repair.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a problem at home: since when, how bad it is and when someone can come.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-05-01",
+   "pron": "HAI-lo, KO-i pa-RE-shaa-ni hai?",
+   "meaning": "Hello, is anything wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-02",
+   "pron": "BAA-throom ke PAA-ip se PAA-ni TA-pak RA-haa hai",
+   "meaning": "Water is leaking from the bathroom pipe",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-03",
+   "pron": "kab se TA-pak RA-haa hai?",
+   "meaning": "Since when has it been leaking?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-04",
+   "pron": "kal raat se, aur ab ZYAA-daa ho RA-haa hai",
+   "meaning": "Since last night, and it is getting worse",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-05",
+   "pron": "main kal shaam ko AAD-mi bhej SAK-taa hoon",
+   "meaning": "I can send a man tomorrow evening",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-06",
+   "pron": "kya voh aaj SU-bah hi aa SAK-taa hai?",
+   "meaning": "Could he come this morning instead?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-07",
+   "pron": "MAIN-ne NEE-che BAAL-ti RA-khi hai, par voh JAL-di bhar JAA-ti hai",
+   "meaning": "I have put a bucket under it, but it fills up fast",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-08",
+   "pron": "JAL-di theek na HU-aa to DEE-vaar KHA-raab ho JAA-e-gi",
+   "meaning": "If it is not repaired soon, the wall will be damaged",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-09",
+   "pron": "main doh BA-je tak ghar par ra-HOON-gaa",
+   "meaning": "I will be at home until two o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-05-10",
+   "pron": "AA-ne se PAH-le UN-se fon KAR-ne ko KA-hi-e",
+   "meaning": "Please call me before he starts",
+   "status": "ai_draft"
+  }
+ ]
+}

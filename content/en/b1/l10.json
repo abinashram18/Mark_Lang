@@ -1,0 +1,248 @@
+{
+ "id": "en-b1-10",
+ "lang": "en",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "en-b1-10-01",
+   "native": "You look worried. What has happened?",
+   "roman": "You look worried. What has happened?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-02",
+   "native": "I have missed my train to Bangalore",
+   "roman": "I have missed my train to Bangalore",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-03",
+   "native": "How did that happen?",
+   "roman": "How did that happen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-04",
+   "native": "When I reached the station, it had already left",
+   "roman": "When I reached the station, it had already left",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-05",
+   "native": "Is there another train today?",
+   "roman": "Is there another train today?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-06",
+   "native": "No, so I will have to take the night bus",
+   "roman": "No, so I will have to take the night bus",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-07",
+   "native": "The traffic was terrible because of the rain",
+   "roman": "The traffic was terrible because of the rain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-08",
+   "native": "I have to be there by nine tomorrow morning",
+   "roman": "I have to be there by nine tomorrow morning",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-09",
+   "native": "Could you tell me where the buses stop?",
+   "roman": "Could you tell me where the buses stop?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b1-10-10",
+   "native": "Next time I will leave one hour earlier",
+   "roman": "Next time I will leave one hour earlier",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b1-10-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b1-10-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b1-10-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b1-10-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b1-10-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b1-10-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b1-10-02",
+   "wrong": [
+    "en-b1-10-04",
+    "en-b1-10-06",
+    "en-b1-10-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b1-10-04",
+   "extra": [
+    "traffic"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b1-10-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b1-10-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b1-10-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b1-10-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b1-10-08",
+   "wrong": [
+    "en-b1-10-07",
+    "en-b1-10-09",
+    "en-b1-10-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b1-10-07",
+   "extra": [
+    "I"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b1-10-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b1-10-01",
+     "replies": [
+      {
+       "line": "en-b1-10-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b1-10-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b1-10-03",
+     "replies": [
+      {
+       "line": "en-b1-10-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b1-10-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b1-10-05",
+     "replies": [
+      {
+       "line": "en-b1-10-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b1-10-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b1-10-07",
+    "en-b1-10-08",
+    "en-b1-10-09",
+    "en-b1-10-10"
+   ]
+  }
+ ]
+}

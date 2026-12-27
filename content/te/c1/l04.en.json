@@ -1,0 +1,76 @@
+{
+ "id": "te-c1-04",
+ "title": "Disagreeing at work",
+ "story": "Your manager wants to launch next week. You know it is not ready.",
+ "tip": "Softening a no: I see your point; however\nమీరు చెప్పేది అర్థమైంది; అయినా …",
+ "notes": {
+  "rp_goal": "Disagree firmly without losing respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Disagree with a plan: say what is good in it, what worries you and what you propose.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "te-c1-04-01",
+   "pron": "I-di VACH-che VAA-ram VI-du-da-la KAA-vaa-li. e-va-ri-KAI-naa A-bhyan-ta-ram UN-daa?",
+   "meaning": "I want this released next week. Any objections?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-02",
+   "pron": "VE-gam EN-du-ku MU-khya-mo ar-tha-ma-vu-TON-di; A-yi-naa NAA-ku O-ka TEE-vra-mai-na AAN-do-la-na UN-di",
+   "meaning": "I see why speed matters; however, I have one serious concern",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-03",
+   "pron": "DEEN-ni IN-kaa VAA-yi-daa VES-too PO-lem",
+   "meaning": "We cannot keep putting it off",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-04",
+   "pron": "op-pu-kun-TAA-nu, AN-du-ke MUN-du O-ka CHIN-na BHAA-gam VI-du-da-la CHED-daa-ma-ni SOO-chis-tun-naa-nu",
+   "meaning": "I agree, which is why I suggest releasing a smaller part first",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-05",
+   "pron": "MA-na-kan-te MUN-du PO-ti KAM-pe-ni tech-CHES-te?",
+   "meaning": "And if our competitor gets there before us?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-06",
+   "pron": "PAA-dai-na VAS-tu-vu KAN-te AA-la-sya-mai-na VAS-tu-vu-nu KAS-ta-mar-lu SU-la-bhan-gaa ksha-mis-TAA-ru",
+   "meaning": "Customers will forgive a late product more easily than a broken one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-07",
+   "pron": "PO-yi-na-saa-ri TON-da-ra-pa-di-te NASH-tam sa-ri-CHE-ya-daa-ni-ki REN-du NE-la-lu PAT-tin-di",
+   "meaning": "The last time we rushed, we spent two months repairing the damage",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-08",
+   "pron": "NE-nu PO-ra-ba-di UN-da-vach-chu, KAA-ni pa-REEK-sha pha-li-TAA-lu NAA-ku NAM-ma-kam IV-va-dam LE-du",
+   "meaning": "I may be wrong, but the test results do not give me confidence",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-09",
+   "pron": "VI-du-da-la-ku MUN-du E-di TAP-pa-ka PA-ni CHE-yaa-lo nir-na-yin-chu-kun-DAA-maa?",
+   "meaning": "Could we agree on what must work before we release?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-c1-04-10",
+   "pron": "MEE-ru e NIR-na-yam TEE-su-kun-naa, DAAN-ni VI-ja-ya-van-tam CHE-ya-daa-ni-ki SHAA-ya-shak-tu-laa KRI-shi CHES-taa-nu",
+   "meaning": "Whatever you decide, I will do my best to make it succeed",
+   "status": "ai_draft"
+  }
+ ]
+}

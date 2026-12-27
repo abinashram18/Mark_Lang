@@ -1,0 +1,76 @@
+{
+ "id": "fr-c1-06",
+ "title": "A healthier town",
+ "story": "The council wants ideas to stop more people falling ill.",
+ "tip": "Preferring another way: rather than, we should\nAu lieu de …, nous devrions …",
+ "notes": {
+  "rp_goal": "Propose a policy and judge its costs.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Who is responsible for health: the person or the government? Propose one policy.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "fr-c1-06-01",
+   "pron": "la sahn-TAY, se la-FER duh sha-KERN, non?",
+   "meaning": "Surely people's health is their own business",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-02",
+   "pron": "ahn par-TEE serl-MAHN, kar nohtr ahn-vee-ron-MAHN oh-RYAHNT noh shwa",
+   "meaning": "Only partly, because our surroundings shape what we choose",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-03",
+   "pron": "voo tak-suh-RYAY donk lay bwa-SON sew-KRAY?",
+   "meaning": "Would you tax sweet drinks, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-04",
+   "pron": "poor-kwa pa, poor-VEW kuh lar-ZHAHN serv oh parkz ay a loh poh-TABL",
+   "meaning": "I might, provided the money is spent on parks and clean water",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-05",
+   "pron": "nes pa pew-NEER lay pohvr?",
+   "meaning": "Is that not punishing the poor?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-06",
+   "pron": "suh-la poo-RE letr, a mwen kuh layz a-lee-MAHN sen duh-VYEN mwen sherz ahn mem tahn",
+   "meaning": "It could be, unless healthy food becomes cheaper at the same time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-07",
+   "pron": "oh lyer da-kew-ZAY lay zhahn, noo duh-vree-ON rahndr luh bon shwa fa-SEEL",
+   "meaning": "Rather than blaming people, we should make the healthy choice the easy one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-08",
+   "pron": "ern tro-TWAR sewr per fer plew duh byen kuh sahn a-FEESH",
+   "meaning": "A safe footpath may do more good than a hundred posters",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-09",
+   "pron": "prayv-NEER koot byen mwen sher kuh swa-NYAY, ay poor-tahn onn ee kon-SAKR byen mwen dar-ZHAHN",
+   "meaning": "Prevention costs far less than treatment, yet it receives far less money",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-06-10",
+   "pron": "lay ray-zewl-TA prahn-DRON dayz a-NAY, ay se zhewst-MAHN poor-kwa eel foh ko-mahn-SAY ment-NAHN",
+   "meaning": "Results will take years, which is exactly why we should start now",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-09",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "kn-b2-09-01",
+   "native": "ಹೊಸ ಫ್ಲೈಓವರ್ ವಿಷಯ ಕೇಳಿದಿರಾ?",
+   "roman": "hosa phlaiovar vishaya kelidiraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-02",
+   "native": "ಹಬ್ಬದ ನಂತರ ಕೆಲಸ ಶುರುವಾಗುತ್ತದೆ ಅನ್ನುತ್ತಾರೆ",
+   "roman": "habbada nantara kelasa shuruvaaguttade annuttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-03",
+   "native": "ನಿಮಗೆ ಯಾರು ಹೇಳಿದರು?",
+   "roman": "nimage yaaru helidaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-04",
+   "native": "ಸ್ಥಳೀಯ ಪತ್ರಿಕೆಯಲ್ಲಿ ಬಂದಿತ್ತು, ಹಾಗಾಗಿ ನಿಜ ಅನಿಸುತ್ತದೆ",
+   "roman": "sthaleeya patrikeyalli bandittu, haagaagi nija anisuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-05",
+   "native": "ನಮಗೆ ಅದು ಒಳ್ಳೆಯದಾ, ನಿಮಗೆ ಏನನಿಸುತ್ತದೆ?",
+   "roman": "namage adu olleyadaa, nimage enanisuttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-06",
+   "native": "ಟ್ರಾಫಿಕ್ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಆದರೆ ಕೆಲವು ಅಂಗಡಿ ಮುಚ್ಚಬೇಕಾಗಬಹುದು",
+   "roman": "traaphik kadimeyaaguttade, aadare kelavu angadi muchchabekaagabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-07",
+   "native": "ಮಾಲೀಕರಿಗೆ ಹಣ ಕೊಡುತ್ತೇವೆ ಅಂತ ಹೇಳಿದ್ದಾರಂತೆ",
+   "roman": "maaleekarige hana kodutteve anta heliddaarante",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-08",
+   "native": "ಕೆಲಸ ಎಷ್ಟು ದಿನ ಆಗುತ್ತದೆ ಅಂತ ಯಾರಿಗೂ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ",
+   "roman": "kelasa eshtu dina aaguttade anta yaarigoo sariyaagi gottilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-09",
+   "native": "ಚಿಂತೆ ಮಾಡುವ ಮುಂಚೆ ಅಧಿಕೃತ ಪ್ರಕಟಣೆಗೆ ಕಾಯುವುದು ಒಳ್ಳೆಯದು",
+   "roman": "chinte maaduva munche adhikrita prakatanege kaayuvudu olleyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-09-10",
+   "native": "ನಮ್ಮ ಬೀದಿಗೆ ತೊಂದರೆಯಾದರೆ ಎಲ್ಲರೂ ಸೇರಿ ದನಿ ಎತ್ತಬೇಕು",
+   "roman": "namma beedige tondareyaadare ellaroo seri dani ettabeku",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-09-02",
+   "wrong": [
+    "kn-b2-09-04",
+    "kn-b2-09-06",
+    "kn-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-09-04",
+   "extra": [
+    "ಮಾಲೀಕರಿಗೆ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-09-08",
+   "wrong": [
+    "kn-b2-09-07",
+    "kn-b2-09-09",
+    "kn-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-09-07",
+   "extra": [
+    "ಕೆಲಸ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-09-01",
+     "replies": [
+      {
+       "line": "kn-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-09-03",
+     "replies": [
+      {
+       "line": "kn-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-09-05",
+     "replies": [
+      {
+       "line": "kn-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-09-07",
+    "kn-b2-09-08",
+    "kn-b2-09-09",
+    "kn-b2-09-10"
+   ]
+  }
+ ]
+}

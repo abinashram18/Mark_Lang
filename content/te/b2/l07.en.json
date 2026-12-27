@@ -1,0 +1,76 @@
+{
+ "id": "te-b2-07",
+ "title": "Saving water",
+ "story": "The tanker has not come again, and the residents are meeting.",
+ "tip": "What is done to things: is wasted, should be saved\nవృథా అవుతోంది; ఆదా చేయాలి",
+ "notes": {
+  "rp_goal": "Describe the problem and propose what should be done.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a problem in your area's environment: the cause, the effect and two solutions.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "te-b2-07-01",
+   "pron": "PRA-ti VE-sa-vi-lo MA-na-ku NEE-ti KO-ra-ta EN-du-ku?",
+   "meaning": "Why are we short of water every summer?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-02",
+   "pron": "CHAA-laa NEE-ru VRI-thaa a-vu-TON-di, NI-lva CHE-se-di CHAA-laa TAK-ku-va",
+   "meaning": "A lot of water is wasted, and very little is stored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-03",
+   "pron": "A-di PRA-bhu-tvam PA-ni KA-daa?",
+   "meaning": "Surely that is the government's job",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-04",
+   "pron": "KON-ta-va-ra-ku, KAA-ni PRA-ti INT-lo CHAA-laa CHE-ya-vach-chu",
+   "meaning": "Partly, but much can be done in every home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-05",
+   "pron": "MA-ri MUN-du em CHE-yaa-li?",
+   "meaning": "What should we do first, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-06",
+   "pron": "KAA-ru-tun-na PAI-pu-la-nu VEN-ta-ne BAA-gu CHE-yaa-li",
+   "meaning": "Leaking pipes should be repaired at once",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-07",
+   "pron": "DAA-baa MEE-da PA-de VAA-na NEE-ti-ni PAT-ti TO-ta-ku VAA-da-vach-chu",
+   "meaning": "Rainwater can be collected from the roof and used in the garden",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-08",
+   "pron": "dag-ga-ra-LO-ni CHE-ru-vu EL-lu-gaa CHET-ta-to nin-di-PO-yin-di",
+   "meaning": "The lake near us has been filled with rubbish for years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-09",
+   "pron": "IP-pu-de E-mi CHE-ya-ka-po-te BAA-vu-lu en-di-PO-taa-yi",
+   "meaning": "Unless we act now, the wells will run dry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-07-10",
+   "pron": "VE-la-man-di CHES-te CHIN-na MAAR-pu-lu KOO-daa PED-da-ve",
+   "meaning": "Small changes matter when thousands of people make them",
+   "status": "ai_draft"
+  }
+ ]
+}

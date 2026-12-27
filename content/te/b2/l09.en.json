@@ -1,0 +1,76 @@
+{
+ "id": "te-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\n… అంటున్నారు; … అట",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "te-b2-09-01",
+   "pron": "KOT-ta PHLAI-o-var SAN-ga-ti vin-NAA-raa?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-02",
+   "pron": "PAN-da-ga tar-VAA-ta PA-ni MO-da-la-vu-tun-da-ni an-tun-NAA-ru",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-03",
+   "pron": "MEE-ku E-va-ru chep-PAA-ru?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-04",
+   "pron": "STHAA-ni-ka PA-tri-ka-lo VACH-chin-di, KAA-bat-ti NI-ja-me A-ni-pis-tun-di",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-05",
+   "pron": "MA-na-ku A-di man-chi-dan-TAA-raa?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-06",
+   "pron": "TRAA-phik TAG-gu-tun-di, KAA-ni KON-ni du-KAA-naa-lu MOO-yaal-si RAA-voch-chu",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-07",
+   "pron": "ya-ja-MAA-nu-la-ku DAB-bu is-TAA-ma-ni chep-PAA-ra-ta",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-08",
+   "pron": "PA-ni EN-ta KAA-lam PA-du-tun-do E-va-ri-ki SA-ri-gaa TE-li-ya-du",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-09",
+   "pron": "kan-GAA-ru PA-de MUN-du a-dhi-KAA-ri-ka PRA-ka-ta-na KO-sam AA-ga-dam MAN-chi-di",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-10",
+   "pron": "MA-na VEE-dhi MEE-da pra-BHAA-vam PA-di-te AN-da-ram KA-li-si MAAT-laa-daa-li",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}

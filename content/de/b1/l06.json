@@ -1,0 +1,260 @@
+{
+ "id": "de-b1-06",
+ "lang": "de",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "de-b1-06-01",
+   "native": "Du siehst müde aus. Geht es dir gut?",
+   "roman": "Du siehst müde aus. Geht es dir gut?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Du siehst muede aus. Geht es dir gut?"
+   ]
+  },
+  {
+   "id": "de-b1-06-02",
+   "native": "Ich schlafe in letzter Zeit nicht gut",
+   "roman": "Ich schlafe in letzter Zeit nicht gut",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-03",
+   "native": "Machst du dir Sorgen?",
+   "roman": "Machst du dir Sorgen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-04",
+   "native": "Ich habe zu viel Arbeit, und nachts denke ich daran",
+   "roman": "Ich habe zu viel Arbeit, und nachts denke ich daran",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-05",
+   "native": "Du solltest im Bett nicht mehr aufs Handy schauen",
+   "roman": "Du solltest im Bett nicht mehr aufs Handy schauen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-06",
+   "native": "Du hast recht. Ich probiere das heute Abend",
+   "roman": "Du hast recht. Ich probiere das heute Abend",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-06-07",
+   "native": "Früher bin ich jeden Abend spazieren gegangen, aber jetzt nicht mehr",
+   "roman": "Früher bin ich jeden Abend spazieren gegangen, aber jetzt nicht mehr",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Frueher bin ich jeden Abend spazieren gegangen, aber jetzt nicht mehr"
+   ]
+  },
+  {
+   "id": "de-b1-06-08",
+   "native": "Wenn ich spät Kaffee trinke, liege ich stundenlang wach",
+   "roman": "Wenn ich spät Kaffee trinke, liege ich stundenlang wach",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wenn ich spaet Kaffee trinke, liege ich stundenlang wach"
+   ]
+  },
+  {
+   "id": "de-b1-06-09",
+   "native": "Ich glaube, ich spreche mit meinem Chef über die viele Arbeit",
+   "roman": "Ich glaube, ich spreche mit meinem Chef über die viele Arbeit",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich glaube, ich spreche mit meinem Chef ueber die viele Arbeit"
+   ]
+  },
+  {
+   "id": "de-b1-06-10",
+   "native": "Wenn es nicht besser wird, gehe ich zum Arzt",
+   "roman": "Wenn es nicht besser wird, gehe ich zum Arzt",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b1-06-02",
+   "wrong": [
+    "de-b1-06-04",
+    "de-b1-06-06",
+    "de-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b1-06-04",
+   "extra": [
+    "Früher"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b1-06-08",
+   "wrong": [
+    "de-b1-06-07",
+    "de-b1-06-09",
+    "de-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b1-06-07",
+   "extra": [
+    "Wenn"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b1-06-01",
+     "replies": [
+      {
+       "line": "de-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b1-06-03",
+     "replies": [
+      {
+       "line": "de-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b1-06-05",
+     "replies": [
+      {
+       "line": "de-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b1-06-07",
+    "de-b1-06-08",
+    "de-b1-06-09",
+    "de-b1-06-10"
+   ]
+  }
+ ]
+}

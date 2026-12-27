@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-03",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "kn-c1-03-01",
+   "native": "ಈಗಿನ ಮಕ್ಕಳಿಗೆ ನಮ್ಮ ಸಂಪ್ರದಾಯದ ಬಗ್ಗೆ ಕಾಳಜಿಯೇ ಇಲ್ಲ, ಅಲ್ಲವಾ?",
+   "roman": "eegina makkalige namma sampradaayada bagge kaalajiye illa, allavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-02",
+   "native": "ನಾನು ಹಾಗೆ ಹೇಳುವುದಿಲ್ಲ; ತುಂಬಾ ಜನರಿಗೆ ಕಾಳಜಿ ಇದೆ, ಆದರೆ ಅವರದೇ ರೀತಿಯಲ್ಲಿ",
+   "roman": "naanu haage heluvudilla; tumbaa janarige kaalaji ide, aadare avarade reetiyalli",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-03",
+   "native": "ಹಾಗಾದರೆ ಅವರಿಗೆ ಇಷ್ಟು ಚಿಕ್ಕ ಮದುವೆ ಯಾಕೆ ಬೇಕು?",
+   "roman": "haagaadare avarige ishtu chikka maduve yaake beku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-04",
+   "native": "ಬಹುಶಃ ದೊಡ್ಡ ಮದುವೆ ಕುಟುಂಬವನ್ನು ಸಾಲಕ್ಕೆ ತಳ್ಳುವುದರಿಂದ",
+   "roman": "bahushah dodda maduve kutumbavannu saalakke talluvudarinda",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-05",
+   "native": "ಅಂದರೆ ನಮ್ಮ ರೀತಿಗಳು ತಪ್ಪು ಅಂತೀಯಾ?",
+   "roman": "andare namma reetigalu tappu anteeyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-06",
+   "native": "ಖಂಡಿತ ಇಲ್ಲ; ಅವು ಆ ಕಾಲಕ್ಕೆ ಸರಿ ಇದ್ದವು, ಕೆಲವು ಈಗಲೂ ಸರಿ",
+   "roman": "khandita illa; avu aa kaalakke sari iddavu, kelavu eegaloo sari",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-07",
+   "native": "ಒಂದು ಸಂಪ್ರದಾಯ ಹಳೆಯದು ಎಂಬುದರಿಂದ ಮಾತ್ರವಲ್ಲ, ಉಪಯುಕ್ತ ಆಗಿರುವುದರಿಂದಲೂ ಉಳಿಯುತ್ತದೆ",
+   "roman": "ondu sampradaaya haleyadu embudarinda maatravalla, upayukta aagiruvudarindaloo uliyuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-08",
+   "native": "ಇಲ್ಲದಿದ್ದರೆ ಎಂದಿಗೂ ಭೇಟಿಯಾಗದವರನ್ನು ಹಬ್ಬಗಳು ಒಟ್ಟಿಗೆ ತರುತ್ತವೆ",
+   "roman": "illadiddare endigoo bhetiyaagadavarannu habbagalu ottige taruttave",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-09",
+   "native": "ಬಿಡಬೇಕಾದದ್ದು ಯಾರನ್ನಾದರೂ ಅವಮಾನಿಸುವ, ದೂರ ಇಡುವ ವಿಷಯಗಳನ್ನು",
+   "roman": "bidabekaadaddu yaarannaadaroo avamaanisuva, doora iduva vishayagalannu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-03-10",
+   "native": "ಪ್ರತಿ ತಲೆಮಾರೂ ಏನನ್ನಾದರೂ ಬದಲಿಸಿ, ನಂತರ ಅದನ್ನೇ ಸಂಪ್ರದಾಯ ಅಂತ ಕಾಪಾಡುತ್ತದೆ",
+   "roman": "prati talemaaroo enannaadaroo badalisi, nantara adanne sampradaaya anta kaapaaduttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-03-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-03-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-03-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-03-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-03-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-03-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-03-02",
+   "wrong": [
+    "kn-c1-03-04",
+    "kn-c1-03-06",
+    "kn-c1-03-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-03-04",
+   "extra": [
+    "ಒಂದು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-03-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-03-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-03-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-03-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-03-08",
+   "wrong": [
+    "kn-c1-03-07",
+    "kn-c1-03-09",
+    "kn-c1-03-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-03-07",
+   "extra": [
+    "ಇಲ್ಲದಿದ್ದರೆ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-03-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-03-01",
+     "replies": [
+      {
+       "line": "kn-c1-03-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-03-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-03-03",
+     "replies": [
+      {
+       "line": "kn-c1-03-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-03-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-03-05",
+     "replies": [
+      {
+       "line": "kn-c1-03-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-03-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-03-07",
+    "kn-c1-03-08",
+    "kn-c1-03-09",
+    "kn-c1-03-10"
+   ]
+  }
+ ]
+}

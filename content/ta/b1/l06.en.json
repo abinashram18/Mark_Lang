@@ -1,0 +1,76 @@
+{
+ "id": "ta-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\n… பண்ணணும்; … பண்ணிப் பாருங்க",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-06-01",
+   "pron": "TA-yar-daa the-ri-ya-REENG-ga. NAL-laa i-ruk-KEENG-ga-laa?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-02",
+   "pron": "KONJ-ja NAA-laa SA-ri-yaa THOONG-ga-ra-dhil-lai",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-03",
+   "pron": "E-dhaa-va-dhu ka-va-LAI-yaa?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-04",
+   "pron": "VE-lai A-dhi-gam, RAAT-thi-ri-yum a-DHAI-ye YO-sik-ka-ren",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-05",
+   "pron": "pa-duk-KAI-yi-la hbon PAAK-ka-ra-dhai NI-rut-tha-num",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-06",
+   "pron": "SA-ri-dhaan. in-NAIK-ku RAAT-thi-ri-ye MU-yar-si PAN-ren",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-07",
+   "pron": "mun-NAA-di THI-na-mum SAA-yang-gaa-lam NA-dap-pen, IP-po NI-rut-thit-ten",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-08",
+   "pron": "LET-taa KAA-bi KU-dich-chaa MA-nik-ka-nak-kaa THOOK-kam va-RAA-dhu",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-09",
+   "pron": "VE-laib PA-lu-vaib PAT-thi ME-ne-jar-git-ta PE-sa-laam-nu I-ruk-ken",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-06-10",
+   "pron": "sa-ri-YAA-ga-lan-naa TAAG-da-raib PAAP-pen",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

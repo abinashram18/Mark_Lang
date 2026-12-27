@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-09",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ta-b2-09-01",
+   "native": "புது ஃப்ளைஓவர் விஷயம் கேள்விப்பட்டீங்களா?",
+   "roman": "pudhu hblaiovar vishayam kelvippatteenggalaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-02",
+   "native": "திருவிழாவுக்கு அப்புறம் வேலை ஆரம்பிக்கும்னு சொல்றாங்க",
+   "roman": "thiruvizhaavukku appuram velai aarambikkumnu solraangga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-03",
+   "native": "யார் சொன்னா?",
+   "roman": "yaar sonnaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-04",
+   "native": "லோக்கல் பேப்பர்ல வந்துச்சு, அதனால உண்மைதான் போல",
+   "roman": "lokkal pepparla vandhuchchu, adhanaala unmaidhaan pola",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-05",
+   "native": "நமக்கு அது நல்லதா, என்ன நினைக்கிறீங்க?",
+   "roman": "namakku adhu nalladhaa, enna ninaikkireengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-06",
+   "native": "ட்ராஃபிக் குறையும், ஆனா சில கடைகளை மூட வேண்டி வரலாம்",
+   "roman": "traahbig kuraiyum, aanaa sila kadaigalai mooda vendi varalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-07",
+   "native": "கடைக்காரங்களுக்குப் பணம் கொடுப்போம்னு சொல்லியிருக்காங்க போல",
+   "roman": "kadaikkaaranggalukkub panam koduppomnu solliyirukkaangga pola",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-08",
+   "native": "வேலை எவ்வளவு நாள் ஆகும்னு யாருக்கும் சரியாத் தெரியாது",
+   "roman": "velai evvalavu naal aagumnu yaarukkum sariyaadh theriyaadhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-09",
+   "native": "கவலைப்படறதுக்கு முன்னாடி அதிகாரப்பூர்வ அறிவிப்புக்கு வெயிட் பண்ணலாம்",
+   "roman": "kavalaippadaradhukku munnaadi adhigaarappoorva arivippukku veyid pannalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-09-10",
+   "native": "நம்ம தெருவைப் பாதிச்சா, எல்லாரும் சேர்ந்து குரல் கொடுக்கணும்",
+   "roman": "namma theruvaib paadhichchaa, ellaarum serndhu kural kodukkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-09-02",
+   "wrong": [
+    "ta-b2-09-04",
+    "ta-b2-09-06",
+    "ta-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-09-04",
+   "extra": [
+    "கடைக்காரங்களுக்குப்"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-09-08",
+   "wrong": [
+    "ta-b2-09-07",
+    "ta-b2-09-09",
+    "ta-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-09-07",
+   "extra": [
+    "வேலை"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-09-01",
+     "replies": [
+      {
+       "line": "ta-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-09-03",
+     "replies": [
+      {
+       "line": "ta-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-09-05",
+     "replies": [
+      {
+       "line": "ta-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-09-07",
+    "ta-b2-09-08",
+    "ta-b2-09-09",
+    "ta-b2-09-10"
+   ]
+  }
+ ]
+}

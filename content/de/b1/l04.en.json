@@ -1,0 +1,76 @@
+{
+ "id": "de-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\nKönnten Sie … ? Würde es Ihnen etwas ausmachen … ?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "de-b1-04-01",
+   "pron": "ist heer A-luhs in ORD-nung?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-02",
+   "pron": "en-CHUL-di-gung, ah-ber das hah-buh ikh nikht buhsh-TELT",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-03",
+   "pron": "oh, vas ha-tuhn zee buhsh-TELT?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-04",
+   "pron": "ikh hah-buh guh-MEW-zay-rais OH-nuh TSVEE-buhln buhsh-TELT",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-05",
+   "pron": "zol ikh es fewr zee UM-tow-shuhn?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-06",
+   "pron": "yah, BI-tuh, unt KERN-tuhn zee es shnel BRI-nguhn?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-07",
+   "pron": "veer VAR-tuhn shohn fast FEER-tsikh mee-NOO-tuhn",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-08",
+   "pron": "ikh MERKH-tuh KAI-nuhn ER-ger MA-khuhn, ah-ber PREW-fuhn zee BI-tuh owkh dee REKH-nung",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-09",
+   "pron": "LETS-tuhs mahl hat es goot guhsh-MEKT, des-HALP zint veer vee-der-guh-KO-muhn",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b1-04-10",
+   "pron": "DANG-kuh fewr eer fersh-TEND-nis unt ee-ruh HIL-fuh",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

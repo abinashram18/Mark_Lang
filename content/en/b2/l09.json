@@ -1,0 +1,248 @@
+{
+ "id": "en-b2-09",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "en-b2-09-01",
+   "native": "Did you hear about the new flyover?",
+   "roman": "Did you hear about the new flyover?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-02",
+   "native": "They say the work will begin after the festival",
+   "roman": "They say the work will begin after the festival",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-03",
+   "native": "Who told you that?",
+   "roman": "Who told you that?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-04",
+   "native": "It was in the local paper, so it seems to be true",
+   "roman": "It was in the local paper, so it seems to be true",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-05",
+   "native": "Will it be good for us, do you think?",
+   "roman": "Will it be good for us, do you think?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-06",
+   "native": "It will reduce traffic, but some shops may have to close",
+   "roman": "It will reduce traffic, but some shops may have to close",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-07",
+   "native": "Apparently the owners have been told they will be paid",
+   "roman": "Apparently the owners have been told they will be paid",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-08",
+   "native": "Nobody knows exactly how long the work will take",
+   "roman": "Nobody knows exactly how long the work will take",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-09",
+   "native": "I would rather wait for the official notice before worrying",
+   "roman": "I would rather wait for the official notice before worrying",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "en-b2-09-10",
+   "native": "If it affects our street, we should speak up together",
+   "roman": "If it affects our street, we should speak up together",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "en-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "en-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "en-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "en-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "en-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "en-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "en-b2-09-02",
+   "wrong": [
+    "en-b2-09-04",
+    "en-b2-09-06",
+    "en-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "en-b2-09-04",
+   "extra": [
+    "Apparently"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "en-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "en-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "en-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "en-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "en-b2-09-08",
+   "wrong": [
+    "en-b2-09-07",
+    "en-b2-09-09",
+    "en-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "en-b2-09-07",
+   "extra": [
+    "Nobody"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "en-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "en-b2-09-01",
+     "replies": [
+      {
+       "line": "en-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "en-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "en-b2-09-03",
+     "replies": [
+      {
+       "line": "en-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "en-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "en-b2-09-05",
+     "replies": [
+      {
+       "line": "en-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "en-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "en-b2-09-07",
+    "en-b2-09-08",
+    "en-b2-09-09",
+    "en-b2-09-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hi-b1-09",
+ "title": "Asking for help at work",
+ "story": "The report is due today and one part is beyond you.",
+ "tip": "Asking for and offering help: can you, shall I\nक्या आप … सकते हैं? क्या मैं … दूँ?",
+ "notes": {
+  "rp_goal": "Ask a colleague for help and agree on a time.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Explain a piece of work you do, where it gets hard and whom you ask.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "hi-b1-09-01",
+   "pron": "vyast ho? kuchh CHAA-hi-e?",
+   "meaning": "Are you busy? Do you need something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-02",
+   "pron": "kya aap is RI-port mein ME-ri MA-dad kar SAK-te hain?",
+   "meaning": "Could you help me with this report?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-03",
+   "pron": "kis HIS-se par AT-ke ho?",
+   "meaning": "Which part are you stuck on?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-04",
+   "pron": "yeh TAA-li-kaa KAI-se ba-NAA-ni hai, SA-majh nahin aa RA-haa",
+   "meaning": "I do not understand how to make this table",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-05",
+   "pron": "KHAA-ne ke baad DI-khaa doon? cha-LE-gaa?",
+   "meaning": "I can show you after lunch. Is that all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-06",
+   "pron": "BIL-kul tab tak BAA-qi kaam POO-raa kar LE-taa hoon",
+   "meaning": "That is perfect. I will finish the rest before then",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-07",
+   "pron": "MAIN-ne AANK-de JU-taa LI-e hain, par kul jod mel nahin khaa RA-haa",
+   "meaning": "I have collected the numbers, but the total does not match",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-08",
+   "pron": "MAI-ne-jar ko yeh paanch BA-je se PAH-le CHAA-hi-e",
+   "meaning": "The manager wants it before five o'clock",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-09",
+   "pron": "AG-li baar AA-khi-ri SA-may par nahin, PAH-le hi poochh LOON-gaa",
+   "meaning": "Next time I will ask earlier, not at the last minute",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-09-10",
+   "pron": "DHAN-ya-vaad AAP-ki ek chaay PAK-ki",
+   "meaning": "Thank you. I owe you a cup of tea",
+   "status": "ai_draft"
+  }
+ ]
+}

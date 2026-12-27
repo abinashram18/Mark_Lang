@@ -1,0 +1,269 @@
+{
+ "id": "de-b2-09",
+ "lang": "de",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "de-b2-09-01",
+   "native": "Hast du von der neuen Brücke gehört?",
+   "roman": "Hast du von der neuen Brücke gehört?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Hast du von der neuen Bruecke gehoert?"
+   ]
+  },
+  {
+   "id": "de-b2-09-02",
+   "native": "Man sagt, dass die Arbeiten nach dem Fest beginnen",
+   "roman": "Man sagt, dass die Arbeiten nach dem Fest beginnen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-03",
+   "native": "Wer hat dir das erzählt?",
+   "roman": "Wer hat dir das erzählt?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wer hat dir das erzaehlt?"
+   ]
+  },
+  {
+   "id": "de-b2-09-04",
+   "native": "Es stand in der Zeitung, also scheint es wahr zu sein",
+   "roman": "Es stand in der Zeitung, also scheint es wahr zu sein",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-05",
+   "native": "Glaubst du, dass das gut für uns ist?",
+   "roman": "Glaubst du, dass das gut für uns ist?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Glaubst du, dass das gut fuer uns ist?"
+   ]
+  },
+  {
+   "id": "de-b2-09-06",
+   "native": "Es wird weniger Verkehr geben, aber einige Läden müssen vielleicht schließen",
+   "roman": "Es wird weniger Verkehr geben, aber einige Läden müssen vielleicht schließen",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Es wird weniger Verkehr geben, aber einige Laeden muessen vielleicht schliessen"
+   ]
+  },
+  {
+   "id": "de-b2-09-07",
+   "native": "Anscheinend hat man den Besitzern eine Zahlung zugesagt",
+   "roman": "Anscheinend hat man den Besitzern eine Zahlung zugesagt",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-09-08",
+   "native": "Niemand weiß genau, wie lange die Arbeiten dauern",
+   "roman": "Niemand weiß genau, wie lange die Arbeiten dauern",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Niemand weiss genau, wie lange die Arbeiten dauern"
+   ]
+  },
+  {
+   "id": "de-b2-09-09",
+   "native": "Ich würde lieber auf die offizielle Mitteilung warten, bevor ich mir Sorgen mache",
+   "roman": "Ich würde lieber auf die offizielle Mitteilung warten, bevor ich mir Sorgen mache",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich wuerde lieber auf die offizielle Mitteilung warten, bevor ich mir Sorgen mache"
+   ]
+  },
+  {
+   "id": "de-b2-09-10",
+   "native": "Wenn es unsere Straße trifft, sollten wir uns gemeinsam melden",
+   "roman": "Wenn es unsere Straße trifft, sollten wir uns gemeinsam melden",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wenn es unsere Strasse trifft, sollten wir uns gemeinsam melden"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-b2-09-02",
+   "wrong": [
+    "de-b2-09-04",
+    "de-b2-09-06",
+    "de-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-b2-09-04",
+   "extra": [
+    "Anscheinend"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-b2-09-08",
+   "wrong": [
+    "de-b2-09-07",
+    "de-b2-09-09",
+    "de-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-b2-09-07",
+   "extra": [
+    "Niemand"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-b2-09-01",
+     "replies": [
+      {
+       "line": "de-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-b2-09-03",
+     "replies": [
+      {
+       "line": "de-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-b2-09-05",
+     "replies": [
+      {
+       "line": "de-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-b2-09-07",
+    "de-b2-09-08",
+    "de-b2-09-09",
+    "de-b2-09-10"
+   ]
+  }
+ ]
+}

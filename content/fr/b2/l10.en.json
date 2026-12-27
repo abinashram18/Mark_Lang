@@ -1,0 +1,77 @@
+{
+ "id": "fr-b2-10",
+ "title": "Advice to a younger friend",
+ "story": "A young friend wants to drop out and start a business.",
+ "ending": "B2 is done. You can now argue a point and stay polite.",
+ "tip": "Imagining: if I were you, I would\nSi j'étais toi, je … (conditionnel)",
+ "notes": {
+  "rp_goal": "Give careful advice without pushing.",
+  "not_asked": "That does not answer the question.",
+  "talk": "A friend faces a big choice. Say what you would do in their place and why.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-10-01",
+   "pron": "zhuh ve kee-TAY la fak ay oo-VREER ern ma-ga-ZEN",
+   "meaning": "I am going to leave college and start a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-02",
+   "pron": "see zhay-TE twa, zhuh na-re-TRE paz a-vahn da-VWAR fee-NEE",
+   "meaning": "If I were you, I would not leave before finishing",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-03",
+   "pron": "me lo-ka-ZYON nuh ma-tahn-DRA pa",
+   "meaning": "But the chance will not wait for me",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-04",
+   "pron": "tew nuh poo-RE pa ko-mahn-SAY puh-TEE, luh WEE-KEND?",
+   "meaning": "Could you not start small, on weekends?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-05",
+   "pron": "kuh fuh-RYAY-voo a-vek mayz ay-koh-noh-MEE?",
+   "meaning": "What would you do with my savings?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-06",
+   "pron": "zhahn gar-duh-RE la mwa-TYAY poor layz ewr-ZHAHNS",
+   "meaning": "I would keep half of it for emergencies",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-07",
+   "pron": "see zha-VE sew suh-la a tonn ahzh, zhuh muh suh-REZ ay-vee-TAY byen dayz ahn-new-EE",
+   "meaning": "If I had known this at your age, I would have saved myself much trouble",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-08",
+   "pron": "parl a kel-kern kee a day-ZHA tuh-NEW ern tel ma-ga-ZEN",
+   "meaning": "Talk to someone who has already run such a shop",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-09",
+   "pron": "se ta day-see-ZYON, ay zhuh tuh soo-tyen-DRAY dahn too lay ka",
+   "meaning": "It is your decision, and I will support you either way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-10-10",
+   "pron": "pray-VWA serl-MAHN ern plahn oh kaz oo sa ay-SHOO",
+   "meaning": "Just make sure you have a plan if it fails",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ta-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\n… பத்தினது; … நினைக்கிறேன்",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-08-01",
+   "pron": "sa-MEE-bat-thu-la NAL-la PA-dam E-dhaa-va-dhu PAAT-theeng-ga-laa?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-02",
+   "pron": "AA-maa, PO-na VAA-ram O-ru a-ru-MAI-yaa-na KU-dum-bab PA-dam PAAT-then",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-03",
+   "pron": "E-dhaib PAT-thi-na PA-dam?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-04",
+   "pron": "ma-ga-luk-KAA-ga sa-MAIK-kag KAT-thuk-ka-ra O-ru ap-PAA-vaib PAT-thi-na-dhu",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-05",
+   "pron": "SO-ga-maa-na ka-DHAI-yaa?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-06",
+   "pron": "SI-la I-dam SO-gam, AA-naa MU-di-vu san-DHO-sham",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-07",
+   "pron": "NA-dip-pu-dhaan ROM-ba NAL-laa I-run-dhuch-chun-nu ni-NAIK-ki-ren",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-08",
+   "pron": "PAAT-tu NAL-laa I-run-dhuch-chu, PA-dam KONJ-jam NEE-la-maa i-run-DHAA-lum",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-09",
+   "pron": "ku-dum-bat-THO-da PAAK-ka VEN-di-ya PA-dam",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-08-10",
+   "pron": "PAAT-thut-tu UNG-ga-luk-ku EP-pa-di I-run-dhuch-chun-nu SOL-lung-ga",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

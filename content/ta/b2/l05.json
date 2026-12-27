@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-05",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ta-b2-05-01",
+   "native": "அடுத்த மாசத்துல இருந்து வாடகை ரெண்டாயிரம் கூடும்",
+   "roman": "aduttha maasatthula irundhu vaadagai rendaayiram koodum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-02",
+   "native": "அது கொஞ்சம் அதிகம். ஏன்னு கேக்கலாமா?",
+   "roman": "adhu konjjam adhigam. ennu kekkalaamaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-03",
+   "native": "விலைவாசி ஏறிடுச்சு, மத்த வீடெல்லாம் இன்னும் அதிகம்",
+   "roman": "vilaivaasi eriduchchu, mattha veedellaam innum adhigam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-04",
+   "native": "புரியுது, ஆனா நான் எப்பவும் சரியான நேரத்துல கொடுத்திருக்கேன், வீட்டையும் நல்லா பாத்துக்கறேன்",
+   "roman": "puriyudhu, aanaa naan eppavum sariyaana neratthula kodutthirukken, veettaiyum nallaa paatthukkaren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-05",
+   "native": "அப்போ நீங்க என்ன சொல்றீங்க?",
+   "roman": "appo neengga enna solreengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-06",
+   "native": "இப்போ ஆயிரம், மீதி அடுத்த வருஷம்னு யோசிக்க முடியுமா?",
+   "roman": "ippo aayiram, meedhi aduttha varushamnu yosikka mudiyumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-07",
+   "native": "புது வாடகைக்காரரைத் தேடறதுக்கும் நேரமும் காசும் ஆகும்",
+   "roman": "pudhu vaadagaikkaararaidh thedaradhukkum neramum kaasum aagum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-08",
+   "native": "ரெண்டு வருஷ ஒப்பந்தம் போட்டா ரெண்டு பேருக்கும் நிம்மதி, எப்படி?",
+   "roman": "rendu varusha oppandham pottaa rendu perukkum nimmadhi, eppadi?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-09",
+   "native": "ரிப்பேர் வேலை நடந்தா நியாயமான தொகை கொடுக்கத் தயார்",
+   "roman": "ripper velai nadandhaa niyaayamaana thogai kodukkadh thayaar",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-05-10",
+   "native": "நாம பேசி முடிச்சதை எழுதி வச்சுக்கலாம்",
+   "roman": "naama pesi mudichchadhai ezhudhi vachchukkalaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-05-02",
+   "wrong": [
+    "ta-b2-05-04",
+    "ta-b2-05-06",
+    "ta-b2-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-05-04",
+   "extra": [
+    "புது"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-05-08",
+   "wrong": [
+    "ta-b2-05-07",
+    "ta-b2-05-09",
+    "ta-b2-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-05-07",
+   "extra": [
+    "ரெண்டு"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-05-01",
+     "replies": [
+      {
+       "line": "ta-b2-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-05-03",
+     "replies": [
+      {
+       "line": "ta-b2-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-05-05",
+     "replies": [
+      {
+       "line": "ta-b2-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-05-07",
+    "ta-b2-05-08",
+    "ta-b2-05-09",
+    "ta-b2-05-10"
+   ]
+  }
+ ]
+}

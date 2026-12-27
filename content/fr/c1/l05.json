@@ -1,0 +1,248 @@
+{
+ "id": "fr-c1-05",
+ "lang": "fr",
+ "level": "C1",
+ "unit": 11,
+ "lines": [
+  {
+   "id": "fr-c1-05-01",
+   "native": "Venez donc dire quelques mots",
+   "roman": "Venez donc dire quelques mots",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-02",
+   "native": "Bonsoir à tous. Je ne m'y attendais absolument pas",
+   "roman": "Bonsoir à tous. Je ne m'y attendais absolument pas",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-03",
+   "native": "Qu'est-ce que cela vous fait de recevoir ce prix ?",
+   "roman": "Qu'est-ce que cela vous fait de recevoir ce prix ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-04",
+   "native": "Je suis honoré et, pour être honnête, un peu ému",
+   "roman": "Je suis honoré et, pour être honnête, un peu ému",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-05",
+   "native": "Y a-t-il quelqu'un que vous voulez citer ?",
+   "roman": "Y a-t-il quelqu'un que vous voulez citer ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-06",
+   "native": "Je tiens à remercier mon équipe, qui est restée tard sans se plaindre une seule fois",
+   "roman": "Je tiens à remercier mon équipe, qui est restée tard sans se plaindre une seule fois",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-07",
+   "native": "Sans la patience de ma famille, je n'aurais pas pu finir ce travail",
+   "roman": "Sans la patience de ma famille, je n'aurais pas pu finir ce travail",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-08",
+   "native": "Mon premier maître ici m'a montré qu'aucune question n'est bête",
+   "roman": "Mon premier maître ici m'a montré qu'aucune question n'est bête",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-09",
+   "native": "Ce prix porte mon nom, mais il nous appartient à tous",
+   "roman": "Ce prix porte mon nom, mais il nous appartient à tous",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-05-10",
+   "native": "Que l'année à venir nous donne encore bien des raisons de fêter",
+   "roman": "Que l'année à venir nous donne encore bien des raisons de fêter",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-c1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-c1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-c1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-c1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-c1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-c1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-c1-05-02",
+   "wrong": [
+    "fr-c1-05-04",
+    "fr-c1-05-06",
+    "fr-c1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-c1-05-04",
+   "extra": [
+    "Sans"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-c1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-c1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-c1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-c1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-c1-05-08",
+   "wrong": [
+    "fr-c1-05-07",
+    "fr-c1-05-09",
+    "fr-c1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-c1-05-07",
+   "extra": [
+    "Mon"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-c1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-c1-05-01",
+     "replies": [
+      {
+       "line": "fr-c1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-c1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-c1-05-03",
+     "replies": [
+      {
+       "line": "fr-c1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-c1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-c1-05-05",
+     "replies": [
+      {
+       "line": "fr-c1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-c1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-c1-05-07",
+    "fr-c1-05-08",
+    "fr-c1-05-09",
+    "fr-c1-05-10"
+   ]
+  }
+ ]
+}

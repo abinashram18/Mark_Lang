@@ -1,0 +1,248 @@
+{
+ "id": "fr-b2-01",
+ "lang": "fr",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "fr-b2-01-01",
+   "native": "Pouvez-vous me parler de votre expérience ?",
+   "roman": "Pouvez-vous me parler de votre expérience ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-02",
+   "native": "Je travaille dans le service client depuis trois ans",
+   "roman": "Je travaille dans le service client depuis trois ans",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-03",
+   "native": "Quel est votre plus grand point fort ?",
+   "roman": "Quel est votre plus grand point fort ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-04",
+   "native": "Je reste calme, même quand un client est en colère",
+   "roman": "Je reste calme, même quand un client est en colère",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-05",
+   "native": "Pourquoi voulez-vous quitter votre poste actuel ?",
+   "roman": "Pourquoi voulez-vous quitter votre poste actuel ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-06",
+   "native": "Je veux apprendre davantage et prendre des responsabilités",
+   "roman": "Je veux apprendre davantage et prendre des responsabilités",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-07",
+   "native": "Par exemple, l'an dernier j'ai réglé un problème que personne n'arrivait à régler",
+   "roman": "Par exemple, l'an dernier j'ai réglé un problème que personne n'arrivait à régler",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-08",
+   "native": "Mon point faible, c'est que j'ai du mal à dire non, mais j'y travaille",
+   "roman": "Mon point faible, c'est que j'ai du mal à dire non, mais j'y travaille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-09",
+   "native": "Votre entreprise m'intéresse parce qu'on peut y évoluer",
+   "roman": "Votre entreprise m'intéresse parce qu'on peut y évoluer",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-01-10",
+   "native": "Dans cinq ans, je me vois à la tête d'une petite équipe",
+   "roman": "Dans cinq ans, je me vois à la tête d'une petite équipe",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b2-01-02",
+   "wrong": [
+    "fr-b2-01-04",
+    "fr-b2-01-06",
+    "fr-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b2-01-04",
+   "extra": [
+    "Par"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b2-01-08",
+   "wrong": [
+    "fr-b2-01-07",
+    "fr-b2-01-09",
+    "fr-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b2-01-07",
+   "extra": [
+    "Mon"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b2-01-01",
+     "replies": [
+      {
+       "line": "fr-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b2-01-03",
+     "replies": [
+      {
+       "line": "fr-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b2-01-05",
+     "replies": [
+      {
+       "line": "fr-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b2-01-07",
+    "fr-b2-01-08",
+    "fr-b2-01-09",
+    "fr-b2-01-10"
+   ]
+  }
+ ]
+}

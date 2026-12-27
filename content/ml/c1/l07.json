@@ -1,0 +1,248 @@
+{
+ "id": "ml-c1-07",
+ "lang": "ml",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "ml-c1-07-01",
+   "native": "ഈ ചാർട്ട് എന്താണ് കാണിക്കുന്നത്?",
+   "roman": "i chaarttu enthaanu kaanikkunnathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-02",
+   "native": "പത്തു വർഷത്തിൽ ആളുകൾ ജോലിക്ക് എങ്ങനെ പോയി എന്ന് കാണിക്കുന്നു",
+   "roman": "paththu varshaththil aalukal jolikku engngane poyi ennu kaanikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-03",
+   "native": "ഏറ്റവും ശ്രദ്ധേയമായ മാറ്റം ഏതാണ്?",
+   "roman": "erravum shraddheyamaaya maarram ethaanu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-04",
+   "native": "മെട്രോ ഉപയോഗം പത്തിൽ നിന്ന് നാൽപ്പത് ശതമാനമായി കുത്തനെ ഉയർന്നു",
+   "roman": "metro upayogam paththil ninnu naalppathu shathamaanamaayi kuththane uyarnnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-05",
+   "native": "മറ്റുള്ളവയ്ക്ക് എന്തു സംഭവിച്ചു?",
+   "roman": "marrullavaykku enthu sambhavichchu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-06",
+   "native": "ബസ് യാത്ര അല്പം കുറഞ്ഞു, സൈക്കിൾ ഏതാണ്ട് മാറിയില്ല",
+   "roman": "basu yaathra alpam kuranjnju, saikkil ethaantu maariyilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-07",
+   "native": "മൊത്തത്തിൽ ഈ കാലത്ത് പൊതുഗതാഗതത്തിന് പ്രചാരം വളരെ കൂടി",
+   "roman": "moththaththil i kaalaththu pothugathaagathaththinu prachaaram valare kooti",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-08",
+   "native": "രണ്ടാമത്തെ ലൈൻ തുറന്ന ശേഷമാണ് ഏറ്റവും വലിയ കുതിപ്പ് വന്നത്",
+   "roman": "rantaamaththe lain thuranna sheshamaanu erravum valiya kuthippu vannathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-09",
+   "native": "അവസാനമായപ്പോൾ കാർ ഓടിക്കുന്നവരുടെ ഇരട്ടി ആളുകൾ മെട്രോയിൽ പോയി",
+   "roman": "avasaanamaayappol kaar otikkunnavarute iratti aalukal metroyil poyi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-c1-07-10",
+   "native": "കൂടുന്ന പെട്രോൾ വിലയും തിരക്കുള്ള റോഡുകളും ആകാം ഇതിനു കാരണം",
+   "roman": "kootunna petrol vilayum thirakkulla rodukalum aakaam ithinu kaaranam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-c1-07-02",
+   "wrong": [
+    "ml-c1-07-04",
+    "ml-c1-07-06",
+    "ml-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-c1-07-04",
+   "extra": [
+    "മൊത്തത്തിൽ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-c1-07-08",
+   "wrong": [
+    "ml-c1-07-07",
+    "ml-c1-07-09",
+    "ml-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-c1-07-07",
+   "extra": [
+    "രണ്ടാമത്തെ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-c1-07-01",
+     "replies": [
+      {
+       "line": "ml-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-c1-07-03",
+     "replies": [
+      {
+       "line": "ml-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-c1-07-05",
+     "replies": [
+      {
+       "line": "ml-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-c1-07-07",
+    "ml-c1-07-08",
+    "ml-c1-07-09",
+    "ml-c1-07-10"
+   ]
+  }
+ ]
+}

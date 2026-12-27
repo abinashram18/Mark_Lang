@@ -1,0 +1,248 @@
+{
+ "id": "hi-b1-06",
+ "lang": "hi",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "hi-b1-06-01",
+   "native": "आप थके लग रहे हैं। ठीक तो हैं?",
+   "roman": "aap thake lag rahe hain theek to hain?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-02",
+   "native": "आजकल मुझे अच्छी नींद नहीं आती",
+   "roman": "aajkal mujhe achchhi neend nahin aati",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-03",
+   "native": "किसी बात की चिंता है?",
+   "roman": "kisi baat ki chintaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-04",
+   "native": "काम बहुत है, और रात को भी वही सोचता रहता हूँ",
+   "roman": "kaam bahut hai, aur raat ko bhi vahi sochtaa rahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-05",
+   "native": "आपको बिस्तर पर फ़ोन चलाना बंद करना चाहिए",
+   "roman": "aapko bistar par fon chalaanaa band karnaa chaahie",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-06",
+   "native": "आप ठीक कहते हैं। आज रात कोशिश करूँगा",
+   "roman": "aap theek kahte hain aaj raat koshish karoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-07",
+   "native": "मैं पहले रोज़ शाम को टहलता था, पर अब छोड़ दिया है",
+   "roman": "main pahle roz shaam ko tahaltaa thaa, par ab chhod diyaa hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-08",
+   "native": "जब देर से कॉफ़ी पीता हूँ, तो घंटों जागता रहता हूँ",
+   "roman": "jab der se kofi peetaa hoon, to ghanton jaagtaa rahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-09",
+   "native": "सोचता हूँ कि काम के बोझ के बारे में मैनेजर से बात करूँ",
+   "roman": "sochtaa hoon ki kaam ke bojh ke baare mein mainejar se baat karoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-06-10",
+   "native": "आराम न मिला तो डॉक्टर को दिखाऊँगा",
+   "roman": "aaraam na milaa to doktar ko dikhaaoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b1-06-02",
+   "wrong": [
+    "hi-b1-06-04",
+    "hi-b1-06-06",
+    "hi-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b1-06-04",
+   "extra": [
+    "मैं"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b1-06-08",
+   "wrong": [
+    "hi-b1-06-07",
+    "hi-b1-06-09",
+    "hi-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b1-06-07",
+   "extra": [
+    "जब"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b1-06-01",
+     "replies": [
+      {
+       "line": "hi-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b1-06-03",
+     "replies": [
+      {
+       "line": "hi-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b1-06-05",
+     "replies": [
+      {
+       "line": "hi-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b1-06-07",
+    "hi-b1-06-08",
+    "hi-b1-06-09",
+    "hi-b1-06-10"
+   ]
+  }
+ ]
+}

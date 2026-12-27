@@ -1,0 +1,76 @@
+{
+ "id": "hi-c1-04",
+ "title": "Disagreeing at work",
+ "story": "Your manager wants to launch next week. You know it is not ready.",
+ "tip": "Softening a no: I see your point; however\nमैं आपकी बात समझता हूँ; फिर भी …",
+ "notes": {
+  "rp_goal": "Disagree firmly without losing respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Disagree with a plan: say what is good in it, what worries you and what you propose.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "hi-c1-04-01",
+   "pron": "main CHAAH-taa hoon ki yeh AG-le HAF-te JAA-ri ho KO-i AA-pat-ti?",
+   "meaning": "I want this released next week. Any objections?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-02",
+   "pron": "main SA-majh-taa hoon ki JAL-di kyon za-ROO-ri hai; phir bhi ME-ri ek GAM-bheer CHIN-taa hai",
+   "meaning": "I see why speed matters; however, I have one serious concern",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-03",
+   "pron": "ham I-se baar baar taal nahin SAK-te",
+   "meaning": "We cannot keep putting it off",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-04",
+   "pron": "main SAH-mat hoon, i-SEE-li-e ME-raa SU-jhaav hai ki PAH-le ek CHHO-taa HIS-saa JAA-ri KA-ren",
+   "meaning": "I agree, which is why I suggest releasing a smaller part first",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-05",
+   "pron": "aur A-gar pra-ti-YO-gi HAM-se PAH-le PA-hunch GA-yaa to?",
+   "meaning": "And if our competitor gets there before us?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-06",
+   "pron": "GRAA-hak KHA-raab cheez ke mu-QAAB-le der se AA-i cheez ko AA-saa-ni se maaf KAR-te hain",
+   "meaning": "Customers will forgive a late product more easily than a broken one",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-07",
+   "pron": "PICHH-li baar jal-da-BAA-zi ki thi, to NUQ-saan theek KAR-ne mein doh ma-HEE-ne LA-ge",
+   "meaning": "The last time we rushed, we spent two months repairing the damage",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-08",
+   "pron": "ho SAK-taa hai main GHA-lat hoon, par jaanch ke na-TEE-je MU-jhe bha-RO-saa nahin DE-te",
+   "meaning": "I may be wrong, but the test results do not give me confidence",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-09",
+   "pron": "kya ham tay kar len ki JAA-ri KAR-ne se PAH-le kya har haal mein CHAL-naa CHAA-hi-e?",
+   "meaning": "Could we agree on what must work before we release?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-04-10",
+   "pron": "aap jo bhi tay KA-ren, U-se SA-phal ba-NAA-ne mein main POO-ri KO-shish ka-ROON-gaa",
+   "meaning": "Whatever you decide, I will do my best to make it succeed",
+   "status": "ai_draft"
+  }
+ ]
+}

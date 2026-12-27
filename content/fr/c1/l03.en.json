@@ -1,0 +1,76 @@
+{
+ "id": "fr-c1-03",
+ "title": "Old ways and new ways",
+ "story": "Your grandmother and your cousin disagree about how to hold a wedding.",
+ "tip": "Adding weight: not only, but also\nnon seulement … mais aussi …",
+ "notes": {
+  "rp_goal": "Speak for both generations with respect.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Which tradition should be kept and which should change? Give one of each and explain why.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "fr-c1-03-01",
+   "pron": "lay zhern nuh sen-tay-RES plewz a noh koo-TEWM, nes pa?",
+   "meaning": "Young people no longer care about our customs, do they?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-02",
+   "pron": "zhuh nuh dee-RE pa suh-LA; boh-koo see en-tay-RES, mez a lerr ma-NYER",
+   "meaning": "I would not say that; many care, but in their own way",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-03",
+   "pron": "a-lor poor-kwa VERL-teelz ern ma-RYAZH see koor?",
+   "meaning": "Then why do they want such a short wedding?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-04",
+   "pron": "PER-TETR pars kern lon ma-RYAZH ahn-DET la fa-MEEY",
+   "meaning": "Perhaps because a long one leaves the family in debt",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-05",
+   "pron": "tew ver deer kuh noh fa-SONZ ay-TE moh-VEZ?",
+   "meaning": "Are you saying our ways were wrong?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-06",
+   "pron": "pa dew too; el konv-NET a lerr ay-POHK, ay ser-TEN kon-VYENT ahn-KOR",
+   "meaning": "Not at all; they suited their time, and some still suit ours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-07",
+   "pron": "ewn koo-TEWM sewr-VEE non serl-MAHN pars-kel et ahn-SYEN mez oh-see pars-kel et ew-TEEL",
+   "meaning": "A custom survives not only because it is old but also because it is useful",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-08",
+   "pron": "lay fet ray-ew-NEES day zhahn kee see-NON nuh suh rahn-kon-truh-RE zha-ME",
+   "meaning": "Festivals bring people together who would otherwise never meet",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-09",
+   "pron": "suh keel foht a-bahn-do-NAY, se too suh kee ew-mee-LEE oo eks-KLEW",
+   "meaning": "What we should drop is anything that shames or excludes people",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-c1-03-10",
+   "pron": "shak zhay-nay-ra-SYON shahnzh kel-kuh shoz, pew-EE luh day-FAHN kom ewn tra-dee-SYON",
+   "meaning": "Every generation changes something, and then defends it as tradition",
+   "status": "ai_draft"
+  }
+ ]
+}

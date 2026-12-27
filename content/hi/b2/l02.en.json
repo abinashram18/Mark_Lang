@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-02",
+ "title": "Working from home",
+ "story": "The office may let everyone work from home. People disagree.",
+ "tip": "Two sides: on the one hand, on the other hand\nएक तरफ़ …, दूसरी तरफ़ …",
+ "notes": {
+  "rp_goal": "Give both sides and then your own view.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Is working from home a good idea? Give both sides, then your view with an example.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-02-01",
+   "pron": "ghar se kaam KAR-ne ke BAA-re mein aap kya SOCH-te hain?",
+   "meaning": "What do you think about working from home?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-02",
+   "pron": "ME-ri raay mein IS-se BA-hut SA-may BACH-taa hai",
+   "meaning": "In my opinion, it saves a lot of time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-03",
+   "pron": "par kya log ghar par sach mein kaam KAR-te hain?",
+   "meaning": "But do people really work at home?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-04",
+   "pron": "ZYAA-daa-tar KAR-te hain, A-gar kaam na-TEE-jon se NAA-paa JAA-e",
+   "meaning": "Most do, if the work is measured by results",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-05",
+   "pron": "kya AAP-ko SAA-thi-yon ki KA-mi nahin kha-LE-gi?",
+   "meaning": "Would you not miss your colleagues?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-06",
+   "pron": "kha-LE-gi, i-SEE-li-e HAF-te mein doh din DAF-tar SAB-se ACH-chhaa ra-HE-gaa",
+   "meaning": "I would, which is why two days at the office would be ideal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-07",
+   "pron": "ek TA-raf TRAI-fik se BACH-te hain aur PA-ri-vaar ko SA-may de PAA-te hain",
+   "meaning": "On the one hand, you avoid the traffic and spend time with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-08",
+   "pron": "DOO-sri TA-raf a-KE-laa-pan LAG-taa hai, aur kaam KA-bhi khatm nahin HO-taa",
+   "meaning": "On the other hand, it can be lonely, and work never seems to end",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-09",
+   "pron": "yeh is par bhi NIR-bhar hai ki AAP-ke paas shaant JA-gah hai yaa nahin",
+   "meaning": "It also depends on whether you have a quiet place",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-02-10",
+   "pron": "sab kuchh DEKH-te HU-e main DO-non kaa mel chu-NOON-gaa",
+   "meaning": "All things considered, I would choose a mixture of both",
+   "status": "ai_draft"
+  }
+ ]
+}

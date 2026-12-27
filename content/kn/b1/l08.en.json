@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\n… ಬಗ್ಗೆ; … ಅನಿಸುತ್ತದೆ",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-08-01",
+   "pron": "it-TEE-che-ge OL-le SI-ni-maa E-naa-da-roo NO-di-di-raa?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-02",
+   "pron": "HAU-du, HO-da VAA-ra ON-du CHAN-da-da KU-tum-ba-da SI-ni-maa NO-di-de",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-03",
+   "pron": "A-du YAA-vu-da-ra BAG-ge?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-04",
+   "pron": "ma-ga-li-GAA-gi A-du-ge KA-li-yu-va OB-ba AP-pa-na BAG-ge",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-05",
+   "pron": "DUH-kha-da KA-the-yaa?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-06",
+   "pron": "KE-la-vu KA-de BE-jaa-raa-gut-ta-de, AA-da-re KO-ne khu-shi-YAA-gi-de",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-07",
+   "pron": "NA-ta-ne EL-lak-kin-ta chen-NAA-git-tu A-ni-sut-ta-de",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-08",
+   "pron": "SI-ni-maa SVAL-pa ud-da-VAA-da-roo HAA-du-ga-lu chen-NAA-gid-da-vu",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-09",
+   "pron": "MA-ne-ya-va-ra JO-te NO-da-be-kaa-da SI-ni-maa",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-08-10",
+   "pron": "NO-di-da ME-le NI-ma-ge HE-ge A-ni-si-tu HE-li",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

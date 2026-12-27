@@ -1,0 +1,248 @@
+{
+ "id": "ta-b1-05",
+ "lang": "ta",
+ "level": "B1",
+ "unit": 7,
+ "lines": [
+  {
+   "id": "ta-b1-05-01",
+   "native": "ஹலோ, ஏதாவது பிரச்சனையா?",
+   "roman": "halo, edhaavadhu pirachchanaiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-02",
+   "native": "பாத்ரூம் பைப்புல இருந்து தண்ணி ஒழுகுது",
+   "roman": "paadhroom paippula irundhu thanni ozhugudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-03",
+   "native": "எப்போ இருந்து ஒழுகுது?",
+   "roman": "eppo irundhu ozhugudhu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-04",
+   "native": "நேத்து ராத்திரியில இருந்து, இப்போ இன்னும் அதிகமாகுது",
+   "roman": "netthu raatthiriyila irundhu, ippo innum adhigamaagudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-05",
+   "native": "நாளைக்கு சாயங்காலம் ஆள் அனுப்பறேன்",
+   "roman": "naalaikku saayanggaalam aal anupparen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-06",
+   "native": "அதுக்குப் பதிலா இன்னைக்கு காலையிலயே வர முடியுமா?",
+   "roman": "adhukkub padhilaa innaikku kaalaiyilaye vara mudiyumaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-07",
+   "native": "கீழ ஒரு பக்கெட் வச்சிருக்கேன், ஆனா சீக்கிரம் நிறையுது",
+   "roman": "keezha oru pakked vachchirukken, aanaa seekkiram niraiyudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-08",
+   "native": "சீக்கிரம் சரி பண்ணலன்னா சுவர் கெட்டுப் போயிடும்",
+   "roman": "seekkiram sari pannalannaa suvar kettub poyidum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-09",
+   "native": "ரெண்டு மணி வரைக்கும் நான் வீட்ல இருப்பேன்",
+   "roman": "rendu mani varaikkum naan veedla iruppen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-05-10",
+   "native": "அவர் கிளம்பறதுக்கு முன்னாடி எனக்கு ஃபோன் பண்ணச் சொல்லுங்க",
+   "roman": "avar kilambaradhukku munnaadi enakku hbon pannas sollungga",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b1-05-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b1-05-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b1-05-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b1-05-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b1-05-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b1-05-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b1-05-02",
+   "wrong": [
+    "ta-b1-05-04",
+    "ta-b1-05-06",
+    "ta-b1-05-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b1-05-04",
+   "extra": [
+    "கீழ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b1-05-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b1-05-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b1-05-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b1-05-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b1-05-08",
+   "wrong": [
+    "ta-b1-05-07",
+    "ta-b1-05-09",
+    "ta-b1-05-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b1-05-07",
+   "extra": [
+    "சரி"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b1-05-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b1-05-01",
+     "replies": [
+      {
+       "line": "ta-b1-05-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b1-05-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b1-05-03",
+     "replies": [
+      {
+       "line": "ta-b1-05-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b1-05-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b1-05-05",
+     "replies": [
+      {
+       "line": "ta-b1-05-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b1-05-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b1-05-07",
+    "ta-b1-05-08",
+    "ta-b1-05-09",
+    "ta-b1-05-10"
+   ]
+  }
+ ]
+}

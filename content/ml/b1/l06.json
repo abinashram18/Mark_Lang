@@ -1,0 +1,248 @@
+{
+ "id": "ml-b1-06",
+ "lang": "ml",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "ml-b1-06-01",
+   "native": "ക്ഷീണിച്ച പോലെ ഉണ്ടല്ലോ. സുഖമാണോ?",
+   "roman": "ksheenichcha pole untallo. sukhamaano?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-02",
+   "native": "ഈയിടെയായി എനിക്ക് ശരിക്ക് ഉറക്കം കിട്ടുന്നില്ല",
+   "roman": "eeyiteyaayi enikku sharikku urakkam kittunnilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-03",
+   "native": "എന്തെങ്കിലും വിഷമമുണ്ടോ?",
+   "roman": "enthengkilum vishamamunto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-04",
+   "native": "ജോലി കൂടുതലാണ്, രാത്രിയും അതുതന്നെ ചിന്തിക്കും",
+   "roman": "joli kootuthalaanu, raathriyum athuthanne chinthikkum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-05",
+   "native": "കിടക്കയിൽ ഫോൺ നോക്കുന്നത് നിർത്തണം",
+   "roman": "kitakkayil phon nokkunnathu nirththanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-06",
+   "native": "നിങ്ങൾ പറഞ്ഞത് ശരിയാണ്. ഇന്നു രാത്രി തന്നെ ശ്രമിക്കാം",
+   "roman": "ningngal paranjnjathu shariyaanu. innu raathri thanne shramikkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-07",
+   "native": "മുമ്പ് എന്നും വൈകുന്നേരം നടക്കുമായിരുന്നു, ഇപ്പോൾ നിർത്തി",
+   "roman": "mumpu ennum vaikunneram natakkumaayirunnu, ippol nirththi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-08",
+   "native": "വൈകി കാപ്പി കുടിച്ചാൽ മണിക്കൂറുകളോളം ഉറക്കം വരില്ല",
+   "roman": "vaiki kaappi kutichchaal manikkoorukalolam urakkam varilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-09",
+   "native": "ജോലിഭാരത്തെപ്പറ്റി മാനേജരോട് സംസാരിക്കാമെന്ന് വിചാരിക്കുന്നു",
+   "roman": "jolibhaaraththepparri maanejarotu sansaarikkaamennu vichaarikkunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-06-10",
+   "native": "കുറഞ്ഞില്ലെങ്കിൽ ഡോക്ടറെ കാണും",
+   "roman": "kuranjnjillengkil doktare kaanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b1-06-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b1-06-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b1-06-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b1-06-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b1-06-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b1-06-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b1-06-02",
+   "wrong": [
+    "ml-b1-06-04",
+    "ml-b1-06-06",
+    "ml-b1-06-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b1-06-04",
+   "extra": [
+    "മുമ്പ്"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b1-06-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b1-06-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b1-06-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b1-06-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b1-06-08",
+   "wrong": [
+    "ml-b1-06-07",
+    "ml-b1-06-09",
+    "ml-b1-06-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b1-06-07",
+   "extra": [
+    "വൈകി"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b1-06-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b1-06-01",
+     "replies": [
+      {
+       "line": "ml-b1-06-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b1-06-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b1-06-03",
+     "replies": [
+      {
+       "line": "ml-b1-06-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b1-06-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b1-06-05",
+     "replies": [
+      {
+       "line": "ml-b1-06-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b1-06-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b1-06-07",
+    "ml-b1-06-08",
+    "ml-b1-06-09",
+    "ml-b1-06-10"
+   ]
+  }
+ ]
+}

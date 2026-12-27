@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-07",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "kn-c1-07-01",
+   "native": "ಈ ಚಾರ್ಟ್ ಏನು ತೋರಿಸುತ್ತದೆ?",
+   "roman": "i chaart enu torisuttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-02",
+   "native": "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಜನ ಕೆಲಸಕ್ಕೆ ಹೇಗೆ ಹೋಗುತ್ತಿದ್ದರು ಅಂತ ತೋರಿಸುತ್ತದೆ",
+   "roman": "hattu varshagalalli jana kelasakke hege hoguttiddaru anta torisuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-03",
+   "native": "ಎದ್ದು ಕಾಣುವ ಬದಲಾವಣೆ ಯಾವುದು?",
+   "roman": "eddu kaanuva badalaavane yaavudu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-04",
+   "native": "ಮೆಟ್ರೋ ಬಳಕೆ ಹತ್ತರಿಂದ ನಲವತ್ತು ಶೇಕಡಾಕ್ಕೆ ವೇಗವಾಗಿ ಏರಿತು",
+   "roman": "metro balake hattarinda nalavattu shekadaakke vegavaagi eritu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-05",
+   "native": "ಮತ್ತೆ ಉಳಿದವುಗಳ ಕಥೆ ಏನಾಯಿತು?",
+   "roman": "matte ulidavugala kathe enaayitu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-06",
+   "native": "ಬಸ್ ಪ್ರಯಾಣ ಸ್ವಲ್ಪ ಇಳಿಯಿತು, ಸೈಕಲ್ ಬಹುತೇಕ ಬದಲಾಗಲಿಲ್ಲ",
+   "roman": "bas prayaana svalpa iliyitu, saikal bahuteka badalaagalilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-07",
+   "native": "ಒಟ್ಟಾರೆ ಈ ಅವಧಿಯಲ್ಲಿ ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆ ತುಂಬಾ ಜನಪ್ರಿಯವಾಯಿತು",
+   "roman": "ottaare i avadhiyalli saarvajanika saarige tumbaa janapriyavaayitu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-08",
+   "native": "ಎರಡನೇ ಮಾರ್ಗ ತೆರೆದ ನಂತರ ಅತಿ ದೊಡ್ಡ ಏರಿಕೆ ಬಂತು",
+   "roman": "eradane maarga tereda nantara ati dodda erike bantu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-09",
+   "native": "ಕೊನೆಗೆ ಕಾರು ಓಡಿಸುವವರ ಎರಡರಷ್ಟು ಜನ ಮೆಟ್ರೋ ಹತ್ತಿದರು",
+   "roman": "konege kaaru odisuvavara eradarashtu jana metro hattidaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-07-10",
+   "native": "ಏರುತ್ತಿರುವ ಪೆಟ್ರೋಲ್ ಬೆಲೆ, ಕಿಕ್ಕಿರಿದ ರಸ್ತೆಗಳು ಇದಕ್ಕೆ ಕಾರಣ ಇರಬಹುದು",
+   "roman": "eruttiruva petrol bele, kikkirida rastegalu idakke kaarana irabahudu",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-07-02",
+   "wrong": [
+    "kn-c1-07-04",
+    "kn-c1-07-06",
+    "kn-c1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-07-04",
+   "extra": [
+    "ಒಟ್ಟಾರೆ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-07-08",
+   "wrong": [
+    "kn-c1-07-07",
+    "kn-c1-07-09",
+    "kn-c1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-07-07",
+   "extra": [
+    "ಎರಡನೇ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-07-01",
+     "replies": [
+      {
+       "line": "kn-c1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-07-03",
+     "replies": [
+      {
+       "line": "kn-c1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-07-05",
+     "replies": [
+      {
+       "line": "kn-c1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-07-07",
+    "kn-c1-07-08",
+    "kn-c1-07-09",
+    "kn-c1-07-10"
+   ]
+  }
+ ]
+}

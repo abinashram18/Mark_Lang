@@ -1,0 +1,248 @@
+{
+ "id": "kn-b2-02",
+ "lang": "kn",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "kn-b2-02-01",
+   "native": "ಮನೆಯಿಂದ ಕೆಲಸ ಮಾಡುವ ಬಗ್ಗೆ ನಿಮಗೆ ಏನನಿಸುತ್ತದೆ?",
+   "roman": "maneyinda kelasa maaduva bagge nimage enanisuttade?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-02",
+   "native": "ನನ್ನ ಅಭಿಪ್ರಾಯದಲ್ಲಿ ತುಂಬಾ ಸಮಯ ಉಳಿಯುತ್ತದೆ",
+   "roman": "nanna abhipraayadalli tumbaa samaya uliyuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-03",
+   "native": "ಆದರೆ ಮನೆಯಲ್ಲಿ ನಿಜವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಾರಾ?",
+   "roman": "aadare maneyalli nijavaagi kelasa maaduttaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-04",
+   "native": "ಕೆಲಸವನ್ನು ಫಲಿತಾಂಶದಿಂದ ಅಳೆದರೆ ಹೆಚ್ಚಿನವರು ಮಾಡುತ್ತಾರೆ",
+   "roman": "kelasavannu phalitaanshadinda aledare hechchinavaru maaduttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-05",
+   "native": "ಸಹೋದ್ಯೋಗಿಗಳ ನೆನಪಾಗುವುದಿಲ್ಲವಾ?",
+   "roman": "sahodyogigala nenapaaguvudillavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-06",
+   "native": "ಆಗುತ್ತದೆ, ಅದಕ್ಕೇ ಎರಡು ದಿನ ಆಫೀಸಿಗೆ ಹೋಗುವುದು ಒಳ್ಳೆಯದು",
+   "roman": "aaguttade, adakke eradu dina aapheesige hoguvudu olleyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-07",
+   "native": "ಒಂದು ಕಡೆ ಟ್ರಾಫಿಕ್ ತಪ್ಪುತ್ತದೆ, ಮನೆಯವರ ಜೊತೆ ಸಮಯ ಸಿಗುತ್ತದೆ",
+   "roman": "ondu kade traaphik tapputtade, maneyavara jote samaya siguttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-08",
+   "native": "ಇನ್ನೊಂದು ಕಡೆ ಒಂಟಿತನ ಅನಿಸುತ್ತದೆ, ಕೆಲಸ ಮುಗಿಯುವುದೇ ಇಲ್ಲ",
+   "roman": "innondu kade ontitana anisuttade, kelasa mugiyuvude illa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-09",
+   "native": "ಶಾಂತವಾದ ಜಾಗ ಇದೆಯಾ ಇಲ್ಲವಾ ಅನ್ನುವುದರ ಮೇಲೂ ಅವಲಂಬಿಸಿದೆ",
+   "roman": "shaantavaada jaaga ideyaa illavaa annuvudara meloo avalambiside",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b2-02-10",
+   "native": "ಎಲ್ಲ ನೋಡಿದರೆ ನಾನು ಎರಡರ ಮಿಶ್ರಣವನ್ನೇ ಆರಿಸುತ್ತೇನೆ",
+   "roman": "ella nodidare naanu eradara mishranavanne aarisuttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-b2-02-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-b2-02-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-b2-02-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-b2-02-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-b2-02-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-b2-02-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-b2-02-02",
+   "wrong": [
+    "kn-b2-02-04",
+    "kn-b2-02-06",
+    "kn-b2-02-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-b2-02-04",
+   "extra": [
+    "ಒಂದು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-b2-02-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-b2-02-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-b2-02-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-b2-02-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-b2-02-08",
+   "wrong": [
+    "kn-b2-02-07",
+    "kn-b2-02-09",
+    "kn-b2-02-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-b2-02-07",
+   "extra": [
+    "ಇನ್ನೊಂದು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-b2-02-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-b2-02-01",
+     "replies": [
+      {
+       "line": "kn-b2-02-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-b2-02-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-b2-02-03",
+     "replies": [
+      {
+       "line": "kn-b2-02-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-b2-02-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-b2-02-05",
+     "replies": [
+      {
+       "line": "kn-b2-02-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-b2-02-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-b2-02-07",
+    "kn-b2-02-08",
+    "kn-b2-02-09",
+    "kn-b2-02-10"
+   ]
+  }
+ ]
+}

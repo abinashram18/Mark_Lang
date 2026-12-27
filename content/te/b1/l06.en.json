@@ -1,0 +1,76 @@
+{
+ "id": "te-b1-06",
+ "title": "Advice for bad sleep",
+ "story": "You have not slept well for two weeks. Your colleague notices.",
+ "tip": "Advice: should, why not\nమీరు … చేయాలి; … చేసి చూడండి",
+ "notes": {
+  "rp_goal": "Talk about the problem and take or refuse advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a health habit you want to change and what you will try.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "te-b1-06-01",
+   "pron": "A-la-sa-ta-gaa ka-ni-pis-tun-NAA-ru. BAA-gun-naa-raa?",
+   "meaning": "You look tired. Are you all right?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-02",
+   "pron": "i MA-dhya NAA-ku SA-ri-gaa NI-dra PAT-ta-dam LE-du",
+   "meaning": "I have not been sleeping well lately",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-03",
+   "pron": "E-dai-naa DI-gu-lu-gaa UN-daa?",
+   "meaning": "Are you worried about something?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-04",
+   "pron": "PA-ni ek-ku-VAIN-di, RAA-tri KOO-daa DAA-ni GU-rin-che AA-lo-chis-taa-nu",
+   "meaning": "There is too much work, and I think about it at night",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-05",
+   "pron": "MAN-cham MEE-da phon CHOO-da-tam MAA-ne-yaa-li",
+   "meaning": "You should stop using your phone in bed",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-06",
+   "pron": "MEE-ru CHEP-pin-di NI-ja-me. i RAA-tre pra-yat-nis-TAA-nu",
+   "meaning": "You are right. I will try that tonight",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-07",
+   "pron": "IN-ta-ku-mun-du RO-joo SAA-yan-tram na-di-CHE-vaa-di-ni, IP-pu-du MAA-ne-shaa-nu",
+   "meaning": "I used to walk every evening, but I have stopped",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-08",
+   "pron": "AA-la-syan-gaa KAA-phi TAA-gi-te GAN-ta-la TA-ra-ba-di NI-dra RAA-du",
+   "meaning": "When I drink coffee late, I stay awake for hours",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-09",
+   "pron": "PA-ni BHAA-ram GU-rin-chi ME-ne-jar-to MAAT-laa-daa-la-ni a-nu-kun-tun-NAA-nu",
+   "meaning": "I think I will speak to my manager about the workload",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b1-06-10",
+   "pron": "tag-ga-ka-PO-te DAAK-tar-nu ka-lus-TAA-nu",
+   "meaning": "If it does not improve, I will see a doctor",
+   "status": "ai_draft"
+  }
+ ]
+}

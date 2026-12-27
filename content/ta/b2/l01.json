@@ -1,0 +1,248 @@
+{
+ "id": "ta-b2-01",
+ "lang": "ta",
+ "level": "B2",
+ "unit": 9,
+ "lines": [
+  {
+   "id": "ta-b2-01-01",
+   "native": "உங்க அனுபவத்தைப் பத்தி சொல்லுங்க",
+   "roman": "ungga anubavatthaib patthi sollungga",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-02",
+   "native": "மூணு வருஷமா customer service-ல வேலை செய்யறேன்",
+   "roman": "moonu varushamaa customer la velai seyyaren",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-03",
+   "native": "உங்களோட பெரிய பலம் என்னன்னு சொல்வீங்க?",
+   "roman": "unggaloda periya palam ennannu solveengga?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-04",
+   "native": "கஸ்டமர் கோவப்பட்டாலும் நான் நிதானமா இருப்பேன்",
+   "roman": "kasdamar kovappattaalum naan nidhaanamaa iruppen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-05",
+   "native": "இப்போ இருக்கற வேலையை ஏன் விடணும்?",
+   "roman": "ippo irukkara velaiyai en vidanum?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-06",
+   "native": "இன்னும் கத்துக்கணும், பொறுப்பு எடுக்கணும்",
+   "roman": "innum katthukkanum, poruppu edukkanum",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-07",
+   "native": "உதாரணத்துக்கு, போன வருஷம் வேற யாராலயும் முடியாத ஒரு பிரச்சனையைத் தீர்த்தேன்",
+   "roman": "udhaaranatthukku, pona varusham vera yaaraalayum mudiyaadha oru pirachchanaiyaidh theertthen",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-08",
+   "native": "என் பலவீனம் முடியாதுன்னு சொல்லத் தெரியாதது, ஆனா மாத்திக்கிட்டு இருக்கேன்",
+   "roman": "en palaveenam mudiyaadhunnu solladh theriyaadhadhu, aanaa maatthikkittu irukken",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-09",
+   "native": "உங்க கம்பெனி பிடிக்குது, ஏன்னா வளர வாய்ப்பு கொடுக்குது",
+   "roman": "ungga kambeni pidikkudhu, ennaa valara vaayppu kodukkudhu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b2-01-10",
+   "native": "அஞ்சு வருஷத்துல ஒரு சின்ன டீமை நடத்துவேன்னு நினைக்கிறேன்",
+   "roman": "anjju varushatthula oru sinna teemai nadatthuvennu ninaikkiren",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ta-b2-01-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ta-b2-01-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ta-b2-01-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ta-b2-01-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ta-b2-01-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ta-b2-01-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ta-b2-01-02",
+   "wrong": [
+    "ta-b2-01-04",
+    "ta-b2-01-06",
+    "ta-b2-01-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ta-b2-01-04",
+   "extra": [
+    "உதாரணத்துக்கு"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ta-b2-01-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ta-b2-01-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ta-b2-01-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ta-b2-01-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ta-b2-01-08",
+   "wrong": [
+    "ta-b2-01-07",
+    "ta-b2-01-09",
+    "ta-b2-01-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ta-b2-01-07",
+   "extra": [
+    "என்"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ta-b2-01-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ta-b2-01-01",
+     "replies": [
+      {
+       "line": "ta-b2-01-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ta-b2-01-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ta-b2-01-03",
+     "replies": [
+      {
+       "line": "ta-b2-01-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ta-b2-01-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ta-b2-01-05",
+     "replies": [
+      {
+       "line": "ta-b2-01-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ta-b2-01-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ta-b2-01-07",
+    "ta-b2-01-08",
+    "ta-b2-01-09",
+    "ta-b2-01-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ml-b2-09",
+ "lang": "ml",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "ml-b2-09-01",
+   "native": "പുതിയ ഫ്ലൈഓവറിന്റെ കാര്യം കേട്ടോ?",
+   "roman": "puthiya phlaiovarinre kaaryam ketto?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-02",
+   "native": "ഉത്സവം കഴിഞ്ഞ് പണി തുടങ്ങുമെന്ന് പറയുന്നു",
+   "roman": "uthsavam kazhinjnju pani thutangngumennu parayunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-03",
+   "native": "ആരാണ് പറഞ്ഞത്?",
+   "roman": "aaraanu paranjnjathu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-04",
+   "native": "നാട്ടിലെ പത്രത്തിൽ വന്നു, അതുകൊണ്ട് സത്യമാണെന്ന് തോന്നുന്നു",
+   "roman": "naattile pathraththil vannu, athukontu sathyamaanennu thonnunnu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-05",
+   "native": "നമുക്ക് അത് നല്ലതാകുമോ, എന്തു തോന്നുന്നു?",
+   "roman": "namukku athu nallathaakumo, enthu thonnunnu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-06",
+   "native": "ട്രാഫിക് കുറയും, പക്ഷേ ചില കടകൾ അടയ്ക്കേണ്ടി വന്നേക്കാം",
+   "roman": "traaphiku kurayum, pakshe chila katakal ataykkenti vannekkaam",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-07",
+   "native": "ഉടമകൾക്ക് പണം കൊടുക്കുമെന്ന് പറഞ്ഞിട്ടുണ്ടത്രേ",
+   "roman": "utamakalkku panam kotukkumennu paranjnjittuntathre",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-08",
+   "native": "പണി എത്ര കാലം എടുക്കുമെന്ന് ആർക്കും കൃത്യമായി അറിയില്ല",
+   "roman": "pani ethra kaalam etukkumennu aarkkum krithyamaayi ariyilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-09",
+   "native": "വേവലാതിപ്പെടും മുമ്പ് ഔദ്യോഗിക അറിയിപ്പിന് കാക്കുന്നതാണ് നല്ലത്",
+   "roman": "vevalaathippetum mumpu audyogika ariyippinu kaakkunnathaanu nallathu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-09-10",
+   "native": "നമ്മുടെ തെരുവിനെ ബാധിച്ചാൽ എല്ലാവരും ഒരുമിച്ച് ശബ്ദമുയർത്തണം",
+   "roman": "nammute theruvine baadhichchaal ellaavarum orumichchu shabdamuyarththanam",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "ml-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "ml-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "ml-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "ml-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "ml-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "ml-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "ml-b2-09-02",
+   "wrong": [
+    "ml-b2-09-04",
+    "ml-b2-09-06",
+    "ml-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "ml-b2-09-04",
+   "extra": [
+    "ഉടമകൾക്ക്"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "ml-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "ml-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "ml-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "ml-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "ml-b2-09-08",
+   "wrong": [
+    "ml-b2-09-07",
+    "ml-b2-09-09",
+    "ml-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "ml-b2-09-07",
+   "extra": [
+    "പണി"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "ml-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "ml-b2-09-01",
+     "replies": [
+      {
+       "line": "ml-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "ml-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "ml-b2-09-03",
+     "replies": [
+      {
+       "line": "ml-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "ml-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "ml-b2-09-05",
+     "replies": [
+      {
+       "line": "ml-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "ml-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "ml-b2-09-07",
+    "ml-b2-09-08",
+    "ml-b2-09-09",
+    "ml-b2-09-10"
+   ]
+  }
+ ]
+}

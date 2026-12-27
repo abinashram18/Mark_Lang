@@ -1,0 +1,76 @@
+{
+ "id": "de-b2-06",
+ "title": "City or village",
+ "story": "Your cousin wants to leave the village for the city.",
+ "tip": "Comparing: more than, whereas\n… ist …-er als …, während …",
+ "notes": {
+  "rp_goal": "Compare the two and give honest advice.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Compare life in a city and a village: cost, work, health and friends. Which suits you?",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "de-b2-06-01",
+   "pron": "ikh ew-ber-LAY-guh, in dee shtat tsoo TSEE-uhn. vas mainst doo?",
+   "meaning": "I am thinking of moving to the city. What do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-02",
+   "pron": "dort geept es mayr AR-bait, ah-ber das LAY-buhn ist TOY-rer",
+   "meaning": "There is more work there, but life is more expensive",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-03",
+   "pron": "ikh hah-buh dee-zuhs ROO-i-guh LAY-buhn zat",
+   "meaning": "I am tired of this quiet life",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-04",
+   "pron": "fi-LAIKHT fer-MIST doo dee ROO-uh, ven doo zee fe-RLOH-ruhn hast",
+   "meaning": "You may miss the quiet once you have lost it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-05",
+   "pron": "ah-ber dee KRAN-kuhn-hoy-zer unt HOHKH-shoo-luhn zint dort BE-ser",
+   "meaning": "But the hospitals and colleges are better there",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-06",
+   "pron": "das shtimt, unt dee-zuh DI-nguh zint zayr VIKH-tikh",
+   "meaning": "That is true, and those things matter a great deal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-07",
+   "pron": "im dorf kent man zikh, veh-ruhnt in der shtat dee NAKH-barn oft FREM-duh zint",
+   "meaning": "In a village people know each other, whereas in a city neighbours are often strangers",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-08",
+   "pron": "dee luft ist heer ZOW-buh-rer, unt man ist VAY-ni-ger un-ter-VEKS",
+   "meaning": "The air is cleaner here, and you spend less time travelling",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-09",
+   "pron": "yay mayr man in der shtat fer-DEENT, DES-toh mayr geept man ows",
+   "meaning": "The more you earn in the city, the more you seem to spend",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-b2-06-10",
+   "pron": "vah-RUM proh-BEERST doo es nikht ain yahr lang, buh-FOHR doo en-CHAI-duhst?",
+   "meaning": "Why not try it for a year before you decide?",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ml-b1-04",
+ "title": "A polite complaint",
+ "story": "The food is late and the wrong dish has arrived. Stay calm.",
+ "tip": "Polite requests: could you, would you mind\n… തരാമോ?",
+ "notes": {
+  "rp_goal": "Complain politely and get it fixed.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Complain about a bad service: what you expected, what happened and what should be done.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ml-b1-04-01",
+   "pron": "EL-laam SHA-ri-yal-le?",
+   "meaning": "Is everything all right here?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-02",
+   "pron": "KSHA-mik-ka-nam, njaan PA-ranj-nja-thu I-thal-la",
+   "meaning": "I am sorry, but this is not what I ordered",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-03",
+   "pron": "AY-yo, NING-ngal en-THAA-nu CHO-dich-cha-thu?",
+   "meaning": "Oh, what did you ask for?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-04",
+   "pron": "ul-li-yil-LAATH-tha VE-ju RAI-su AA-nu CHO-dich-cha-thu",
+   "meaning": "I asked for vegetable rice without onion",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-05",
+   "pron": "I-thu MAAR-ri THA-rat-te?",
+   "meaning": "Shall I change it for you?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-06",
+   "pron": "SHA-ri, KU-rach-chu VE-gam kon-tu-va-RAA-mo?",
+   "meaning": "Yes, please, and could you bring it quickly?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-07",
+   "pron": "E-ka-de-sham NAALP-pa-thu mi-nir-RAA-yi NJANG-ngal KAATH-thi-rik-kun-nu",
+   "meaning": "We have been waiting for almost forty minutes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-08",
+   "pron": "VA-zhak-ki-taan ud-DE-sha-mil-la, PAK-she BIL-lum ON-nu NOK-ka-nam",
+   "meaning": "I do not want to make trouble, but please check the bill too",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-09",
+   "pron": "KA-zhinj-nja THA-va-na RU-chi nan-NAA-yi-run-nu, a-THAA-nu VEEN-tum VAN-na-thu",
+   "meaning": "The taste was good last time, which is why we came again",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b1-04-10",
+   "pron": "ma-nas-si-LAAK-ki sha-ri-YAAK-ki-ya-thi-nu NAN-di",
+   "meaning": "Thank you for understanding and solving it",
+   "status": "ai_draft"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ta-c1-07",
+ "title": "Describing a chart",
+ "story": "An examiner slides a chart of city travel across the table.",
+ "tip": "Trends: rose from, fell by, remained stable\n… -ல இருந்து … -க்கு ஏறுச்சு; … குறைஞ்சுது; மாறல",
+ "notes": {
+  "rp_goal": "Report the trends clearly and suggest why.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Describe a change in numbers: the overall trend, two details, one comparison and a likely cause.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "ta-c1-07-01",
+   "pron": "IN-dha va-RAI-ba-dam EN-na KAAT-tu-dhu?",
+   "meaning": "What does this chart show?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-02",
+   "pron": "PAT-thu VA-ru-shat-thu-la MAK-kal VE-laik-ku EP-pa-dib PO-naang-gan-nu KAAT-tu-dhu",
+   "meaning": "It shows how people travelled to work over ten years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-03",
+   "pron": "ROM-bag KA-va-nik-ka VEN-di-ya MAAT-ram E-dhu?",
+   "meaning": "What is the most striking change?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-04",
+   "pron": "MED-ro pa-yan-BAA-du PAT-thu-la I-run-dhu NAAP-pa-dhu sa-dha-VEE-dhat-thuk-ku VE-ga-maa E-ruch-chu",
+   "meaning": "The use of the metro rose sharply, from ten to forty per cent",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-05",
+   "pron": "MAT-tha-dhel-laam EN-na AACH-chu?",
+   "meaning": "And what happened to the others?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-06",
+   "pron": "pas PA-ya-nam KONJ-jam ku-RAINJ-ju-dhu, SAIK-kil KIT-tat-that-ta MAA-ra-la",
+   "meaning": "Travel by bus fell slightly, while cycling remained almost stable",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-07",
+   "pron": "MOT-that-thu-la, IN-dhag KAA-lat-thu-la PO-dhub POK-ku-va-rat-thu ROM-ba PI-ra-ba-lam AACH-chu",
+   "meaning": "Overall, public transport became far more popular during this period",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-08",
+   "pron": "ren-DAA-va-dhu lain THI-ran-dha AP-pu-ram-dhaan PE-ri-ya ET-ram VAN-dhuch-chu",
+   "meaning": "The biggest jump came after the second line opened",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-09",
+   "pron": "ka-DAI-si-yi-la, kaar OT-ti-na-vang-ga-lai VI-da REN-du MA-dang-gu per med-RO-vu-la PO-naang-ga",
+   "meaning": "By the end, twice as many people took the metro as drove a car",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-c1-07-10",
+   "pron": "PED-rol VI-lai ET-ra-mum ne-ri-sa-LAA-na RO-dum I-dhuk-kug KAA-ra-na-maa I-ruk-ka-laam",
+   "meaning": "This may be explained by rising fuel prices and crowded roads",
+   "status": "ai_draft"
+  }
+ ]
+}

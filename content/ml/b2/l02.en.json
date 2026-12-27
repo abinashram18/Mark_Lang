@@ -1,0 +1,76 @@
+{
+ "id": "ml-b2-02",
+ "title": "Working from home",
+ "story": "The office may let everyone work from home. People disagree.",
+ "tip": "Two sides: on the one hand, on the other hand\nഒരു വശത്ത് …, മറുവശത്ത് …",
+ "notes": {
+  "rp_goal": "Give both sides and then your own view.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Is working from home a good idea? Give both sides, then your view with an example.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "ml-b2-02-01",
+   "pron": "VEET-ti-li-run-nul-la JO-li-yep-par-ri EN-thu THON-nun-nu?",
+   "meaning": "What do you think about working from home?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-02",
+   "pron": "EN-re a-bhi-PRAA-yath-thil o-ru-PAA-tu SA-ma-yam LAA-bhik-kaam",
+   "meaning": "In my opinion, it saves a lot of time",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-03",
+   "pron": "PAK-she AA-lu-kal VEET-til SHA-rik-kum JO-li CHEY-yu-mo?",
+   "meaning": "But do people really work at home?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-04",
+   "pron": "PHA-lam NOK-ki JO-li A-lan-naal MIK-ka-va-rum CHEY-yum",
+   "meaning": "Most do, if the work is measured by results",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-05",
+   "pron": "SA-ha-pra-varth-tha-ka-re MIS-su CHEY-yil-le?",
+   "meaning": "Would you not miss your colleagues?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-06",
+   "pron": "CHEY-yum, a-thu-kon-TAA-nu RAN-tu DI-va-sam O-phee-sil PO-kun-na-thaa-nu NAL-la-thu",
+   "meaning": "I would, which is why two days at the office would be ideal",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-07",
+   "pron": "O-ru VA-shath-thu TRAA-phi-ku o-zhi-VAAK-kaam, ku-tum-bath-THO-top-pam SA-ma-yam KIT-tum",
+   "meaning": "On the one hand, you avoid the traffic and spend time with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-08",
+   "pron": "MA-ru-va-shath-thu OR-rap-pe-tal THON-naam, JO-li O-rik-ka-lum THEE-ril-la",
+   "meaning": "On the other hand, it can be lonely, and work never seems to end",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-09",
+   "pron": "SHAAN-tha-maa-ya O-ri-tam UN-to EN-na-thum pra-DHAA-na-maa-nu",
+   "meaning": "It also depends on whether you have a quiet place",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ml-b2-02-10",
+   "pron": "EL-laam NOK-ki-yaal RAN-tum CHERN-na-thaa-nu njaan THI-ranj-nje-tuk-ku-ka",
+   "meaning": "All things considered, I would choose a mixture of both",
+   "status": "ai_draft"
+  }
+ ]
+}

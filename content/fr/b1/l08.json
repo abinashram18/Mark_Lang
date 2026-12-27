@@ -1,0 +1,248 @@
+{
+ "id": "fr-b1-08",
+ "lang": "fr",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "fr-b1-08-01",
+   "native": "Tu as vu un bon film récemment ?",
+   "roman": "Tu as vu un bon film récemment ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-02",
+   "native": "Oui, j'ai vu un joli film de famille la semaine dernière",
+   "roman": "Oui, j'ai vu un joli film de famille la semaine dernière",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-03",
+   "native": "Ça parle de quoi ?",
+   "roman": "Ça parle de quoi ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-04",
+   "native": "Ça parle d'un père qui apprend à cuisiner pour sa fille",
+   "roman": "Ça parle d'un père qui apprend à cuisiner pour sa fille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-05",
+   "native": "C'est une histoire triste ?",
+   "roman": "C'est une histoire triste ?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-06",
+   "native": "Certains passages sont tristes, mais la fin est heureuse",
+   "roman": "Certains passages sont tristes, mais la fin est heureuse",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-07",
+   "native": "Je trouve que le jeu des acteurs était le meilleur",
+   "roman": "Je trouve que le jeu des acteurs était le meilleur",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-08",
+   "native": "Les chansons étaient belles, même si le film était un peu long",
+   "roman": "Les chansons étaient belles, même si le film était un peu long",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-09",
+   "native": "Tu devrais le regarder en famille",
+   "roman": "Tu devrais le regarder en famille",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-10",
+   "native": "Dis-moi ce que tu en penses après",
+   "roman": "Dis-moi ce que tu en penses après",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "fr-b1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "fr-b1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "fr-b1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "fr-b1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "fr-b1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "fr-b1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "fr-b1-08-02",
+   "wrong": [
+    "fr-b1-08-04",
+    "fr-b1-08-06",
+    "fr-b1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "fr-b1-08-04",
+   "extra": [
+    "Je"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "fr-b1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "fr-b1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "fr-b1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "fr-b1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "fr-b1-08-08",
+   "wrong": [
+    "fr-b1-08-07",
+    "fr-b1-08-09",
+    "fr-b1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "fr-b1-08-07",
+   "extra": [
+    "Les"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "fr-b1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "fr-b1-08-01",
+     "replies": [
+      {
+       "line": "fr-b1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "fr-b1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "fr-b1-08-03",
+     "replies": [
+      {
+       "line": "fr-b1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "fr-b1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "fr-b1-08-05",
+     "replies": [
+      {
+       "line": "fr-b1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "fr-b1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "fr-b1-08-07",
+    "fr-b1-08-08",
+    "fr-b1-08-09",
+    "fr-b1-08-10"
+   ]
+  }
+ ]
+}

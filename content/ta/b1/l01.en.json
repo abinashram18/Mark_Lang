@@ -1,0 +1,76 @@
+{
+ "id": "ta-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nமுதல்ல …, அப்புறம் …, கடைசியில …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "ta-b1-01-01",
+   "pron": "VAA-ra I-ru-dhi EP-pa-di I-run-dhuch-chu?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-02",
+   "pron": "SOOP-pa-raa I-run-dhuch-chu. naan OO-ruk-kub PO-nen",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-03",
+   "pron": "yaar KOO-da PO-neeng-ga?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-04",
+   "pron": "AP-paa AM-maa KOO-da PO-nen",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-05",
+   "pron": "ANG-ga EN-na senj-JEENG-ga?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-06",
+   "pron": "son-dhak-KAA-rang-ga-laib PAAT-thom, SERN-dhu SAAB-dom",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-07",
+   "pron": "MU-dhal-la PAAT-ti-yaib PAAT-thom, AP-pu-ram KO-yi-luk-ku NA-dan-dhu PO-nom",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-08",
+   "pron": "SAAB-dut-tu i-ruk-kum-BO-dhu thi-DEER-nu MA-zhai PEY-ya AA-ram-bich-chu-dhu",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-09",
+   "pron": "el-LAA-rum UL-la O-di-nom, ni-RAI-ya SI-rich-chom",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "ta-b1-01-10",
+   "pron": "ka-DAI-si-yi-la LET-taa VEET-tuk-ku VAN-dhom, ka-LAIP-pu AA-naa san-DHO-sham",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

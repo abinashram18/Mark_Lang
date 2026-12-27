@@ -1,0 +1,76 @@
+{
+ "id": "kn-b1-01",
+ "title": "What happened at the weekend",
+ "story": "Monday morning. A friend wants the whole story of your weekend.",
+ "tip": "Telling a story in order: first, then, finally\nಮೊದಲು …, ನಂತರ …, ಕೊನೆಗೆ …",
+ "notes": {
+  "rp_goal": "Tell your friend what you did, step by step.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Tell the story of one day: how it began, what happened and how it ended.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "kn-b1-01-01",
+   "pron": "VAA-raan-tya HE-git-tu?",
+   "meaning": "How was your weekend?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-02",
+   "pron": "TUM-baa chen-NAA-git-tu. NAA-nu NAM-ma OO-ri-ge HO-gid-de",
+   "meaning": "It was great. I went to my village",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-03",
+   "pron": "YAA-ra JO-te HO-gid-di-ri?",
+   "meaning": "Who did you go with?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-04",
+   "pron": "AP-pa AM-ma-na JO-te HO-gid-de",
+   "meaning": "I went with my parents",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-05",
+   "pron": "AL-li E-nu MAA-di-di-ri?",
+   "meaning": "What did you do there?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-06",
+   "pron": "NEN-ta-ran-nu BHE-ti MAA-di-de-vu, EL-la-roo OT-ti-ge OO-ta MAA-di-de-vu",
+   "meaning": "We met relatives and ate together",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-07",
+   "pron": "MO-da-lu AJ-ji-yan-nu NO-di-de-vu, NAN-ta-ra DE-vas-thaa-nak-ke NA-de-du-kon-du HO-de-vu",
+   "meaning": "First we visited my grandmother, then we walked to the temple",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-08",
+   "pron": "NAA-vu OO-ta MAA-dut-ti-ru-vaa-ga ID-dak-kid-dan-te MA-le shu-ru-VAA-yi-tu",
+   "meaning": "While we were eating, it suddenly started to rain",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-09",
+   "pron": "EL-la-roo O-la-ge O-di-da-ru, NAA-vu TUM-baa NAK-ke-vu",
+   "meaning": "Everyone ran inside, and we laughed a lot",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-b1-01-10",
+   "pron": "KO-ne-ge ta-da-VAA-gi MA-ne-ge BAN-de-vu, sus-TAA-da-roo khu-shi-YAA-gi",
+   "meaning": "In the end we came home late, tired but happy",
+   "status": "ai_draft"
+  }
+ ]
+}

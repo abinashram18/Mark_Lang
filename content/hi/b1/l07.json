@@ -1,0 +1,248 @@
+{
+ "id": "hi-b1-07",
+ "lang": "hi",
+ "level": "B1",
+ "unit": 8,
+ "lines": [
+  {
+   "id": "hi-b1-07-01",
+   "native": "अगले साल का क्या इरादा है?",
+   "roman": "agle saal kaa kya iraadaa hai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-02",
+   "native": "मैं नौकरी के साथ पढ़ाई करने वाला हूँ",
+   "roman": "main naukri ke saath padhaai karne vaalaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-03",
+   "native": "आप क्या पढ़ना चाहेंगे?",
+   "roman": "aap kya padhnaa chaahenge?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-04",
+   "native": "मैं कंप्यूटर अकाउंट्स का कोर्स करना चाहता हूँ",
+   "roman": "main kampyootar akaaunts kaa kors karnaa chaahtaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-05",
+   "native": "दोनों एक साथ सँभालना मुश्किल नहीं होगा?",
+   "roman": "donon ek saath sambhaalnaa mushkil nahin hogaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-06",
+   "native": "होगा, पर मैं शनिवार और रविवार को पढ़ सकता हूँ",
+   "roman": "hogaa, par main shanivaar aur ravivaar ko padh saktaa hoon",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-07",
+   "native": "उम्मीद है दो साल बाद बेहतर नौकरी मिलेगी",
+   "roman": "ummeed hai do saal baad behtar naukri milegi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-08",
+   "native": "मैंने फ़ीस के लिए कुछ पैसे पहले ही बचा लिए हैं",
+   "roman": "mainne fees ke lie kuchh paise pahle hi bachaa lie hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-09",
+   "native": "घरवाले साथ हैं, इससे हिम्मत मिलती है",
+   "roman": "gharvaale saath hain, isse himmat milti hai",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b1-07-10",
+   "native": "एक बार नाकाम हुआ तो भी फिर कोशिश करूँगा",
+   "roman": "ek baar naakaam huaa to bhi phir koshish karoongaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-b1-07-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-b1-07-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-b1-07-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-b1-07-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-b1-07-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-b1-07-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-b1-07-02",
+   "wrong": [
+    "hi-b1-07-04",
+    "hi-b1-07-06",
+    "hi-b1-07-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-b1-07-04",
+   "extra": [
+    "उम्मीद"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-b1-07-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-b1-07-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-b1-07-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-b1-07-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-b1-07-08",
+   "wrong": [
+    "hi-b1-07-07",
+    "hi-b1-07-09",
+    "hi-b1-07-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-b1-07-07",
+   "extra": [
+    "मैंने"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-b1-07-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-b1-07-01",
+     "replies": [
+      {
+       "line": "hi-b1-07-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-b1-07-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-b1-07-03",
+     "replies": [
+      {
+       "line": "hi-b1-07-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-b1-07-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-b1-07-05",
+     "replies": [
+      {
+       "line": "hi-b1-07-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-b1-07-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 90,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-b1-07-07",
+    "hi-b1-07-08",
+    "hi-b1-07-09",
+    "hi-b1-07-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hi-c1-09",
+ "lang": "hi",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "hi-c1-09-01",
+   "native": "जब फ़ोन अनुवाद कर सकता है, तो भाषा क्यों सीखें?",
+   "roman": "jab fon anuvaad kar saktaa hai, to bhaashaa kyon seekhen?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-02",
+   "native": "फ़ोन शब्द पहुँचा सकता है, पर आपके लिए दोस्त नहीं बना सकता",
+   "roman": "fon shabd pahunchaa saktaa hai, par aapke lie dost nahin banaa saktaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-03",
+   "native": "क्या मेरी उम्र में शुरू करने के लिए बहुत देर नहीं हो गई?",
+   "roman": "kya meri umra mein shuroo karne ke lie bahut der nahin ho gai?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-04",
+   "native": "बड़े लोग लहजा धीरे सीखते हैं, पर व्याकरण जल्दी समझ लेते हैं",
+   "roman": "bade log lahjaa dheere seekhte hain, par vyaakran jaldi samajh lete hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-05",
+   "native": "आपने ख़ुद यह कैसे किया?",
+   "roman": "aapne khud yeh kaise kiyaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-06",
+   "native": "मैं रोज़ थोड़ा बोलता था और ग़लतियों से नहीं डरता था",
+   "roman": "main roz thodaa boltaa thaa aur ghaltiyon se nahin dartaa thaa",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-07",
+   "native": "जितना ज़्यादा बोलेंगे, उतना कम मन में अनुवाद करेंगे",
+   "roman": "jitnaa zyaadaa bolenge, utnaa kam man mein anuvaad karenge",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-08",
+   "native": "दूसरी भाषा के ज़रिए ही हम अपनी भाषा की आदतें पहचानते हैं",
+   "roman": "doosri bhaashaa ke zarie hi ham apni bhaashaa ki aadten pahchaante hain",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-09",
+   "native": "जब पहली बार कोई अजनबी मेरे मज़ाक़ पर हँसा, मुझे लगा कि मेहनत सफल हुई",
+   "roman": "jab pahli baar koi ajanbi mere mazaaq par hansaa, mujhe lagaa ki mehnat saphal hui",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-c1-09-10",
+   "native": "इसलिए तैयार होने का इंतज़ार मत कीजिए; आज एक वाक्य से शुरू कीजिए",
+   "roman": "islie taiyaar hone kaa intzaar mat keejie; aaj ek vaakya se shuroo keejie",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "hi-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "hi-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "hi-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "hi-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "hi-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "hi-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "hi-c1-09-02",
+   "wrong": [
+    "hi-c1-09-04",
+    "hi-c1-09-06",
+    "hi-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "hi-c1-09-04",
+   "extra": [
+    "जितना"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "hi-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "hi-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "hi-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "hi-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "hi-c1-09-08",
+   "wrong": [
+    "hi-c1-09-07",
+    "hi-c1-09-09",
+    "hi-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "hi-c1-09-07",
+   "extra": [
+    "दूसरी"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "hi-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "hi-c1-09-01",
+     "replies": [
+      {
+       "line": "hi-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "hi-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "hi-c1-09-03",
+     "replies": [
+      {
+       "line": "hi-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "hi-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "hi-c1-09-05",
+     "replies": [
+      {
+       "line": "hi-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "hi-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "hi-c1-09-07",
+    "hi-c1-09-08",
+    "hi-c1-09-09",
+    "hi-c1-09-10"
+   ]
+  }
+ ]
+}

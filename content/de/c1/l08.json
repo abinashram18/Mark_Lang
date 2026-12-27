@@ -1,0 +1,266 @@
+{
+ "id": "de-c1-08",
+ "lang": "de",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "de-c1-08-01",
+   "native": "Bereuen Sie manchmal, die Stelle abgelehnt zu haben?",
+   "roman": "Bereuen Sie manchmal, die Stelle abgelehnt zu haben?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-02",
+   "native": "Hin und wieder, obwohl ich die Entscheidung immer noch richtig finde",
+   "roman": "Hin und wieder, obwohl ich die Entscheidung immer noch richtig finde",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-03",
+   "native": "Was hat sie so schwer gemacht?",
+   "roman": "Was hat sie so schwer gemacht?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-04",
+   "native": "Das Gehalt war ausgezeichnet, aber meine Eltern brauchten mich in der Nähe",
+   "roman": "Das Gehalt war ausgezeichnet, aber meine Eltern brauchten mich in der Nähe",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Das Gehalt war ausgezeichnet, aber meine Eltern brauchten mich in der Naehe"
+   ]
+  },
+  {
+   "id": "de-c1-08-05",
+   "native": "Würden Sie heute genauso entscheiden?",
+   "roman": "Würden Sie heute genauso entscheiden?",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wuerden Sie heute genauso entscheiden?"
+   ]
+  },
+  {
+   "id": "de-c1-08-06",
+   "native": "Wahrscheinlich, aber ich würde um mehr Bedenkzeit bitten",
+   "roman": "Wahrscheinlich, aber ich würde um mehr Bedenkzeit bitten",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Wahrscheinlich, aber ich wuerde um mehr Bedenkzeit bitten"
+   ]
+  },
+  {
+   "id": "de-c1-08-07",
+   "native": "Wäre ich gegangen, hätte ich mehr verdient, aber diese Jahre verpasst",
+   "roman": "Wäre ich gegangen, hätte ich mehr verdient, aber diese Jahre verpasst",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Waere ich gegangen, haette ich mehr verdient, aber diese Jahre verpasst"
+   ]
+  },
+  {
+   "id": "de-c1-08-08",
+   "native": "Ich habe abgewogen, was man später nachholen kann und was nicht",
+   "roman": "Ich habe abgewogen, was man später nachholen kann und was nicht",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Ich habe abgewogen, was man spaeter nachholen kann und was nicht"
+   ]
+  },
+  {
+   "id": "de-c1-08-09",
+   "native": "Geld kann man wieder verdienen, gemeinsame Zeit nicht",
+   "roman": "Geld kann man wieder verdienen, gemeinsame Zeit nicht",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-08-10",
+   "native": "Gelernt habe ich, in Ruhe zu entscheiden und dann nicht mehr zurückzublicken",
+   "roman": "Gelernt habe ich, in Ruhe zu entscheiden und dann nicht mehr zurückzublicken",
+   "register": "neutral",
+   "status": "ai_draft",
+   "accept": [
+    "Gelernt habe ich, in Ruhe zu entscheiden und dann nicht mehr zurueckzublicken"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "de-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "de-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "de-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "de-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "de-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "de-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "de-c1-08-02",
+   "wrong": [
+    "de-c1-08-04",
+    "de-c1-08-06",
+    "de-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "de-c1-08-04",
+   "extra": [
+    "Wäre"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "de-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "de-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "de-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "de-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "de-c1-08-08",
+   "wrong": [
+    "de-c1-08-07",
+    "de-c1-08-09",
+    "de-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "de-c1-08-07",
+   "extra": [
+    "habe"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "de-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "de-c1-08-01",
+     "replies": [
+      {
+       "line": "de-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "de-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "de-c1-08-03",
+     "replies": [
+      {
+       "line": "de-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "de-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "de-c1-08-05",
+     "replies": [
+      {
+       "line": "de-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "de-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "de-c1-08-07",
+    "de-c1-08-08",
+    "de-c1-08-09",
+    "de-c1-08-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "de-c1-09",
+ "title": "Why learn a language?",
+ "story": "A student says phones can translate everything, so why bother.",
+ "tip": "Building up: the more, the more; it is through\nJe mehr …, desto weniger … ; Erst durch … merkt man …",
+ "notes": {
+  "rp_goal": "Persuade with reasons and a story of your own.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Persuade someone to learn a language: two reasons, one story and an answer to their doubt.",
+  "c_one": "I had a beginning, a middle and an end",
+  "c_two": "I weighed two sides",
+  "c_three": "I changed my words when I got stuck"
+ },
+ "lines": [
+  {
+   "id": "de-c1-09-01",
+   "pron": "VOH-tsoo ai-nuh SHPRAH-khuh LER-nuhn, ven main HEN-dee ew-ber-ZE-tsuhn kan?",
+   "meaning": "Why learn a language when my phone can translate?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-02",
+   "pron": "ain HEN-dee geept VERR-ter VAI-ter, ah-ber FROYN-duh FIN-duht es nikht fewr zee",
+   "meaning": "A phone can pass on words, but it cannot make friends for you",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-03",
+   "pron": "ist es in mai-nuhm AL-ter nikht tsoo shpeht dah-FEWR?",
+   "meaning": "Is it not too late to start at my age?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-04",
+   "pron": "er-VAKH-zuh-nuh LER-nuhn dayn ak-TSENT fi-LAIKHT LANG-zahm, fersh-TAY-uhn dee gra-MAH-teek ah-ber shnel",
+   "meaning": "Adults may learn the accent slowly, but they understand grammar quickly",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-05",
+   "pron": "vee hah-buhn zee das zelpst guh-SHAFT?",
+   "meaning": "How did you manage it yourself?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-06",
+   "pron": "ikh hah-buh YAY-duhn tahk ain VAY-nikh guhshp-RO-khuhn unt KAI-nuh angst for FAY-lern guh-HAHPT",
+   "meaning": "I spoke a little every day and was not afraid of mistakes",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-07",
+   "pron": "yay mayr man shprikht, DES-toh VAY-ni-ger ew-ber-ZETST man im kopf",
+   "meaning": "The more you speak, the less you translate in your head",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-08",
+   "pron": "ayrst dkh ai-nuh AN-duh-ruh SHPRAH-khuh merkt man dee guh-VOHN-hai-tuhn der AI-guh-nuhn",
+   "meaning": "It is through another language that we notice the habits of our own",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-09",
+   "pron": "als tsum AYRS-tuhn mahl ain FREM-der ew-ber mai-nuhn vits LAKH-tuh, VUS-tuh ikh, das es zikh lohnt",
+   "meaning": "The first time a stranger laughed at my joke, I knew it was worth it",
+   "status": "ai_draft"
+  },
+  {
+   "id": "de-c1-09-10",
+   "pron": "VAR-tuhn zee AL-zoh nikht, bis zee buh-RAIT zint; buh-GI-nuhn zee HOY-tuh mit ai-nuhm zats",
+   "meaning": "So do not wait to be ready; begin with one sentence today",
+   "status": "ai_draft"
+  }
+ ]
+}

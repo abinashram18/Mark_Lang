@@ -1,0 +1,76 @@
+{
+ "id": "hi-b2-07",
+ "title": "Saving water",
+ "story": "The tanker has not come again, and the residents are meeting.",
+ "tip": "What is done to things: is wasted, should be saved\nबर्बाद होता है; बचाया जाना चाहिए",
+ "notes": {
+  "rp_goal": "Describe the problem and propose what should be done.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a problem in your area's environment: the cause, the effect and two solutions.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "hi-b2-07-01",
+   "pron": "har GAR-mi mein HA-men PAA-ni ki KA-mi kyon HO-ti hai?",
+   "meaning": "Why are we short of water every summer?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-02",
+   "pron": "BA-hut PAA-ni BAR-baad HO-taa hai, aur BA-hut kam JA-maa KI-yaa JAA-taa hai",
+   "meaning": "A lot of water is wasted, and very little is stored",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-03",
+   "pron": "yeh to SAR-kaar kaa kaam hai na?",
+   "meaning": "Surely that is the government's job",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-04",
+   "pron": "kuchh had tak, par har ghar mein BA-hut kuchh KI-yaa jaa SAK-taa hai",
+   "meaning": "Partly, but much can be done in every home",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-05",
+   "pron": "to SAB-se PAH-le kya KAR-naa CHAA-hi-e?",
+   "meaning": "What should we do first, then?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-06",
+   "pron": "TA-pak-te PAA-ip TU-rant theek KI-e JAA-ne CHAA-hi-e",
+   "meaning": "Leaking pipes should be repaired at once",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-07",
+   "pron": "chhat se BAA-rish kaa PAA-ni JA-maa KAR-ke ba-GHEE-che mein is-TE-maal KI-yaa jaa SAK-taa hai",
+   "meaning": "Rainwater can be collected from the roof and used in the garden",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-08",
+   "pron": "paas ki jheel BAR-son se KA-chre se BHA-ri PA-di hai",
+   "meaning": "The lake near us has been filled with rubbish for years",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-09",
+   "pron": "A-gar ham A-bhi kuchh na KA-ren, to KU-en sookh JAA-en-ge",
+   "meaning": "Unless we act now, the wells will run dry",
+   "status": "ai_draft"
+  },
+  {
+   "id": "hi-b2-07-10",
+   "pron": "jab ha-ZAA-ron log KA-ren, to CHHO-te BAD-laav bhi BA-de HO-te hain",
+   "meaning": "Small changes matter when thousands of people make them",
+   "status": "ai_draft"
+  }
+ ]
+}

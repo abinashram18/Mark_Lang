@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-09",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "kn-c1-09-01",
+   "native": "ಫೋನ್ ಅನುವಾದ ಮಾಡುವಾಗ ಭಾಷೆ ಯಾಕೆ ಕಲಿಯಬೇಕು?",
+   "roman": "phon anuvaada maaduvaaga bhaashe yaake kaliyabeku?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-02",
+   "native": "ಫೋನ್ ಪದಗಳನ್ನು ತಲುಪಿಸಬಲ್ಲದು, ಆದರೆ ನಿಮಗಾಗಿ ಸ್ನೇಹಿತರನ್ನು ಮಾಡಲಾರದು",
+   "roman": "phon padagalannu talupisaballadu, aadare nimagaagi snehitarannu maadalaaradu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-03",
+   "native": "ನನ್ನ ವಯಸ್ಸಿನಲ್ಲಿ ಶುರು ಮಾಡಲು ತಡವಾಗಿಲ್ಲವಾ?",
+   "roman": "nanna vayassinalli shuru maadalu tadavaagillavaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-04",
+   "native": "ದೊಡ್ಡವರು ಉಚ್ಚಾರ ನಿಧಾನವಾಗಿ ಕಲಿಯಬಹುದು, ಆದರೆ ವ್ಯಾಕರಣ ಬೇಗ ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳುತ್ತಾರೆ",
+   "roman": "doddavaru uchchaara nidhaanavaagi kaliyabahudu, aadare vyaakarana bega artha maadikolluttaare",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-05",
+   "native": "ನೀವೇ ಅದನ್ನು ಹೇಗೆ ಸಾಧಿಸಿದಿರಿ?",
+   "roman": "neeve adannu hege saadhisidiri?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-06",
+   "native": "ದಿನಾ ಸ್ವಲ್ಪ ಮಾತಾಡುತ್ತಿದ್ದೆ, ತಪ್ಪುಗಳಿಗೆ ಹೆದರಲಿಲ್ಲ",
+   "roman": "dinaa svalpa maataaduttidde, tappugalige hedaralilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-07",
+   "native": "ಎಷ್ಟು ಹೆಚ್ಚು ಮಾತಾಡುತ್ತೀರೋ ಅಷ್ಟು ಕಡಿಮೆ ಮನಸ್ಸಿನಲ್ಲಿ ಅನುವಾದ ಮಾಡುತ್ತೀರಿ",
+   "roman": "eshtu hechchu maataadutteero ashtu kadime manassinalli anuvaada maadutteeri",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-08",
+   "native": "ಇನ್ನೊಂದು ಭಾಷೆಯ ಮೂಲಕವೇ ನಮ್ಮ ಭಾಷೆಯ ರೂಢಿಗಳನ್ನು ಗಮನಿಸುತ್ತೇವೆ",
+   "roman": "innondu bhaasheya moolakave namma bhaasheya roodhigalannu gamanisutteve",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-09",
+   "native": "ಮೊದಲ ಸಲ ಅಪರಿಚಿತರೊಬ್ಬರು ನನ್ನ ಜೋಕಿಗೆ ನಕ್ಕಾಗ, ಶ್ರಮ ಸಾರ್ಥಕ ಅನಿಸಿತು",
+   "roman": "modala sala aparichitarobbaru nanna jokige nakkaaga, shrama saarthaka anisitu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-09-10",
+   "native": "ಹಾಗಾಗಿ ಸಿದ್ಧರಾಗುವವರೆಗೆ ಕಾಯಬೇಡಿ; ಇವತ್ತೇ ಒಂದು ವಾಕ್ಯದಿಂದ ಶುರು ಮಾಡಿ",
+   "roman": "haagaagi siddharaaguvavarege kaayabedi; ivatte ondu vaakyadinda shuru maadi",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-09-02",
+   "wrong": [
+    "kn-c1-09-04",
+    "kn-c1-09-06",
+    "kn-c1-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-09-04",
+   "extra": [
+    "ಎಷ್ಟು"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-09-08",
+   "wrong": [
+    "kn-c1-09-07",
+    "kn-c1-09-09",
+    "kn-c1-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-09-07",
+   "extra": [
+    "ಇನ್ನೊಂದು"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-09-01",
+     "replies": [
+      {
+       "line": "kn-c1-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-09-03",
+     "replies": [
+      {
+       "line": "kn-c1-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-09-05",
+     "replies": [
+      {
+       "line": "kn-c1-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-09-07",
+    "kn-c1-09-08",
+    "kn-c1-09-09",
+    "kn-c1-09-10"
+   ]
+  }
+ ]
+}

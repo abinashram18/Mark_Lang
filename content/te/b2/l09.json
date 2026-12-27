@@ -1,0 +1,248 @@
+{
+ "id": "te-b2-09",
+ "lang": "te",
+ "level": "B2",
+ "unit": 10,
+ "lines": [
+  {
+   "id": "te-b2-09-01",
+   "native": "కొత్త ఫ్లైఓవర్ సంగతి విన్నారా?",
+   "roman": "kotta phlaiovar sangati vinnaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-02",
+   "native": "పండగ తర్వాత పని మొదలవుతుందని అంటున్నారు",
+   "roman": "pandaga tarvaata pani modalavutundani antunnaaru",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-03",
+   "native": "మీకు ఎవరు చెప్పారు?",
+   "roman": "meeku evaru cheppaaru?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-04",
+   "native": "స్థానిక పత్రికలో వచ్చింది, కాబట్టి నిజమే అనిపిస్తుంది",
+   "roman": "sthaanika patrikalo vachchindi, kaabatti nijame anipistundi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-05",
+   "native": "మనకు అది మంచిదంటారా?",
+   "roman": "manaku adi manchidantaaraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-06",
+   "native": "ట్రాఫిక్ తగ్గుతుంది, కానీ కొన్ని దుకాణాలు మూయాల్సి రావొచ్చు",
+   "roman": "traaphik taggutundi, kaani konni dukaanaalu mooyaalsi raavochchu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-07",
+   "native": "యజమానులకు డబ్బు ఇస్తామని చెప్పారట",
+   "roman": "yajamaanulaku dabbu istaamani cheppaarata",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-08",
+   "native": "పని ఎంత కాలం పడుతుందో ఎవరికీ సరిగా తెలియదు",
+   "roman": "pani enta kaalam padutundo evariki sarigaa teliyadu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-09",
+   "native": "కంగారు పడే ముందు అధికారిక ప్రకటన కోసం ఆగడం మంచిది",
+   "roman": "kangaaru pade mundu adhikaarika prakatana kosam aagadam manchidi",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "te-b2-09-10",
+   "native": "మన వీధి మీద ప్రభావం పడితే అందరం కలిసి మాట్లాడాలి",
+   "roman": "mana veedhi meeda prabhaavam padite andaram kalisi maatlaadaali",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "te-b2-09-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "te-b2-09-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "te-b2-09-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "te-b2-09-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "te-b2-09-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "te-b2-09-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "te-b2-09-02",
+   "wrong": [
+    "te-b2-09-04",
+    "te-b2-09-06",
+    "te-b2-09-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "te-b2-09-04",
+   "extra": [
+    "యజమానులకు"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "te-b2-09-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "te-b2-09-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "te-b2-09-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "te-b2-09-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "te-b2-09-08",
+   "wrong": [
+    "te-b2-09-07",
+    "te-b2-09-09",
+    "te-b2-09-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "te-b2-09-07",
+   "extra": [
+    "పని"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "te-b2-09-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "te-b2-09-01",
+     "replies": [
+      {
+       "line": "te-b2-09-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "te-b2-09-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "te-b2-09-03",
+     "replies": [
+      {
+       "line": "te-b2-09-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "te-b2-09-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "te-b2-09-05",
+     "replies": [
+      {
+       "line": "te-b2-09-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "te-b2-09-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 120,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "te-b2-09-07",
+    "te-b2-09-08",
+    "te-b2-09-09",
+    "te-b2-09-10"
+   ]
+  }
+ ]
+}

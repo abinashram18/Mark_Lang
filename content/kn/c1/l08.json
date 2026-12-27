@@ -1,0 +1,248 @@
+{
+ "id": "kn-c1-08",
+ "lang": "kn",
+ "level": "C1",
+ "unit": 12,
+ "lines": [
+  {
+   "id": "kn-c1-08-01",
+   "native": "ಆ ಕೆಲಸ ಬೇಡ ಅಂದದ್ದಕ್ಕೆ ಎಂದಾದರೂ ಪಶ್ಚಾತ್ತಾಪ ಆಗುತ್ತದಾ?",
+   "roman": "aa kelasa beda andaddakke endaadaroo pashchaattaapa aaguttadaa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-02",
+   "native": "ಆಗಾಗ, ಆದರೂ ಅದು ಸರಿಯಾದ ನಿರ್ಧಾರ ಅಂತಲೇ ಈಗಲೂ ಅನಿಸುತ್ತದೆ",
+   "roman": "aagaaga, aadaroo adu sariyaada nirdhaara antale eegaloo anisuttade",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-03",
+   "native": "ಅದು ಯಾಕೆ ಅಷ್ಟು ಕಷ್ಟವಾಗಿತ್ತು?",
+   "roman": "adu yaake ashtu kashtavaagittu?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-04",
+   "native": "ಸಂಬಳ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು, ಆದರೆ ಅಪ್ಪ ಅಮ್ಮನಿಗೆ ನಾನು ಹತ್ತಿರ ಬೇಕಿತ್ತು",
+   "roman": "sambala tumbaa chennaagittu, aadare appa ammanige naanu hattira bekittu",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-05",
+   "native": "ಇವತ್ತೂ ಅದೇ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳುತ್ತೀರಾ?",
+   "roman": "ivattoo ade nirdhaara tegedukollutteeraa?",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-06",
+   "native": "ಬಹುಶಃ, ಆದರೆ ಯೋಚಿಸಲು ಇನ್ನೂ ಸಮಯ ಕೇಳುತ್ತೇನೆ",
+   "roman": "bahushah, aadare yochisalu innoo samaya keluttene",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-07",
+   "native": "ನಾನು ಹೋಗಿದ್ದರೆ ಹೆಚ್ಚು ಸಂಪಾದಿಸುತ್ತಿದ್ದೆ, ಆದರೆ ಆ ವರ್ಷಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತಿದ್ದೆ",
+   "roman": "naanu hogiddare hechchu sampaadisuttidde, aadare aa varshagalannu kaledukolluttidde",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-08",
+   "native": "ಮುಂದೆ ಮರಳಿ ಸಿಗುವುದನ್ನೂ ಸಿಗದಿರುವುದನ್ನೂ ತೂಗಿ ನೋಡಿದೆ",
+   "roman": "munde marali siguvudannoo sigadiruvudannoo toogi nodide",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-09",
+   "native": "ಹಣ ಮತ್ತೆ ಗಳಿಸಬಹುದು; ನಮ್ಮವರ ಜೊತೆಗಿನ ಸಮಯ ಮರಳಿ ಬರುವುದಿಲ್ಲ",
+   "roman": "hana matte galisabahudu; nammavara jotegina samaya marali baruvudilla",
+   "register": "neutral",
+   "status": "ai_draft"
+  },
+  {
+   "id": "kn-c1-08-10",
+   "native": "ಶಾಂತ ಮನಸ್ಸಿನಿಂದ ನಿರ್ಧರಿಸಿ, ನಂತರ ಹಿಂದೆ ನೋಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು ಅಂತ ಕಲಿತೆ",
+   "roman": "shaanta manassininda nirdharisi, nantara hinde noduvudannu nillisabeku anta kalite",
+   "register": "neutral",
+   "status": "ai_draft"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listen",
+   "line": "kn-c1-08-01"
+  },
+  {
+   "id": "s2",
+   "type": "listen",
+   "line": "kn-c1-08-02"
+  },
+  {
+   "id": "s3",
+   "type": "listen",
+   "line": "kn-c1-08-03"
+  },
+  {
+   "id": "s4",
+   "type": "listen",
+   "line": "kn-c1-08-04"
+  },
+  {
+   "id": "s5",
+   "type": "listen",
+   "line": "kn-c1-08-05"
+  },
+  {
+   "id": "s6",
+   "type": "listen",
+   "line": "kn-c1-08-06"
+  },
+  {
+   "id": "s7",
+   "type": "choice",
+   "line": "kn-c1-08-02",
+   "wrong": [
+    "kn-c1-08-04",
+    "kn-c1-08-06",
+    "kn-c1-08-01"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "tiles",
+   "line": "kn-c1-08-04",
+   "extra": [
+    "ಹೋಗಿದ್ದರೆ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "listen",
+   "line": "kn-c1-08-07"
+  },
+  {
+   "id": "s10",
+   "type": "listen",
+   "line": "kn-c1-08-08"
+  },
+  {
+   "id": "s11",
+   "type": "listen",
+   "line": "kn-c1-08-09"
+  },
+  {
+   "id": "s12",
+   "type": "listen",
+   "line": "kn-c1-08-10"
+  },
+  {
+   "id": "s13",
+   "type": "choice",
+   "line": "kn-c1-08-08",
+   "wrong": [
+    "kn-c1-08-07",
+    "kn-c1-08-09",
+    "kn-c1-08-10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "tiles",
+   "line": "kn-c1-08-07",
+   "extra": [
+    "ಮುಂದೆ"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "type",
+   "line": "kn-c1-08-06",
+   "mistakes": []
+  },
+  {
+   "id": "s16",
+   "type": "roleplay",
+   "goal": "rp_goal",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "npc": "kn-c1-08-01",
+     "replies": [
+      {
+       "line": "kn-c1-08-02",
+       "next": "n2",
+       "ok": true
+      },
+      {
+       "line": "kn-c1-08-04",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "npc": "kn-c1-08-03",
+     "replies": [
+      {
+       "line": "kn-c1-08-06",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      },
+      {
+       "line": "kn-c1-08-04",
+       "next": "n3",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "npc": "kn-c1-08-05",
+     "replies": [
+      {
+       "line": "kn-c1-08-06",
+       "next": null,
+       "ok": true
+      },
+      {
+       "line": "kn-c1-08-02",
+       "next": null,
+       "ok": false,
+       "note": "not_asked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "talk",
+   "prompt": "talk",
+   "seconds": 150,
+   "checklist": [
+    "c_one",
+    "c_two",
+    "c_three"
+   ],
+   "models": [
+    "kn-c1-08-07",
+    "kn-c1-08-08",
+    "kn-c1-08-09",
+    "kn-c1-08-10"
+   ]
+  }
+ ]
+}

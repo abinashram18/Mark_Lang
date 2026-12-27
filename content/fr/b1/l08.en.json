@@ -1,0 +1,76 @@
+{
+ "id": "fr-b1-08",
+ "title": "A film worth watching",
+ "story": "Your friend has a free evening and asks what to watch.",
+ "tip": "Saying what something is about, and your opinion: I think that\nÇa parle de …; Je trouve que …",
+ "notes": {
+  "rp_goal": "Tell the story without spoiling it and give your opinion.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Talk about a film or book: what it is about and why you liked it or not.",
+  "c_one": "I told it in order",
+  "c_two": "I gave a reason",
+  "c_three": "I kept going without long stops"
+ },
+ "lines": [
+  {
+   "id": "fr-b1-08-01",
+   "pron": "tew a vew ern bon feelm ray-sa-MAHN?",
+   "meaning": "Have you seen any good films lately?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-02",
+   "pron": "wee, zhay vew ern zhoh-LEE feelm duh fa-MEEY la suh-MEN der-NYER",
+   "meaning": "Yes, I saw a lovely family film last week",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-03",
+   "pron": "sa parl duh kwa?",
+   "meaning": "What is it about?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-04",
+   "pron": "sa parl dern per kee a-PRAHNT a kew-ee-zee-NAY poor sa feey",
+   "meaning": "It is about a father who learns to cook for his daughter",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-05",
+   "pron": "set ewn ees-TWAR treest?",
+   "meaning": "Is it a sad story?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-06",
+   "pron": "ser-TEN pa-SAZH son treest, me la fen et er-RERZ",
+   "meaning": "Parts of it are sad, but the ending is happy",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-07",
+   "pron": "zhuh troov kuh luh zher dayz ak-TERRZ ay-TE luh me-YERR",
+   "meaning": "I think the acting was the best part",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-08",
+   "pron": "lay shahn-SONZ ay-TE bel, mem see luh feelm ay-TET ern per lon",
+   "meaning": "The songs were nice, although the film was a bit long",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-09",
+   "pron": "tew duh-VRE luh ruh-gar-DAY ahn fa-MEEY",
+   "meaning": "You should watch it with your family",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b1-08-10",
+   "pron": "DEE-mwa suh kuh tew ahn pahnsz a-PRE",
+   "meaning": "Tell me what you think after you see it",
+   "status": "ai_draft"
+  }
+ ]
+}

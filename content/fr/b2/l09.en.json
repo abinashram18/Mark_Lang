@@ -1,0 +1,76 @@
+{
+ "id": "fr-b2-09",
+ "title": "News from the area",
+ "story": "A new flyover may be built right past your street.",
+ "tip": "Passing on news: they say that, apparently\nOn dit que … ; apparemment",
+ "notes": {
+  "rp_goal": "Pass on what you heard and say what you think.",
+  "not_asked": "That does not answer the question.",
+  "talk": "Report a piece of news: what people say, who gains, who loses and what you think.",
+  "c_one": "I gave my opinion clearly",
+  "c_two": "I gave an example",
+  "c_three": "I answered the other side"
+ },
+ "lines": [
+  {
+   "id": "fr-b2-09-01",
+   "pron": "tew az ahn-tahn-DEW pa-RLAY dew noo-VOH pon?",
+   "meaning": "Did you hear about the new flyover?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-02",
+   "pron": "on dee kuh lay tra-VOH ko-mahn-SRONT a-pre la fet",
+   "meaning": "They say the work will begin after the festival",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-03",
+   "pron": "kee ta dee sa?",
+   "meaning": "Who told you that?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-04",
+   "pron": "say-TE dahn luh zhoor-NAL loh-KAL, donk sa sahnbl vre",
+   "meaning": "It was in the local paper, so it seems to be true",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-05",
+   "pron": "tew krwa kuh suh suh-RA byen poor noo?",
+   "meaning": "Will it be good for us, do you think?",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-06",
+   "pron": "eel ee oh-RA mwen duh seer-kew-la-SYON, me ser-TEN ma-ga-ZEN duh-VRON PER-TETR fer-MAY",
+   "meaning": "It will reduce traffic, but some shops may have to close",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-07",
+   "pron": "a-pa-ra-MAHN, onn a proh-MEE oh pro-pree-ay-TER duh lay pe-YAY",
+   "meaning": "Apparently the owners have been told they will be paid",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-08",
+   "pron": "per-SON nuh set eg-zak-tuh-MAHN kon-BYEN duh tahn lay tra-VOH von dew-RAY",
+   "meaning": "Nobody knows exactly how long the work will take",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-09",
+   "pron": "zhuh pray-FER a-TAHNDR la-NONS o-fee-SYEL a-vahn duh men-kyay-TAY",
+   "meaning": "I would rather wait for the official notice before worrying",
+   "status": "ai_draft"
+  },
+  {
+   "id": "fr-b2-09-10",
+   "pron": "see nohtr rew e too-SHAY, noo duh-VRON proh-tes-TAY ahn-SAHNBL",
+   "meaning": "If it affects our street, we should speak up together",
+   "status": "ai_draft"
+  }
+ ]
+}
