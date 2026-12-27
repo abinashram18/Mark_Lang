@@ -4,6 +4,9 @@ import type { Line } from '../content/types.ts'
 import { t } from '../i18n/index.ts'
 import type { Settings, VoicePack } from '../store/store.ts'
 import { Board } from './Board.tsx'
+import { CanDo } from './CanDo.tsx'
+import { Dictation } from './Dictation.tsx'
+import { Faster } from './Faster.tsx'
 import { Checker } from './Checker.tsx'
 import { Cousins } from './Cousins.tsx'
 import { Culture } from './Culture.tsx'
@@ -39,7 +42,7 @@ import { Backdrop } from './scenes/Backdrop.tsx'
 import { Icon } from './icons.tsx'
 
 export type View =
-  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' | 'search' | 'board' }
+  | { name: 'home' | 'play' | 'review' | 'me' | 'exam' | 'today' | 'journal' | 'check' | 'letters' | 'listening' | 'phrases' | 'words' | 'culture' | 'travel' | 'shadow' | 'loop' | 'stories' | 'swap' | 'sayings' | 'photos' | 'cousins' | 'life' | 'pass' | 'search' | 'board' | 'faster' | 'dictation' | 'cando' }
   | { name: 'lesson'; id: string }
 
 const TABS = [
@@ -58,7 +61,9 @@ export function App({ deps }: { deps: Deps }) {
   // Open where the learner left off.
   useEffect(() => {
     void Promise.all([deps.store.getSettings(), place.load()]).then(([saved, left]) => {
-      setView(left)
+      // An icon shortcut says where to go; otherwise open where the learner left off.
+      if (deps.start) place.go(deps.start)
+      setView(deps.start ?? left)
       setSettings(saved)
     })
   }, [deps])
@@ -203,7 +208,7 @@ function LoadFailed({ onRetry }: { onRetry(): void }) {
 /** Screens where the learner listens and speaks: the buddy's face stays big above them. */
 const LEARNING: ReadonlySet<View['name']> = new Set([
   'lesson', 'today', 'review', 'shadow', 'loop', 'stories', 'swap', 'sayings', 'phrases', 'words',
-  'listening', 'letters', 'travel', 'cousins', 'life', 'pass',
+  'listening', 'letters', 'travel', 'cousins', 'life', 'pass', 'faster', 'dictation',
 ])
 
 /** Screens another person reads: nothing sits on top of the words. */
@@ -249,6 +254,12 @@ function Screen({ view, go }: { view: View; go(view: View): void }) {
           <Search />
         ) : view.name === 'board' ? (
           <Board />
+        ) : view.name === 'faster' ? (
+          <Faster />
+        ) : view.name === 'dictation' ? (
+          <Dictation />
+        ) : view.name === 'cando' ? (
+          <CanDo />
         ) : view.name === 'phrases' ? (
           <Phrases />
         ) : view.name === 'words' ? (

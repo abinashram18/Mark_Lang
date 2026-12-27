@@ -7,7 +7,7 @@ import {
   Clock, CloudSun, Coffee, Drama, Ear, Flame, Gamepad2, Gift, Globe, GraduationCap, Hand, Handshake, Headphones,
   Heart, Hotel, House, IdCard, LifeBuoy, Link, MessageSquare, MessagesSquare, Mic, NotebookPen, Phone,
   Presentation, Quote, Rocket, Scale, Search, Shirt, Siren, Smartphone, Sparkles, Stethoscope, Sunrise, Tag,
-  Target, Ticket, TrainFront, Trophy, UserRound, Users, Utensils, Zap, type LucideIcon,
+  Keyboard, Target, Ticket, Timer, TrainFront, Trophy, UserRound, Users, Utensils, Zap, type LucideIcon,
 } from 'lucide-preact'
 
 export const ART: Record<string, LucideIcon> = {
@@ -21,7 +21,7 @@ export const ART: Record<string, LucideIcon> = {
   search: Search, reply: MessagesSquare, sos: Siren, trophy: Trophy, mic: Mic, swap: ArrowLeftRight, theater: Drama,
   tongue: Quote, bus: Bus, mobile: Smartphone, idcard: IdCard, headphones: Headphones, ear: Ear, link: Link,
   memo: NotebookPen, camera: Camera, globe: Globe, fire: Flame, star: Zap, gradcap: GraduationCap, gift: Gift,
-  game: Gamepad2, target: Target,
+  game: Gamepad2, target: Target, timer: Timer, keyboard: Keyboard,
 }
 
 /** The icon of each lesson, in order within its level. */

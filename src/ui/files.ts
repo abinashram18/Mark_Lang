@@ -25,6 +25,24 @@ export async function share(name: string, blob: Blob): Promise<boolean> {
   return true
 }
 
+/** Sends words through the share sheet. A phone or computer without one gets them copied. */
+export async function tell(text: string): Promise<'sent' | 'copied' | 'cancelled' | 'failed'> {
+  try {
+    if (navigator.share) {
+      await navigator.share({ text })
+      return 'sent'
+    }
+  } catch (error) {
+    if ((error as Error).name === 'AbortError') return 'cancelled'
+  }
+  try {
+    await navigator.clipboard.writeText(text)
+    return 'copied'
+  } catch {
+    return 'failed'
+  }
+}
+
 /** The text of a file the learner picked; empty when the phone cannot read it. */
 export function readText(file: File): Promise<string> {
   return new Promise((resolve) => {

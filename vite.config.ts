@@ -1,6 +1,7 @@
 import preact from '@preact/preset-vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vitest/config'
+import { SHORTCUTS } from './src/ui/shortcuts.ts'
 
 export default defineConfig({
   base: './',
@@ -21,6 +22,7 @@ export default defineConfig({
           { src: 'icons/mozhi-512.png', sizes: '512x512', type: 'image/png' },
           { src: 'icons/mozhi-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
+        shortcuts: SHORTCUTS.map(({ name, url }) => ({ name, url, icons: [{ src: 'icons/mozhi-192.png', sizes: '192x192' }] })),
       },
       workbox: { globPatterns: ['**/*.{js,css,html,png,svg,json,woff2,webp,webm,m4a,ogg}'] },
     }),

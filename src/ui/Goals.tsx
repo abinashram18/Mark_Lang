@@ -1,8 +1,8 @@
-import { useRef, useState } from 'preact/hooks'
+import { useState } from 'preact/hooks'
 import { localDate, minutes, speakingTotals, WEEK_GOAL, weekDays } from '../core/progress.ts'
 import type { Profile } from '../store/store.ts'
 import { useApp } from './context.ts'
-import { MascotArt, chosenMascot } from './mascot/Mascot.tsx'
+import { useBuddyPicture } from './buddyPicture.tsx'
 import { Icon } from './icons.tsx'
 import { Art } from './art.tsx'
 
@@ -13,28 +13,14 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
   const { today: spoken, week } = speakingTotals(log, today)
   const goal = settings.goalMinutes * 60
   const days = weekDays(log, today)
-  const bird = useRef<HTMLDivElement>(null)
   const [failed, setFailed] = useState(false)
-  const buddy = chosenMascot(settings.mascot, today)
-
-  /** The 3D friend where the phone can draw it, else the flat drawing. */
-  async function buddyPicture(): Promise<string | HTMLCanvasElement> {
-    if (typeof WebGLRenderingContext !== 'undefined') {
-      try {
-        const { snapshot } = await import('./mascot/three/scene.ts')
-        return snapshot({ id: buddy, badges: profile.badges })
-      } catch {
-        // No graphics chip: the drawing below is used.
-      }
-    }
-    return new XMLSerializer().serializeToString(bird.current!.querySelector('svg')!)
-  }
+  const buddy = useBuddyPicture(profile.badges)
 
   async function shareProgress() {
     setFailed(false)
     try {
       const blob = await deps.picture({
-        buddy: await buddyPicture(),
+        buddy: await buddy.take(),
         title: tr('card_title', { lang: tr(`lang_${settings.target}`) }),
         lines: [
           tr('streak', { n: profile.streak }),
@@ -67,9 +53,7 @@ export function Goals({ log, profile, done, total }: { log: Record<string, numbe
         {tr('share_progress')}
       </button>
       {failed && <p role="status">{tr('share_failed')}</p>}
-      <div ref={bird} hidden>
-        <MascotArt id={buddy} mood="cheer" badges={profile.badges} label={tr(`mascot_${buddy}`)} />
-      </div>
+      {buddy.drawing}
     </div>
   )
 }

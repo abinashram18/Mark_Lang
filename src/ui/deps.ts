@@ -7,6 +7,7 @@ import type { Srs } from '../core/srs.ts'
 import type { Store } from '../store/store.ts'
 import type { TargetLang } from '../content/types.ts'
 import type { CardFacts } from './card.ts'
+import type { View } from './App.tsx'
 
 /** Everything the screens need from outside. Tests pass fakes. */
 export interface Deps {
@@ -30,6 +31,10 @@ export interface Deps {
   /** Opens the phone's share sheet, or saves the file when there is none. */
   /** Gives false when the learner closed the sheet without sending. */
   share(name: string, blob: Blob): void | Promise<boolean>
+  /** Sends some words through the phone's share sheet, or copies them when there is none. */
+  tell(text: string): Promise<'sent' | 'copied' | 'cancelled' | 'failed'>
+  /** The screen the app's icon shortcut asked for. */
+  start?: View
   /** Draws the progress picture the learner can send to a friend. */
   picture(facts: CardFacts): Promise<Blob>
   /** The phone's offer to install the app; absent or silent when it cannot. */

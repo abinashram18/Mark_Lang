@@ -50,6 +50,7 @@ const data = z.object({
       completed: z.array(z.string()),
       testsPassed: z.array(level),
       scripts: z.array(z.string()).optional(),
+      canDo: z.array(z.string()).optional(),
       resume: z.object({ lessonId: z.string(), step: z.number().int().nonnegative(), reached: z.number().int().nonnegative().optional() }).nullable(),
     }),
   ),

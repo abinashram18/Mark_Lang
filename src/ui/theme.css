@@ -331,3 +331,8 @@ main.learning:has(input:focus, textarea:focus) .companion.face { flex-basis: 9re
 .sheet .finish .mascot { display: none; }
 button.rate-good { background: var(--good-bg); border-color: #17a673; }
 button.rate-again { background: var(--warn-bg); border-color: var(--yellow); }
+
+/* A quiet way to say that a sentence is wrong. */
+.line .report { display: inline-block; width: auto; min-height: 0; margin: 0.5rem 0 0; padding: 0.3rem 0.1rem; border: 0; background: none; box-shadow: none; font-size: 0.75rem; font-weight: 600; text-decoration: underline; opacity: 0.75; }
+.rest { margin: 0.35rem 0 0; font-size: 0.8rem; opacity: 0.85; }
+.takes { display: grid; gap: 0.5rem; }

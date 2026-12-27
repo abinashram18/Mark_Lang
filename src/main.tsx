@@ -8,7 +8,8 @@ import { createSrs } from './core/srs.ts'
 import { openStore } from './store/store.ts'
 import { App } from './ui/App.tsx'
 import { progressCard } from './ui/card.ts'
-import { download, share, shrink } from './ui/files.ts'
+import { download, share, shrink, tell } from './ui/files.ts'
+import { shortcutFrom } from './ui/shortcuts.ts'
 import { watchForInstall } from './install.ts'
 import './ui/themes.css'
 import './ui/theme.css'
@@ -19,6 +20,9 @@ const root = document.getElementById('app')!
 void navigator.storage?.persist?.().catch(() => {})
 const updates = watchForUpdates()
 const install = watchForInstall()
+// An icon shortcut is used once: a later reload comes back to wherever the learner is.
+const start = shortcutFrom(location.search)
+if (start) history.replaceState(null, '', location.pathname)
 
 Promise.all([openStore(), createSrs()]).then(
   ([store, srs]) =>
@@ -38,6 +42,8 @@ Promise.all([openStore(), createSrs()]).then(
           download,
           shrink,
           share,
+          tell,
+          start,
           picture: progressCard,
           decode: typeof AudioContext === 'function' ? decodeSound : undefined,
           speeds: voiceSpeeds,

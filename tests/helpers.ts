@@ -25,6 +25,7 @@ export async function makeDeps(overrides: Partial<Deps> = {}): Promise<Deps> {
     updates: { subscribe: () => () => {} },
     download: vi.fn(),
     share: vi.fn(),
+    tell: vi.fn(async () => 'sent' as const),
     picture: vi.fn(async () => new Blob(['png'], { type: 'image/png' })),
     shrink: vi.fn(async () => 'data:image/jpeg;base64,abc'),
     ...overrides,

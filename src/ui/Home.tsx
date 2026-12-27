@@ -12,6 +12,8 @@ import { Icon } from './icons.tsx'
 import { Art, lessonArt } from './art.tsx'
 import { Mark } from './Mark.tsx'
 import { VoiceWave } from './VoiceWave.tsx'
+import type { Profile } from '../store/store.ts'
+import type { StringKey } from '../i18n/index.ts'
 import type { TargetLang } from '../content/types.ts'
 
 /** The first letter of each language, which stands behind the buddy. */
@@ -93,6 +95,7 @@ export function Home({ go }: { go(view: View): void }) {
               {nextAt >= 0 ? tr('lesson_n', { n: nextAt + 1, title: course.lessons[nextAt].title }) : data ? tr('all_done') : ''}
             </p>
             <VoiceWave lessons={order} completed={completed} label={tr('map_title')} />
+            {data && <p class="rest">{restLine(data.profile, today, tr)}</p>}
             <button class="big" onClick={() => go({ name: 'today' })}>
               <Icon name="play" />
               {tr('start_today')}
@@ -171,6 +174,10 @@ export function Home({ go }: { go(view: View): void }) {
           <h2>{tr('more_practice')}</h2>
           <h3 class="group">{tr('group_speak')}</h3>
           <div class="tiles">
+            <button onClick={() => go({ name: 'faster' })}>
+              <Art name="timer" />
+              {tr('faster')}
+            </button>
             <button onClick={() => go({ name: 'shadow' })}>
               <Art name="mic" />
               {tr('shadow')}
@@ -206,6 +213,10 @@ export function Home({ go }: { go(view: View): void }) {
           </div>
           <h3 class="group">{tr('group_listen')}</h3>
           <div class="tiles">
+            <button onClick={() => go({ name: 'dictation' })}>
+              <Art name="keyboard" />
+              {tr('dictation')}
+            </button>
             <button onClick={() => go({ name: 'loop' })}>
               <Art name="headphones" />
               {tr('loop')}
@@ -252,6 +263,10 @@ export function Home({ go }: { go(view: View): void }) {
 
           {data && <Goals log={data.speaking} profile={data.profile} done={completed.length} total={order.length} />}
           {data && <WeekChart log={data.speaking} today={today} />}
+          <button class="plain" onClick={() => go({ name: 'cando' })}>
+            <Art name="target" />
+            {tr('cando')}
+          </button>
 
           {data && (completed.length > 0 || data.profile.points > 0) && backupIsOld(settings.lastBackupAt, deps.now()) && (
             <div class="card warn banner">
@@ -276,6 +291,13 @@ export function Home({ go }: { go(view: View): void }) {
 
 const backupIsOld = (last: string | null, now: Date) =>
   last === null || now.getTime() - Date.parse(last) > 7 * 86_400_000
+
+/** Where the learner stands with the rest day: one missed day costs nothing when it is saved. */
+function restLine(profile: Profile, today: string, tr: (key: StringKey, vars?: Record<string, number>) => string): string {
+  if (!profile.restPass) return tr('rest_in', { n: 7 - (profile.streak % 7) })
+  const gap = profile.lastStudy ? (Date.parse(today) - Date.parse(profile.lastStudy)) / 86_400_000 : 0
+  return tr(gap === 2 ? 'rest_cover' : 'rest_ready')
+}
 
 /** The buddy cheers after study today and sulks a little after a skipped day. */
 function moodFor(lastStudy: string | null, today: string): Mood {

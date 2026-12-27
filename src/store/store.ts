@@ -82,6 +82,8 @@ export interface CourseProgress {
   resume: { lessonId: string; step: number; reached?: number } | null
   /** Letter groups whose quiz was passed. */
   scripts?: string[]
+  /** "I can do this" statements the learner has ticked, as "a1-2". */
+  canDo?: string[]
 }
 
 export interface Mistake {
