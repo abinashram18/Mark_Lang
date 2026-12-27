@@ -2,6 +2,7 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/preact'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { createBuiltIn } from '../src/audio/builtin.ts'
 import { createSpeaker, type Speaker, type Watcher } from '../src/audio/speaker.ts'
+import voices from '../src/audio/voices.json'
 import { voiceKey } from '../src/audio/voiceKey.ts'
 import { spoken } from '../src/content/load.ts'
 import { t } from '../src/i18n/index.ts'
@@ -252,6 +253,8 @@ describe('keeping the voice for offline use', () => {
     })
     await press(ta('voice_keep', { mb: 12 }))
     expect(await screen.findByText(ta('voice_kept'))).toBeTruthy()
+    // The licences ask for the makers of a voice to be named.
+    expect(screen.getByText(ta('voice_credit', { name: voices.hi.credit }))).toBeTruthy()
     expect(voice.keep).toHaveBeenCalledWith('hi-IN', expect.any(Function))
   })
 

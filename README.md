@@ -128,8 +128,22 @@ The AI speaking test is visible but switched off.
 
 **No native speaker has checked these lessons yet.** The app shows "Not
 verified" on each line. The grammar tips, the cousin words and the "My life"
-sentences are unchecked drafts too. The app speaks with your phone's voice, so
-how it sounds depends on the phone. A friend's recordings sound natural.
+sentences are unchecked drafts too.
+
+## The voices
+
+The app comes with a recorded sentence for almost every line in **Hindi, English,
+Tamil, Telugu, Kannada, German and French**. **Malayalam** still uses your phone's
+voice: no open Malayalam voice that was tried was both clear and clearly licensed.
+
+The recordings were made once, on a computer, with open AI voice models. The app
+itself still runs no AI: it only plays the files. A line is downloaded the first
+time you hear it and then works offline. **Me → Save the voice for offline** gets a
+whole language at once.
+
+A friend's recording comes first, then the recorded file, then the phone voice.
+Your own words and the blanks in "My life" always use the phone voice. A machine
+checked a few sentences from each voice; no native speaker has judged them.
 
 ## Get a natural voice from a friend
 
@@ -232,7 +246,7 @@ your recordings, because those stay on your phone.
 
 1. Open your app address in Chrome on the phone.
 2. Open the Chrome menu (three dots) and tap **Add to Home screen** or **Install app**.
-3. Install a **voice for the language you learn**, so the app can speak:
+3. For Malayalam and your own words, install a **phone voice**:
    - Android: Settings, search for "Text-to-speech", tap the gear next to the
      Google engine, then "Install voice data" and choose the language.
    - Windows: Settings, Time & language, Speech, Add voices.
@@ -274,6 +288,9 @@ These need a real phone. The automated tests cannot prove them.
 | `npm run build` | Checks everything and builds the app into `dist` |
 | `npm run e2e` | Tests the built app in a real browser. Run `npx playwright install chromium` once first. |
 
+After changing a sentence, make its sound file again, or the phone voice speaks
+it. `scripts/voice/generate.py` explains how.
+
 Lessons are in `content/`, one folder per language (`hi`, `en`, `ta`, `ml`, `te`,
 `kn`, `de`, `fr`), with `shared` for the listening talks and the bargain game.
 Each lesson has one file with the sentences to learn (`l01.json`) and one file of
@@ -285,3 +302,14 @@ The design and the plan are in `docs/superpowers/`.
 
 The icons are [Lucide](https://lucide.dev), under the ISC licence. The Latin font is
 Manrope, under the SIL Open Font Licence. The app icon was drawn for Mozhi.
+
+The recordings in `public/voice/` were made with these voices:
+
+| Language | Voice | Licence |
+|---|---|---|
+| German | [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), through [Piper](https://huggingface.co/rhasspy/piper-voices) | CC0 |
+| French | [SIWIS](https://datashare.ed.ac.uk/handle/10283/2353), through Piper | CC BY 4.0 |
+| English, Hindi | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Apache-2.0 |
+| Tamil, Telugu, Kannada | Google's [Tamil](https://openslr.org/65/), [Telugu](https://openslr.org/66/) and [Kannada](https://openslr.org/79/) speech data, through Piper | CC BY-SA 4.0 |
+
+The Tamil, Telugu and Kannada recordings are shared under CC BY-SA 4.0 as well.

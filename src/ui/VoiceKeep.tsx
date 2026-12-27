@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks'
+import voices from '../audio/voices.json'
 import { useApp, useLoad } from './context.ts'
 
 /** One button that downloads every sound file of the language, for days without a network. */
@@ -10,6 +11,7 @@ export function VoiceKeep() {
   const [missed, setMissed] = useState<number | null>(null)
 
   if (!tag || !deps.voice || !bytes) return null
+  const made = (voices as Record<string, { credit: string }>)[tag.split('-')[0]]
 
   async function keep() {
     setMissed(null)
@@ -27,6 +29,7 @@ export function VoiceKeep() {
       <p class="small" role="status">
         {done ? tr('voice_keeping', { n: done.at, total: done.total }) : missed === null ? '' : missed ? tr('voice_missed', { n: missed }) : tr('voice_kept')}
       </p>
+      {made && <p class="small">{tr('voice_credit', { name: made.credit })}</p>}
     </div>
   )
 }

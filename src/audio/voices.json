@@ -1,0 +1,9 @@
+{
+  "de": {"voice": "piper:de_DE-thorsten-high", "version": 1, "credit": "Thorsten-Voice, CC0"},
+  "en": {"voice": "kokoro:bf_emma:en-gb", "version": 1, "credit": "Kokoro-82M, Apache-2.0"},
+  "fr": {"voice": "piper:fr_FR-siwis-medium", "version": 1, "credit": "SIWIS French voice, CC BY 4.0"},
+  "hi": {"voice": "kokoro:hm_psi:hi", "version": 1, "credit": "Kokoro-82M, Apache-2.0"},
+  "kn": {"voice": "piper:kn_IN-google-medium:12", "version": 1, "credit": "Google Kannada speech data (OpenSLR 79), CC BY-SA 4.0"},
+  "ta": {"voice": "piper:ta_IN-google-medium:0", "version": 1, "credit": "Google Tamil speech data (OpenSLR 65), CC BY-SA 4.0"},
+  "te": {"voice": "piper:te_IN-google-medium:16", "version": 1, "credit": "Google Telugu speech data (OpenSLR 66), CC BY-SA 4.0"}
+}

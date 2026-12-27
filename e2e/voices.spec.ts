@@ -80,3 +80,42 @@ test('a friend’s voice can be loaded and compared with, all on the phone', asy
   await page.screenshot({ path: 'test-results/rhythm.png', fullPage: true })
   expect(errors).toEqual([])
 })
+
+test('the app plays its own recorded voice, also with the network off', async ({ page, context }) => {
+  // Note every sound that is played to its end, and every time the phone voice is used instead.
+  await page.addInitScript(() => {
+    const heard: string[] = []
+    Object.assign(window, { heard })
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+      this.addEventListener('ended', () => heard.push(this.src.split(':')[0]), { once: true })
+      return play.call(this)
+    }
+    speechSynthesis.speak = () => heard.push('phone voice')
+  })
+  const heard = () => page.evaluate(() => (window as unknown as { heard: string[] }).heard)
+  const fetched: string[] = []
+  page.on('request', (request) => {
+    if (request.url().endsWith('.m4a?v=1')) fetched.push(request.url())
+  })
+
+  await page.goto('./')
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await page.getByRole('button', { name: lesson1.title }).click()
+  await page.getByRole('button', { name: ta('play') }).first().click()
+  await expect.poll(heard).toContain('blob')
+  expect(fetched.length).toBeGreaterThan(0)
+
+  await context.setOffline(true)
+  await page.reload()
+  await page.getByRole('button', { name: ta('play') }).first().click()
+  await expect.poll(heard).toContain('blob')
+  expect(await heard()).not.toContain('phone voice')
+
+  // The whole language can be saved for days without a network.
+  await context.setOffline(false)
+  await page.getByRole('button', { name: ta('tab_me') }).click()
+  await page.getByRole('button', { name: /MB/ }).click()
+  await expect(page.getByText(ta('voice_kept'))).toBeVisible({ timeout: 120_000 })
+})

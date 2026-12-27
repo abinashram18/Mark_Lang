@@ -396,6 +396,7 @@ export const en = {
   voice_keeping: 'Saving {n} of {total}…',
   voice_kept: 'The voice is on your phone now.',
   voice_missed: '{n} files could not be saved. Try again with a better connection.',
+  voice_credit: 'Voice: {name}',
   cando: 'I can do this',
   cando_help: 'Tick what you can do today, without looking. Be honest: it is only for you.',
   cando_count: '{n} of {total}',
